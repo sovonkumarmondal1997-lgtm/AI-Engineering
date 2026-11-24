@@ -1,48 +1,129 @@
 # Roadmap Cloud AI Services
 
-The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from the folders and files on disk. Nothing is omitted. This file (`Roadmap_Cloud_AI_Services.md`) is not counted in the totals.
+**Revision:** 2026-11-25 | **Track:** Enterprise Cloud AI Services | **Status:** Updated curriculum specification, not a disk inventory or proof of implemented lessons.
 
-## Overview
+**Proposed root:** `05-Cloud_AI_Services_for_Enterprise/` (previously `04-Cloud_AI_Services_for_Enterprise/`). The new prefix avoids the collision with `04-Full_Stack_AI_Engineering/`. This roadmap is the sixth reference document in the combined curriculum, not necessarily the sixth track to study sequentially.
 
-| # | Subfolder | Folders | Files |
-|---|---|---|---|
-| 00 | `00-Cloud_AI_Services_for_Enterprise-Overview` | 1 | 10 |
-| 01 | `01-Enterprise-Cloud-AI-Landscape-and-Service-Taxonomy` | 1 | 13 |
-| 02 | `02-Cloud-Foundations-for-AI-Workloads` | 1 | 13 |
-| 03 | `03-Identity-Access-and-Secrets-for-Cloud-AI` | 1 | 14 |
-| 04 | `04-Private-Networking-and-Data-Perimeters-for-AI-Services` | 1 | 13 |
-| 05 | `05-Amazon-Bedrock-Foundations` | 1 | 15 |
-| 06 | `06-Bedrock-Knowledge-Bases-Guardrails-and-Agents` | 1 | 14 |
-| 07 | `07-Amazon-SageMaker-and-the-AWS-ML-Platform-in-Enterprise` | 1 | 14 |
-| 08 | `08-Google-Vertex-AI-and-Gemini-Foundations` | 1 | 14 |
-| 09 | `09-Vertex-AI-Search-Agents-and-RAG-Services` | 1 | 14 |
-| 10 | `10-Vertex-AI-Training-Pipelines-and-MLOps` | 1 | 14 |
-| 11 | `11-Azure-OpenAI-and-Azure-AI-Foundry-Foundations` | 1 | 14 |
-| 12 | `12-Azure-AI-Search-Agents-and-RAG-Services` | 1 | 14 |
-| 13 | `13-Azure-Machine-Learning-and-Microsoft-AI-Platform-in-Enterprise` | 1 | 13 |
-| 14 | `14-Third-Party-and-Open-Models-on-Cloud-Platforms` | 1 | 13 |
-| 15 | `15-Managed-AI-APIs-for-Documents-Vision-Speech-and-Language` | 1 | 13 |
-| 16 | `16-Quotas-Throughput-Capacity-and-Performance-Engineering` | 1 | 14 |
-| 17 | `17-Cost-Management-and-FinOps-for-Cloud-AI` | 1 | 14 |
-| 18 | `18-Responsible-AI-Content-Safety-and-Guardrails-on-Cloud` | 1 | 14 |
-| 19 | `19-Data-Governance-Residency-Privacy-and-Compliance-for-Cloud-AI` | 1 | 14 |
-| 20 | `20-Enterprise-Reference-Architectures-on-Cloud-AI` | 1 | 14 |
-| 21 | `21-Multi-Cloud-Portability-and-AI-Gateway-Strategy` | 1 | 13 |
-| 22 | `22-LLMOps-CI-CD-and-Infrastructure-as-Code-for-Cloud-AI` | 1 | 13 |
-| 23 | `23-Observability-Evaluation-and-Reliability-on-Cloud-AI` | 1 | 13 |
-| 24 | `24-Enterprise-Adoption-Migration-and-Vendor-Selection` | 1 | 13 |
-| 25 | `25-Solution-Engineering-Practice-for-Cloud-AI` | 1 | 14 |
-| 26 | `26-Cloud-AI-Certification-Mapping-and-Career-Planning` | 1 | 9 |
-| 27 | `27-Cloud-AI-Services-Capstones` | 0 | 7 |
-| | **Total** | **55** | **368** |
+## 1. Purpose and scope
 
-## Full tree
+Learn to select, integrate, secure, deploy, evaluate, optimize and operate enterprise AI workloads on AWS, Google Cloud and Microsoft Azure. Progress from cloud foundations to managed models, RAG, agents, training, governance, cost engineering, reliability and enterprise solution delivery. Use managed services when they meet requirements; use self-hosted or hybrid components when control, portability, privacy, quality or economics justify them.
+
+This update preserves every original lesson, project and support filename. Selected parent modules have updated names; legacy service names remain in existing lesson filenames for traceability, not as an assertion that old APIs remain supported. New lessons cover current service terminology and operational gaps. All entries below are curriculum specifications; no referenced lesson, project code, cloud account or cloud resource is created by this index.
+
+## 2. Relationship to the existing five roadmaps
+
+| Existing track | Reuse as prerequisites | Cloud-specific application in this track |
+|---|---|---|
+| 01 — Data Engineering, DevOps and ML | Python, data pipelines, IAM/networking foundations, DevOps, mathematics, ML, MLOps | Managed cloud resources, training and deployment workflows |
+| 02 — ML Specialization | Foundation models, RAG, agents, evaluation, efficient ML, trustworthy ML | Provider model and agent services, cloud evaluation, managed inference |
+| 03 — Backend and Distributed Systems | APIs, distributed systems, retries, queues, observability, inference and agent backends | Provider APIs, quotas, routing, private networks and failure recovery |
+| 04 — AI Engineering Gap Closure | Enterprise architecture, security, delegated authority, knowledge operations and fleet management | Cloud-native identity, policy, managed agent runtime and governance |
+| 05 — Full-Stack AI Engineering | UI, backend integration, user workflows, product testing and deployment | Connect product workloads to secure enterprise cloud services |
+
+Do not reteach general Python, ML, agent theory, distributed systems, web development or generic DevOps. Link to the relevant prerequisite in each lesson. Specialized accelerator kernels, cluster interconnect internals and large-scale LLM pretraining remain separate advanced disciplines; section 28 teaches applied cloud infrastructure decisions, not complete mastery of these fields.
+
+## 3. Learning sequence and completion rules
+
+| Phase | Sections | Required evidence |
+|---|---|---|
+| Foundation | 00–04 | Isolated sandbox, budget controls, least-privilege identity, private-network design |
+| Primary cloud | Choose 05–07 (AWS), 08–10 (Google Cloud), or 11–13 (Azure) | Working model integration, managed RAG/agent and training/deployment lab |
+| Cross-cloud and service selection | Remaining provider sections, 14–15 | Capability comparison, migration/contract tests, managed API benchmark |
+| Production controls | 16–19 | Load test, bounded costs, threat model, privacy and residency evidence |
+| Architecture and operations | 20–23, 28 | Architecture decision records, safe gateway, automated releases, SLOs, recovery drill and infrastructure benchmark |
+| Enterprise delivery | 24–26 | Vendor decision, business case, stakeholder review, career evidence |
+| Integrated projects | 27 | End-to-end capstone acceptance and documented limitations |
+
+Recommended approach: develop depth in one primary cloud before repeating equivalent labs on the other two; start with mocked APIs and synthetic data, and run paid workloads only after cost approval. Sections retain their original IDs; section 28 is an optional advanced applied-infrastructure module to study before the relevant capstones. Secondary-cloud or expensive accelerator labs may be simulated where access or budget is unavailable; clearly label simulated results and do not claim real deployment competence without live evidence.
+
+### Mandatory lab and production standards
+
+- Preflight: verify official service names, APIs/SDKs, lifecycle, region, model entitlement, feature status (GA/preview), quotas, data handling and pricing. Record source URLs and access dates. Do not assume feature parity across providers.
+- Safety: use separate sandbox accounts/projects/subscriptions, synthetic or approved datasets, least privilege, workload identity and no committed secrets. Test network restrictions, tenant isolation and authorization failures. Tool calls with real-world side effects require appropriate approvals and idempotency.
+- Cost: set an explicit spend ceiling for the lab, estimate token/compute/storage/egress costs, configure provider budgets and alerts, and enforce application request/token/concurrency limits. Budget alerts may lag and are not guaranteed hard spending caps. Use TTL/teardown, verify deletion and reconcile billing; avoid unattended paid endpoints, GPUs or indexes.
+- Quality: establish a baseline, use a versioned representative evaluation dataset, test correctness, grounding, safety and authorization. Measure p50/p95/p99 latency, throughput, error rates and cost per successful task where appropriate; compare like-for-like quality and workloads.
+- Release: pin dependencies and model/API versions where possible, use infrastructure as code and versioned prompts/policies, record artifact provenance, apply evaluation gates, test rollback and avoid logging confidential content.
+- Reliability: define SLOs, recovery objectives, monitoring, on-call ownership, degraded behavior and incident runbooks. Exercise provider throttling/outages, safe retries, recovery and restore; never fail over into a disallowed region or duplicate side effects.
+- Evidence: every module completion gate requires design rationale, runnable code/configuration where applicable, reproducible instructions, test results, cost/cleanup evidence and limitations. Capstones require explicit quality, security, latency and cost acceptance thresholds defined before execution, with pass/fail evidence; a failed critical security or privacy test blocks production acceptance. Certification is optional and does not replace engineering practice.
+
+## 4. Current terminology and primary-source register
+
+Checked 2026-11-25 for the naming and runtime changes below. Use official live documentation before every lab; links are reference entry points, not a promise of feature availability or pricing.
+
+| Area | Current terminology / verification | Primary source |
+|---|---|---|
+| Google Cloud | Gemini Enterprise Agent Platform is the evolution of Vertex AI; verify product-specific naming, resource identifiers and SDK migrations instead of mechanically renaming APIs | [Name changes](https://docs.cloud.google.com/gemini-enterprise-agent-platform/vertex-ai-name-changes), [Platform overview](https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview), [SDK migration](https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/runtime/sdk-migration) |
+| Microsoft | Microsoft Foundry is the current name after Azure AI Studio and Azure AI Foundry; distinguish current and classic resource/project models | [Foundry documentation](https://learn.microsoft.com/en-us/azure/foundry/), [Classic migration](https://learn.microsoft.com/en-us/azure/foundry/how-to/navigate-from-classic) |
+| AWS agents | Distinguish Amazon Bedrock Agents from Bedrock AgentCore and its runtime/tool/identity capabilities | [AgentCore overview](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html), [Bedrock documentation](https://docs.aws.amazon.com/bedrock/) |
+| AWS ML | Use Amazon SageMaker AI for ML workloads; distinguish Unified Studio and the broader platform | [SageMaker AI documentation](https://docs.aws.amazon.com/sagemaker/) |
+| Spend safety | AWS Budgets notifications may arrive after spend exceeds the threshold; verify equivalent provider limitations | [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) |
+| Pricing and quotas | Recheck live regional prices, model entitlements and quota constraints | [AWS Bedrock pricing](https://aws.amazon.com/bedrock/pricing/), [Google Cloud pricing](https://cloud.google.com/pricing), [Azure pricing](https://azure.microsoft.com/en-us/pricing/) |
+| Azure ML | Verify managed training, registry and endpoint support | [Azure Machine Learning](https://learn.microsoft.com/en-us/azure/machine-learning/) |
+
+For legal/compliance lessons use current primary legal and regulatory sources and applicable provider contracts; treat examples as engineering controls, not a legal compliance determination.
+
+## 5. Migration map (original module names to revised module names)
+
+| Original | Revised |
+|---|---|
+| `06-Bedrock-Knowledge-Bases-Guardrails-and-Agents` | `06-Bedrock-Knowledge-Bases-Guardrails-Agents-and-AgentCore` |
+| `07-Amazon-SageMaker-and-the-AWS-ML-Platform-in-Enterprise` | `07-Amazon-SageMaker-AI-and-the-AWS-ML-Platform-in-Enterprise` |
+| `08-Google-Vertex-AI-and-Gemini-Foundations` | `08-Google-Gemini-Enterprise-Agent-Platform-and-Model-Foundations` |
+| `09-Vertex-AI-Search-Agents-and-RAG-Services` | `09-Google-Cloud-Enterprise-Search-Agents-and-RAG-Services` |
+| `10-Vertex-AI-Training-Pipelines-and-MLOps` | `10-Google-Gemini-Enterprise-Agent-Platform-Training-Pipelines-and-MLOps` |
+| `11-Azure-OpenAI-and-Azure-AI-Foundry-Foundations` | `11-Azure-OpenAI-and-Microsoft-Foundry-Foundations` |
+| `12-Azure-AI-Search-Agents-and-RAG-Services` | `12-Azure-AI-Search-Microsoft-Foundry-Agents-and-RAG-Services` |
+| `13-Azure-Machine-Learning-and-Microsoft-AI-Platform-in-Enterprise` | `13-Azure-Machine-Learning-and-Microsoft-Foundry-Enterprise-Integration` |
+
+Original relative lesson/project filenames inside these modules are unchanged. Update references to the renamed root and parent folders when materializing this specification.
+
+## 6. Overview and inventory
+
+Folder counts include each top-level module and its descendants but exclude the root. File counts include all Markdown entries including the root README, and exclude this standalone index.
+
+| # | Subfolder or root file | Folders | Files |
+|---|---|---:|---:|
+| 00 | `00-Cloud_AI_Services_for_Enterprise-Overview` | 2 | 15 |
+| 01 | `01-Enterprise-Cloud-AI-Landscape-and-Service-Taxonomy` | 2 | 18 |
+| 02 | `02-Cloud-Foundations-for-AI-Workloads` | 2 | 18 |
+| 03 | `03-Identity-Access-and-Secrets-for-Cloud-AI` | 2 | 19 |
+| 04 | `04-Private-Networking-and-Data-Perimeters-for-AI-Services` | 2 | 18 |
+| 05 | `05-Amazon-Bedrock-Foundations` | 2 | 20 |
+| 06 | `06-Bedrock-Knowledge-Bases-Guardrails-Agents-and-AgentCore` | 2 | 22 |
+| 07 | `07-Amazon-SageMaker-AI-and-the-AWS-ML-Platform-in-Enterprise` | 2 | 20 |
+| 08 | `08-Google-Gemini-Enterprise-Agent-Platform-and-Model-Foundations` | 2 | 20 |
+| 09 | `09-Google-Cloud-Enterprise-Search-Agents-and-RAG-Services` | 2 | 21 |
+| 10 | `10-Google-Gemini-Enterprise-Agent-Platform-Training-Pipelines-and-MLOps` | 2 | 19 |
+| 11 | `11-Azure-OpenAI-and-Microsoft-Foundry-Foundations` | 2 | 20 |
+| 12 | `12-Azure-AI-Search-Microsoft-Foundry-Agents-and-RAG-Services` | 2 | 21 |
+| 13 | `13-Azure-Machine-Learning-and-Microsoft-Foundry-Enterprise-Integration` | 2 | 18 |
+| 14 | `14-Third-Party-and-Open-Models-on-Cloud-Platforms` | 2 | 19 |
+| 15 | `15-Managed-AI-APIs-for-Documents-Vision-Speech-and-Language` | 2 | 18 |
+| 16 | `16-Quotas-Throughput-Capacity-and-Performance-Engineering` | 2 | 20 |
+| 17 | `17-Cost-Management-and-FinOps-for-Cloud-AI` | 2 | 22 |
+| 18 | `18-Responsible-AI-Content-Safety-and-Guardrails-on-Cloud` | 2 | 19 |
+| 19 | `19-Data-Governance-Residency-Privacy-and-Compliance-for-Cloud-AI` | 2 | 20 |
+| 20 | `20-Enterprise-Reference-Architectures-on-Cloud-AI` | 2 | 20 |
+| 21 | `21-Multi-Cloud-Portability-and-AI-Gateway-Strategy` | 2 | 19 |
+| 22 | `22-LLMOps-CI-CD-and-Infrastructure-as-Code-for-Cloud-AI` | 2 | 20 |
+| 23 | `23-Observability-Evaluation-and-Reliability-on-Cloud-AI` | 2 | 20 |
+| 24 | `24-Enterprise-Adoption-Migration-and-Vendor-Selection` | 2 | 18 |
+| 25 | `25-Solution-Engineering-Practice-for-Cloud-AI` | 2 | 19 |
+| 26 | `26-Cloud-AI-Certification-Mapping-and-Career-Planning` | 2 | 14 |
+| 27 | `27-Cloud-AI-Services-Capstones` | 1 | 10 |
+| 28 | `28-Managed-vs-Self-Hosted-AI-Infrastructure-Engineering-Boundaries` | 2 | 15 |
+| 00 | `00-Shared_Cloud_AI_Standards_and_Templates` | 1 | 11 |
+| — | `README.md` | 0 | 1 |
+| | **Total** | **58** | **554** |
+
+## 7. Full project tree
 
 ```text
-04-Cloud_AI_Services_for_Enterprise/
+05-Cloud_AI_Services_for_Enterprise/
 ├── 00-Cloud_AI_Services_for_Enterprise-Overview/
 │   ├── Projects/
 │   │   ├── 01-three-cloud-sandbox-accounts-and-budget-guardrails-bootstrap.md
+│   │   ├── 02-sandbox-expiry-automated-teardown-and-billing-verification-drill.md
 │   │   └── README.md
 │   ├── 01-scope-and-boundaries-with-stage-2b-2e-and-the-ml-groups.md
 │   ├── 02-prerequisite-map-from-the-roadmap.md
@@ -50,6 +131,10 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 04-free-tier-credits-and-cost-safety-rules.md
 │   ├── 05-evaluation-and-reporting-standards.md
 │   ├── 06-completion-gate.md
+│   ├── 07-primary-cloud-first-learning-path-and-cross-cloud-portability.md
+│   ├── 08-sandbox-isolation-synthetic-data-and-explicit-spend-approval.md
+│   ├── 09-budget-alerts-vs-enforceable-spend-controls-and-cleanup.md
+│   ├── 10-service-catalog-verification-ga-preview-regions-and-deprecations.md
 │   ├── learning-plan.md
 │   └── README.md
 ├── 01-Enterprise-Cloud-AI-Landscape-and-Service-Taxonomy/
@@ -57,6 +142,7 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   │   ├── 01-three-cloud-ai-service-map-and-comparison-matrix.md
 │   │   ├── 02-build-vs-buy-vs-managed-decision-record.md
 │   │   ├── 03-service-lifecycle-and-deprecation-watchlist.md
+│   │   ├── 04-managed-service-vs-self-hosted-architecture-decision-record.md
 │   │   └── README.md
 │   ├── 01-layers-of-the-cloud-ai-stack-infrastructure-platform-model-and-application.md
 │   ├── 02-managed-model-apis-vs-ml-platforms-vs-prebuilt-ai-services.md
@@ -66,12 +152,17 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 06-model-providers-and-how-they-reach-each-cloud.md
 │   ├── 07-shared-responsibility-for-ai-services.md
 │   ├── 08-how-fast-cloud-ai-services-change-and-how-to-track-them.md
+│   ├── 09-provider-responsibility-matrix-for-managed-models-agents-and-custom-hosting.md
+│   ├── 10-managed-service-vs-self-hosted-control-cost-and-operational-tradeoffs.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 02-Cloud-Foundations-for-AI-Workloads/
 │   ├── Projects/
 │   │   ├── 01-landing-zone-for-an-ai-platform-on-one-cloud.md
 │   │   ├── 02-region-quota-and-model-availability-audit.md
 │   │   ├── 03-environment-and-tenancy-design-document.md
+│   │   ├── 04-sandbox-landing-zone-with-expiry-and-automated-cleanup.md
 │   │   └── README.md
 │   ├── 01-accounts-projects-and-subscriptions-as-isolation-boundaries.md
 │   ├── 02-organization-hierarchy-policies-and-guardrails.md
@@ -81,12 +172,17 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 06-landing-zones-for-ai-and-data-platforms.md
 │   ├── 07-environment-strategy-for-dev-staging-and-production-ai.md
 │   ├── 08-central-vs-federated-ai-platform-ownership.md
+│   ├── 09-cloud-organization-bootstrap-billing-ownership-and-break-glass-access.md
+│   ├── 10-resource-lifecycle-ttl-tagging-and-cleanup-automation.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 03-Identity-Access-and-Secrets-for-Cloud-AI/
 │   ├── Projects/
 │   │   ├── 01-least-privilege-roles-for-model-invocation-on-three-clouds.md
 │   │   ├── 02-workload-identity-without-long-lived-keys.md
 │   │   ├── 03-ai-access-review-and-permission-audit.md
+│   │   ├── 04-cloud-agent-identity-and-revocation-negative-test-lab.md
 │   │   └── README.md
 │   ├── 01-iam-fundamentals-on-aws-gcp-and-azure-compared.md
 │   ├── 02-roles-policies-and-permission-boundaries-for-model-access.md
@@ -97,12 +193,17 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-customer-managed-encryption-keys-for-ai-data.md
 │   ├── 08-audit-logging-of-model-invocations-and-administrative-actions.md
 │   ├── 09-common-ai-iam-mistakes.md
+│   ├── 10-short-lived-credentials-cross-account-access-and-workload-federation.md
+│   ├── 11-agent-identity-delegated-user-authority-and-tool-scope-enforcement.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 04-Private-Networking-and-Data-Perimeters-for-AI-Services/
 │   ├── Projects/
 │   │   ├── 01-private-endpoint-model-access-on-one-cloud.md
 │   │   ├── 02-egress-controlled-rag-application.md
 │   │   ├── 03-network-path-and-data-exfiltration-review.md
+│   │   ├── 04-private-connectivity-and-denied-egress-test-suite.md
 │   │   └── README.md
 │   ├── 01-why-ai-api-traffic-needs-network-controls.md
 │   ├── 02-private-connectivity-privatelink-private-service-connect-and-private-endpoints.md
@@ -112,12 +213,17 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 06-hybrid-connectivity-to-on-premises-data-for-rag.md
 │   ├── 07-dns-and-private-name-resolution-for-ai-endpoints.md
 │   ├── 08-network-troubleshooting-for-ai-calls.md
+│   ├── 09-private-endpoints-vs-public-endpoints-and-supported-service-boundaries.md
+│   ├── 10-network-egress-allowlists-dns-failover-and-private-path-verification.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 05-Amazon-Bedrock-Foundations/
 │   ├── Projects/
 │   │   ├── 01-bedrock-invocation-service-with-converse-api.md
 │   │   ├── 02-multi-model-evaluation-on-bedrock.md
 │   │   ├── 03-bedrock-fine-tuning-or-customization-study.md
+│   │   ├── 04-bedrock-model-version-and-api-compatibility-regression-suite.md
 │   │   └── README.md
 │   ├── 01-what-bedrock-is-and-what-it-is-not.md
 │   ├── 02-model-catalog-access-requests-and-regional-availability.md
@@ -129,12 +235,18 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 08-model-evaluation-capabilities.md
 │   ├── 09-data-privacy-and-model-provider-isolation-guarantees.md
 │   ├── 10-sdks-boto3-and-integration-patterns.md
+│   ├── 11-model-feature-region-and-inference-profile-compatibility.md
+│   ├── 12-model-api-contract-tests-and-version-migration.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
-├── 06-Bedrock-Knowledge-Bases-Guardrails-and-Agents/
+├── 06-Bedrock-Knowledge-Bases-Guardrails-Agents-and-AgentCore/
 │   ├── Projects/
 │   │   ├── 01-enterprise-rag-with-knowledge-bases-and-access-filters.md
 │   │   ├── 02-guardrails-policy-set-and-evaluation.md
 │   │   ├── 03-bedrock-agent-with-action-groups-and-human-approval.md
+│   │   ├── 04-agentcore-runtime-with-scoped-tools-and-isolated-sessions.md
+│   │   ├── 05-knowledge-base-permission-and-deletion-regression-suite.md
 │   │   └── README.md
 │   ├── 01-knowledge-bases-ingestion-chunking-and-vector-store-choices.md
 │   ├── 02-retrieval-configuration-reranking-and-metadata-filtering.md
@@ -145,12 +257,19 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-multi-agent-collaboration-features.md
 │   ├── 08-tracing-and-debugging-agents-and-knowledge-bases.md
 │   ├── 09-limits-and-workarounds-of-managed-rag-and-agents.md
+│   ├── 10-bedrock-agents-vs-agentcore-managed-runtime-and-framework-choices.md
+│   ├── 11-agentcore-runtime-sessions-identity-gateway-memory-and-observability.md
+│   ├── 12-agentcore-tool-access-isolation-approval-and-policy-enforcement.md
+│   ├── 13-knowledge-base-permission-freshness-and-deletion-validation.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
-├── 07-Amazon-SageMaker-and-the-AWS-ML-Platform-in-Enterprise/
+├── 07-Amazon-SageMaker-AI-and-the-AWS-ML-Platform-in-Enterprise/
 │   ├── Projects/
 │   │   ├── 01-sagemaker-training-and-endpoint-pipeline.md
 │   │   ├── 02-sagemaker-pipelines-with-registry-and-approval-gates.md
 │   │   ├── 03-sagemaker-vs-bedrock-decision-memo.md
+│   │   ├── 04-recoverable-managed-training-and-endpoint-cost-benchmark.md
 │   │   └── README.md
 │   ├── 01-sagemaker-unified-studio-and-platform-overview.md
 │   ├── 02-training-jobs-hyperpod-and-distributed-training.md
@@ -161,12 +280,18 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-model-monitor-clarify-and-governance-features.md
 │   ├── 08-choosing-between-sagemaker-and-bedrock.md
 │   ├── 09-cost-and-capacity-management-in-sagemaker.md
+│   ├── 10-sagemaker-ai-vs-sagemaker-unified-studio-and-service-boundaries.md
+│   ├── 11-managed-distributed-training-checkpointing-spot-recovery-and-cleanup.md
+│   ├── 12-managed-gpu-endpoint-load-testing-autoscaling-and-rightsizing.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
-├── 08-Google-Vertex-AI-and-Gemini-Foundations/
+├── 08-Google-Gemini-Enterprise-Agent-Platform-and-Model-Foundations/
 │   ├── Projects/
 │   │   ├── 01-gemini-service-with-function-calling-and-structured-output.md
 │   │   ├── 02-vertex-model-garden-bakeoff.md
 │   │   ├── 03-multimodal-document-and-video-understanding-pipeline.md
+│   │   ├── 04-google-gen-ai-sdk-migration-and-contract-tests.md
 │   │   └── README.md
 │   ├── 01-vertex-ai-platform-structure-and-gemini-api-surfaces.md
 │   ├── 02-model-garden-first-party-third-party-and-open-models.md
@@ -177,12 +302,19 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-generative-ai-evaluation-services.md
 │   ├── 08-data-governance-and-zero-data-retention-options.md
 │   ├── 09-sdks-and-api-patterns-in-python.md
+│   ├── 10-vertex-ai-to-gemini-enterprise-agent-platform-naming-and-api-compatibility.md
+│   ├── 11-google-gen-ai-sdk-authentication-and-vertex-sdk-migration.md
+│   ├── 12-model-availability-lifecycle-and-feature-compatibility-checks.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
-├── 09-Vertex-AI-Search-Agents-and-RAG-Services/
+├── 09-Google-Cloud-Enterprise-Search-Agents-and-RAG-Services/
 │   ├── Projects/
 │   │   ├── 01-enterprise-search-and-rag-with-vertex-services.md
 │   │   ├── 02-agent-with-tools-and-grounding-on-vertex.md
 │   │   ├── 03-vector-search-index-tuning-and-evaluation.md
+│   │   ├── 04-agent-runtime-with-scoped-tools-and-authorization-tests.md
+│   │   ├── 05-enterprise-search-access-revocation-and-deletion-lab.md
 │   │   └── README.md
 │   ├── 01-vertex-ai-search-and-enterprise-grounding.md
 │   ├── 02-vertex-ai-vector-search-index-types-and-filtering.md
@@ -193,12 +325,18 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-safety-settings-and-responsible-ai-controls.md
 │   ├── 08-tracing-evaluation-and-debugging-agents.md
 │   ├── 09-limits-and-workarounds-of-managed-search-and-agent-services.md
+│   ├── 10-agent-platform-runtime-sdk-migration-and-legacy-agent-engine-resources.md
+│   ├── 11-managed-agent-identity-tool-access-and-session-isolation.md
+│   ├── 12-enterprise-search-document-permissions-freshness-and-deletion.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
-├── 10-Vertex-AI-Training-Pipelines-and-MLOps/
+├── 10-Google-Gemini-Enterprise-Agent-Platform-Training-Pipelines-and-MLOps/
 │   ├── Projects/
 │   │   ├── 01-custom-training-and-endpoint-deployment-on-vertex.md
 │   │   ├── 02-vertex-pipelines-with-model-registry-and-gates.md
 │   │   ├── 03-bigquery-ml-and-vertex-integration-study.md
+│   │   ├── 04-google-cloud-training-recovery-and-endpoint-cost-benchmark.md
 │   │   └── README.md
 │   ├── 01-custom-training-jobs-and-accelerators-on-vertex.md
 │   ├── 02-vertex-pipelines-and-kubeflow-based-orchestration.md
@@ -209,12 +347,17 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-experiment-tracking-and-metadata.md
 │   ├── 08-tpus-and-gpu-capacity-planning-on-google-cloud.md
 │   ├── 09-choosing-between-vertex-custom-training-and-managed-apis.md
+│   ├── 10-agent-platform-ml-service-naming-and-existing-resource-compatibility.md
+│   ├── 11-managed-training-checkpoint-recovery-and-accelerator-rightsizing.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
-├── 11-Azure-OpenAI-and-Azure-AI-Foundry-Foundations/
+├── 11-Azure-OpenAI-and-Microsoft-Foundry-Foundations/
 │   ├── Projects/
 │   │   ├── 01-azure-openai-service-with-managed-identity-and-private-endpoint.md
 │   │   ├── 02-deployment-types-and-quota-planning-study.md
 │   │   ├── 03-model-catalog-bakeoff-in-ai-foundry.md
+│   │   ├── 04-foundry-classic-to-current-migration-and-sdk-regression-lab.md
 │   │   └── README.md
 │   ├── 01-azure-openai-service-resources-deployments-and-endpoints.md
 │   ├── 02-ai-foundry-projects-hubs-and-the-model-catalog.md
@@ -225,12 +368,19 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-data-privacy-abuse-monitoring-and-data-zones.md
 │   ├── 08-entra-id-managed-identity-and-key-less-access.md
 │   ├── 09-sdks-and-api-versioning-patterns.md
+│   ├── 10-azure-ai-studio-to-azure-ai-foundry-to-microsoft-foundry-migration.md
+│   ├── 11-foundry-current-vs-classic-resource-project-and-sdk-models.md
+│   ├── 12-model-deployment-availability-api-lifecycle-and-contract-validation.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
-├── 12-Azure-AI-Search-Agents-and-RAG-Services/
+├── 12-Azure-AI-Search-Microsoft-Foundry-Agents-and-RAG-Services/
 │   ├── Projects/
 │   │   ├── 01-enterprise-rag-with-azure-ai-search-and-security-trimming.md
 │   │   ├── 02-agent-service-with-tools-and-human-approval.md
 │   │   ├── 03-content-safety-and-prompt-shields-evaluation.md
+│   │   ├── 04-foundry-agent-scoped-tools-and-approval-regression-tests.md
+│   │   ├── 05-azure-search-permission-revocation-and-deletion-lab.md
 │   │   └── README.md
 │   ├── 01-azure-ai-search-indexes-skillsets-and-hybrid-retrieval.md
 │   ├── 02-semantic-ranker-and-agentic-retrieval.md
@@ -241,12 +391,18 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-tracing-evaluation-and-red-teaming-tooling-in-foundry.md
 │   ├── 08-microsoft-365-copilot-extensibility-awareness.md
 │   ├── 09-limits-and-workarounds-of-managed-rag-and-agent-services.md
+│   ├── 10-foundry-agent-service-runtime-tools-identity-and-networking.md
+│   ├── 11-managed-agent-session-isolation-and-delegated-authority.md
+│   ├── 12-search-permission-synchronization-freshness-and-deletion.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
-├── 13-Azure-Machine-Learning-and-Microsoft-AI-Platform-in-Enterprise/
+├── 13-Azure-Machine-Learning-and-Microsoft-Foundry-Enterprise-Integration/
 │   ├── Projects/
 │   │   ├── 01-azure-ml-training-and-managed-online-endpoint.md
 │   │   ├── 02-azure-ml-pipelines-and-registry-promotion.md
 │   │   ├── 03-fabric-and-azure-ai-integration-study.md
+│   │   ├── 04-azure-training-recovery-and-endpoint-cost-benchmark.md
 │   │   └── README.md
 │   ├── 01-azure-machine-learning-workspaces-and-compute.md
 │   ├── 02-training-jobs-environments-and-distributed-training.md
@@ -256,12 +412,17 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 06-fabric-synapse-and-databricks-integration-for-ai-data.md
 │   ├── 07-gpu-capacity-and-reserved-compute-planning.md
 │   ├── 08-choosing-between-azure-ml-and-foundry.md
+│   ├── 09-azure-machine-learning-vs-foundry-training-and-serving-boundaries.md
+│   ├── 10-managed-training-checkpoint-recovery-and-endpoint-rightsizing.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 14-Third-Party-and-Open-Models-on-Cloud-Platforms/
 │   ├── Projects/
 │   │   ├── 01-claude-gemini-gpt-and-open-model-comparison-across-clouds.md
 │   │   ├── 02-open-weight-model-hosting-cost-comparison.md
 │   │   ├── 03-model-license-and-terms-review.md
+│   │   ├── 04-open-weight-artifact-provenance-and-serving-decision-lab.md
 │   │   └── README.md
 │   ├── 01-how-third-party-models-are-offered-through-cloud-marketplaces.md
 │   ├── 02-anthropic-meta-mistral-cohere-and-openai-models-by-cloud.md
@@ -271,12 +432,18 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 06-model-version-lifecycle-and-retirement-policies.md
 │   ├── 07-indian-and-multilingual-model-availability-across-clouds.md
 │   ├── 08-selecting-a-model-for-an-enterprise-task.md
+│   ├── 09-model-license-provenance-and-distribution-rights-for-open-weight-models.md
+│   ├── 10-model-artifact-verification-and-dependency-supply-chain-security.md
+│   ├── 11-managed-custom-model-vs-self-hosted-inference-benchmark-design.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 15-Managed-AI-APIs-for-Documents-Vision-Speech-and-Language/
 │   ├── Projects/
 │   │   ├── 01-document-extraction-pipeline-on-three-clouds.md
 │   │   ├── 02-speech-to-text-and-translation-service-comparison.md
 │   │   ├── 03-managed-api-vs-llm-vs-custom-model-cost-quality-study.md
+│   │   ├── 04-document-extraction-quality-and-human-review-benchmark.md
 │   │   └── README.md
 │   ├── 01-when-to-use-prebuilt-ai-apis-instead-of-llms.md
 │   ├── 02-document-ai-textract-and-document-intelligence-compared.md
@@ -286,12 +453,17 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 06-contact-center-and-conversation-analytics-services.md
 │   ├── 07-indian-language-support-in-managed-ai-apis.md
 │   ├── 08-accuracy-evaluation-and-cost-of-managed-ai-apis.md
+│   ├── 09-document-extraction-layout-tables-and-field-level-quality-metrics.md
+│   ├── 10-fallback-to-human-review-for-low-confidence-managed-ai-results.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 16-Quotas-Throughput-Capacity-and-Performance-Engineering/
 │   ├── Projects/
 │   │   ├── 01-throughput-and-throttling-load-test-on-managed-model-apis.md
 │   │   ├── 02-provisioned-vs-on-demand-break-even-model.md
 │   │   ├── 03-multi-region-failover-for-model-calls.md
+│   │   ├── 04-bounded-concurrency-and-provider-throttling-fault-injection.md
 │   │   └── README.md
 │   ├── 01-tokens-per-minute-requests-per-minute-and-how-quotas-work.md
 │   ├── 02-on-demand-provisioned-and-reserved-capacity-models.md
@@ -302,12 +474,19 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-batch-and-asynchronous-endpoints-for-bulk-workloads.md
 │   ├── 08-capacity-planning-and-requesting-quota-increases.md
 │   ├── 09-load-testing-managed-ai-services-responsibly.md
+│   ├── 10-concurrency-admission-control-token-budgets-and-backpressure.md
+│   ├── 11-p95-p99-latency-time-to-first-token-and-output-throughput-benchmarking.md
+│   ├── 12-capacity-exhaustion-failover-and-residency-aware-routing.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 17-Cost-Management-and-FinOps-for-Cloud-AI/
 │   ├── Projects/
 │   │   ├── 01-token-and-gpu-cost-allocation-dashboard.md
 │   │   ├── 02-chargeback-and-budget-alert-design.md
 │   │   ├── 03-three-cloud-tco-model-for-an-ai-workload.md
+│   │   ├── 04-hard-application-budget-and-usage-reconciliation-lab.md
+│   │   ├── 05-quality-cost-latency-pareto-benchmark.md
 │   │   └── README.md
 │   ├── 01-cloud-ai-pricing-models-tokens-hours-units-and-commitments.md
 │   ├── 02-cost-allocation-tagging-and-per-team-attribution.md
@@ -318,12 +497,19 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-data-egress-storage-and-hidden-costs-in-ai-architectures.md
 │   ├── 08-tco-and-roi-modeling-for-ai-programs.md
 │   ├── 09-showback-chargeback-and-governance-reviews.md
+│   ├── 10-budget-alert-lag-and-enforceable-application-level-spend-limits.md
+│   ├── 11-per-tenant-cost-attribution-and-cost-per-successful-task.md
+│   ├── 12-quality-adjusted-model-routing-caching-and-batch-cost-optimization.md
+│   ├── 13-idle-endpoint-detection-resource-expiry-and-billing-reconciliation.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 18-Responsible-AI-Content-Safety-and-Guardrails-on-Cloud/
 │   ├── Projects/
 │   │   ├── 01-cross-cloud-guardrail-comparison-on-the-same-test-set.md
 │   │   ├── 02-prompt-injection-and-jailbreak-test-suite-for-managed-services.md
 │   │   ├── 03-ai-use-case-risk-assessment-and-approval-workflow.md
+│   │   ├── 04-adversarial-agent-tool-use-and-guardrail-regression-suite.md
 │   │   └── README.md
 │   ├── 01-built-in-safety-filters-across-the-three-clouds.md
 │   ├── 02-guardrail-services-and-their-policy-models.md
@@ -334,12 +520,17 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-human-review-and-approval-workflows.md
 │   ├── 08-ai-use-case-intake-risk-tiering-and-approval.md
 │   ├── 09-limits-of-vendor-safety-features-and-what-you-still-own.md
+│   ├── 10-agent-tool-side-effects-human-approval-and-emergency-stop.md
+│   ├── 11-defense-in-depth-and-guardrail-false-positive-negative-measurement.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 19-Data-Governance-Residency-Privacy-and-Compliance-for-Cloud-AI/
 │   ├── Projects/
 │   │   ├── 01-data-flow-map-and-residency-assessment-for-an-ai-application.md
 │   │   ├── 02-vendor-ai-terms-and-dpa-review.md
 │   │   ├── 03-compliance-evidence-pack-for-an-ai-workload.md
+│   │   ├── 04-residency-aware-routing-and-deletion-evidence-test.md
 │   │   └── README.md
 │   ├── 01-what-data-leaves-your-boundary-when-you-call-a-model.md
 │   ├── 02-training-data-retention-and-abuse-monitoring-policies-by-provider.md
@@ -350,12 +541,18 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-classification-and-access-control-for-rag-data.md
 │   ├── 08-deletion-retention-and-audit-of-prompts-and-outputs.md
 │   ├── 09-compliance-evidence-collection-for-ai-workloads.md
+│   ├── 10-provider-feature-specific-data-handling-and-contract-evidence-register.md
+│   ├── 11-cross-region-inference-routing-and-data-residency-validation.md
+│   ├── 12-data-retention-deletion-propagation-and-audit-evidence.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 20-Enterprise-Reference-Architectures-on-Cloud-AI/
 │   ├── Projects/
 │   │   ├── 01-enterprise-rag-reference-architecture-on-three-clouds.md
 │   │   ├── 02-document-processing-and-agent-workflow-reference-architecture.md
 │   │   ├── 03-contact-center-and-employee-assistant-reference-design.md
+│   │   ├── 04-hybrid-ai-architecture-and-disaster-recovery-design-review.md
 │   │   └── README.md
 │   ├── 01-reference-architecture-method-and-decision-framework.md
 │   ├── 02-enterprise-rag-and-knowledge-assistant-architecture.md
@@ -366,12 +563,18 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-analytics-and-natural-language-to-sql-on-cloud-warehouses.md
 │   ├── 08-multi-tenant-saas-ai-feature-architecture.md
 │   ├── 09-architecture-review-checklist-for-cloud-ai-solutions.md
+│   ├── 10-architecture-decision-records-nonfunctional-requirements-and-threat-models.md
+│   ├── 11-managed-vs-self-hosted-vs-hybrid-ai-reference-architecture.md
+│   ├── 12-recovery-objectives-backups-restore-and-business-continuity.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 21-Multi-Cloud-Portability-and-AI-Gateway-Strategy/
 │   ├── Projects/
 │   │   ├── 01-provider-abstraction-layer-across-bedrock-vertex-and-azure.md
 │   │   ├── 02-ai-gateway-with-routing-failover-and-cost-controls.md
 │   │   ├── 03-portability-and-lock-in-assessment.md
+│   │   ├── 04-gateway-failover-without-duplicate-side-effects-and-policy-violations.md
 │   │   └── README.md
 │   ├── 01-why-and-when-multi-cloud-ai-makes-sense.md
 │   ├── 02-api-differences-and-the-cost-of-abstraction.md
@@ -381,12 +584,18 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 06-failover-and-disaster-recovery-across-providers.md
 │   ├── 07-lock-in-risks-and-exit-planning.md
 │   ├── 08-standards-and-protocols-that-help-portability.md
+│   ├── 09-provider-capability-negotiation-and-semantic-contract-testing.md
+│   ├── 10-idempotency-retry-budgets-and-safe-failover-for-tool-actions.md
+│   ├── 11-residency-aware-routing-and-policy-based-provider-selection.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 22-LLMOps-CI-CD-and-Infrastructure-as-Code-for-Cloud-AI/
 │   ├── Projects/
 │   │   ├── 01-terraform-modules-for-an-ai-platform-on-one-cloud.md
 │   │   ├── 02-prompt-and-model-release-pipeline-with-eval-gates.md
 │   │   ├── 03-cross-environment-promotion-and-rollback-drill.md
+│   │   ├── 04-signed-ai-release-pipeline-with-canary-rollback-and-teardown.md
 │   │   └── README.md
 │   ├── 01-infrastructure-as-code-for-ai-resources.md
 │   ├── 02-managing-model-deployments-quotas-and-endpoints-as-code.md
@@ -396,12 +605,19 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 06-environment-promotion-and-rollback-for-model-changes.md
 │   ├── 07-handling-model-version-retirements-and-api-changes.md
 │   ├── 08-policy-as-code-for-ai-resource-governance.md
+│   ├── 09-iac-state-isolation-drift-detection-and-secret-free-ci-identity.md
+│   ├── 10-software-and-model-supply-chain-sbom-signing-and-provenance.md
+│   ├── 11-canary-releases-shadow-testing-and-evaluation-triggered-rollback.md
+│   ├── 12-automated-teardown-and-post-deployment-cost-verification.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 23-Observability-Evaluation-and-Reliability-on-Cloud-AI/
 │   ├── Projects/
 │   │   ├── 01-unified-ai-observability-dashboard-across-clouds.md
 │   │   ├── 02-production-evaluation-and-drift-monitor-for-managed-ai.md
 │   │   ├── 03-provider-outage-game-day.md
+│   │   ├── 04-slo-driven-incident-drill-with-redacted-traces-and-rollback.md
 │   │   └── README.md
 │   ├── 01-native-monitoring-logging-and-tracing-services-for-ai.md
 │   ├── 02-invocation-logging-token-metrics-and-cost-telemetry.md
@@ -411,12 +627,19 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 06-handling-provider-incidents-and-degraded-models.md
 │   ├── 07-privacy-safe-logging-in-regulated-environments.md
 │   ├── 08-incident-response-and-postmortems-for-cloud-ai-systems.md
+│   ├── 09-quality-cost-latency-and-safety-slos-with-error-budgets.md
+│   ├── 10-trace-redaction-sampling-cardinality-and-telemetry-cost.md
+│   ├── 11-provider-status-vs-end-to-end-synthetic-health-checks.md
+│   ├── 12-recovery-exercises-and-post-incident-evidence.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 24-Enterprise-Adoption-Migration-and-Vendor-Selection/
 │   ├── Projects/
 │   │   ├── 01-vendor-and-platform-selection-scorecard.md
 │   │   ├── 02-poc-to-production-roadmap.md
 │   │   ├── 03-ai-center-of-excellence-operating-model.md
+│   │   ├── 04-vendor-exit-and-model-migration-rehearsal.md
 │   │   └── README.md
 │   ├── 01-enterprise-ai-adoption-stages-and-typical-failures.md
 │   ├── 02-selecting-a-primary-cloud-ai-platform.md
@@ -426,12 +649,17 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 06-migrating-between-models-and-providers.md
 │   ├── 07-change-management-training-and-user-adoption.md
 │   ├── 08-ai-center-of-excellence-and-operating-models.md
+│   ├── 09-vendor-exit-plan-data-export-and-model-retirement-rehearsal.md
+│   ├── 10-production-readiness-checkpoint-and-ownership-handoff.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 25-Solution-Engineering-Practice-for-Cloud-AI/
 │   ├── Projects/
 │   │   ├── 01-customer-discovery-and-requirements-workshop-kit.md
 │   │   ├── 02-architecture-proposal-roi-model-and-statement-of-work.md
 │   │   ├── 03-live-demo-and-technical-presentation-rehearsal.md
+│   │   ├── 04-enterprise-design-review-and-production-handoff-simulation.md
 │   │   └── README.md
 │   ├── 01-the-solution-engineer-role-and-engagement-lifecycle.md
 │   ├── 02-discovery-conversations-and-requirements-elicitation.md
@@ -442,17 +670,26 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 07-writing-proposals-statements-of-work-and-architecture-documents.md
 │   ├── 08-presenting-to-technical-and-executive-audiences.md
 │   ├── 09-managing-risks-expectations-and-delivery-handoff.md
+│   ├── 10-architecture-review-with-security-finance-and-platform-stakeholders.md
+│   ├── 11-delivery-acceptance-evidence-and-operational-support-boundaries.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 26-Cloud-AI-Certification-Mapping-and-Career-Planning/
 │   ├── Projects/
 │   │   ├── 01-certification-gap-analysis-against-this-curriculum.md
 │   │   ├── 02-hands-on-lab-portfolio-for-each-cloud.md
+│   │   ├── 03-primary-cloud-skills-evidence-and-secondary-cloud-transfer-plan.md
 │   │   └── README.md
 │   ├── 01-ai-and-ml-certification-landscape-by-cloud.md
 │   ├── 02-mapping-exam-domains-to-modules-in-this-curriculum.md
 │   ├── 03-hands-on-practice-labs-and-exam-preparation-method.md
 │   ├── 04-building-a-cloud-ai-portfolio.md
 │   ├── 05-keeping-skills-current-as-services-change.md
+│   ├── 06-verify-current-exam-objectives-retirement-dates-and-certification-costs.md
+│   ├── 07-primary-cloud-depth-before-secondary-cloud-certifications.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
 │   └── README.md
 ├── 27-Cloud-AI-Services-Capstones/
 │   ├── 01-enterprise-rag-platform-on-one-primary-cloud.md
@@ -461,6 +698,48 @@ The full project tree of `04-Cloud_AI_Services_for_Enterprise/`, generated from 
 │   ├── 04-secure-private-ai-landing-zone-and-compliance-pack.md
 │   ├── 05-solution-proposal-and-poc-for-a-realistic-customer-scenario.md
 │   ├── 06-cloud-ai-readiness-assessment.md
+│   ├── 07-managed-agent-platform-with-scoped-tools-and-incident-recovery.md
+│   ├── 08-managed-vs-self-hosted-model-inference-quality-cost-and-latency-study.md
+│   ├── 09-cloud-ai-release-pipeline-with-budget-enforcement-and-rollback.md
+│   └── README.md
+├── 28-Managed-vs-Self-Hosted-AI-Infrastructure-Engineering-Boundaries/
+│   ├── Projects/
+│   │   ├── 01-deploy-small-open-weight-model-on-a-budgeted-managed-or-self-hosted-endpoint.md
+│   │   ├── 02-benchmark-managed-api-vs-dedicated-gpu-inference-with-matched-quality.md
+│   │   ├── 03-checkpoint-recovery-and-resource-cleanup-for-a-small-training-job.md
+│   │   └── README.md
+│   ├── 01-managed-model-apis-vs-managed-training-vs-self-hosted-gpu-systems.md
+│   ├── 02-cloud-gpu-instance-selection-memory-bandwidth-and-capacity-limits.md
+│   ├── 03-containerized-open-weight-model-serving-on-managed-endpoints.md
+│   ├── 04-inference-batching-quantization-kv-cache-and-autoscaling-applied-to-cloud.md
+│   ├── 05-small-model-training-and-fine-tuning-compute-budget-and-checkpoint-recovery.md
+│   ├── 06-distributed-training-on-managed-clusters-prerequisites-and-operational-boundaries.md
+│   ├── 07-quality-latency-throughput-and-cost-per-successful-request-benchmarking.md
+│   ├── 08-when-to-escalate-to-specialized-gpu-kernels-networking-and-llm-pretraining-curriculum.md
+│   ├── practice-questions.md
+│   ├── completion-gate.md
+│   └── README.md
+├── 00-Shared_Cloud_AI_Standards_and_Templates/
+│   ├── primary-source-and-service-availability-register.md
+│   ├── cloud-lab-budget-approval-and-teardown-checklist.md
+│   ├── architecture-decision-record-template.md
+│   ├── model-provider-capability-and-privacy-matrix-template.md
+│   ├── cloud-ai-threat-model-and-data-flow-template.md
+│   ├── evaluation-and-load-test-report-template.md
+│   ├── tco-and-cost-per-successful-task-template.md
+│   ├── slo-incident-and-disaster-recovery-runbook-template.md
+│   ├── infrastructure-release-and-rollback-checklist.md
+│   ├── production-acceptance-evidence-template.md
 │   └── README.md
 └── README.md
 ```
+
+## 8. Preservation and validation
+
+- Original source: `Roadmap_Cloud_AI_Services.md`, original root `04-Cloud_AI_Services_for_Enterprise/`, sections 00–27.
+- Parsed original tree: 368 Markdown entries, including the root README. The original summary totals are retained as historical reference only; the revised inventory is derived from actual tree entries in this specification.
+- Preserved: 368 original file paths after applying only the documented parent-folder renames. No original file basename removed or replaced.
+- Added: 186 Markdown entries (lessons, projects, module practice and completion gates, shared templates and capstone specifications).
+- Revised: 58 folders excluding the root; 554 Markdown files excluding this index.
+- Numbered sections 00–28, plus a shared standards folder. Existing module and lesson numbering retained. New numbered lessons and projects are appended after existing IDs.
+- Validate the source-to-revised path mapping before creating directories on disk. This document is a complete planned tree, not a claim that the underlying lessons are already written or projects already implemented.
