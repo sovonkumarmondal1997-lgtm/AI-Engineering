@@ -3,525 +3,531 @@
 ```text
 01-Computer Fundamentals/
 ├── 01-Computer & Digital Foundation/
-│   ├── 00-Stage-0-Overview/
-│   │   ├── README.md
-│   │   ├── authoritative-learning-resources-and-reference-register.md
-│   │   ├── beginner-diagnostic-and-basic-arithmetic-refresher.md
-│   │   ├── core-prerequisite-vs-deferred-depth-mastery-matrix.md
-│   │   ├── downstream-roadmap-handoff-map.md
-│   │   ├── engineering-glossary-and-architecture-diagram-index.md
-│   │   ├── learning-plan.md
-│   │   ├── lesson-template-and-learning-method.md
-│   │   ├── module-dependency-and-study-order.md
-│   │   ├── optional-depth-and-revisit-guide.md
-│   │   ├── progress-tracker-and-mastery-checklist.md
-│   │   ├── safe-lab-environment-and-tooling-guide.md
-│   │   ├── stage-prerequisites-and-learning-objectives.md
-│   │   └── windows-linux-macos-command-equivalence-guide.md
-│   ├── 01-Computer-Systems-and-Digital-Literacy/
-│   │   ├── 01-what-a-computer-is-and-what-computation-means.md
-│   │   ├── 02-input-processing-output-and-storage.md
-│   │   ├── 03-hardware-software-firmware-and-data.md
-│   │   ├── 04-desktop-laptop-server-mobile-and-embedded-systems.md
-│   │   ├── 05-motherboard-chipset-and-system-on-chip.md
-│   │   ├── 06-cpu-gpu-ram-storage-and-network-adapters-overview.md
-│   │   ├── 07-peripherals-ports-connectors-and-device-types.md
-│   │   ├── 08-operating-systems-applications-and-background-services.md
-│   │   ├── 09-abstraction-layers-from-hardware-to-applications.md
-│   │   ├── 10-local-remote-client-and-server-computers.md
-│   │   ├── 11-reading-system-specifications-and-hardware-requirements.md
-│   │   ├── Labs/
-│   │   │   ├── 01-identify-components-and-map-your-computer-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-identify-components-and-map-your-computer.md
+│   ├── Category 1 — Computing and Digital Foundations/
+│   │   ├── 00-Stage-0-Overview/
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 02-Number-Systems-and-Digital-Data-Representation/
-│   │   ├── 01-decimal-binary-and-hexadecimal-place-value.md
-│   │   ├── 02-decimal-binary-and-hexadecimal-conversions.md
-│   │   ├── 03-bits-nibbles-bytes-and-machine-words.md
-│   │   ├── 04-decimal-and-binary-units-kb-kib-mb-mib-gb-gib.md
-│   │   ├── 05-unsigned-integers-and-representable-ranges.md
-│   │   ├── 06-signed-integers-and-twos-complement.md
-│   │   ├── 07-binary-addition-subtraction-overflow-and-carry.md
-│   │   ├── 08-fixed-point-and-floating-point-representation.md
-│   │   ├── 09-ieee-754-fp32-fp64-rounding-and-special-values.md
-│   │   ├── 10-ascii-unicode-code-points-and-utf8.md
-│   │   ├── 11-endianness-byte-order-and-bit-order.md
-│   │   ├── 12-binary-data-hex-dumps-and-file-signatures.md
-│   │   ├── Labs/
-│   │   │   ├── 01-decode-a-binary-and-hex-data-sheet-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-decode-a-binary-and-hex-data-sheet.md
+│   │   │   ├── authoritative-learning-resources-and-reference-register.md
+│   │   │   ├── beginner-diagnostic-and-basic-arithmetic-refresher.md
+│   │   │   ├── core-prerequisite-vs-deferred-depth-mastery-matrix.md
+│   │   │   ├── downstream-roadmap-handoff-map.md
+│   │   │   ├── engineering-glossary-and-architecture-diagram-index.md
+│   │   │   ├── learning-plan.md
+│   │   │   ├── lesson-template-and-learning-method.md
+│   │   │   ├── module-dependency-and-study-order.md
+│   │   │   ├── optional-depth-and-revisit-guide.md
+│   │   │   ├── progress-tracker-and-mastery-checklist.md
+│   │   │   ├── safe-lab-environment-and-tooling-guide.md
+│   │   │   ├── stage-prerequisites-and-learning-objectives.md
+│   │   │   └── windows-linux-macos-command-equivalence-guide.md
+│   │   ├── 01-Computer-Systems-and-Digital-Literacy/
+│   │   │   ├── 01-what-a-computer-is-and-what-computation-means.md
+│   │   │   ├── 02-input-processing-output-and-storage.md
+│   │   │   ├── 03-hardware-software-firmware-and-data.md
+│   │   │   ├── 04-desktop-laptop-server-mobile-and-embedded-systems.md
+│   │   │   ├── 05-motherboard-chipset-and-system-on-chip.md
+│   │   │   ├── 06-cpu-gpu-ram-storage-and-network-adapters-overview.md
+│   │   │   ├── 07-peripherals-ports-connectors-and-device-types.md
+│   │   │   ├── 08-operating-systems-applications-and-background-services.md
+│   │   │   ├── 09-abstraction-layers-from-hardware-to-applications.md
+│   │   │   ├── 10-local-remote-client-and-server-computers.md
+│   │   │   ├── 11-reading-system-specifications-and-hardware-requirements.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-identify-components-and-map-your-computer-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-identify-components-and-map-your-computer.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 03-Digital-Logic-and-Computer-Building-Blocks/
-│   │   ├── 01-electric-signals-voltage-and-digital-states.md
-│   │   ├── 02-transistors-as-switches-and-cmos-intuition.md
-│   │   ├── 03-boolean-algebra-and-truth-tables.md
-│   │   ├── 04-and-or-not-xor-nand-and-nor-gates.md
-│   │   ├── 05-combinational-versus-sequential-logic.md
-│   │   ├── 06-multiplexers-decoders-and-encoders.md
-│   │   ├── 07-half-adders-full-adders-and-binary-arithmetic.md
-│   │   ├── 08-arithmetic-logic-unit-from-gates.md
-│   │   ├── 09-latches-flip-flops-and-registers.md
-│   │   ├── 10-clocks-clock-edges-and-synchronization.md
-│   │   ├── 11-counters-and-finite-state-machines.md
-│   │   ├── 12-datapaths-and-control-signals.md
-│   │   ├── Labs/
-│   │   │   ├── 01-simulate-an-adder-register-and-mini-datapath-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-simulate-an-adder-register-and-mini-datapath.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   └── 02-Number-Systems-and-Digital-Data-Representation/
+│   │       ├── 01-decimal-binary-and-hexadecimal-place-value.md
+│   │       ├── 02-decimal-binary-and-hexadecimal-conversions.md
+│   │       ├── 03-bits-nibbles-bytes-and-machine-words.md
+│   │       ├── 04-decimal-and-binary-units-kb-kib-mb-mib-gb-gib.md
+│   │       ├── 05-unsigned-integers-and-representable-ranges.md
+│   │       ├── 06-signed-integers-and-twos-complement.md
+│   │       ├── 07-binary-addition-subtraction-overflow-and-carry.md
+│   │       ├── 08-fixed-point-and-floating-point-representation.md
+│   │       ├── 09-ieee-754-fp32-fp64-rounding-and-special-values.md
+│   │       ├── 10-ascii-unicode-code-points-and-utf8.md
+│   │       ├── 11-endianness-byte-order-and-bit-order.md
+│   │       ├── 12-binary-data-hex-dumps-and-file-signatures.md
+│   │       ├── Labs/
+│   │       │   ├── 01-decode-a-binary-and-hex-data-sheet-guided-lab.md
+│   │       │   ├── 02-independent-practice-and-evidence.md
+│   │       │   └── README.md
+│   │       ├── Projects/
+│   │       │   ├── 01-decode-a-binary-and-hex-data-sheet.md
+│   │       │   ├── README.md
+│   │       │   └── project-acceptance-criteria.md
+│   │       ├── README.md
+│   │       ├── learning-notes.md
+│   │       ├── module-review-and-mastery-check.md
+│   │       └── practice-questions.md
+│   ├── Category 2 — Computer Hardware and Processor Architecture/
+│   │   ├── 03-Digital-Logic-and-Computer-Building-Blocks/
+│   │   │   ├── 01-electric-signals-voltage-and-digital-states.md
+│   │   │   ├── 02-transistors-as-switches-and-cmos-intuition.md
+│   │   │   ├── 03-boolean-algebra-and-truth-tables.md
+│   │   │   ├── 04-and-or-not-xor-nand-and-nor-gates.md
+│   │   │   ├── 05-combinational-versus-sequential-logic.md
+│   │   │   ├── 06-multiplexers-decoders-and-encoders.md
+│   │   │   ├── 07-half-adders-full-adders-and-binary-arithmetic.md
+│   │   │   ├── 08-arithmetic-logic-unit-from-gates.md
+│   │   │   ├── 09-latches-flip-flops-and-registers.md
+│   │   │   ├── 10-clocks-clock-edges-and-synchronization.md
+│   │   │   ├── 11-counters-and-finite-state-machines.md
+│   │   │   ├── 12-datapaths-and-control-signals.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-simulate-an-adder-register-and-mini-datapath-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-simulate-an-adder-register-and-mini-datapath.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 04-CPU-Organization-and-Instruction-Execution/
-│   │   ├── 01-stored-program-concept-and-von-neumann-harvard-architectures.md
-│   │   ├── 02-cpu-datapath-control-unit-and-alu.md
-│   │   ├── 03-registers-program-counter-instruction-register-and-status-flags.md
-│   │   ├── 04-instruction-set-architecture-versus-microarchitecture.md
-│   │   ├── 05-opcodes-operands-and-machine-code.md
-│   │   ├── 06-load-store-arithmetic-logic-and-branch-instructions.md
-│   │   ├── 07-memory-addressing-and-addressing-modes.md
-│   │   ├── 08-fetch-decode-execute-and-writeback.md
-│   │   ├── 09-assembly-language-reading-without-writing-programs.md
-│   │   ├── 10-clock-cycles-frequency-cpi-and-ipc.md
-│   │   ├── 11-instruction-pipelining-and-hazards.md
-│   │   ├── 12-branch-prediction-and-speculative-execution-intuition.md
-│   │   ├── 13-superscalar-and-out-of-order-execution-intuition.md
-│   │   ├── 14-cores-hardware-threads-and-simultaneous-multithreading.md
-│   │   ├── 15-x86-64-arm64-and-risc-v-risc-cisc-intuition.md
-│   │   ├── 16-32-bit-64-bit-and-instruction-set-compatibility.md
-│   │   ├── Labs/
-│   │   │   ├── 01-trace-a-tiny-instruction-sequence-in-a-simulator-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-trace-a-tiny-instruction-sequence-in-a-simulator.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   ├── 04-CPU-Organization-and-Instruction-Execution/
+│   │   │   ├── 01-stored-program-concept-and-von-neumann-harvard-architectures.md
+│   │   │   ├── 02-cpu-datapath-control-unit-and-alu.md
+│   │   │   ├── 03-registers-program-counter-instruction-register-and-status-flags.md
+│   │   │   ├── 04-instruction-set-architecture-versus-microarchitecture.md
+│   │   │   ├── 05-opcodes-operands-and-machine-code.md
+│   │   │   ├── 06-load-store-arithmetic-logic-and-branch-instructions.md
+│   │   │   ├── 07-memory-addressing-and-addressing-modes.md
+│   │   │   ├── 08-fetch-decode-execute-and-writeback.md
+│   │   │   ├── 09-assembly-language-reading-without-writing-programs.md
+│   │   │   ├── 10-clock-cycles-frequency-cpi-and-ipc.md
+│   │   │   ├── 11-instruction-pipelining-and-hazards.md
+│   │   │   ├── 12-branch-prediction-and-speculative-execution-intuition.md
+│   │   │   ├── 13-superscalar-and-out-of-order-execution-intuition.md
+│   │   │   ├── 14-cores-hardware-threads-and-simultaneous-multithreading.md
+│   │   │   ├── 15-x86-64-arm64-and-risc-v-risc-cisc-intuition.md
+│   │   │   ├── 16-32-bit-64-bit-and-instruction-set-compatibility.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-trace-a-tiny-instruction-sequence-in-a-simulator-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-trace-a-tiny-instruction-sequence-in-a-simulator.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 05-Memory-Architecture-and-Hierarchy/
-│   │   ├── 01-memory-addresses-address-space-and-addressability.md
-│   │   ├── 02-registers-cache-ram-and-secondary-storage-hierarchy.md
-│   │   ├── 03-volatile-versus-nonvolatile-memory.md
-│   │   ├── 04-sram-dram-and-memory-refresh.md
-│   │   ├── 05-ram-capacity-memory-channels-and-bandwidth.md
-│   │   ├── 06-cache-lines-and-spatial-temporal-locality.md
-│   │   ├── 07-l1-l2-l3-cache-and-cache-hits-misses.md
-│   │   ├── 08-cache-mapping-associativity-and-eviction-intuition.md
-│   │   ├── 09-write-through-write-back-and-cache-coherence-intuition.md
-│   │   ├── 10-memory-latency-versus-bandwidth.md
-│   │   ├── 11-alignment-padding-and-contiguous-memory.md
-│   │   ├── 12-memory-controllers-and-numa-awareness.md
-│   │   ├── 13-ecc-memory-and-memory-reliability.md
-│   │   ├── Labs/
-│   │   │   ├── 01-map-memory-hierarchy-and-predict-locality-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-map-memory-hierarchy-and-predict-locality.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   ├── 05-Memory-Architecture-and-Hierarchy/
+│   │   │   ├── 01-memory-addresses-address-space-and-addressability.md
+│   │   │   ├── 02-registers-cache-ram-and-secondary-storage-hierarchy.md
+│   │   │   ├── 03-volatile-versus-nonvolatile-memory.md
+│   │   │   ├── 04-sram-dram-and-memory-refresh.md
+│   │   │   ├── 05-ram-capacity-memory-channels-and-bandwidth.md
+│   │   │   ├── 06-cache-lines-and-spatial-temporal-locality.md
+│   │   │   ├── 07-l1-l2-l3-cache-and-cache-hits-misses.md
+│   │   │   ├── 08-cache-mapping-associativity-and-eviction-intuition.md
+│   │   │   ├── 09-write-through-write-back-and-cache-coherence-intuition.md
+│   │   │   ├── 10-memory-latency-versus-bandwidth.md
+│   │   │   ├── 11-alignment-padding-and-contiguous-memory.md
+│   │   │   ├── 12-memory-controllers-and-numa-awareness.md
+│   │   │   ├── 13-ecc-memory-and-memory-reliability.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-map-memory-hierarchy-and-predict-locality-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-map-memory-hierarchy-and-predict-locality.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 06-Storage-Devices-and-Data-Persistence/
-│   │   ├── 01-hdd-platters-seek-time-and-rotational-latency.md
-│   │   ├── 02-ssd-nand-flash-pages-blocks-and-endurance.md
-│   │   ├── 03-sata-nvme-and-pcie-storage-interfaces.md
-│   │   ├── 04-storage-blocks-sectors-and-logical-block-addresses.md
-│   │   ├── 05-ssd-controller-flash-translation-layer-and-trim.md
-│   │   ├── 06-sequential-versus-random-io.md
-│   │   ├── 07-iops-throughput-latency-and-queue-depth.md
-│   │   ├── 08-partitions-volumes-and-formatting-concepts.md
-│   │   ├── 09-storage-caches-write-buffers-and-durability.md
-│   │   ├── 10-raid-redundancy-versus-backups-awareness.md
-│   │   ├── 11-local-external-and-network-storage-overview.md
-│   │   ├── 12-storage-health-smart-and-safe-capacity-planning.md
-│   │   ├── Labs/
-│   │   │   ├── 01-compare-storage-specifications-and-safe-io-observations-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-compare-storage-specifications-and-safe-io-observations.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   ├── 06-Storage-Devices-and-Data-Persistence/
+│   │   │   ├── 01-hdd-platters-seek-time-and-rotational-latency.md
+│   │   │   ├── 02-ssd-nand-flash-pages-blocks-and-endurance.md
+│   │   │   ├── 03-sata-nvme-and-pcie-storage-interfaces.md
+│   │   │   ├── 04-storage-blocks-sectors-and-logical-block-addresses.md
+│   │   │   ├── 05-ssd-controller-flash-translation-layer-and-trim.md
+│   │   │   ├── 06-sequential-versus-random-io.md
+│   │   │   ├── 07-iops-throughput-latency-and-queue-depth.md
+│   │   │   ├── 08-partitions-volumes-and-formatting-concepts.md
+│   │   │   ├── 09-storage-caches-write-buffers-and-durability.md
+│   │   │   ├── 10-raid-redundancy-versus-backups-awareness.md
+│   │   │   ├── 11-local-external-and-network-storage-overview.md
+│   │   │   ├── 12-storage-health-smart-and-safe-capacity-planning.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-compare-storage-specifications-and-safe-io-observations-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-compare-storage-specifications-and-safe-io-observations.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 07-Motherboard-Buses-Devices-and-System-Boot/
-│   │   ├── 01-motherboard-chipset-soc-and-component-connectivity.md
-│   │   ├── 02-address-data-and-control-buses.md
-│   │   ├── 03-pcie-lanes-generations-and-bandwidth.md
-│   │   ├── 04-usb-and-device-interface-basics.md
-│   │   ├── 05-device-controllers-and-memory-mapped-io.md
-│   │   ├── 06-polling-interrupts-and-interrupt-handling-intuition.md
-│   │   ├── 07-direct-memory-access-dma-and-cpu-offload.md
-│   │   ├── 08-device-drivers-and-device-discovery.md
-│   │   ├── 09-bios-uefi-post-and-boot-order.md
-│   │   ├── 10-bootloader-kernel-initialization-and-system-startup.md
-│   │   ├── 11-secure-boot-and-trusted-platform-module-awareness.md
-│   │   ├── 12-power-supply-cooling-thermal-throttling-and-power-states.md
-│   │   ├── Labs/
-│   │   │   ├── 01-draw-device-io-and-boot-sequence-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-draw-device-io-and-boot-sequence.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   ├── 07-Motherboard-Buses-Devices-and-System-Boot/
+│   │   │   ├── 01-motherboard-chipset-soc-and-component-connectivity.md
+│   │   │   ├── 02-address-data-and-control-buses.md
+│   │   │   ├── 03-pcie-lanes-generations-and-bandwidth.md
+│   │   │   ├── 04-usb-and-device-interface-basics.md
+│   │   │   ├── 05-device-controllers-and-memory-mapped-io.md
+│   │   │   ├── 06-polling-interrupts-and-interrupt-handling-intuition.md
+│   │   │   ├── 07-direct-memory-access-dma-and-cpu-offload.md
+│   │   │   ├── 08-device-drivers-and-device-discovery.md
+│   │   │   ├── 09-bios-uefi-post-and-boot-order.md
+│   │   │   ├── 10-bootloader-kernel-initialization-and-system-startup.md
+│   │   │   ├── 11-secure-boot-and-trusted-platform-module-awareness.md
+│   │   │   ├── 12-power-supply-cooling-thermal-throttling-and-power-states.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-draw-device-io-and-boot-sequence-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-draw-device-io-and-boot-sequence.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 08-Operating-Systems-and-Process-Management/
-│   │   ├── 01-what-an-operating-system-does.md
-│   │   ├── 02-windows-linux-macos-and-unix-like-systems.md
-│   │   ├── 03-kernel-user-space-and-privilege-modes.md
-│   │   ├── 04-system-calls-and-hardware-access.md
-│   │   ├── 05-programs-executables-processes-and-process-identifiers.md
-│   │   ├── 06-process-creation-lifecycle-and-exit-status.md
-│   │   ├── 07-threads-and-process-resource-sharing.md
-│   │   ├── 08-process-states-scheduling-and-context-switches.md
-│   │   ├── 09-preemptive-scheduling-priorities-and-fairness.md
-│   │   ├── 10-concurrency-versus-parallelism.md
-│   │   ├── 11-race-conditions-locks-and-deadlock-intuition.md
-│   │   ├── 12-interprocess-communication-pipes-shared-memory-and-sockets.md
-│   │   ├── 13-signals-and-graceful-termination.md
-│   │   ├── 14-services-daemons-and-background-jobs.md
-│   │   ├── 15-process-inspection-task-manager-and-system-monitor.md
-│   │   ├── 16-process-creation-fork-exec-wait-and-spawn.md
-│   │   ├── 17-mutexes-semaphores-condition-variables-and-atomic-operations.md
-│   │   ├── 18-monolithic-microkernel-and-modular-kernel-architecture.md
-│   │   ├── Labs/
-│   │   │   ├── 01-inspect-processes-threads-and-resource-usage-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-inspect-processes-threads-and-resource-usage.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   └── 16-GPU-and-AI-Accelerator-Architecture/
+│   │       ├── 01-cpu-versus-gpu-design-goals-latency-and-throughput.md
+│   │       ├── 02-integrated-versus-discrete-gpus-and-shared-memory.md
+│   │       ├── 03-scalar-vector-simd-and-simt-execution-intuition.md
+│   │       ├── 04-gpu-cores-streaming-multiprocessors-warps-and-wavefronts.md
+│   │       ├── 05-gpu-memory-hierarchy-registers-shared-memory-cache-and-vram.md
+│   │       ├── 06-gddr-hbm-and-memory-bandwidth.md
+│   │       ├── 07-host-device-data-transfer-pcie-and-transfer-overhead.md
+│   │       ├── 08-matrix-multiplication-and-multiply-accumulate-intuition.md
+│   │       ├── 09-tensor-cores-and-specialized-matrix-units.md
+│   │       ├── 10-fp32-fp16-bf16-int8-and-precision-tradeoffs.md
+│   │       ├── 11-gpu-drivers-cuda-rocm-and-compute-runtime-layers.md
+│   │       ├── 12-gpu-kernels-threads-blocks-and-grids-conceptual.md
+│   │       ├── 13-accelerators-tpu-npu-and-ai-asics-overview.md
+│   │       ├── 14-multi-gpu-interconnects-nvlink-and-distributed-compute-awareness.md
+│   │       ├── 15-training-versus-inference-resource-profiles-intuition.md
+│   │       ├── 16-gpu-utilization-vram-oom-and-compatibility-diagnosis.md
+│   │       ├── Labs/
+│   │       │   ├── 01-audit-gpu-capabilities-or-compare-provided-spec-sheets-guided-lab.md
+│   │       │   ├── 02-independent-practice-and-evidence.md
+│   │       │   └── README.md
+│   │       ├── Projects/
+│   │       │   ├── 01-audit-gpu-capabilities-or-compare-provided-spec-sheets.md
+│   │       │   ├── README.md
+│   │       │   └── project-acceptance-criteria.md
+│   │       ├── README.md
+│   │       ├── learning-notes.md
+│   │       ├── module-review-and-mastery-check.md
+│   │       └── practice-questions.md
+│   ├── Category 3 — Operating Systems, Runtimes and Virtualization/
+│   │   ├── 08-Operating-Systems-and-Process-Management/
+│   │   │   ├── 01-what-an-operating-system-does.md
+│   │   │   ├── 02-windows-linux-macos-and-unix-like-systems.md
+│   │   │   ├── 03-kernel-user-space-and-privilege-modes.md
+│   │   │   ├── 04-system-calls-and-hardware-access.md
+│   │   │   ├── 05-programs-executables-processes-and-process-identifiers.md
+│   │   │   ├── 06-process-creation-lifecycle-and-exit-status.md
+│   │   │   ├── 07-threads-and-process-resource-sharing.md
+│   │   │   ├── 08-process-states-scheduling-and-context-switches.md
+│   │   │   ├── 09-preemptive-scheduling-priorities-and-fairness.md
+│   │   │   ├── 10-concurrency-versus-parallelism.md
+│   │   │   ├── 11-race-conditions-locks-and-deadlock-intuition.md
+│   │   │   ├── 12-interprocess-communication-pipes-shared-memory-and-sockets.md
+│   │   │   ├── 13-signals-and-graceful-termination.md
+│   │   │   ├── 14-services-daemons-and-background-jobs.md
+│   │   │   ├── 15-process-inspection-task-manager-and-system-monitor.md
+│   │   │   ├── 16-process-creation-fork-exec-wait-and-spawn.md
+│   │   │   ├── 17-mutexes-semaphores-condition-variables-and-atomic-operations.md
+│   │   │   ├── 18-monolithic-microkernel-and-modular-kernel-architecture.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-inspect-processes-threads-and-resource-usage-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-inspect-processes-threads-and-resource-usage.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 09-Operating-System-Memory-Management/
-│   │   ├── 01-physical-versus-virtual-addresses.md
-│   │   ├── 02-process-address-spaces-and-isolation.md
-│   │   ├── 03-pages-page-tables-mmu-and-tlb.md
-│   │   ├── 04-page-faults-demand-paging-and-memory-mapping.md
-│   │   ├── 05-stack-heap-code-and-data-segments-conceptual.md
-│   │   ├── 06-allocation-deallocation-and-object-lifetime-intuition.md
-│   │   ├── 07-shared-libraries-and-shared-memory-mappings.md
-│   │   ├── 08-swap-pagefile-and-memory-pressure.md
-│   │   ├── 09-resident-memory-virtual-memory-and-page-cache.md
-│   │   ├── 10-copy-on-write-and-memory-sharing-awareness.md
-│   │   ├── 11-out-of-memory-failures-and-safe-diagnosis.md
-│   │   ├── Labs/
-│   │   │   ├── 01-interpret-memory-metrics-and-memory-pressure-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-interpret-memory-metrics-and-memory-pressure.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   ├── 09-Operating-System-Memory-Management/
+│   │   │   ├── 01-physical-versus-virtual-addresses.md
+│   │   │   ├── 02-process-address-spaces-and-isolation.md
+│   │   │   ├── 03-pages-page-tables-mmu-and-tlb.md
+│   │   │   ├── 04-page-faults-demand-paging-and-memory-mapping.md
+│   │   │   ├── 05-stack-heap-code-and-data-segments-conceptual.md
+│   │   │   ├── 06-allocation-deallocation-and-object-lifetime-intuition.md
+│   │   │   ├── 07-shared-libraries-and-shared-memory-mappings.md
+│   │   │   ├── 08-swap-pagefile-and-memory-pressure.md
+│   │   │   ├── 09-resident-memory-virtual-memory-and-page-cache.md
+│   │   │   ├── 10-copy-on-write-and-memory-sharing-awareness.md
+│   │   │   ├── 11-out-of-memory-failures-and-safe-diagnosis.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-interpret-memory-metrics-and-memory-pressure-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-interpret-memory-metrics-and-memory-pressure.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 10-Filesystems-Files-and-Data-Formats/
-│   │   ├── 01-files-directories-and-directory-trees.md
-│   │   ├── 02-absolute-relative-paths-and-working-directory.md
-│   │   ├── 03-file-names-extensions-hidden-files-and-case-sensitivity.md
-│   │   ├── 04-filesystem-metadata-timestamps-and-file-identifiers.md
-│   │   ├── 05-mount-points-drive-letters-and-filesystem-types.md
-│   │   ├── 06-inodes-hard-links-and-symbolic-links-intuition.md
-│   │   ├── 07-file-descriptors-handles-and-open-read-write-close.md
-│   │   ├── 08-file-permissions-ownership-and-access-control.md
-│   │   ├── 09-text-versus-binary-files-and-line-endings.md
-│   │   ├── 10-csv-json-yaml-and-plain-text-format-awareness.md
-│   │   ├── 11-images-audio-and-video-as-digital-data.md
-│   │   ├── 12-lossless-lossy-compression-and-archives.md
-│   │   ├── 13-buffered-io-os-page-cache-and-flush-fsync-intuition.md
-│   │   ├── 14-journaling-atomic-renames-and-crash-recovery-intuition.md
-│   │   ├── 15-checksums-integrity-backups-and-restore-verification.md
-│   │   ├── Labs/
-│   │   │   ├── 01-organize-inspect-and-verify-a-sample-dataset-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-organize-inspect-and-verify-a-sample-dataset.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   ├── 10-Filesystems-Files-and-Data-Formats/
+│   │   │   ├── 01-files-directories-and-directory-trees.md
+│   │   │   ├── 02-absolute-relative-paths-and-working-directory.md
+│   │   │   ├── 03-file-names-extensions-hidden-files-and-case-sensitivity.md
+│   │   │   ├── 04-filesystem-metadata-timestamps-and-file-identifiers.md
+│   │   │   ├── 05-mount-points-drive-letters-and-filesystem-types.md
+│   │   │   ├── 06-inodes-hard-links-and-symbolic-links-intuition.md
+│   │   │   ├── 07-file-descriptors-handles-and-open-read-write-close.md
+│   │   │   ├── 08-file-permissions-ownership-and-access-control.md
+│   │   │   ├── 09-text-versus-binary-files-and-line-endings.md
+│   │   │   ├── 10-csv-json-yaml-and-plain-text-format-awareness.md
+│   │   │   ├── 11-images-audio-and-video-as-digital-data.md
+│   │   │   ├── 12-lossless-lossy-compression-and-archives.md
+│   │   │   ├── 13-buffered-io-os-page-cache-and-flush-fsync-intuition.md
+│   │   │   ├── 14-journaling-atomic-renames-and-crash-recovery-intuition.md
+│   │   │   ├── 15-checksums-integrity-backups-and-restore-verification.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-organize-inspect-and-verify-a-sample-dataset-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-organize-inspect-and-verify-a-sample-dataset.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 11-Terminal-Shell-and-Linux-Fundamentals/
-│   │   ├── 01-terminal-shell-console-and-command-line-interfaces.md
-│   │   ├── 02-windows-powershell-linux-shell-and-wsl-or-vm-options.md
-│   │   ├── 03-safe-terminal-usage-sandbox-and-command-help.md
-│   │   ├── 04-pwd-ls-cd-and-path-navigation.md
-│   │   ├── 05-mkdir-touch-cp-mv-and-safe-removal.md
-│   │   ├── 06-cat-less-head-tail-and-file-inspection.md
-│   │   ├── 07-find-grep-and-pattern-matching-basics.md
-│   │   ├── 08-sort-uniq-cut-wc-and-text-processing.md
-│   │   ├── 09-stdin-stdout-stderr-and-exit-codes.md
-│   │   ├── 10-pipes-and-input-output-redirection.md
-│   │   ├── 11-shell-quoting-globbing-and-escaping.md
-│   │   ├── 12-environment-variables-path-and-command-resolution.md
-│   │   ├── 13-users-groups-permissions-chmod-and-least-privilege.md
-│   │   ├── 14-ps-top-free-df-du-and-resource-inspection.md
-│   │   ├── 15-jobs-background-processes-and-safe-process-termination.md
-│   │   ├── 16-package-installation-and-updates-from-trusted-sources.md
-│   │   ├── 17-shell-script-reading-and-execution-awareness.md
-│   │   ├── Labs/
-│   │   │   ├── 01-investigate-files-logs-and-streams-in-a-sandbox-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-investigate-files-logs-and-streams-in-a-sandbox.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   ├── 12-Programs-Languages-and-Runtime-Foundations/
+│   │   │   ├── 01-programs-data-and-instructions-mental-model.md
+│   │   │   ├── 02-high-level-languages-assembly-and-machine-language.md
+│   │   │   ├── 03-source-code-compiler-assembler-and-interpreter.md
+│   │   │   ├── 04-compilation-linking-and-loading-overview.md
+│   │   │   ├── 05-executables-object-files-and-shared-libraries.md
+│   │   │   ├── 06-runtime-virtual-machines-bytecode-and-jit-intuition.md
+│   │   │   ├── 07-python-interpreter-and-repl-orientation.md
+│   │   │   ├── 08-what-happens-when-a-program-starts.md
+│   │   │   ├── 09-function-calls-stack-frames-and-return-address-intuition.md
+│   │   │   ├── 10-arguments-environment-and-standard-streams.md
+│   │   │   ├── 11-application-dependencies-and-runtime-compatibility.md
+│   │   │   ├── 12-syntax-errors-runtime-errors-and-system-errors.md
+│   │   │   ├── 13-tracing-source-to-operating-system-to-cpu.md
+│   │   │   ├── 14-api-abi-and-binary-compatibility-fundamentals.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-trace-a-provided-program-from-file-to-process-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-trace-a-provided-program-from-file-to-process.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 12-Programs-Languages-and-Runtime-Foundations/
-│   │   ├── 01-programs-data-and-instructions-mental-model.md
-│   │   ├── 02-high-level-languages-assembly-and-machine-language.md
-│   │   ├── 03-source-code-compiler-assembler-and-interpreter.md
-│   │   ├── 04-compilation-linking-and-loading-overview.md
-│   │   ├── 05-executables-object-files-and-shared-libraries.md
-│   │   ├── 06-runtime-virtual-machines-bytecode-and-jit-intuition.md
-│   │   ├── 07-python-interpreter-and-repl-orientation.md
-│   │   ├── 08-what-happens-when-a-program-starts.md
-│   │   ├── 09-function-calls-stack-frames-and-return-address-intuition.md
-│   │   ├── 10-arguments-environment-and-standard-streams.md
-│   │   ├── 11-application-dependencies-and-runtime-compatibility.md
-│   │   ├── 12-syntax-errors-runtime-errors-and-system-errors.md
-│   │   ├── 13-tracing-source-to-operating-system-to-cpu.md
-│   │   ├── 14-api-abi-and-binary-compatibility-fundamentals.md
-│   │   ├── Labs/
-│   │   │   ├── 01-trace-a-provided-program-from-file-to-process-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-trace-a-provided-program-from-file-to-process.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   └── 15-Virtualization-Containers-and-Cloud-Compute-Foundations/
+│   │       ├── 01-physical-hosts-guests-and-virtual-hardware.md
+│   │       ├── 02-hypervisors-type-1-type-2-and-hardware-assistance.md
+│   │       ├── 03-virtual-cpus-memory-disks-and-network-adapters.md
+│   │       ├── 04-virtual-machines-versus-emulation.md
+│   │       ├── 05-containers-versus-virtual-machines.md
+│   │       ├── 06-namespaces-cgroups-and-container-resource-isolation-intuition.md
+│   │       ├── 07-container-images-versus-running-containers.md
+│   │       ├── 08-host-kernel-guest-kernel-and-wsl-architecture-awareness.md
+│   │       ├── 09-cloud-compute-instances-and-instance-types.md
+│   │       ├── 10-bare-metal-versus-virtualized-compute.md
+│   │       ├── 11-remote-computers-ssh-and-key-based-access-concepts.md
+│   │       ├── 12-resource-quotas-billing-and-safe-cloud-usage.md
+│   │       ├── Labs/
+│   │       │   ├── 01-compare-local-vm-container-and-remote-compute-options-guided-lab.md
+│   │       │   ├── 02-independent-practice-and-evidence.md
+│   │       │   └── README.md
+│   │       ├── Projects/
+│   │       │   ├── 01-compare-local-vm-container-and-remote-compute-options.md
+│   │       │   ├── README.md
+│   │       │   └── project-acceptance-criteria.md
+│   │       ├── README.md
+│   │       ├── learning-notes.md
+│   │       ├── module-review-and-mastery-check.md
+│   │       └── practice-questions.md
+│   ├── Category 4 — Networking, Security and Reliability/
+│   │   ├── 13-Computer-Networks-and-Internet-Fundamentals/
+│   │   │   ├── 01-networks-lan-wan-and-internet.md
+│   │   │   ├── 02-ethernet-wifi-network-interface-and-mac-address.md
+│   │   │   ├── 03-switches-routers-and-access-points.md
+│   │   │   ├── 04-tcp-ip-layer-model-and-data-encapsulation.md
+│   │   │   ├── 05-ip-addresses-ipv4-ipv6-and-subnet-prefixes.md
+│   │   │   ├── 06-private-public-ip-addresses-loopback-and-localhost.md
+│   │   │   ├── 07-default-gateway-routing-and-nat.md
+│   │   │   ├── 08-dhcp-and-network-configuration.md
+│   │   │   ├── 09-dns-resolution-and-hostnames.md
+│   │   │   ├── 10-tcp-udp-connections-and-reliability.md
+│   │   │   ├── 11-ports-sockets-and-listening-services.md
+│   │   │   ├── 12-http-requests-responses-and-status-codes.md
+│   │   │   ├── 13-https-tls-certificates-and-encryption-in-transit.md
+│   │   │   ├── 14-latency-bandwidth-throughput-packet-loss-and-timeouts.md
+│   │   │   ├── 15-firewalls-proxies-and-vpn-awareness.md
+│   │   │   ├── 16-ipconfig-ip-ping-nslookup-dig-ss-and-curl-basics.md
+│   │   │   ├── 17-tcp-handshake-flow-control-and-congestion-control-intuition.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-trace-a-localhost-and-public-test-request-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-trace-a-localhost-and-public-test-request.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 13-Computer-Networks-and-Internet-Fundamentals/
-│   │   ├── 01-networks-lan-wan-and-internet.md
-│   │   ├── 02-ethernet-wifi-network-interface-and-mac-address.md
-│   │   ├── 03-switches-routers-and-access-points.md
-│   │   ├── 04-tcp-ip-layer-model-and-data-encapsulation.md
-│   │   ├── 05-ip-addresses-ipv4-ipv6-and-subnet-prefixes.md
-│   │   ├── 06-private-public-ip-addresses-loopback-and-localhost.md
-│   │   ├── 07-default-gateway-routing-and-nat.md
-│   │   ├── 08-dhcp-and-network-configuration.md
-│   │   ├── 09-dns-resolution-and-hostnames.md
-│   │   ├── 10-tcp-udp-connections-and-reliability.md
-│   │   ├── 11-ports-sockets-and-listening-services.md
-│   │   ├── 12-http-requests-responses-and-status-codes.md
-│   │   ├── 13-https-tls-certificates-and-encryption-in-transit.md
-│   │   ├── 14-latency-bandwidth-throughput-packet-loss-and-timeouts.md
-│   │   ├── 15-firewalls-proxies-and-vpn-awareness.md
-│   │   ├── 16-ipconfig-ip-ping-nslookup-dig-ss-and-curl-basics.md
-│   │   ├── 17-tcp-handshake-flow-control-and-congestion-control-intuition.md
-│   │   ├── Labs/
-│   │   │   ├── 01-trace-a-localhost-and-public-test-request-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-trace-a-localhost-and-public-test-request.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   └── 14-Computer-Security-Privacy-and-Reliability/
+│   │       ├── 01-confidentiality-integrity-availability-and-threat-models.md
+│   │       ├── 02-accounts-authentication-authorization-and-mfa.md
+│   │       ├── 03-least-privilege-admin-root-and-access-boundaries.md
+│   │       ├── 04-password-managers-and-safe-credential-handling.md
+│   │       ├── 05-secrets-api-keys-environment-variables-and-leak-prevention.md
+│   │       ├── 06-hashing-checksums-encryption-and-digital-signatures.md
+│   │       ├── 07-disk-encryption-and-data-at-rest.md
+│   │       ├── 08-software-updates-trusted-downloads-and-package-provenance.md
+│   │       ├── 09-malware-phishing-and-untrusted-files-or-commands.md
+│   │       ├── 10-firewall-basics-and-safe-local-service-exposure.md
+│   │       ├── 11-backups-restore-points-and-recovery-verification.md
+│   │       ├── 12-personal-data-redaction-and-safe-sharing-of-logs.md
+│   │       ├── Labs/
+│   │       │   ├── 01-perform-a-safe-workstation-security-and-backup-audit-guided-lab.md
+│   │       │   ├── 02-independent-practice-and-evidence.md
+│   │       │   └── README.md
+│   │       ├── Projects/
+│   │       │   ├── 01-perform-a-safe-workstation-security-and-backup-audit.md
+│   │       │   ├── README.md
+│   │       │   └── project-acceptance-criteria.md
+│   │       ├── README.md
+│   │       ├── learning-notes.md
+│   │       ├── module-review-and-mastery-check.md
+│   │       └── practice-questions.md
+│   ├── Category 5 — Developer Tools and Programming Readiness/
+│   │   ├── 11-Terminal-Shell-and-Linux-Fundamentals/
+│   │   │   ├── 01-terminal-shell-console-and-command-line-interfaces.md
+│   │   │   ├── 02-windows-powershell-linux-shell-and-wsl-or-vm-options.md
+│   │   │   ├── 03-safe-terminal-usage-sandbox-and-command-help.md
+│   │   │   ├── 04-pwd-ls-cd-and-path-navigation.md
+│   │   │   ├── 05-mkdir-touch-cp-mv-and-safe-removal.md
+│   │   │   ├── 06-cat-less-head-tail-and-file-inspection.md
+│   │   │   ├── 07-find-grep-and-pattern-matching-basics.md
+│   │   │   ├── 08-sort-uniq-cut-wc-and-text-processing.md
+│   │   │   ├── 09-stdin-stdout-stderr-and-exit-codes.md
+│   │   │   ├── 10-pipes-and-input-output-redirection.md
+│   │   │   ├── 11-shell-quoting-globbing-and-escaping.md
+│   │   │   ├── 12-environment-variables-path-and-command-resolution.md
+│   │   │   ├── 13-users-groups-permissions-chmod-and-least-privilege.md
+│   │   │   ├── 14-ps-top-free-df-du-and-resource-inspection.md
+│   │   │   ├── 15-jobs-background-processes-and-safe-process-termination.md
+│   │   │   ├── 16-package-installation-and-updates-from-trusted-sources.md
+│   │   │   ├── 17-shell-script-reading-and-execution-awareness.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-investigate-files-logs-and-streams-in-a-sandbox-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-investigate-files-logs-and-streams-in-a-sandbox.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 14-Computer-Security-Privacy-and-Reliability/
-│   │   ├── 01-confidentiality-integrity-availability-and-threat-models.md
-│   │   ├── 02-accounts-authentication-authorization-and-mfa.md
-│   │   ├── 03-least-privilege-admin-root-and-access-boundaries.md
-│   │   ├── 04-password-managers-and-safe-credential-handling.md
-│   │   ├── 05-secrets-api-keys-environment-variables-and-leak-prevention.md
-│   │   ├── 06-hashing-checksums-encryption-and-digital-signatures.md
-│   │   ├── 07-disk-encryption-and-data-at-rest.md
-│   │   ├── 08-software-updates-trusted-downloads-and-package-provenance.md
-│   │   ├── 09-malware-phishing-and-untrusted-files-or-commands.md
-│   │   ├── 10-firewall-basics-and-safe-local-service-exposure.md
-│   │   ├── 11-backups-restore-points-and-recovery-verification.md
-│   │   ├── 12-personal-data-redaction-and-safe-sharing-of-logs.md
-│   │   ├── Labs/
-│   │   │   ├── 01-perform-a-safe-workstation-security-and-backup-audit-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-perform-a-safe-workstation-security-and-backup-audit.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   └── 18-Developer-Workstation-and-Programming-Readiness/
+│   │       ├── 01-editor-ide-vscode-and-integrated-terminal.md
+│   │       ├── 02-file-tree-workspaces-and-project-structure.md
+│   │       ├── 03-extensions-and-trusted-editor-configuration.md
+│   │       ├── 04-install-and-verify-python-interpreter-from-trusted-source.md
+│   │       ├── 05-python-versions-interpreter-selection-and-path.md
+│   │       ├── 06-virtual-environments-and-dependency-isolation.md
+│   │       ├── 07-pip-uv-and-package-manager-roles.md
+│   │       ├── 08-reproducible-environment-and-lockfile-awareness.md
+│   │       ├── 09-formatter-linter-and-debugger-purpose.md
+│   │       ├── 10-git-local-repositories-commits-and-working-tree.md
+│   │       ├── 11-github-remote-repositories-and-ssh-keys-basics.md
+│   │       ├── 12-gitignore-secrets-and-safe-version-control.md
+│   │       ├── 13-readme-documentation-and-learning-notes.md
+│   │       ├── 14-run-a-provided-hello-world-and-inspect-exit-status.md
+│   │       ├── 15-workspace-health-check-and-stage-1-handoff.md
+│   │       ├── 16-git-diff-status-and-safe-change-recovery.md
+│   │       ├── Labs/
+│   │       │   ├── 01-bootstrap-and-verify-a-clean-python-workspace-guided-lab.md
+│   │       │   ├── 02-independent-practice-and-evidence.md
+│   │       │   └── README.md
+│   │       ├── Projects/
+│   │       │   ├── 01-bootstrap-and-verify-a-clean-python-workspace.md
+│   │       │   ├── README.md
+│   │       │   └── project-acceptance-criteria.md
+│   │       ├── README.md
+│   │       ├── learning-notes.md
+│   │       ├── module-review-and-mastery-check.md
+│   │       └── practice-questions.md
+│   ├── Category 6 — System Performance Engineering and Integrated Assessment/
+│   │   ├── 17-System-Performance-Measurement-and-Troubleshooting/
+│   │   │   ├── 01-latency-throughput-capacity-and-utilization.md
+│   │   │   ├── 02-time-units-clock-frequency-and-data-rate-calculations.md
+│   │   │   ├── 03-cpu-bound-memory-bound-io-bound-and-network-bound-workloads.md
+│   │   │   ├── 04-cpu-utilization-load-and-core-count-interpretation.md
+│   │   │   ├── 05-memory-usage-cache-pressure-and-swap-interpretation.md
+│   │   │   ├── 06-disk-capacity-io-latency-and-throughput-interpretation.md
+│   │   │   ├── 07-network-and-gpu-metric-interpretation.md
+│   │   │   ├── 08-flops-versus-flop-per-second-and-peak-versus-achieved-performance.md
+│   │   │   ├── 09-compute-versus-memory-bandwidth-limits-roofline-intuition.md
+│   │   │   ├── 10-speedup-and-amdahls-law-simple-examples.md
+│   │   │   ├── 11-benchmark-baselines-warmup-repeatability-and-variation.md
+│   │   │   ├── 12-logs-symptoms-hypotheses-and-minimal-reproduction.md
+│   │   │   ├── 13-safe-troubleshooting-workflow-and-escalation.md
+│   │   │   ├── Labs/
+│   │   │   │   ├── 01-diagnose-a-supplied-cpu-memory-disk-and-network-incident-guided-lab.md
+│   │   │   │   ├── 02-independent-practice-and-evidence.md
+│   │   │   │   └── README.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-diagnose-a-supplied-cpu-memory-disk-and-network-incident.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 15-Virtualization-Containers-and-Cloud-Compute-Foundations/
-│   │   ├── 01-physical-hosts-guests-and-virtual-hardware.md
-│   │   ├── 02-hypervisors-type-1-type-2-and-hardware-assistance.md
-│   │   ├── 03-virtual-cpus-memory-disks-and-network-adapters.md
-│   │   ├── 04-virtual-machines-versus-emulation.md
-│   │   ├── 05-containers-versus-virtual-machines.md
-│   │   ├── 06-namespaces-cgroups-and-container-resource-isolation-intuition.md
-│   │   ├── 07-container-images-versus-running-containers.md
-│   │   ├── 08-host-kernel-guest-kernel-and-wsl-architecture-awareness.md
-│   │   ├── 09-cloud-compute-instances-and-instance-types.md
-│   │   ├── 10-bare-metal-versus-virtualized-compute.md
-│   │   ├── 11-remote-computers-ssh-and-key-based-access-concepts.md
-│   │   ├── 12-resource-quotas-billing-and-safe-cloud-usage.md
-│   │   ├── Labs/
-│   │   │   ├── 01-compare-local-vm-container-and-remote-compute-options-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-compare-local-vm-container-and-remote-compute-options.md
-│   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 16-GPU-and-AI-Accelerator-Architecture/
-│   │   ├── 01-cpu-versus-gpu-design-goals-latency-and-throughput.md
-│   │   ├── 02-integrated-versus-discrete-gpus-and-shared-memory.md
-│   │   ├── 03-scalar-vector-simd-and-simt-execution-intuition.md
-│   │   ├── 04-gpu-cores-streaming-multiprocessors-warps-and-wavefronts.md
-│   │   ├── 05-gpu-memory-hierarchy-registers-shared-memory-cache-and-vram.md
-│   │   ├── 06-gddr-hbm-and-memory-bandwidth.md
-│   │   ├── 07-host-device-data-transfer-pcie-and-transfer-overhead.md
-│   │   ├── 08-matrix-multiplication-and-multiply-accumulate-intuition.md
-│   │   ├── 09-tensor-cores-and-specialized-matrix-units.md
-│   │   ├── 10-fp32-fp16-bf16-int8-and-precision-tradeoffs.md
-│   │   ├── 11-gpu-drivers-cuda-rocm-and-compute-runtime-layers.md
-│   │   ├── 12-gpu-kernels-threads-blocks-and-grids-conceptual.md
-│   │   ├── 13-accelerators-tpu-npu-and-ai-asics-overview.md
-│   │   ├── 14-multi-gpu-interconnects-nvlink-and-distributed-compute-awareness.md
-│   │   ├── 15-training-versus-inference-resource-profiles-intuition.md
-│   │   ├── 16-gpu-utilization-vram-oom-and-compatibility-diagnosis.md
-│   │   ├── Labs/
-│   │   │   ├── 01-audit-gpu-capabilities-or-compare-provided-spec-sheets-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-audit-gpu-capabilities-or-compare-provided-spec-sheets.md
-│   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 17-System-Performance-Measurement-and-Troubleshooting/
-│   │   ├── 01-latency-throughput-capacity-and-utilization.md
-│   │   ├── 02-time-units-clock-frequency-and-data-rate-calculations.md
-│   │   ├── 03-cpu-bound-memory-bound-io-bound-and-network-bound-workloads.md
-│   │   ├── 04-cpu-utilization-load-and-core-count-interpretation.md
-│   │   ├── 05-memory-usage-cache-pressure-and-swap-interpretation.md
-│   │   ├── 06-disk-capacity-io-latency-and-throughput-interpretation.md
-│   │   ├── 07-network-and-gpu-metric-interpretation.md
-│   │   ├── 08-flops-versus-flop-per-second-and-peak-versus-achieved-performance.md
-│   │   ├── 09-compute-versus-memory-bandwidth-limits-roofline-intuition.md
-│   │   ├── 10-speedup-and-amdahls-law-simple-examples.md
-│   │   ├── 11-benchmark-baselines-warmup-repeatability-and-variation.md
-│   │   ├── 12-logs-symptoms-hypotheses-and-minimal-reproduction.md
-│   │   ├── 13-safe-troubleshooting-workflow-and-escalation.md
-│   │   ├── Labs/
-│   │   │   ├── 01-diagnose-a-supplied-cpu-memory-disk-and-network-incident-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-diagnose-a-supplied-cpu-memory-disk-and-network-incident.md
-│   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 18-Developer-Workstation-and-Programming-Readiness/
-│   │   ├── 01-editor-ide-vscode-and-integrated-terminal.md
-│   │   ├── 02-file-tree-workspaces-and-project-structure.md
-│   │   ├── 03-extensions-and-trusted-editor-configuration.md
-│   │   ├── 04-install-and-verify-python-interpreter-from-trusted-source.md
-│   │   ├── 05-python-versions-interpreter-selection-and-path.md
-│   │   ├── 06-virtual-environments-and-dependency-isolation.md
-│   │   ├── 07-pip-uv-and-package-manager-roles.md
-│   │   ├── 08-reproducible-environment-and-lockfile-awareness.md
-│   │   ├── 09-formatter-linter-and-debugger-purpose.md
-│   │   ├── 10-git-local-repositories-commits-and-working-tree.md
-│   │   ├── 11-github-remote-repositories-and-ssh-keys-basics.md
-│   │   ├── 12-gitignore-secrets-and-safe-version-control.md
-│   │   ├── 13-readme-documentation-and-learning-notes.md
-│   │   ├── 14-run-a-provided-hello-world-and-inspect-exit-status.md
-│   │   ├── 15-workspace-health-check-and-stage-1-handoff.md
-│   │   ├── 16-git-diff-status-and-safe-change-recovery.md
-│   │   ├── Labs/
-│   │   │   ├── 01-bootstrap-and-verify-a-clean-python-workspace-guided-lab.md
-│   │   │   ├── 02-independent-practice-and-evidence.md
-│   │   │   └── README.md
-│   │   ├── Projects/
-│   │   │   ├── 01-bootstrap-and-verify-a-clean-python-workspace.md
-│   │   │   ├── README.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── learning-notes.md
-│   │   ├── module-review-and-mastery-check.md
-│   │   └── practice-questions.md
-│   ├── 19-Integrated-Capstone-and-Programming-Readiness/
-│   │   ├── 01-capstone-brief-and-system-context.md
-│   │   ├── 02-hardware-and-operating-system-inventory.md
-│   │   ├── 03-digital-data-representation-and-instruction-trace.md
-│   │   ├── 04-system-architecture-and-memory-hierarchy-diagram.md
-│   │   ├── 05-file-integrity-terminal-and-process-investigation.md
-│   │   ├── 06-network-request-and-security-boundary-trace.md
-│   │   ├── 07-cpu-gpu-storage-and-resource-bottleneck-analysis.md
-│   │   ├── 08-incident-diagnosis-and-recovery-report.md
-│   │   ├── 09-reproducible-python-workspace-verification.md
-│   │   ├── 10-capstone-evidence-portfolio-and-technical-review.md
-│   │   ├── 11-stage-0-final-knowledge-assessment.md
-│   │   ├── 12-stage-0-practical-assessment.md
-│   │   ├── 13-stage-1-entry-criteria-and-remediation-plan.md
-│   │   ├── Projects/
-│   │   │   ├── 01-end-to-end-computer-system-investigation.md
-│   │   │   ├── 02-workstation-incident-simulation-and-recovery.md
-│   │   │   ├── 03-ai-workstation-capacity-planning-case-study.md
-│   │   │   ├── README.md
-│   │   │   └── capstone-acceptance-rubric.md
-│   │   └── README.md
+│   │   │   ├── learning-notes.md
+│   │   │   ├── module-review-and-mastery-check.md
+│   │   │   └── practice-questions.md
+│   │   └── 19-Integrated-Capstone-and-Programming-Readiness/
+│   │       ├── 01-capstone-brief-and-system-context.md
+│   │       ├── 02-hardware-and-operating-system-inventory.md
+│   │       ├── 03-digital-data-representation-and-instruction-trace.md
+│   │       ├── 04-system-architecture-and-memory-hierarchy-diagram.md
+│   │       ├── 05-file-integrity-terminal-and-process-investigation.md
+│   │       ├── 06-network-request-and-security-boundary-trace.md
+│   │       ├── 07-cpu-gpu-storage-and-resource-bottleneck-analysis.md
+│   │       ├── 08-incident-diagnosis-and-recovery-report.md
+│   │       ├── 09-reproducible-python-workspace-verification.md
+│   │       ├── 10-capstone-evidence-portfolio-and-technical-review.md
+│   │       ├── 11-stage-0-final-knowledge-assessment.md
+│   │       ├── 12-stage-0-practical-assessment.md
+│   │       ├── 13-stage-1-entry-criteria-and-remediation-plan.md
+│   │       ├── Projects/
+│   │       │   ├── 01-end-to-end-computer-system-investigation.md
+│   │       │   ├── 02-workstation-incident-simulation-and-recovery.md
+│   │       │   ├── 03-ai-workstation-capacity-planning-case-study.md
+│   │       │   ├── README.md
+│   │       │   └── capstone-acceptance-rubric.md
+│   │       └── README.md
 │   └── README.md
 ├── 02-Linux_Fundamentals/
 │   ├── 00-Stage-1-Overview/
