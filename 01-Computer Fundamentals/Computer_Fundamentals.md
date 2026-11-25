@@ -5,7 +5,9 @@
 ├── 01-Computer & Digital Foundation/
 │   ├── 00-Stage-0-Overview/
 │   │   ├── README.md
+│   │   ├── authoritative-learning-resources-and-reference-register.md
 │   │   ├── beginner-diagnostic-and-basic-arithmetic-refresher.md
+│   │   ├── core-prerequisite-vs-deferred-depth-mastery-matrix.md
 │   │   ├── downstream-roadmap-handoff-map.md
 │   │   ├── engineering-glossary-and-architecture-diagram-index.md
 │   │   ├── learning-plan.md
@@ -211,6 +213,9 @@
 │   │   ├── 13-signals-and-graceful-termination.md
 │   │   ├── 14-services-daemons-and-background-jobs.md
 │   │   ├── 15-process-inspection-task-manager-and-system-monitor.md
+│   │   ├── 16-process-creation-fork-exec-wait-and-spawn.md
+│   │   ├── 17-mutexes-semaphores-condition-variables-and-atomic-operations.md
+│   │   ├── 18-monolithic-microkernel-and-modular-kernel-architecture.md
 │   │   ├── Labs/
 │   │   │   ├── 01-inspect-processes-threads-and-resource-usage-guided-lab.md
 │   │   │   ├── 02-independent-practice-and-evidence.md
@@ -319,6 +324,7 @@
 │   │   ├── 11-application-dependencies-and-runtime-compatibility.md
 │   │   ├── 12-syntax-errors-runtime-errors-and-system-errors.md
 │   │   ├── 13-tracing-source-to-operating-system-to-cpu.md
+│   │   ├── 14-api-abi-and-binary-compatibility-fundamentals.md
 │   │   ├── Labs/
 │   │   │   ├── 01-trace-a-provided-program-from-file-to-process-guided-lab.md
 │   │   │   ├── 02-independent-practice-and-evidence.md
@@ -348,6 +354,7 @@
 │   │   ├── 14-latency-bandwidth-throughput-packet-loss-and-timeouts.md
 │   │   ├── 15-firewalls-proxies-and-vpn-awareness.md
 │   │   ├── 16-ipconfig-ip-ping-nslookup-dig-ss-and-curl-basics.md
+│   │   ├── 17-tcp-handshake-flow-control-and-congestion-control-intuition.md
 │   │   ├── Labs/
 │   │   │   ├── 01-trace-a-localhost-and-public-test-request-guided-lab.md
 │   │   │   ├── 02-independent-practice-and-evidence.md
@@ -481,6 +488,7 @@
 │   │   ├── 13-readme-documentation-and-learning-notes.md
 │   │   ├── 14-run-a-provided-hello-world-and-inspect-exit-status.md
 │   │   ├── 15-workspace-health-check-and-stage-1-handoff.md
+│   │   ├── 16-git-diff-status-and-safe-change-recovery.md
 │   │   ├── Labs/
 │   │   │   ├── 01-bootstrap-and-verify-a-clean-python-workspace-guided-lab.md
 │   │   │   ├── 02-independent-practice-and-evidence.md
@@ -520,6 +528,7 @@
 │   │   ├── README.md
 │   │   ├── command-reference-and-installation-matrix.md
 │   │   ├── learning-plan.md
+│   │   ├── official-linux-reference-and-documentation-register.md
 │   │   ├── prerequisites-and-linux-lab-setup.md
 │   │   ├── progress-tracker-and-mastery-gates.md
 │   │   ├── role-wise-linux-skill-map.md
@@ -568,6 +577,7 @@
 │   │   ├── 40-bash-debugging-bash-n-bash-x-and-shellcheck.md
 │   │   ├── 41-safe-shell-scripting-quoting-untrusted-input-and-no-eval.md
 │   │   ├── 42-portable-posix-shell-vs-bash-and-when-to-use-python.md
+│   │   ├── 43-terminal-text-editing-with-nano-and-vim.md
 │   │   ├── Labs/
 │   │   │   ├── 01-terminal-navigation-and-help-scavenger-hunt.md
 │   │   │   ├── 02-safe-file-operations-in-a-sandbox.md
@@ -633,6 +643,13 @@
 │   │   ├── 41-filesystem-encryption-and-secret-storage-awareness.md
 │   │   ├── 42-selinux-apparmor-and-mandatory-access-control-awareness.md
 │   │   ├── 43-system-boot-shutdown-reboot-and-safe-maintenance.md
+│   │   ├── 44-gpt-partitions-filesystems-and-lvm-practical-basics.md
+│   │   ├── 45-swap-configuration-and-persistent-uuid-based-mounts.md
+│   │   ├── 46-nfs-network-filesystems-and-automount-awareness.md
+│   │   ├── 47-custom-systemd-service-unit-configuration.md
+│   │   ├── 48-kernel-parameters-and-sysctl-awareness.md
+│   │   ├── 49-selinux-and-apparmor-denial-diagnosis.md
+│   │   ├── 50-systemd-targets-rescue-mode-and-boot-recovery.md
 │   │   ├── Labs/
 │   │   │   ├── 01-filesystem-map-and-inode-inspection.md
 │   │   │   ├── 02-users-groups-permissions-and-acl-lab-in-disposable-vm.md
@@ -754,6 +771,7 @@
 │   │   ├── 34-api-endpoint-health-checks-with-curl-and-jq.md
 │   │   ├── 35-remote-service-health-checks-and-log-collection.md
 │   │   ├── 36-secure-server-access-hardening-and-key-rotation-awareness.md
+│   │   ├── 37-basic-firewall-rule-configuration-and-verification.md
 │   │   ├── Labs/
 │   │   │   ├── 01-interface-route-and-dns-diagnosis.md
 │   │   │   ├── 02-localhost-port-and-http-endpoint-testing.md
