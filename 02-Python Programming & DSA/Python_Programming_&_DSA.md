@@ -437,6 +437,7 @@
 │   │   ├── 10-docstrings-readmes-and-user-documentation.md
 │   │   ├── 11-pyproject-tool-config-and-basic-type-checker-setup.md
 │   │   ├── 12-git-commits-branches-and-small-reviewable-changes.md
+│   │   ├── 13-dependency-groups-extras-environment-markers-and-lockfile-standards.md
 │   │   ├── Projects/
 │   │   │   ├── 01-reproducible-python-cli-package.md
 │   │   │   └── README.md
@@ -493,6 +494,7 @@
 │   │   ├── 08-type-checker-diagnostics-any-object-and-cast.md
 │   │   ├── 09-runtime-validation-vs-static-type-checking.md
 │   │   ├── 10-param-spec-and-typing-callable-interfaces.md
+│   │   ├── 11-type-variance-annotated-typeguard-and-typeis.md
 │   │   ├── Projects/
 │   │   │   ├── 01-typed-validation-contracts.md
 │   │   │   └── README.md
@@ -557,6 +559,8 @@
 │   │   ├── 16-weakref-contextvars-and-copy.md
 │   │   ├── 17-pathlib-os-and-platform-portability-review.md
 │   │   ├── 18-contextlib-resource-composition-and-cleanup-recipes.md
+│   │   ├── 19-practical-http-clients-with-requests-or-httpx.md
+│   │   ├── 20-database-connections-transactions-commit-rollback-and-resource-cleanup.md
 │   │   ├── Projects/
 │   │   │   ├── 01-standard-library-file-and-time-toolkit.md
 │   │   │   └── README.md
@@ -619,6 +623,7 @@
 │   │   ├── 09-parameterized-sql-and-safe-local-database-access.md
 │   │   ├── 10-trust-boundaries-resource-exhaustion-and-input-size-limits.md
 │   │   ├── 11-secure-configuration-and-secret-redaction-tests.md
+│   │   ├── 12-dependency-confusion-typosquatting-and-trusted-package-indexes.md
 │   │   ├── Projects/
 │   │   │   ├── 01-secure-file-and-command-validation-lab.md
 │   │   │   └── README.md
@@ -662,6 +667,7 @@
 │   │   ├── 13-async-http-client-timeouts-retries-and-resource-cleanup-with-mock-server.md
 │   │   ├── 14-gil-free-threaded-python-and-version-dependent-behaviour.md
 │   │   ├── 15-concurrency-shutdown-cancellation-and-resource-leak-tests.md
+│   │   ├── 16-multiprocessing-start-methods-fork-spawn-and-forkserver.md
 │   │   ├── Projects/
 │   │   │   ├── 01-bounded-concurrent-job-runner.md
 │   │   │   └── README.md
@@ -750,7 +756,7 @@
 │   ├── 24-Modern-Python-Language-Features-and-Version-Compatibility/
 │   │   ├── 01-f-string-internals-and-template-strings.md
 │   │   ├── 02-the-warnings-module-and-deprecations.md
-│   │   ├── 03-python-version-differences-3-10-to-3-14.md
+│   │   ├── 03-python-version-differences-and-supported-release-matrix.md
 │   │   ├── 04-feature-availability-and-version-specific-syntax-checks.md
 │   │   ├── 05-supported-runtime-and-library-compatibility-matrix.md
 │   │   ├── 06-migration-with-deprecation-tests-and-backward-compatibility.md
@@ -843,6 +849,7 @@
 │   │   ├── README.md
 │   │   ├── completion-gate.md
 │   │   ├── core-advanced-and-specialist-track-map.md
+│   │   ├── discrete-mathematics-prerequisite-and-readiness-check.md
 │   │   ├── dsa-topic-map-and-interview-coverage.md
 │   │   ├── learning-plan.md
 │   │   ├── pattern-and-prerequisite-map.md
@@ -867,6 +874,8 @@
 │   │   ├── 12-measuring-real-performance-in-python.md
 │   │   ├── 13-constraint-driven-complexity-budgets-and-python-overheads.md
 │   │   ├── 14-time-limit-exceeded-vs-memory-limit-exceeded.md
+│   │   ├── 15-input-size-cost-models-and-bit-complexity.md
+│   │   ├── 16-computability-decidability-and-halting-problem-intuition.md
 │   │   ├── PROMPT-Complexity-and-Big-O.md
 │   │   ├── Projects/
 │   │   │   ├── 01-benchmark-python-collections.md
@@ -1071,6 +1080,7 @@
 │   │   ├── 12-custom-key-multikey-sort-and-sort-then-scan.md
 │   │   ├── 13-comparison-sort-lower-bound-and-when-noncomparison-sorts-apply.md
 │   │   ├── 14-inversion-counting-with-merge-sort.md
+│   │   ├── 15-heapsort-and-in-place-heap-based-sorting.md
 │   │   ├── PROMPT-Sorting-Selection-and-Partitioning.md
 │   │   ├── Projects/
 │   │   │   ├── 01-sorting-benchmark.md
@@ -1408,7 +1418,7 @@
 │   │   ├── 13-network-flow-and-max-flow-min-cut-introduction.md
 │   │   ├── 14-bipartite-matching-introduction.md
 │   │   ├── 15-hungarian-assignment-algorithm-intuition.md
-│   │   ├── 16-and-hamiltonian-np-completeness-awareness.md
+│   │   ├── 16-hamiltonian-path-and-np-completeness-awareness.md
 │   │   ├── 17-graph-algorithm-complexity-and-tradeoffs.md
 │   │   ├── 18-avl-trees-and-rotations.md
 │   │   ├── 19-red-black-trees-and-balancing-invariants.md
@@ -1520,7 +1530,9 @@
 │   │   ├── 16-trie-plus-dfs-backtracking.md
 │   │   ├── 17-dynamic-programming-plus-binary-search-and-graph-topology.md
 │   │   ├── 18-branch-and-bound-vs-backtracking.md
-│   │   ├── 19-and-problem-families-with-no-known-efficient-exact-solution.md
+│   │   ├── 19-computationally-hard-problem-families-and-exact-solution-limitations.md
+│   │   ├── 20-p-np-np-hard-np-complete-and-polynomial-time-reductions.md
+│   │   ├── 21-approximation-algorithms-guarantees-and-heuristic-tradeoffs.md
 │   │   ├── PROMPT-Advanced-Problem-Solving-Patterns-and-Hybrid-Algorithms.md
 │   │   ├── Projects/
 │   │   │   ├── 01-mixed-pattern-challenge-set.md
