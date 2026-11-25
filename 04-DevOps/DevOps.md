@@ -2,308 +2,766 @@
 
 ```text
 04-DevOps/
+├── 01-Stage-2E.1-DevOps-Engineering-Foundations/
+│   ├── 00-Stage-Overview-and-Completion-Gates/
+│   │   ├── Projects/
+│   │   │   ├── 01-production-readiness-baseline.md
+│   │   │   └── README.md
+│   │   ├── README.md
+│   │   ├── core-elective-and-revisit-depth-matrix.md
+│   │   ├── free-tier-cloud-account-and-cost-safety.md
+│   │   ├── lab-environment-setup.md
+│   │   ├── learning-sequence-and-prerequisite-map.md
+│   │   ├── local-lab-kind-minikube-and-localstack.md
+│   │   ├── prerequisites-and-exit-criteria.md
+│   │   ├── production-devops-tooling-map.md
+│   │   ├── sandbox-budget-and-cleanup-policy.md
+│   │   ├── source-version-and-tooling-register.md
+│   │   └── stage-completion-and-evidence-rubric.md
+│   ├── 01-DevOps-Culture-SDLC-and-Delivery-Foundations/
+│   │   ├── 01-devops-vs-sre-vs-platform-engineering-and-mlops.md
+│   │   ├── 02-value-streams-small-batches-feedback-and-shared-ownership.md
+│   │   ├── 03-continuous-integration-delivery-and-deployment.md
+│   │   ├── 04-agile-kanban-work-in-progress-and-change-management.md
+│   │   ├── 05-twelve-factor-config-build-release-run-and-environments.md
+│   │   ├── 06-dora-metrics-and-baseline-without-individual-ranking.md
+│   │   ├── 07-security-reliability-and-cost-from-design.md
+│   │   ├── Projects/
+│   │   │   ├── 01-devops-culture-sdlc-and-delivery-foundations-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 02-Git-Collaboration-and-Release-Workflow/
+│   │   ├── 01-git-history-diff-branch-merge-and-rebase-review.md
+│   │   ├── 02-trunk-based-development-short-lived-branches-and-pr-review.md
+│   │   ├── 03-merge-conflicts-revert-reset-and-reflog-safe-recovery.md
+│   │   ├── 04-tags-release-branches-and-hotfixes.md
+│   │   ├── 05-branch-protection-codeowners-and-signed-commits-awareness.md
+│   │   ├── 06-secret-scanning-and-pre-commit-quality-gates.md
+│   │   ├── Projects/
+│   │   │   ├── 01-git-collaboration-and-release-workflow-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 03-Linux-Automation-and-Configuration-Fundamentals/
+│   │   ├── 01-bash-and-python-operational-scripts-idempotency.md
+│   │   ├── 02-systemd-services-timers-logs-and-exit-status.md
+│   │   ├── 03-ssh-and-remote-execution-least-privilege.md
+│   │   ├── 04-config-files-yaml-json-templating-and-validation.md
+│   │   ├── 05-ansible-inventory-playbooks-roles-and-check-mode.md
+│   │   ├── 06-dry-run-retry-timeout-cleanup-and-failure-reporting.md
+│   │   ├── Projects/
+│   │   │   ├── 01-linux-automation-and-configuration-fundamentals-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 04-Cloud-Infrastructure-and-Networking-Fundamentals/
+│   │   ├── 01-shared-responsibility-regions-zones-and-failure-domains.md
+│   │   ├── 02-iam-users-roles-policies-mfa-and-short-lived-credentials.md
+│   │   ├── 03-vpc-subnets-routing-nat-security-groups-and-private-endpoints.md
+│   │   ├── 04-dns-tls-load-balancers-reverse-proxies-and-connectivity.md
+│   │   ├── 05-virtual-machines-images-disks-object-storage-and-managed-services.md
+│   │   ├── 06-aws-primary-ec2-s3-iam-vpc-and-cloudwatch-with-azure-gcp-equivalents.md
+│   │   ├── 07-budget-alerts-quotas-ttl-and-cleanup-not-guaranteed-hard-caps.md
+│   │   ├── Projects/
+│   │   │   ├── 01-cloud-infrastructure-and-networking-fundamentals-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 05-Container-Fundamentals-and-Local-Development/
+│   │   ├── 01-oci-images-containers-namespaces-cgroups-and-runtime.md
+│   │   ├── 02-dockerfile-build-context-dockerignore-and-basic-builds.md
+│   │   ├── 03-run-exec-logs-inspect-and-exit-codes.md
+│   │   ├── 04-ports-bridge-networks-dns-and-service-discovery.md
+│   │   ├── 05-volumes-bind-mounts-and-persistence.md
+│   │   ├── 06-compose-services-healthchecks-and-resource-limits.md
+│   │   ├── 07-signals-pid-1-and-graceful-shutdown.md
+│   │   ├── 08-rootless-and-non-root-basics-local-registry-and-cleanup.md
+│   │   ├── Projects/
+│   │   │   ├── 01-container-fundamentals-and-local-development-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 06-Container-Image-Engineering-and-Registry-Hygiene/
+│   │   ├── 01-multi-stage-builds-and-layer-optimization.md
+│   │   ├── 02-minimal-and-distroless-base-images.md
+│   │   ├── 03-reproducible-and-deterministic-image-builds.md
+│   │   ├── 04-build-caching-buildkit-and-build-performance.md
+│   │   ├── 05-image-tagging-versioning-and-immutability.md
+│   │   ├── 06-container-registries-mirrors-and-pull-through-caches.md
+│   │   ├── 07-registry-retention-garbage-collection-and-access-control.md
+│   │   ├── 08-non-root-containers-and-runtime-defaults.md
+│   │   ├── 09-multi-architecture-images-buildx-and-platform-compatibility.md
+│   │   ├── 10-image-digest-pinning-build-secrets-and-runtime-signal-tests.md
+│   │   ├── PROMPT-Container-Image-Engineering-and-Registry-Hygiene.md
+│   │   ├── Projects/
+│   │   │   ├── 01-hardened-optimized-image-pipeline-for-data-services.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 07-CI-CD-Pipeline-Engineering/
+│   │   ├── 01-ci-cd-architecture-and-pipeline-design-principles.md
+│   │   ├── 02-github-actions-workflows-runners-and-reusable-workflows.md
+│   │   ├── 03-gitlab-ci-stages-jobs-and-templates.md
+│   │   ├── 04-build-caching-parallelism-and-pipeline-speed.md
+│   │   ├── 05-monorepo-and-path-based-pipelines.md
+│   │   ├── 06-test-stages-quality-gates-and-flaky-test-management.md
+│   │   ├── 07-artifact-repositories-and-package-publishing.md
+│   │   ├── 08-semantic-versioning-changelogs-and-release-automation.md
+│   │   ├── 09-environment-promotion-approvals-and-protected-branches.md
+│   │   ├── 10-self-hosted-runners-scaling-and-security.md
+│   │   ├── 11-pipeline-observability-and-dora-delivery-metrics.md
+│   │   ├── 12-jenkins-pipeline-as-code-and-azure-devops-awareness.md
+│   │   ├── 13-ci-oidc-short-lived-cloud-credentials-and-untrusted-pr-isolation.md
+│   │   ├── 14-build-once-promote-by-digest-and-artifact-retention.md
+│   │   ├── PROMPT-CI-CD-Pipeline-Engineering.md
+│   │   ├── Projects/
+│   │   │   ├── 01-multi-stage-ci-cd-pipeline-for-data-and-ml-service.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 08-Infrastructure-as-Code-Fundamentals/
+│   │   ├── 01-declarative-vs-imperative-and-desired-state.md
+│   │   ├── 02-terraform-or-opentofu-providers-resources-data-sources.md
+│   │   ├── 03-variables-outputs-locals-and-dependency-graph.md
+│   │   ├── 04-init-fmt-validate-plan-apply-destroy.md
+│   │   ├── 05-state-sensitive-values-and-local-vs-remote-backends.md
+│   │   ├── 06-modules-provider-lockfiles-and-version-constraints.md
+│   │   ├── 07-safe-plan-review-and-drift-intuition.md
+│   │   ├── Projects/
+│   │   │   ├── 01-infrastructure-as-code-fundamentals-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 09-Kubernetes-Fundamentals-and-Declarative-Workloads/
+│   │   ├── 01-cluster-api-server-scheduler-controller-kubelet-and-runtime.md
+│   │   ├── 02-kind-or-minikube-kubeconfig-context-and-namespace-safety.md
+│   │   ├── 03-yaml-api-objects-labels-selectors-and-reconciliation.md
+│   │   ├── 04-pods-replicasets-deployments-and-rollout-basics.md
+│   │   ├── 05-services-configmaps-secrets-and-port-forwarding.md
+│   │   ├── 06-jobs-cronjobs-and-basic-persistence.md
+│   │   ├── 07-requests-limits-probes-and-events.md
+│   │   ├── 08-kubectl-get-describe-logs-exec-and-debug.md
+│   │   ├── Projects/
+│   │   │   ├── 01-kubernetes-fundamentals-and-declarative-workloads-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   └── README.md
+├── 02-Stage-2E.2-Enterprise-DevOps-SRE-and-Platform-Engineering/
+│   ├── 00-Stage-Overview-and-Completion-Gates/
+│   │   ├── README.md
+│   │   ├── core-elective-and-revisit-depth-matrix.md
+│   │   ├── learning-sequence-and-prerequisite-map.md
+│   │   ├── sandbox-budget-and-cleanup-policy.md
+│   │   ├── source-version-and-tooling-register.md
+│   │   └── stage-completion-and-evidence-rubric.md
+│   ├── 01-Advanced-Infrastructure-as-Code-and-Cloud-Operations/
+│   │   ├── 01-terraform-state-backends-locking-and-recovery.md
+│   │   ├── 02-terraform-modules-and-environment-reuse.md
+│   │   ├── 03-state-migration-import-and-drift-detection.md
+│   │   ├── 04-safe-infrastructure-plans-and-change-approval.md
+│   │   ├── 05-cloud-account-and-environment-boundaries.md
+│   │   ├── 06-policy-as-code-for-infrastructure-guardrails.md
+│   │   ├── 07-cloud-quotas-service-limits-and-resource-governance.md
+│   │   ├── 08-infrastructure-decommissioning-and-orphan-cleanup.md
+│   │   ├── 09-terragrunt-opentofu-and-pulumi-alternatives.md
+│   │   ├── 10-configuration-management-with-ansible.md
+│   │   ├── 11-infrastructure-testing-terratest-and-plan-validation.md
+│   │   ├── 12-crossplane-and-kubernetes-native-infrastructure.md
+│   │   ├── 13-remote-state-encryption-access-locking-and-sensitive-output-handling.md
+│   │   ├── 14-provider-module-version-pinning-and-iac-security-scanning.md
+│   │   ├── PROMPT-Advanced-Infrastructure-as-Code-and-Cloud-Operations.md
+│   │   ├── Projects/
+│   │   │   ├── 01-governed-multi-environment-data-platform-infrastructure.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 02-Managed-Kubernetes-and-Enterprise-Cloud-Foundations/
+│   │   ├── 01-landing-zones-accounts-projects-subscriptions-and-ownership.md
+│   │   ├── 02-eks-primary-aks-gke-and-openshift-comparison.md
+│   │   ├── 03-managed-vs-self-managed-control-plane-and-responsibility.md
+│   │   ├── 04-private-endpoints-node-pools-workload-identity-and-logging.md
+│   │   ├── 05-cluster-bootstrap-with-iac-networking-and-version-compatibility.md
+│   │   ├── 06-availability-zones-upgrades-maintenance-and-quotas.md
+│   │   ├── 07-vm-serverless-and-kubernetes-selection-tradeoffs.md
+│   │   ├── Projects/
+│   │   │   ├── 01-managed-kubernetes-and-enterprise-cloud-foundations-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 03-Production-Kubernetes-Operations/
+│   │   ├── 01-production-cluster-architecture-and-control-plane.md
+│   │   ├── 02-namespaces-resource-quotas-and-limit-ranges.md
+│   │   ├── 03-probes-health-checks-and-workload-recovery.md
+│   │   ├── 04-deployments-statefulsets-jobs-and-cronjobs-in-production.md
+│   │   ├── 05-pod-disruption-budgets-and-graceful-shutdown.md
+│   │   ├── 06-horizontal-and-vertical-autoscaling.md
+│   │   ├── 07-node-pools-taints-affinity-and-workload-placement.md
+│   │   ├── 08-cluster-upgrades-and-version-compatibility.md
+│   │   ├── 09-kubernetes-rbac-and-pod-security-standards.md
+│   │   ├── 10-etcd-health-backup-and-control-plane-troubleshooting.md
+│   │   ├── 11-production-cluster-troubleshooting.md
+│   │   ├── 12-resource-requests-limits-qos-eviction-and-oom-diagnosis.md
+│   │   ├── 13-scheduler-topology-spread-priority-and-preemption.md
+│   │   ├── 14-api-deprecations-version-skew-drain-and-upgrade-rehearsal.md
+│   │   ├── PROMPT-Production-Kubernetes-Operations.md
+│   │   ├── Projects/
+│   │   │   ├── 01-resilient-data-pipeline-on-kubernetes.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 04-Kubernetes-Networking-Ingress-and-Service-Mesh/
+│   │   ├── 01-kubernetes-networking-model-cni-and-pod-networking.md
+│   │   ├── 02-services-kube-proxy-and-cluster-dns.md
+│   │   ├── 03-ingress-controllers-and-gateway-api.md
+│   │   ├── 04-load-balancers-and-external-traffic-management.md
+│   │   ├── 05-network-policies-and-zero-trust-segmentation.md
+│   │   ├── 06-tls-termination-and-certificate-lifecycle-with-cert-manager.md
+│   │   ├── 07-service-mesh-fundamentals-istio-and-linkerd.md
+│   │   ├── 08-mtls-traffic-shifting-retries-and-circuit-breaking.md
+│   │   ├── 09-ebpf-networking-and-cilium-overview.md
+│   │   ├── 10-network-troubleshooting-dns-latency-and-packet-loss.md
+│   │   ├── 11-gateway-api-routing-implementation-support-and-ingress-migration.md
+│   │   ├── 12-network-policy-default-deny-egress-dns-and-cni-enforcement-tests.md
+│   │   ├── PROMPT-Kubernetes-Networking-Ingress-and-Service-Mesh.md
+│   │   ├── Projects/
+│   │   │   ├── 01-secure-ingress-and-mtls-for-data-and-ml-apis.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 05-Kubernetes-Storage-and-Stateful-Data-Workloads/
+│   │   ├── 01-volumes-persistentvolumes-and-persistentvolumeclaims.md
+│   │   ├── 02-storageclasses-dynamic-provisioning-and-csi-drivers.md
+│   │   ├── 03-volume-snapshots-cloning-and-expansion.md
+│   │   ├── 04-statefulset-storage-patterns-and-stable-identity.md
+│   │   ├── 05-running-databases-and-brokers-with-operators.md
+│   │   ├── 06-storage-performance-iops-throughput-and-latency.md
+│   │   ├── 07-data-locality-zonal-failure-and-volume-affinity.md
+│   │   ├── 08-storage-troubleshooting-and-orphaned-volumes.md
+│   │   ├── 09-application-consistent-backups-vs-volume-snapshots.md
+│   │   ├── 10-csi-access-modes-reclaim-policy-and-storage-failure-tests.md
+│   │   ├── PROMPT-Kubernetes-Storage-and-Stateful-Data-Workloads.md
+│   │   ├── Projects/
+│   │   │   ├── 01-stateful-data-platform-with-snapshots-and-recovery.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 06-Helm-Kustomize-and-Kubernetes-Packaging/
+│   │   ├── 01-kubernetes-manifest-management-and-the-templating-problem.md
+│   │   ├── 02-helm-charts-values-and-templates.md
+│   │   ├── 03-helm-hooks-dependencies-and-subcharts.md
+│   │   ├── 04-helm-chart-testing-linting-and-versioning.md
+│   │   ├── 05-kustomize-bases-overlays-and-patches.md
+│   │   ├── 06-choosing-helm-vs-kustomize-and-combining-them.md
+│   │   ├── 07-chart-repositories-oci-registries-and-signing.md
+│   │   ├── 08-operators-crds-and-custom-controllers-overview.md
+│   │   ├── 09-helm-upgrade-rollback-crd-lifecycle-and-rendered-manifest-validation.md
+│   │   ├── PROMPT-Helm-Kustomize-and-Kubernetes-Packaging.md
+│   │   ├── Projects/
+│   │   │   ├── 01-reusable-chart-and-overlays-for-multi-environment-delivery.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 07-Secrets-and-Identity-Management/
+│   │   ├── 01-secrets-threat-model-and-lifecycle.md
+│   │   ├── 02-hashicorp-vault-architecture-and-auth-methods.md
+│   │   ├── 03-dynamic-secrets-leases-and-rotation.md
+│   │   ├── 04-external-secrets-operator-and-cloud-secret-managers.md
+│   │   ├── 05-sops-sealed-secrets-and-encrypted-secrets-in-git.md
+│   │   ├── 06-kubernetes-secret-encryption-and-csi-secret-store.md
+│   │   ├── 07-workload-identity-irsa-and-federated-credentials.md
+│   │   ├── 08-secret-leak-detection-and-incident-response.md
+│   │   ├── 09-service-accounts-rbac-oidc-spiffe-spire-awareness.md
+│   │   ├── 10-secret-rotation-reload-and-revocation-verification.md
+│   │   ├── PROMPT-Secrets-and-Identity-Management.md
+│   │   ├── Projects/
+│   │   │   ├── 01-zero-static-credential-secrets-platform.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 08-Production-Security-and-Software-Supply-Chain/
+│   │   ├── 01-threat-modelling-for-data-and-ml-platforms.md
+│   │   ├── 02-container-image-scanning-and-vulnerability-triage.md
+│   │   ├── 03-software-bills-of-materials-and-dependency-provenance.generated.md
+│   │   ├── 04-image-signing-and-deployment-verification.md
+│   │   ├── 05-build-isolation-and-short-lived-ci-identities.md
+│   │   ├── 06-workload-identity-and-credential-rotation.md
+│   │   ├── 07-runtime-security-and-container-hardening.md
+│   │   ├── 08-admission-controls-and-deployment-policy-enforcement.md
+│   │   ├── 09-security-auditing-and-vulnerability-remediation-workflows.md
+│   │   ├── 10-slsa-framework-and-build-provenance-levels.md
+│   │   ├── 11-kyverno-and-opa-gatekeeper-policy-authoring.md
+│   │   ├── 12-runtime-threat-detection-with-falco.md
+│   │   ├── 13-sast-sca-secret-scanning-iac-scanning-and-sbom-spdx-cyclonedx.md
+│   │   ├── 14-sigstore-cosign-attestation-verification-and-trusted-builder-policy.md
+│   │   ├── 15-vulnerability-exception-expiry-patch-and-rebuild-process.md
+│   │   ├── PROMPT-Production-Security-and-Software-Supply-Chain.md
+│   │   ├── Projects/
+│   │   │   ├── 01-secure-and-verified-container-release.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 09-Site-Reliability-Engineering-and-Incident-Management/
+│   │   ├── 01-service-level-indicators-objectives-and-error-budgets.md
+│   │   ├── 02-reliability-targets-for-batch-streaming-and-inference.md
+│   │   ├── 03-alert-quality-noise-reduction-and-escalation-policies.md
+│   │   ├── 04-incident-severity-roles-and-command-structure.md
+│   │   ├── 05-production-triage-and-blameless-postmortems.md
+│   │   ├── 06-capacity-related-failures-and-cascading-outages.md
+│   │   ├── 07-toil-reduction-and-operational-automation.md
+│   │   ├── 08-runbook-design-and-operational-readiness-reviews.md
+│   │   ├── 09-error-budget-policies-and-release-freezes.md
+│   │   ├── 10-on-call-rotations-handoffs-and-sustainable-paging.md
+│   │   ├── 11-dora-metrics-and-engineering-performance-measurement.md
+│   │   ├── 12-multi-window-burn-rate-alerting-and-slo-measurement-windows.md
+│   │   ├── 13-dora-five-metrics-definitions-and-contextual-team-level-measurement.md
+│   │   ├── PROMPT-Site-Reliability-Engineering-and-Incident-Management.md
+│   │   ├── Projects/
+│   │   │   ├── 01-production-incident-simulation-and-postmortem.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 10-Production-Observability-Stack-and-Performance-Operations/
+│   │   ├── 01-production-telemetry-architecture-and-retention.md
+│   │   ├── 02-prometheus-metrics-scraping-and-promql.md
+│   │   ├── 03-grafana-dashboards-and-dashboard-as-code.md
+│   │   ├── 04-loki-and-centralized-log-pipelines.md
+│   │   ├── 05-opentelemetry-collector-and-trace-pipelines.md
+│   │   ├── 06-alertmanager-routing-silencing-and-on-call-integration.md
+│   │   ├── 07-service-dependencies-and-end-to-end-failure-correlation.md
+│   │   ├── 08-actionable-alerts-and-symptom-based-monitoring.md
+│   │   ├── 09-saturation-queue-depth-and-resource-exhaustion.md
+│   │   ├── 10-distributed-trace-analysis-and-bottleneck-isolation.md
+│   │   ├── 11-scheduled-job-freshness-and-deadline-monitoring.md
+│   │   ├── 12-observability-cost-cardinality-and-data-retention.md
+│   │   ├── 13-production-load-stress-and-soak-testing.md
+│   │   ├── 14-red-use-and-four-golden-signals-instrumentation.md
+│   │   ├── 15-histograms-percentiles-sampling-and-cardinality-control.md
+│   │   ├── PROMPT-Production-Observability-Stack-and-Performance-Operations.md
+│   │   ├── Projects/
+│   │   │   ├── 01-platform-health-and-bottleneck-investigation.md
+│   │   │   ├── 02-end-to-end-observability-stack-build.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 11-GitOps-and-Progressive-Delivery/
+│   │   ├── 01-gitops-principles-and-desired-state-reconciliation.md
+│   │   ├── 02-argo-cd-applications-projects-and-sync-policies.md
+│   │   ├── 03-flux-controllers-and-kustomize-helm-reconciliation.md
+│   │   ├── 04-repository-layout-and-multi-environment-promotion.md
+│   │   ├── 05-configuration-and-secret-reference-management.md
+│   │   ├── 06-deployment-drift-detection-and-reconciliation.md
+│   │   ├── 07-progressive-delivery-with-canary-and-blue-green-releases.md
+│   │   ├── 08-argo-rollouts-flagger-and-traffic-based-analysis.md
+│   │   ├── 09-release-health-analysis-and-automated-abort.md
+│   │   ├── 10-feature-flags-and-dark-launches.md
+│   │   ├── 11-database-and-data-platform-migration-safety.md
+│   │   ├── 12-backward-compatible-pipeline-and-api-releases.md
+│   │   ├── 13-release-evidence-and-audit-trails.md
+│   │   ├── 14-gitops-bootstrap-trust-boundaries-and-emergency-break-glass-reconciliation.md
+│   │   ├── 15-progressive-delivery-metric-gates-and-database-forward-recovery.md
+│   │   ├── PROMPT-GitOps-and-Progressive-Delivery.md
+│   │   ├── Projects/
+│   │   │   ├── 01-gitops-controlled-data-service-release.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 12-Backup-Disaster-Recovery-and-Resilience-Testing/
+│   │   ├── 01-recovery-time-and-recovery-point-objectives.md
+│   │   ├── 02-backup-scope-retention-and-immutability.md
+│   │   ├── 03-restoring-platform-metadata-and-configuration.md
+│   │   ├── 04-recovering-data-pipeline-state-and-checkpoints.md
+│   │   ├── 05-recovering-model-artifacts-and-registry-metadata.md
+│   │   ├── 06-regional-failure-and-dependency-outage-strategies.md
+│   │   ├── 07-restore-drills-and-recovery-evidence.md
+│   │   ├── 08-failure-injection-and-resilience-exercises.md
+│   │   ├── 09-kubernetes-backup-and-restore-with-velero.md
+│   │   ├── 10-chaos-engineering-with-litmus-and-chaos-mesh.md
+│   │   ├── 11-application-consistent-recovery-dependency-order-and-restore-validation.md
+│   │   ├── 12-resilience-drill-safety-stop-conditions-and-actual-rto-rpo-measurement.md
+│   │   ├── PROMPT-Backup-Disaster-Recovery-and-Resilience-Testing.md
+│   │   ├── Projects/
+│   │   │   ├── 01-tested-disaster-recovery-for-data-and-ml.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 13-Platform-Capacity-Compute-Economics-and-FinOps/
+│   │   ├── 01-platform-capacity-forecasting-and-headroom.md
+│   │   ├── 02-workload-priorities-quotas-and-resource-contention.md
+│   │   ├── 03-cloud-budget-alerts-and-spending-guardrails.md
+│   │   ├── 04-cost-allocation-by-team-project-and-workload.md
+│   │   ├── 05-idle-resource-detection-and-automated-cleanup.md
+│   │   ├── 06-cost-reliability-and-performance-tradeoffs.md
+│   │   ├── 07-capacity-and-cost-review-for-production-releases.md
+│   │   ├── 08-spot-and-preemptible-instances-for-data-workloads.md
+│   │   ├── 09-karpenter-and-cluster-autoscaler-node-provisioning.md
+│   │   ├── 10-event-driven-autoscaling-with-keda.md
+│   │   ├── 11-kubernetes-cost-visibility-with-opencost.md
+│   │   ├── 12-gpu-scheduling-sharing-and-ml-workload-economics.md
+│   │   ├── 13-unit-cost-workload-allocation-and-cost-reconciliation.md
+│   │   ├── 14-budget-alerts-vs-hard-controls-and-quota-enforcement.md
+│   │   ├── PROMPT-Platform-Capacity-Compute-Economics-and-FinOps.md
+│   │   ├── Projects/
+│   │   │   ├── 01-capacity-and-cost-governance-for-data-ml-platforms.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 14-Multi-Cluster-and-Multi-Region-Operations/
+│   │   ├── 01-multi-cluster-topologies-and-when-to-split-clusters.md
+│   │   ├── 02-fleet-management-and-cluster-lifecycle-with-cluster-api.md
+│   │   ├── 03-multi-cluster-gitops-and-config-propagation.md
+│   │   ├── 04-cross-cluster-service-discovery-and-traffic-routing.md
+│   │   ├── 05-global-load-balancing-and-dns-failover.md
+│   │   ├── 06-active-active-vs-active-passive-regional-designs.md
+│   │   ├── 07-data-replication-and-consistency-across-regions.md
+│   │   ├── 08-multi-cluster-observability-and-policy-governance.md
+│   │   ├── 09-fleet-trust-boundaries-and-cross-region-data-residency.md
+│   │   ├── 10-failover-failback-and-split-brain-prevention.md
+│   │   ├── PROMPT-Multi-Cluster-and-Multi-Region-Operations.md
+│   │   ├── Projects/
+│   │   │   ├── 01-two-region-failover-for-a-data-platform.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 15-Platform-Engineering-and-Internal-Developer-Platforms/
+│   │   ├── 01-platform-engineering-principles-and-platform-as-a-product.md
+│   │   ├── 02-golden-paths-templates-and-paved-roads.md
+│   │   ├── 03-self-service-infrastructure-and-environment-provisioning.md
+│   │   ├── 04-developer-portals-and-backstage-service-catalog.md
+│   │   ├── 05-scaffolding-and-software-templates.md
+│   │   ├── 06-platform-apis-with-crossplane-compositions.md
+│   │   ├── 07-multi-tenancy-isolation-and-tenant-onboarding.md
+│   │   ├── 08-platform-slos-adoption-metrics-and-developer-experience.md
+│   │   ├── 09-platform-governance-deprecation-and-versioning.md
+│   │   ├── 10-platform-api-contracts-service-catalog-ownership-and-scorecards.md
+│   │   ├── 11-self-service-golden-path-security-defaults-and-user-feedback.md
+│   │   ├── PROMPT-Platform-Engineering-and-Internal-Developer-Platforms.md
+│   │   ├── Projects/
+│   │   │   ├── 01-self-service-data-and-ml-platform-portal.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 16-Enterprise-DevOps-Architecture-and-Operating-Model/
+│   │   ├── 01-service-ownership-raci-and-platform-team-boundaries.md
+│   │   ├── 02-requirements-nfrs-slo-risk-and-capacity-design.md
+│   │   ├── 03-environment-isolation-and-network-identity-boundaries.md
+│   │   ├── 04-architecture-decisions-build-vs-buy-and-managed-services.md
+│   │   ├── 05-change-governance-audit-evidence-and-separation-of-duties.md
+│   │   ├── 06-migration-strangler-cutover-rollback-and-exit-strategy.md
+│   │   ├── 07-enterprise-reference-architectures-and-operational-readiness-review.md
+│   │   ├── Projects/
+│   │   │   ├── 01-enterprise-devops-architecture-and-operating-model-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 17-Enterprise-Production-Platform-Capstone/
+│   │   ├── 01-requirements-and-platform-service-catalog.md
+│   │   ├── 02-reproducible-infrastructure-and-gitops-bootstrap.md
+│   │   ├── 03-secure-release-and-admission-gates.md
+│   │   ├── 04-telemetry-slo-alert-and-load-test-validation.md
+│   │   ├── 05-backup-restore-and-game-day.md
+│   │   ├── 06-developer-onboarding-and-cost-report.md
+│   │   ├── Projects/
+│   │   │   ├── 01-enterprise-production-platform-capstone-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   └── README.md
+├── 03-Stage-2E.3-DevOps-for-ML-MLOps-AI-and-Agentic-AI/
+│   ├── 00-Stage-Overview-and-Completion-Gates/
+│   │   ├── README.md
+│   │   ├── core-elective-and-revisit-depth-matrix.md
+│   │   ├── learning-sequence-and-prerequisite-map.md
+│   │   ├── sandbox-budget-and-cleanup-policy.md
+│   │   ├── source-version-and-tooling-register.md
+│   │   └── stage-completion-and-evidence-rubric.md
+│   ├── 01-AI-Workload-Infrastructure-and-Artifact-Lifecycle/
+│   │   ├── 01-ml-training-batch-online-inference-rag-and-agent-workload-profiles.md
+│   │   ├── 02-code-data-model-config-and-runtime-version-manifest.md
+│   │   ├── 03-cpu-gpu-memory-storage-network-sizing-and-compatibility.md
+│   │   ├── 04-model-weights-artifact-store-integrity-and-license-evidence.md
+│   │   ├── 05-immutable-images-vs-external-model-artifacts-and-cache.md
+│   │   ├── 06-mlflow-registry-aliases-version-pinning-and-approval-boundary.md
+│   │   ├── 07-managed-ai-vs-self-hosted-responsibility-and-exit-plan.md
+│   │   ├── Projects/
+│   │   │   ├── 01-ai-workload-infrastructure-and-artifact-lifecycle-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 02-GPU-Cluster-Operations-and-Accelerator-Runtime/
+│   │   ├── 01-gpu-drivers-container-toolkit-cuda-rocm-compatibility.md
+│   │   ├── 02-device-plugin-gpu-operator-and-node-feature-discovery.md
+│   │   ├── 03-gpu-resource-requests-node-pools-taints-and-topology.md
+│   │   ├── 04-mig-time-slicing-and-isolation-tradeoffs.md
+│   │   ├── 05-dcgm-exporter-gpu-health-memory-utilization-and-ecc.md
+│   │   ├── 06-gpu-node-upgrades-drain-and-driver-rollback.md
+│   │   ├── 07-gpu-storage-networking-and-multi-node-nccl-diagnostics-awareness.md
+│   │   ├── 08-gpu-capacity-quotas-and-spot-interruption.md
+│   │   ├── Projects/
+│   │   │   ├── 01-gpu-cluster-operations-and-accelerator-runtime-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 03-Training-Job-Platform-and-Batch-Compute-Operations/
+│   │   ├── 01-kubernetes-jobs-vs-kubeflow-trainer-ray-and-managed-training.md
+│   │   ├── 02-kueue-queues-quota-admission-fair-sharing-and-priority.md
+│   │   ├── 03-distributed-job-gang-scheduling-and-topology-awareness.md
+│   │   ├── 04-checkpoint-storage-resume-preemption-and-retry.md
+│   │   ├── 05-dataset-mounts-caching-and-throughput-monitoring.md
+│   │   ├── 06-job-isolation-resource-limits-and-cleanup.md
+│   │   ├── 07-workflow-orchestrator-vs-cluster-scheduler-boundaries.md
+│   │   ├── Projects/
+│   │   │   ├── 01-training-job-platform-and-batch-compute-operations-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 04-MLOps-Delivery-Infrastructure-and-Model-Release/
+│   │   ├── 01-ci-vs-cd-vs-continuous-training-trigger-boundaries.md
+│   │   ├── 02-reproducible-training-environments-and-pipeline-artifacts.md
+│   │   ├── 03-registry-artifact-integrity-and-promotion-approval.md
+│   │   ├── 04-data-model-and-evaluation-contract-gates.md
+│   │   ├── 05-shadow-canary-champion-challenger-and-rollback.md
+│   │   ├── 06-batch-serving-and-online-serving-infrastructure.md
+│   │   ├── 07-feature-store-registry-dependencies-and-consistency-checks.md
+│   │   ├── 08-deploy-infrastructure-without-automatic-promotion-of-retrained-models.md
+│   │   ├── Projects/
+│   │   │   ├── 01-mlops-delivery-infrastructure-and-model-release-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 05-AI-Inference-Serving-and-LLM-Runtime-Operations/
+│   │   ├── 01-model-server-runtime-vllm-triton-kserve-and-plain-containers.md
+│   │   ├── 02-model-loading-readiness-warmup-and-cold-starts.md
+│   │   ├── 03-streaming-http-sse-timeouts-cancellation-and-load-balancing.md
+│   │   ├── 04-queue-depth-concurrency-limits-keda-hpa-and-custom-metrics.md
+│   │   ├── 05-ttft-inter-token-latency-token-throughput-and-tail-latency.md
+│   │   ├── 06-kv-cache-and-batching-operational-metrics-not-kernel-tuning.md
+│   │   ├── 07-gpu-oom-load-shedding-retries-and-degraded-mode.md
+│   │   ├── 08-model-routing-fallback-and-version-compatible-rollback.md
+│   │   ├── Projects/
+│   │   │   ├── 01-ai-inference-serving-and-llm-runtime-operations-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 06-RAG-and-Knowledge-Platform-Operations/
+│   │   ├── 01-document-ingestion-worker-and-vector-index-runtime-dependencies.md
+│   │   ├── 02-vector-store-persistence-backup-restore-and-capacity.md
+│   │   ├── 03-index-versioning-embedding-migration-and-dual-index-cutover.md
+│   │   ├── 04-tenant-isolation-acl-propagation-and-deletion-verification.md
+│   │   ├── 05-freshness-backlog-and-retrieval-service-health.md
+│   │   ├── 06-reindex-failure-recovery-and-compatible-rollback.md
+│   │   ├── Projects/
+│   │   │   ├── 01-rag-and-knowledge-platform-operations-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 07-Agentic-AI-Runtime-Deployment-and-Fleet-Operations/
+│   │   ├── 01-agent-runtime-worker-queue-control-plane-and-state-store.md
+│   │   ├── 02-durable-workflow-engine-temporal-or-equivalent-operations.md
+│   │   ├── 03-agent-version-prompt-tool-schema-and-state-compatibility.md
+│   │   ├── 04-bounded-concurrency-timeout-retry-idempotency-and-compensation.md
+│   │   ├── 05-worker-rollout-draining-and-in-flight-workflow-recovery.md
+│   │   ├── 06-tenant-quotas-rate-limits-loop-budgets-and-kill-switch.md
+│   │   ├── 07-mcp-tool-server-deployment-health-versioning-and-isolation.md
+│   │   ├── 08-human-approval-enforcement-and-audit-evidence-at-runtime.md
+│   │   ├── Projects/
+│   │   │   ├── 01-agentic-ai-runtime-deployment-and-fleet-operations-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 08-AI-Platform-Security-and-DevSecOps/
+│   │   ├── 01-model-and-dataset-artifact-provenance-sbom-and-ml-bom-awareness.md
+│   │   ├── 02-model-file-unsafe-deserialization-and-scan-verification.md
+│   │   ├── 03-workload-identity-tool-credentials-and-per-tenant-egress.md
+│   │   ├── 04-sandbox-runtime-gvisor-kata-or-isolated-worker-boundaries.md
+│   │   ├── 05-least-privilege-policy-as-code-and-deny-by-default.md
+│   │   ├── 06-prompt-injection-and-tool-abuse-operational-containment.md
+│   │   ├── 07-redacted-audit-trails-data-retention-and-break-glass.md
+│   │   ├── 08-security-regression-gates-and-incident-revocation.md
+│   │   ├── Projects/
+│   │   │   ├── 01-ai-platform-security-and-devsecops-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 09-LLMOps-AgentOps-and-AI-Reliability/
+│   │   ├── 01-otel-genai-semantic-convention-versioning-and-trace-correlation.md
+│   │   ├── 02-token-usage-cost-latency-errors-and-task-success-metrics.md
+│   │   ├── 03-privacy-safe-traces-sampling-redaction-and-retention.md
+│   │   ├── 04-quality-eval-gate-contract-and-online-monitoring.md
+│   │   ├── 05-quality-vs-availability-slos-and-error-budget-boundaries.md
+│   │   ├── 06-provider-quota-failures-fallback-and-circuit-breaker-operations.md
+│   │   ├── 07-agent-loop-tool-failure-and-human-queue-alerts.md
+│   │   ├── 08-replay-shadow-and-staged-release-operational-evidence.md
+│   │   ├── Projects/
+│   │   │   ├── 01-llmops-agentops-and-ai-reliability-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 10-AI-Infrastructure-FinOps-and-Capacity-Engineering/
+│   │   ├── 01-cost-per-training-run-model-endpoint-token-and-successful-task.md
+│   │   ├── 02-gpu-hours-utilization-idle-time-and-reserved-vs-spot.md
+│   │   ├── 03-metering-provider-cost-reconciliation-and-tenant-allocation.md
+│   │   ├── 04-quality-matched-benchmarking-and-capacity-headroom.md
+│   │   ├── 05-budgets-quotas-max-replicas-and-token-limits.md
+│   │   ├── 06-cost-anomaly-alerts-and-safe-degradation.md
+│   │   ├── 07-energy-efficiency-and-sustainability-awareness.md
+│   │   ├── Projects/
+│   │   │   ├── 01-ai-infrastructure-finops-and-capacity-engineering-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 11-Governed-AIOps-and-Operational-Automation/
+│   │   ├── 01-deterministic-monitoring-and-automation-before-llm.md
+│   │   ├── 02-read-only-diagnostics-evidence-collection-and-hypothesis.md
+│   │   ├── 03-policy-validated-change-plan-dry-run-and-approval.md
+│   │   ├── 04-allowlisted-actions-short-lived-identity-and-blast-radius.md
+│   │   ├── 05-idempotent-remediation-verification-rollback-and-stop.md
+│   │   ├── 06-incident-audit-trails-human-override-and-replay.md
+│   │   ├── 07-evaluate-false-remediation-and-cost-with-synthetic-incidents.md
+│   │   ├── Projects/
+│   │   │   ├── 01-governed-aiops-and-operational-automation-implementation.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── completion-gate.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   └── practice-questions.md
+│   ├── 12-Production-DevOps-Integrated-Capstone/
+│   │   ├── 01-integrated-ai-platform-release-and-operational-evidence-standard.md
+│   │   ├── 02-prerequisite-and-simulated-vs-real-workload-evidence-map.md
+│   │   ├── PROMPT-Production-DevOps-Integrated-Capstone.md
+│   │   ├── Projects/
+│   │   │   ├── 01-production-data-platform-deployment.md
+│   │   │   ├── 02-reliable-scheduled-pipeline-operations.md
+│   │   │   ├── 03-production-ml-service-operations.md
+│   │   │   ├── 04-end-to-end-production-devops-capstone.md
+│   │   │   ├── README.md
+│   │   │   └── project-acceptance-and-evidence.md
+│   │   ├── README.md
+│   │   ├── capstone-requirements.md
+│   │   ├── completion-gate.md
+│   │   ├── cost-and-reliability-rubric.md
+│   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   ├── incident-and-recovery-rubric.md
+│   │   ├── platform-and-delivery-rubric.md
+│   │   ├── practice-questions.md
+│   │   ├── production-readiness-checklist.md
+│   │   └── security-and-release-rubric.md
+│   └── README.md
 ├── DevOps.md
-└── Stage 2E — Production DevOps & Platform Engineering/
-    ├── 00-Stage-2E-Overview/
-    │   ├── Projects/
-    │   │   ├── 01-production-readiness-baseline.md
-    │   │   └── README.md
-    │   ├── free-tier-cloud-account-and-cost-safety.md
-    │   ├── lab-environment-setup.md
-    │   ├── local-lab-kind-minikube-and-localstack.md
-    │   ├── prerequisites-and-exit-criteria.md
-    │   └── production-devops-tooling-map.md
-    ├── 01-Container-Image-Engineering-and-Registry-Hygiene/
-    │   ├── 01-multi-stage-builds-and-layer-optimization.md
-    │   ├── 02-minimal-and-distroless-base-images.md
-    │   ├── 03-reproducible-and-deterministic-image-builds.md
-    │   ├── 04-build-caching-buildkit-and-build-performance.md
-    │   ├── 05-image-tagging-versioning-and-immutability.md
-    │   ├── 06-container-registries-mirrors-and-pull-through-caches.md
-    │   ├── 07-registry-retention-garbage-collection-and-access-control.md
-    │   ├── 08-non-root-containers-and-runtime-defaults.md
-    │   ├── PROMPT-Container-Image-Engineering-and-Registry-Hygiene.md
-    │   ├── Projects/
-    │   │   ├── 01-hardened-optimized-image-pipeline-for-data-services.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 02-CI-CD-Pipeline-Engineering/
-    │   ├── 01-ci-cd-architecture-and-pipeline-design-principles.md
-    │   ├── 02-github-actions-workflows-runners-and-reusable-workflows.md
-    │   ├── 03-gitlab-ci-stages-jobs-and-templates.md
-    │   ├── 04-build-caching-parallelism-and-pipeline-speed.md
-    │   ├── 05-monorepo-and-path-based-pipelines.md
-    │   ├── 06-test-stages-quality-gates-and-flaky-test-management.md
-    │   ├── 07-artifact-repositories-and-package-publishing.md
-    │   ├── 08-semantic-versioning-changelogs-and-release-automation.md
-    │   ├── 09-environment-promotion-approvals-and-protected-branches.md
-    │   ├── 10-self-hosted-runners-scaling-and-security.md
-    │   ├── 11-pipeline-observability-and-dora-delivery-metrics.md
-    │   ├── PROMPT-CI-CD-Pipeline-Engineering.md
-    │   ├── Projects/
-    │   │   ├── 01-multi-stage-ci-cd-pipeline-for-data-and-ml-service.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 03-Production-Kubernetes-Operations/
-    │   ├── 01-production-cluster-architecture-and-control-plane.md
-    │   ├── 02-namespaces-resource-quotas-and-limit-ranges.md
-    │   ├── 03-probes-health-checks-and-workload-recovery.md
-    │   ├── 04-deployments-statefulsets-jobs-and-cronjobs-in-production.md
-    │   ├── 05-pod-disruption-budgets-and-graceful-shutdown.md
-    │   ├── 06-horizontal-and-vertical-autoscaling.md
-    │   ├── 07-node-pools-taints-affinity-and-workload-placement.md
-    │   ├── 08-cluster-upgrades-and-version-compatibility.md
-    │   ├── 09-kubernetes-rbac-and-pod-security-standards.md
-    │   ├── 10-etcd-health-backup-and-control-plane-troubleshooting.md
-    │   ├── 11-production-cluster-troubleshooting.md
-    │   ├── PROMPT-Production-Kubernetes-Operations.md
-    │   ├── Projects/
-    │   │   ├── 01-resilient-data-pipeline-on-kubernetes.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 04-Kubernetes-Networking-Ingress-and-Service-Mesh/
-    │   ├── 01-kubernetes-networking-model-cni-and-pod-networking.md
-    │   ├── 02-services-kube-proxy-and-cluster-dns.md
-    │   ├── 03-ingress-controllers-and-gateway-api.md
-    │   ├── 04-load-balancers-and-external-traffic-management.md
-    │   ├── 05-network-policies-and-zero-trust-segmentation.md
-    │   ├── 06-tls-termination-and-certificate-lifecycle-with-cert-manager.md
-    │   ├── 07-service-mesh-fundamentals-istio-and-linkerd.md
-    │   ├── 08-mtls-traffic-shifting-retries-and-circuit-breaking.md
-    │   ├── 09-ebpf-networking-and-cilium-overview.md
-    │   ├── 10-network-troubleshooting-dns-latency-and-packet-loss.md
-    │   ├── PROMPT-Kubernetes-Networking-Ingress-and-Service-Mesh.md
-    │   ├── Projects/
-    │   │   ├── 01-secure-ingress-and-mtls-for-data-and-ml-apis.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 05-Kubernetes-Storage-and-Stateful-Data-Workloads/
-    │   ├── 01-volumes-persistentvolumes-and-persistentvolumeclaims.md
-    │   ├── 02-storageclasses-dynamic-provisioning-and-csi-drivers.md
-    │   ├── 03-volume-snapshots-cloning-and-expansion.md
-    │   ├── 04-statefulset-storage-patterns-and-stable-identity.md
-    │   ├── 05-running-databases-and-brokers-with-operators.md
-    │   ├── 06-storage-performance-iops-throughput-and-latency.md
-    │   ├── 07-data-locality-zonal-failure-and-volume-affinity.md
-    │   ├── 08-storage-troubleshooting-and-orphaned-volumes.md
-    │   ├── PROMPT-Kubernetes-Storage-and-Stateful-Data-Workloads.md
-    │   ├── Projects/
-    │   │   ├── 01-stateful-data-platform-with-snapshots-and-recovery.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 06-Helm-Kustomize-and-Kubernetes-Packaging/
-    │   ├── 01-kubernetes-manifest-management-and-the-templating-problem.md
-    │   ├── 02-helm-charts-values-and-templates.md
-    │   ├── 03-helm-hooks-dependencies-and-subcharts.md
-    │   ├── 04-helm-chart-testing-linting-and-versioning.md
-    │   ├── 05-kustomize-bases-overlays-and-patches.md
-    │   ├── 06-choosing-helm-vs-kustomize-and-combining-them.md
-    │   ├── 07-chart-repositories-oci-registries-and-signing.md
-    │   ├── 08-operators-crds-and-custom-controllers-overview.md
-    │   ├── PROMPT-Helm-Kustomize-and-Kubernetes-Packaging.md
-    │   ├── Projects/
-    │   │   ├── 01-reusable-chart-and-overlays-for-multi-environment-delivery.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 07-Advanced-Infrastructure-as-Code-and-Cloud-Operations/
-    │   ├── 01-terraform-state-backends-locking-and-recovery.md
-    │   ├── 02-terraform-modules-and-environment-reuse.md
-    │   ├── 03-state-migration-import-and-drift-detection.md
-    │   ├── 04-safe-infrastructure-plans-and-change-approval.md
-    │   ├── 05-cloud-account-and-environment-boundaries.md
-    │   ├── 06-policy-as-code-for-infrastructure-guardrails.md
-    │   ├── 07-cloud-quotas-service-limits-and-resource-governance.md
-    │   ├── 08-infrastructure-decommissioning-and-orphan-cleanup.md
-    │   ├── 09-terragrunt-opentofu-and-pulumi-alternatives.md
-    │   ├── 10-configuration-management-with-ansible.md
-    │   ├── 11-infrastructure-testing-terratest-and-plan-validation.md
-    │   ├── 12-crossplane-and-kubernetes-native-infrastructure.md
-    │   ├── PROMPT-Advanced-Infrastructure-as-Code-and-Cloud-Operations.md
-    │   ├── Projects/
-    │   │   ├── 01-governed-multi-environment-data-platform-infrastructure.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 08-GitOps-and-Progressive-Delivery/
-    │   ├── 01-gitops-principles-and-desired-state-reconciliation.md
-    │   ├── 02-argo-cd-applications-projects-and-sync-policies.md
-    │   ├── 03-flux-controllers-and-kustomize-helm-reconciliation.md
-    │   ├── 04-repository-layout-and-multi-environment-promotion.md
-    │   ├── 05-configuration-and-secret-reference-management.md
-    │   ├── 06-deployment-drift-detection-and-reconciliation.md
-    │   ├── 07-progressive-delivery-with-canary-and-blue-green-releases.md
-    │   ├── 08-argo-rollouts-flagger-and-traffic-based-analysis.md
-    │   ├── 09-release-health-analysis-and-automated-abort.md
-    │   ├── 10-feature-flags-and-dark-launches.md
-    │   ├── 11-database-and-data-platform-migration-safety.md
-    │   ├── 12-backward-compatible-pipeline-and-api-releases.md
-    │   ├── 13-release-evidence-and-audit-trails.md
-    │   ├── PROMPT-GitOps-and-Progressive-Delivery.md
-    │   ├── Projects/
-    │   │   ├── 01-gitops-controlled-data-service-release.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 09-Secrets-and-Identity-Management/
-    │   ├── 01-secrets-threat-model-and-lifecycle.md
-    │   ├── 02-hashicorp-vault-architecture-and-auth-methods.md
-    │   ├── 03-dynamic-secrets-leases-and-rotation.md
-    │   ├── 04-external-secrets-operator-and-cloud-secret-managers.md
-    │   ├── 05-sops-sealed-secrets-and-encrypted-secrets-in-git.md
-    │   ├── 06-kubernetes-secret-encryption-and-csi-secret-store.md
-    │   ├── 07-workload-identity-irsa-and-federated-credentials.md
-    │   ├── 08-secret-leak-detection-and-incident-response.md
-    │   ├── PROMPT-Secrets-and-Identity-Management.md
-    │   ├── Projects/
-    │   │   ├── 01-zero-static-credential-secrets-platform.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 10-Site-Reliability-Engineering-and-Incident-Management/
-    │   ├── 01-service-level-indicators-objectives-and-error-budgets.md
-    │   ├── 02-reliability-targets-for-batch-streaming-and-inference.md
-    │   ├── 03-alert-quality-noise-reduction-and-escalation-policies.md
-    │   ├── 04-incident-severity-roles-and-command-structure.md
-    │   ├── 05-production-triage-and-blameless-postmortems.md
-    │   ├── 06-capacity-related-failures-and-cascading-outages.md
-    │   ├── 07-toil-reduction-and-operational-automation.md
-    │   ├── 08-runbook-design-and-operational-readiness-reviews.md
-    │   ├── 09-error-budget-policies-and-release-freezes.md
-    │   ├── 10-on-call-rotations-handoffs-and-sustainable-paging.md
-    │   ├── 11-dora-metrics-and-engineering-performance-measurement.md
-    │   ├── PROMPT-Site-Reliability-Engineering-and-Incident-Management.md
-    │   ├── Projects/
-    │   │   ├── 01-production-incident-simulation-and-postmortem.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 11-Production-Observability-Stack-and-Performance-Operations/
-    │   ├── 01-production-telemetry-architecture-and-retention.md
-    │   ├── 02-prometheus-metrics-scraping-and-promql.md
-    │   ├── 03-grafana-dashboards-and-dashboard-as-code.md
-    │   ├── 04-loki-and-centralized-log-pipelines.md
-    │   ├── 05-opentelemetry-collector-and-trace-pipelines.md
-    │   ├── 06-alertmanager-routing-silencing-and-on-call-integration.md
-    │   ├── 07-service-dependencies-and-end-to-end-failure-correlation.md
-    │   ├── 08-actionable-alerts-and-symptom-based-monitoring.md
-    │   ├── 09-saturation-queue-depth-and-resource-exhaustion.md
-    │   ├── 10-distributed-trace-analysis-and-bottleneck-isolation.md
-    │   ├── 11-scheduled-job-freshness-and-deadline-monitoring.md
-    │   ├── 12-observability-cost-cardinality-and-data-retention.md
-    │   ├── 13-production-load-stress-and-soak-testing.md
-    │   ├── PROMPT-Production-Observability-Stack-and-Performance-Operations.md
-    │   ├── Projects/
-    │   │   ├── 01-platform-health-and-bottleneck-investigation.md
-    │   │   ├── 02-end-to-end-observability-stack-build.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 12-Production-Security-and-Software-Supply-Chain/
-    │   ├── 01-threat-modelling-for-data-and-ml-platforms.md
-    │   ├── 02-container-image-scanning-and-vulnerability-triage.md
-    │   ├── 03-software-bills-of-materials-and-dependency-provenance.generated.md
-    │   ├── 04-image-signing-and-deployment-verification.md
-    │   ├── 05-build-isolation-and-short-lived-ci-identities.md
-    │   ├── 06-workload-identity-and-credential-rotation.md
-    │   ├── 07-runtime-security-and-container-hardening.md
-    │   ├── 08-admission-controls-and-deployment-policy-enforcement.md
-    │   ├── 09-security-auditing-and-vulnerability-remediation-workflows.md
-    │   ├── 10-slsa-framework-and-build-provenance-levels.md
-    │   ├── 11-kyverno-and-opa-gatekeeper-policy-authoring.md
-    │   ├── 12-runtime-threat-detection-with-falco.md
-    │   ├── PROMPT-Production-Security-and-Software-Supply-Chain.md
-    │   ├── Projects/
-    │   │   ├── 01-secure-and-verified-container-release.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 13-Backup-Disaster-Recovery-and-Resilience-Testing/
-    │   ├── 01-recovery-time-and-recovery-point-objectives.md
-    │   ├── 02-backup-scope-retention-and-immutability.md
-    │   ├── 03-restoring-platform-metadata-and-configuration.md
-    │   ├── 04-recovering-data-pipeline-state-and-checkpoints.md
-    │   ├── 05-recovering-model-artifacts-and-registry-metadata.md
-    │   ├── 06-regional-failure-and-dependency-outage-strategies.md
-    │   ├── 07-restore-drills-and-recovery-evidence.md
-    │   ├── 08-failure-injection-and-resilience-exercises.md
-    │   ├── 09-kubernetes-backup-and-restore-with-velero.md
-    │   ├── 10-chaos-engineering-with-litmus-and-chaos-mesh.md
-    │   ├── PROMPT-Backup-Disaster-Recovery-and-Resilience-Testing.md
-    │   ├── Projects/
-    │   │   ├── 01-tested-disaster-recovery-for-data-and-ml.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 14-Multi-Cluster-and-Multi-Region-Operations/
-    │   ├── 01-multi-cluster-topologies-and-when-to-split-clusters.md
-    │   ├── 02-fleet-management-and-cluster-lifecycle-with-cluster-api.md
-    │   ├── 03-multi-cluster-gitops-and-config-propagation.md
-    │   ├── 04-cross-cluster-service-discovery-and-traffic-routing.md
-    │   ├── 05-global-load-balancing-and-dns-failover.md
-    │   ├── 06-active-active-vs-active-passive-regional-designs.md
-    │   ├── 07-data-replication-and-consistency-across-regions.md
-    │   ├── 08-multi-cluster-observability-and-policy-governance.md
-    │   ├── PROMPT-Multi-Cluster-and-Multi-Region-Operations.md
-    │   ├── Projects/
-    │   │   ├── 01-two-region-failover-for-a-data-platform.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 15-Platform-Capacity-Compute-Economics-and-FinOps/
-    │   ├── 01-platform-capacity-forecasting-and-headroom.md
-    │   ├── 02-workload-priorities-quotas-and-resource-contention.md
-    │   ├── 03-cloud-budget-alerts-and-spending-guardrails.md
-    │   ├── 04-cost-allocation-by-team-project-and-workload.md
-    │   ├── 05-idle-resource-detection-and-automated-cleanup.md
-    │   ├── 06-cost-reliability-and-performance-tradeoffs.md
-    │   ├── 07-capacity-and-cost-review-for-production-releases.md
-    │   ├── 08-spot-and-preemptible-instances-for-data-workloads.md
-    │   ├── 09-karpenter-and-cluster-autoscaler-node-provisioning.md
-    │   ├── 10-event-driven-autoscaling-with-keda.md
-    │   ├── 11-kubernetes-cost-visibility-with-opencost.md
-    │   ├── 12-gpu-scheduling-sharing-and-ml-workload-economics.md
-    │   ├── PROMPT-Platform-Capacity-Compute-Economics-and-FinOps.md
-    │   ├── Projects/
-    │   │   ├── 01-capacity-and-cost-governance-for-data-ml-platforms.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 16-Platform-Engineering-and-Internal-Developer-Platforms/
-    │   ├── 01-platform-engineering-principles-and-platform-as-a-product.md
-    │   ├── 02-golden-paths-templates-and-paved-roads.md
-    │   ├── 03-self-service-infrastructure-and-environment-provisioning.md
-    │   ├── 04-developer-portals-and-backstage-service-catalog.md
-    │   ├── 05-scaffolding-and-software-templates.md
-    │   ├── 06-platform-apis-with-crossplane-compositions.md
-    │   ├── 07-multi-tenancy-isolation-and-tenant-onboarding.md
-    │   ├── 08-platform-slos-adoption-metrics-and-developer-experience.md
-    │   ├── 09-platform-governance-deprecation-and-versioning.md
-    │   ├── PROMPT-Platform-Engineering-and-Internal-Developer-Platforms.md
-    │   ├── Projects/
-    │   │   ├── 01-self-service-data-and-ml-platform-portal.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   └── practice-questions.md
-    ├── 17-Production-DevOps-Integrated-Capstone/
-    │   ├── PROMPT-Production-DevOps-Integrated-Capstone.md
-    │   ├── Projects/
-    │   │   ├── 01-production-data-platform-deployment.md
-    │   │   ├── 02-reliable-scheduled-pipeline-operations.md
-    │   │   ├── 03-production-ml-service-operations.md
-    │   │   ├── 04-end-to-end-production-devops-capstone.md
-    │   │   └── README.md
-    │   ├── README.md
-    │   ├── capstone-requirements.md
-    │   ├── cost-and-reliability-rubric.md
-    │   ├── incident-and-recovery-rubric.md
-    │   ├── platform-and-delivery-rubric.md
-    │   ├── production-readiness-checklist.md
-    │   └── security-and-release-rubric.md
-    └── README.md
+├── README.md
+├── curriculum-dependency-and-boundary-map.md
+├── freeze-and-maintenance-policy.md
+├── learning-and-assessment-standard.md
+├── original-path-migration-register.md
+└── primary-source-and-version-register.md
 ```
