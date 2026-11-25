@@ -5535,13 +5535,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agentic-security-lab-and-threat-model-bootstrap.md
 │   │   │   │   └── README.md
-│   │   │   ├── README.md
 │   │   │   ├── budget-data-license-and-sandbox-readiness.md
 │   │   │   ├── capstone-evidence-and-remediation-plan.md
 │   │   │   ├── core-conditional-elective-track-matrix.md
 │   │   │   ├── cross-group-prerequisite-and-revisit-map.md
 │   │   │   ├── current-source-and-tool-compatibility-register.md
-│   │   │   └── learning-plan.md
+│   │   │   ├── learning-plan.md
+│   │   │   └── README.md
 │   │   ├── 01-Agentic-Threat-Modeling-and-Attack-Analysis/
 │   │   │   ├── 01-agentic-system-assets-and-trust-boundaries.md
 │   │   │   ├── 02-agent-identity-tool-memory-and-message-attack-surfaces.md
@@ -5561,13 +5561,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agentic-system-threat-model-and-attack-tree.md
 │   │   │   │   ├── 02-agentic-attack-surface-inventory.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Agentic-Threat-Modeling-and-Attack-Analysis.md
 │   │   ├── 02-Agent-Identity-Delegation-and-Trust-Models/
 │   │   │   ├── 01-human-agent-tool-and-service-principal-relationships.md
@@ -5585,13 +5585,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agent-delegation-abuse-simulation.md
 │   │   │   │   ├── 02-agent-identity-and-trust-policy-test-suite.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Agent-Identity-Delegation-and-Trust-Models.md
 │   │   ├── 03-Agentic-Supply-Chain-and-Tool-Trust/
 │   │   │   ├── 01-agent-tool-and-mcp-server-provenance.md
@@ -5608,13 +5608,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agent-tool-supply-chain-assessment.md
 │   │   │   │   ├── 02-untrusted-mcp-server-quarantine-exercise.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Agentic-Supply-Chain-and-Tool-Trust.md
 │   │   ├── 04-Agent-Runtime-Policy-Enforcement-and-Containment/
 │   │   │   ├── 01-tool-call-policy-gateway-and-independent-enforcement.md
@@ -5627,13 +5627,13 @@
 │   │   │   ├── 08-independent-stop-switch-and-safe-state-on-policy-failure.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-bounded-agent-runtime-with-policy-gateway-and-failure-injection.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Agent-Runtime-Policy-Enforcement-and-Containment.md
 │   │   ├── 05-Secure-Inter-Agent-Communication-Patterns/
 │   │   │   ├── 01-agent-message-threat-model.md
@@ -5650,13 +5650,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-signed-agent-message-and-replay-defense-lab.md
 │   │   │   │   ├── 02-inter-agent-trust-boundary-test-harness.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Secure-Inter-Agent-Communication-Patterns.md
 │   │   ├── 06-Memory-and-Context-Poisoning-Defense/
 │   │   │   ├── 01-memory-trust-levels-and-source-provenance.md
@@ -5673,13 +5673,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-memory-poisoning-detection-and-recovery-lab.md
 │   │   │   │   ├── 02-untrusted-context-provenance-enforcement.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Memory-and-Context-Poisoning-Defense.md
 │   │   ├── 07-Agentic-Red-Teaming-and-Adversarial-Simulation/
 │   │   │   ├── 01-agentic-red-team-scope-and-rules-of-engagement.md
@@ -5697,13 +5697,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agentic-purple-team-exercise.md
 │   │   │   │   ├── 02-cascading-agent-failure-chaos-exercise.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Agentic-Red-Teaming-and-Adversarial-Simulation.md
 │   │   ├── 08-Agentic-Security-Operations-and-Incident-Response/
 │   │   │   ├── 01-agentic-security-telemetry-and-detection-signals.md
@@ -5719,21 +5719,20 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agent-compromise-containment-and-recovery-drill.md
 │   │   │   │   ├── 02-agentic-security-incident-postmortem.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Agentic-Security-Operations-and-Incident-Response.md
 │   │   ├── 09-Agentic-Security-Integrated-Capstone/
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-secure-multi-agent-system-with-delegated-authority.md
 │   │   │   │   ├── 02-agentic-attack-simulation-and-containment-platform.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── capstone-acceptance-and-evidence-rubric.md
 │   │   │   ├── capstone-requirements.md
 │   │   │   ├── capstone-scope-cost-and-release-review.md
@@ -5741,6 +5740,7 @@
 │   │   │   ├── identity-and-authorization-rubric.md
 │   │   │   ├── independent-reproduction-and-failure-injection.md
 │   │   │   ├── inter-agent-communication-rubric.md
+│   │   │   ├── README.md
 │   │   │   ├── red-team-and-incident-response-rubric.md
 │   │   │   ├── runtime-defense-and-containment-rubric.md
 │   │   │   └── threat-model-and-attack-tree-rubric.md
@@ -5756,13 +5756,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-enterprise-knowledge-source-and-risk-inventory.md
 │   │   │   │   └── README.md
-│   │   │   ├── README.md
 │   │   │   ├── budget-data-license-and-sandbox-readiness.md
 │   │   │   ├── capstone-evidence-and-remediation-plan.md
 │   │   │   ├── core-conditional-elective-track-matrix.md
 │   │   │   ├── cross-group-prerequisite-and-revisit-map.md
 │   │   │   ├── current-source-and-tool-compatibility-register.md
-│   │   │   └── learning-plan.md
+│   │   │   ├── learning-plan.md
+│   │   │   └── README.md
 │   │   ├── 01-Enterprise-Knowledge-Governance-and-Operations/
 │   │   │   ├── 01-knowledge-domain-ownership-and-stewardship.md
 │   │   │   ├── 02-source-onboarding-review-and-approval.md
@@ -5778,13 +5778,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-enterprise-knowledge-governance-operating-model.md
 │   │   │   │   ├── 02-knowledge-source-risk-and-retention-register.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Enterprise-Knowledge-Governance-and-Operations.md
 │   │   ├── 02-Permission-Synchronization-and-Access-Control/
 │   │   │   ├── 01-source-acl-and-principal-models.md
@@ -5802,13 +5802,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-permission-aware-enterprise-retrieval-system.md
 │   │   │   │   ├── 02-permission-revocation-and-stale-index-security-test.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Permission-Synchronization-and-Access-Control.md
 │   │   ├── 03-Enterprise-Knowledge-Source-Connectors/
 │   │   │   ├── 01-enterprise-knowledge-source-inventory-and-contracts.md
@@ -5825,13 +5825,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-multi-source-enterprise-connector-framework.md
 │   │   │   │   ├── 02-incremental-sync-and-webhook-ingestion.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Enterprise-Knowledge-Source-Connectors.md
 │   │   ├── 04-Document-Versioning-Provenance-and-Lineage/
 │   │   │   ├── 01-document-identities-and-stable-source-references.md
@@ -5847,13 +5847,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-source-to-answer-provenance-trace.md
 │   │   │   │   ├── 02-document-version-and-lineage-audit.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Document-Versioning-Provenance-and-Lineage.md
 │   │   ├── 05-Enterprise-Document-Processing-and-Index-Release-Engineering/
 │   │   │   ├── 01-document-format-routing-ocr-layout-tables-and-structured-extraction.md
@@ -5866,13 +5866,13 @@
 │   │   │   ├── 08-parse-failure-queues-and-source-to-index-coverage-verification.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-mixed-document-ingestion-and-versioned-index-release.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Enterprise-Document-Processing-and-Index-Release-Engineering.md
 │   │   ├── 06-Freshness-Deletion-Retention-and-Knowledge-Lifecycle/
 │   │   │   ├── 01-freshness-slos-and-source-to-index-lag.md
@@ -5889,13 +5889,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-knowledge-freshness-slo-and-staleness-dashboard.md
 │   │   │   │   ├── 02-end-to-end-document-deletion-and-verification.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Freshness-Deletion-Retention-and-Knowledge-Lifecycle.md
 │   │   ├── 07-Enterprise-Retrieval-Quality-and-Observability/
 │   │   │   ├── 01-retrieval-quality-by-source-domain-and-permission.md
@@ -5912,13 +5912,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-retrieval-quality-segmented-by-user-role.md
 │   │   │   │   ├── 02-rag-observability-and-failure-investigation.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Enterprise-Retrieval-Quality-and-Observability.md
 │   │   ├── 08-Secure-Knowledge-Serving-and-GraphRAG-Integration/
 │   │   │   ├── 01-permission-aware-hybrid-retrieval-and-reranker-boundaries.md
@@ -5931,21 +5931,20 @@
 │   │   │   ├── 08-index-release-routing-canary-and-quality-security-rollback.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-permission-aware-hybrid-and-graph-knowledge-serving-benchmark.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Secure-Knowledge-Serving-and-GraphRAG-Integration.md
 │   │   ├── 09-Enterprise-RAG-Operations-Capstone/
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-permission-aware-enterprise-knowledge-platform.md
 │   │   │   │   ├── 02-source-change-deletion-and-recovery-drill.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── capstone-acceptance-and-evidence-rubric.md
 │   │   │   ├── capstone-requirements.md
 │   │   │   ├── capstone-scope-cost-and-release-review.md
@@ -5955,6 +5954,7 @@
 │   │   │   ├── independent-reproduction-and-failure-injection.md
 │   │   │   ├── permissions-and-tenant-isolation-rubric.md
 │   │   │   ├── provenance-and-freshness-rubric.md
+│   │   │   ├── README.md
 │   │   │   └── retrieval-quality-and-observability-rubric.md
 │   │   ├── README.md
 │   │   └── specialization-track-selection-and-ordered-learning-path.md
@@ -5968,13 +5968,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-real-time-agent-lab-bootstrap.md
 │   │   │   │   └── README.md
-│   │   │   ├── README.md
 │   │   │   ├── budget-data-license-and-sandbox-readiness.md
 │   │   │   ├── capstone-evidence-and-remediation-plan.md
 │   │   │   ├── core-conditional-elective-track-matrix.md
 │   │   │   ├── cross-group-prerequisite-and-revisit-map.md
 │   │   │   ├── current-source-and-tool-compatibility-register.md
-│   │   │   └── learning-plan.md
+│   │   │   ├── learning-plan.md
+│   │   │   └── README.md
 │   │   ├── 01-Real-Time-Privacy-Safety-and-User-Control/
 │   │   │   ├── 01-live-audio-video-consent-and-transparency.md
 │   │   │   ├── 02-recording-transcription-and-retention-controls.md
@@ -5989,13 +5989,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-live-session-consent-and-data-retention-audit.md
 │   │   │   │   ├── 02-voice-agent-safety-and-human-escalation-tests.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Real-Time-Privacy-Safety-and-User-Control.md
 │   │   ├── 02-Voice-and-Multimodal-Agent-Evaluation/
 │   │   │   ├── 01-speech-recognition-quality-and-domain-robustness.md
@@ -6013,13 +6013,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-voice-agent-quality-and-latency-benchmark.md
 │   │   │   │   ├── 02-interruption-and-recovery-evaluation-suite.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Voice-and-Multimodal-Agent-Evaluation.md
 │   │   ├── 03-Real-Time-Media-Transport-and-Session-Engineering/
 │   │   │   ├── 01-media-control-plane-and-data-plane-contracts.md
@@ -6032,13 +6032,13 @@
 │   │   │   ├── 08-network-impairment-simulation-and-transport-quality-metrics.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-local-realtime-media-session-with-network-impairment-tests.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Real-Time-Media-Transport-and-Session-Engineering.md
 │   │   ├── 04-Voice-Agent-Conversation-Architecture/
 │   │   │   ├── 01-voice-agent-application-architecture.md
@@ -6056,13 +6056,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-streaming-voice-agent-with-tool-use.md
 │   │   │   │   ├── 02-voice-agent-conversation-state-machine.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Voice-Agent-Conversation-Architecture.md
 │   │   ├── 05-Real-Time-Multimodal-Context-and-State-Management/
 │   │   │   ├── 01-audio-text-image-and-video-context-models.md
@@ -6078,13 +6078,13 @@
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-multimodal-session-context-manager.md
 │   │   │   │   ├── 02-cross-modal-reference-resolution-lab.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Real-Time-Multimodal-Context-and-State-Management.md
 │   │   ├── 06-Real-Time-Agent-Deployment-Capacity-and-Reliability/
 │   │   │   ├── 01-end-to-end-latency-budget-and-concurrent-session-capacity-model.md
@@ -6097,21 +6097,20 @@
 │   │   │   ├── 08-versioned-session-release-canary-and-safe-rollback.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-load-tested-voice-agent-with-safe-degradation-and-rollback.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── guided-exercises-and-independent-mastery-check.md
 │   │   │   ├── module-prerequisites-and-scope.md
 │   │   │   ├── module-source-register-and-evidence-criteria.md
 │   │   │   ├── practice-questions.md
+│   │   │   ├── README.md
 │   │   │   └── roadmap-Real-Time-Agent-Deployment-Capacity-and-Reliability.md
 │   │   ├── 07-Real-Time-Multimodal-Agent-Capstone/
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-enterprise-voice-agent-with-secure-tool-execution.md
 │   │   │   │   ├── 02-live-multimodal-assistant-with-human-handoff.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
+│   │   │   │   ├── project-acceptance-criteria.md
+│   │   │   │   └── README.md
 │   │   │   ├── capstone-acceptance-and-evidence-rubric.md
 │   │   │   ├── capstone-requirements.md
 │   │   │   ├── capstone-scope-cost-and-release-review.md
@@ -6120,17 +6119,18 @@
 │   │   │   ├── evaluation-and-evidence-rubric.md
 │   │   │   ├── independent-reproduction-and-failure-injection.md
 │   │   │   ├── privacy-and-safety-rubric.md
+│   │   │   ├── README.md
 │   │   │   ├── streaming-and-latency-rubric.md
 │   │   │   └── tool-execution-and-reliability-rubric.md
 │   │   ├── README.md
 │   │   └── specialization-track-selection-and-ordered-learning-path.md
-│   ├── README.md
 │   ├── authoritative-source-and-protocol-version-register.md
 │   ├── category-exit-assessment-and-remediation.md
 │   ├── category-learning-path-and-role-track-selection.md
 │   ├── cross-group-prerequisite-and-revisit-map.md
 │   ├── cross-roadmap-ownership-and-duplication-control.md
 │   ├── freeze-scope-and-content-refresh-policy.md
+│   ├── README.md
 │   ├── safe-sandbox-data-consent-and-spending-policy.md
 │   └── shared-project-evidence-and-release-gates.md
 └── Machine_Learning_Specialization.md
