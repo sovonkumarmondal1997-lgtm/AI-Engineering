@@ -848,1035 +848,1043 @@
 │   │   ├── readiness-rubric-and-remediation-template.md
 │   │   ├── role-specific-preparation-template.md
 │   │   └── spaced-repetition-and-error-log-template.md
-│   ├── 00-Stage-3-Overview/
-│   │   ├── PROMPT-Stage-3-Overview.md
-│   │   ├── Projects/
-│   │   │   ├── 01-algorithm-toolkit-and-benchmark.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── core-advanced-and-specialist-track-map.md
-│   │   ├── discrete-mathematics-prerequisite-and-readiness-check.md
-│   │   ├── dsa-topic-map-and-interview-coverage.md
-│   │   ├── learning-plan.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   ├── pattern-index.md
-│   │   ├── practice-bank-manifest.md
-│   │   ├── practice-questions.md
-│   │   ├── progress-tracker-and-readiness-checklist.md
-│   │   ├── role-wise-dsa-relevance-map.md
-│   │   └── stage-prerequisites-and-learning-objectives.md
-│   ├── 01-Complexity-and-Big-O/
-│   │   ├── 01-what-an-algorithm-is.md
-│   │   ├── 02-counting-steps-and-growth.md
-│   │   ├── 03-big-o-notation.md
-│   │   ├── 04-time-vs-space-complexity.md
-│   │   ├── 05-big-theta-and-big-omega-bounds.md
-│   │   ├── 06-best-average-and-worst-case-analysis.md
-│   │   ├── 07-amortized-analysis.md
-│   │   ├── 08-complexity-analysis-of-loops-and-recursion.md
-│   │   ├── 09-nested-dependent-loops-and-logarithmic-growth.md
-│   │   ├── 10-recursion-stack-and-output-sensitive-complexity.md
-│   │   ├── 11-comparing-algorithmic-complexities.md
-│   │   ├── 12-measuring-real-performance-in-python.md
-│   │   ├── 13-constraint-driven-complexity-budgets-and-python-overheads.md
-│   │   ├── 14-time-limit-exceeded-vs-memory-limit-exceeded.md
-│   │   ├── 15-input-size-cost-models-and-bit-complexity.md
-│   │   ├── 16-computability-decidability-and-halting-problem-intuition.md
-│   │   ├── PROMPT-Complexity-and-Big-O.md
-│   │   ├── Projects/
-│   │   │   ├── 01-benchmark-python-collections.md
-│   │   │   ├── 02-constraint-budget-and-complexity-audit.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 02-Coding-Interview-Method-and-Correctness/
-│   │   ├── 01-structured-problem-solving-framework.md
-│   │   ├── 02-clarifying-requirements-and-constraints.md
-│   │   ├── 03-communicating-while-coding.md
-│   │   ├── 04-constructing-examples-and-counterexamples.md
-│   │   ├── 05-brute-force-to-optimized-solution.md
-│   │   ├── 06-bottleneck-analysis-and-reusing-computation.md
-│   │   ├── 07-invariants-and-proof-driven-problem-solving.md
-│   │   ├── 08-loop-invariants-and-termination.md
-│   │   ├── 09-induction-and-recursive-correctness.md
-│   │   ├── 10-exchange-arguments-and-greedy-counterexamples.md
-│   │   ├── 11-state-definition-and-proof-obligations.md
-│   │   ├── 12-explaining-time-and-space-complexity.md
-│   │   ├── 13-testing-and-edge-cases.md
-│   │   ├── 14-debugging-under-interview-conditions.md
-│   │   ├── 15-how-to-ask-for-and-use-interviewer-hints.md
-│   │   ├── 16-partial-solutions-and-recovering-when-stuck.md
-│   │   ├── 17-interview-readiness-rubric.md
-│   │   ├── PROMPT-Coding-Interview-Method-and-Correctness.md
-│   │   ├── Projects/
-│   │   │   ├── 01-timed-mock-interview-scorecard.md
-│   │   │   ├── 02-baseline-interview-and-correctness-review.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 03-Python-Interview-Coding-Toolkit/
-│   │   ├── 01-python-list-dict-set-tuple-and-operation-costs.md
-│   │   ├── 02-enumerate-zip-range-and-unpacking.md
-│   │   ├── 03-sorting-with-key-and-stability.md
-│   │   ├── 04-counter-defaultdict-and-dict-get.md
-│   │   ├── 05-deque-and-queue-operation-costs.md
-│   │   ├── 06-heapq-priority-tuples-and-tie-breakers.md
-│   │   ├── 07-bisect-left-right-and-insertion-costs.md
-│   │   ├── 08-itertools-combinations-and-permutations.md
-│   │   ├── 09-functools-cache-lru-cache-and-state-hashability.md
-│   │   ├── 10-math-gcd-isqrt-inf-and-integer-arithmetic.md
-│   │   ├── 11-recursion-depth-and-iterative-alternatives.md
-│   │   ├── 12-slicing-copying-aliasing-and-mutation-costs.md
-│   │   ├── 13-integer-bitwise-semantics-and-negative-values.md
-│   │   ├── 14-python-version-and-standard-library-availability.md
-│   │   ├── 15-interview-function-signatures-and-node-classes.md
-│   │   ├── 16-input-parsing-output-and-minimal-local-test-harness.md
-│   │   ├── PROMPT-Python-Interview-Coding-Toolkit.md
-│   │   ├── Projects/
-│   │   │   ├── 01-python-dsa-template-and-test-harness.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 04-Arrays-Strings-and-Hashing/
-│   │   ├── 01-arrays-and-dynamic-arrays.md
-│   │   ├── 02-strings-and-immutability.md
-│   │   ├── 03-hash-tables-internals.md
-│   │   ├── 04-hashing-collisions-and-performance-tradeoffs.md
-│   │   ├── 05-hash-map-and-set-patterns.md
-│   │   ├── 06-frequency-counting-patterns.md
-│   │   ├── 07-string-manipulation-and-patterns.md
-│   │   ├── 08-subarrays-substrings-and-subsequences.md
-│   │   ├── 09-linear-search-and-linear-scan-invariants.md
-│   │   ├── 10-complement-lookup-two-sum-and-pair-counting.md
-│   │   ├── 11-anagrams-and-frequency-signatures.md
-│   │   ├── 12-set-membership-deduplication-and-longest-consecutive-sequence.md
-│   │   ├── 13-in-place-array-compaction-and-stable-removal.md
-│   │   ├── 14-cyclic-sort-style-index-placement.md
-│   │   ├── 15-in-place-marking-and-missing-duplicate-values.md
-│   │   ├── 16-boyer-moore-voting-and-majority-element.md
-│   │   ├── 17-dutch-national-flag-and-in-place-partitioning.md
-│   │   ├── 18-kadane-and-maximum-subarray-patterns.md
-│   │   ├── 19-subarray-vs-subsequence-vs-subset-and-counterexamples.md
-│   │   ├── PROMPT-Arrays-Strings-and-Hashing.md
-│   │   ├── Projects/
-│   │   │   ├── 01-build-a-hash-map-from-scratch.md
-│   │   │   ├── 02-array-and-string-problem-toolkit.md
-│   │   │   ├── 03-in-place-array-and-hashing-pattern-drill.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 05-Prefix-Suffix-and-Cumulative-Patterns/
-│   │   ├── 01-prefix-sums.md
-│   │   ├── 02-prefix-suffix-and-cumulative-patterns.md
-│   │   ├── 03-prefix-sum-with-hash-map-and-subarray-counts.md
-│   │   ├── 04-prefix-remainder-and-divisible-subarrays.md
-│   │   ├── 05-prefix-xor-and-xor-subarrays.md
-│   │   ├── 06-prefix-suffix-products-without-division.md
-│   │   ├── 07-running-minimum-maximum-and-best-difference.md
-│   │   ├── 08-difference-arrays-for-basic-range-updates.md
-│   │   ├── 09-cumulative-frequency-and-range-counting.md
-│   │   ├── 10-zero-based-half-open-range-boundaries.md
-│   │   ├── PROMPT-Prefix-Suffix-and-Cumulative-Patterns.md
-│   │   ├── Projects/
-│   │   │   ├── 01-prefix-sum-and-subarray-oracle.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 06-Two-Pointers-and-Fast-Slow-Patterns/
-│   │   ├── 01-two-pointers.md
-│   │   ├── 02-opposite-direction-pointers-and-sorted-pair-search.md
-│   │   ├── 03-same-direction-pointers-and-in-place-compaction.md
-│   │   ├── 04-three-sum-k-sum-and-duplicate-skipping.md
-│   │   ├── 05-merging-and-intersection-of-sorted-sequences.md
-│   │   ├── 06-partitioning-and-dutch-national-flag-application.md
-│   │   ├── 07-fast-and-slow-pointers.md
-│   │   ├── 08-floyd-cycle-detection-on-functional-graphs.md
-│   │   ├── 09-sorting-and-searching-combinations.md
-│   │   ├── 10-pointer-movement-invariants-and-failure-cases.md
-│   │   ├── PROMPT-Two-Pointers-and-Fast-Slow-Patterns.md
-│   │   ├── Projects/
-│   │   │   ├── 01-two-pointer-pattern-library.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 07-Sliding-Window-and-Contiguous-Range-Patterns/
-│   │   ├── 01-sliding-window.md
-│   │   ├── 02-fixed-window-running-aggregate.md
-│   │   ├── 03-variable-window-validity-and-shrinking.md
-│   │   ├── 04-frequency-map-window-and-distinct-elements.md
-│   │   ├── 05-minimum-window-coverage-pattern.md
-│   │   ├── 06-at-most-k-to-exactly-k-counting.md
-│   │   ├── 07-longest-shortest-and-counting-windows.md
-│   │   ├── 08-advanced-two-pointers-and-sliding-window.md
-│   │   ├── 09-negative-values-and-nonmonotone-window-counterexamples.md
-│   │   ├── 10-monotonic-deque-window-preview-with-module-12.md
-│   │   ├── PROMPT-Sliding-Window-and-Contiguous-Range-Patterns.md
-│   │   ├── Projects/
-│   │   │   ├── 01-log-window-analyzer.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 08-Binary-Search-and-Monotone-Feasibility/
-│   │   ├── 01-binary-search.md
-│   │   ├── 02-closed-and-half-open-binary-search-templates.md
-│   │   ├── 03-lower-bound-upper-bound-first-and-last-occurrence.md
-│   │   ├── 04-duplicates-and-insertion-position.md
-│   │   ├── 05-search-in-rotated-sorted-arrays-with-and-without-duplicates.md
-│   │   ├── 06-peak-finding-and-mountain-array-search.md
-│   │   ├── 07-search-in-sorted-matrices.md
-│   │   ├── 08-invariants-and-search-space-reduction.md
-│   │   ├── 09-binary-search-on-the-answer.md
-│   │   ├── 10-monotonicity-and-binary-search-on-the-answer.md
-│   │   ├── 11-constructing-monotone-predicates-and-feasibility-checks.md
-│   │   ├── 12-integer-vs-real-valued-search-and-precision.md
-│   │   ├── 13-pitfalls-overflow-midpoint-off-by-one-and-infinite-loops.md
-│   │   ├── PROMPT-Binary-Search-and-Monotone-Feasibility.md
-│   │   ├── Projects/
-│   │   │   ├── 01-search-and-window-pattern-library.md
-│   │   │   ├── 02-binary-search-boundary-and-feasibility-test-suite.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 09-Recursion-and-Divide-and-Conquer/
-│   │   ├── 01-recursion-and-the-call-stack.md
-│   │   ├── 02-recursion-trees-and-recursive-complexity.md
-│   │   ├── 03-base-cases-progress-and-recursive-return-values.md
-│   │   ├── 04-recursion-tree-vs-call-stack-and-auxiliary-space.md
-│   │   ├── 05-divide-and-conquer.md
-│   │   ├── 06-recurrence-relations-and-master-theorem-intuition.md
-│   │   ├── 07-recursive-array-and-string-problems.md
-│   │   ├── 08-iterative-simulation-with-explicit-stack.md
-│   │   ├── 09-divide-and-conquer-combine-invariants.md
-│   │   ├── PROMPT-Recursion-and-Divide-and-Conquer.md
-│   │   ├── Projects/
-│   │   │   ├── 01-recursive-to-iterative-equivalence-lab.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 10-Sorting-Selection-and-Partitioning/
-│   │   ├── 01-sorting-algorithms.md
-│   │   ├── 02-insertion-selection-bubble-and-stability-tradeoffs.md
-│   │   ├── 03-stable-in-place-and-adaptive-sorting.md
-│   │   ├── 04-merge-sort-and-quick-sort.md
-│   │   ├── 05-merge-and-partition-loop-invariants.md
-│   │   ├── 06-randomized-pivots-and-quicksort-worst-case.md
-│   │   ├── 07-selection-algorithms-and-quickselect.md
-│   │   ├── 08-quickselect-for-kth-and-top-k.md
-│   │   ├── 09-counting-radix-and-bucket-sort.md
-│   │   ├── 10-non-comparison-sorting-and-top-k-frequent-patterns.md
-│   │   ├── 11-sorting-in-python-timsort-and-custom-comparators.md
-│   │   ├── 12-custom-key-multikey-sort-and-sort-then-scan.md
-│   │   ├── 13-comparison-sort-lower-bound-and-when-noncomparison-sorts-apply.md
-│   │   ├── 14-inversion-counting-with-merge-sort.md
-│   │   ├── 15-heapsort-and-in-place-heap-based-sorting.md
-│   │   ├── PROMPT-Sorting-Selection-and-Partitioning.md
-│   │   ├── Projects/
-│   │   │   ├── 01-sorting-benchmark.md
-│   │   │   ├── 02-sorting-and-selection-differential-benchmark.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 11-Linked-Lists-and-Pointer-Manipulation/
-│   │   ├── 01-singly-and-doubly-linked-lists.md
-│   │   ├── 02-node-references-and-singly-doubly-circular-list-operations.md
-│   │   ├── 03-dummy-head-sentinels-and-boundary-safe-insertion-removal.md
-│   │   ├── 04-in-place-iterative-and-recursive-list-reversal.md
-│   │   ├── 05-reverse-sublist-and-k-group-reversal.md
-│   │   ├── 06-fast-and-slow-pointer-linked-list-problems.md
-│   │   ├── 07-cycle-entry-and-cycle-length.md
-│   │   ├── 08-middle-node-and-nth-from-end.md
-│   │   ├── 09-merge-two-sorted-lists-and-k-way-merge-preview.md
-│   │   ├── 10-intersection-by-node-identity.md
-│   │   ├── 11-palindrome-list-and-restore-original-structure.md
-│   │   ├── 12-copy-list-with-random-pointer.md
-│   │   ├── 13-reorder-and-partition-linked-lists.md
-│   │   ├── 14-circular-linked-list-traversal-and-josephus-intuition.md
-│   │   ├── PROMPT-Linked-Lists-and-Pointer-Manipulation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-linked-list-implementation-and-pointer-invariant-lab.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 12-Stacks-Queues-Deques-and-Monotonic-Structures/
-│   │   ├── 01-stacks.md
-│   │   ├── 02-queues-and-deques.md
-│   │   ├── 03-circular-queues-and-ring-buffers.md
-│   │   ├── 04-queue-using-stacks-and-stack-using-queues.md
-│   │   ├── 05-min-stack-and-augmented-stacks.md
-│   │   ├── 06-expression-parsing-and-balanced-delimiters.md
-│   │   ├── 07-expression-evaluation-infix-postfix-and-basic-parser.md
-│   │   ├── 08-monotonic-stack.md
-│   │   ├── 09-increasing-vs-decreasing-monotonic-stacks.md
-│   │   ├── 10-next-greater-smaller-and-previous-element-patterns.md
-│   │   ├── 11-daily-temperatures-stock-span-and-circular-next-greater.md
-│   │   ├── 12-largest-rectangle-in-histogram-and-maximal-rectangle.md
-│   │   ├── 13-monotonic-queues.md
-│   │   ├── 14-sliding-window-maximum-and-minimum-with-monotonic-deque.md
-│   │   ├── 15-stack-based-string-reduction-and-nested-decoding.md
-│   │   ├── 16-amortized-analysis-of-monotonic-structures.md
-│   │   ├── PROMPT-Stacks-Queues-Deques-and-Monotonic-Structures.md
-│   │   ├── Projects/
-│   │   │   ├── 01-build-a-stack-queue-and-deque-toolkit.md
-│   │   │   ├── 02-monotonic-stack-and-deque-brute-force-oracle.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 13-Matrices-Grids-and-Simulation/
-│   │   ├── 01-multidimensional-arrays-and-matrices.md
-│   │   ├── 02-row-column-diagonal-and-boundary-traversal.md
-│   │   ├── 03-matrix-transpose-and-in-place-rotation.md
-│   │   ├── 04-spiral-and-layer-by-layer-traversal.md
-│   │   ├── 05-in-place-matrix-marking-and-set-zeroes.md
-│   │   ├── 06-two-dimensional-prefix-sums-and-difference-arrays.md
-│   │   ├── 07-matrix-neighbor-coordinates-and-boundary-checking.md
-│   │   ├── 08-grid-simulation-and-synchronous-vs-in-place-updates.md
-│   │   ├── 09-sparse-matrix-coo-csr-csc-representation-intuition.md
-│   │   ├── PROMPT-Matrices-Grids-and-Simulation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-matrix-and-grid-simulation-toolkit.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 14-Intervals-Sweep-Line-and-Ordered-Collections/
-│   │   ├── 01-interval-based-problem-patterns.md
-│   │   ├── 02-merge-intervals-and-interval-optimization.md
-│   │   ├── 03-interval-insertion-intersection-and-complement.md
-│   │   ├── 04-closed-vs-half-open-intervals-and-tie-breaking.md
-│   │   ├── 05-intervals-and-sweep-line-algorithms.md
-│   │   ├── 06-event-sweep-and-active-interval-counts.md
-│   │   ├── 07-meeting-room-and-resource-allocation-problems.md
-│   │   ├── 08-coordinate-compression.md
-│   │   ├── 09-ordered-maps-sets-multisets-and-rank-queries.md
-│   │   ├── 10-python-bisect-costs-and-balanced-tree-alternatives.md
-│   │   ├── 11-interval-greedy-selection-preview-with-module-20.md
-│   │   ├── PROMPT-Intervals-Sweep-Line-and-Ordered-Collections.md
-│   │   ├── Projects/
-│   │   │   ├── 01-interval-sweep-and-room-allocation-lab.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 15-Trees-Binary-Search-Trees-and-Traversal-Patterns/
-│   │   ├── 01-tree-terminology.md
-│   │   ├── 02-binary-tree-node-representation-and-structural-invariants.md
-│   │   ├── 03-tree-traversals.md
-│   │   ├── 04-preorder-inorder-postorder-recursive-and-iterative.md
-│   │   ├── 05-recursive-and-iterative-tree-problems.md
-│   │   ├── 06-level-order-and-zigzag-bfs.md
-│   │   ├── 07-root-to-leaf-paths-and-path-sums.md
-│   │   ├── 08-tree-height-depth-diameter-and-balance.md
-│   │   ├── 09-subtree-aggregation-and-postorder-return-values.md
-│   │   ├── 10-tree-views-boundaries-and-vertical-order.md
-│   │   ├── 11-binary-tree-views-and-tree-properties.md
-│   │   ├── 12-binary-search-trees.md
-│   │   ├── 13-binary-search-tree-validation-and-operations.md
-│   │   ├── 14-bst-kth-smallest-and-inorder-ordering.md
-│   │   ├── 15-lowest-common-ancestor.md
-│   │   ├── 16-reconstructing-trees-from-traversal-sequences.md
-│   │   ├── 17-serialization-and-deserialization-of-trees.md
-│   │   ├── 18-balanced-trees-intuition.md
-│   │   ├── 19-tree-recursion-global-state-pitfalls.md
-│   │   ├── PROMPT-Trees-Binary-Search-Trees-and-Traversal-Patterns.md
-│   │   ├── Projects/
-│   │   │   ├── 01-binary-tree-algorithm-toolkit.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 16-Tries-Prefix-Trees-and-Compressed-Tries/
-│   │   ├── 01-tries-and-prefix-search.md
-│   │   ├── 02-trie-insertion-deletion-and-prefix-counting.md
-│   │   ├── 03-autocomplete-and-longest-prefix-matching.md
-│   │   ├── 04-trie-variants-wildcard-and-xor-tries.md
-│   │   ├── 05-compressed-tries-radix-trees-and-memory-tradeoffs.md
-│   │   ├── 06-trie-plus-backtracking-word-search.md
-│   │   ├── PROMPT-Tries-Prefix-Trees-and-Compressed-Tries.md
-│   │   ├── Projects/
-│   │   │   ├── 01-autocomplete-with-a-trie.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 17-Heaps-Priority-Queues-and-Data-Structure-Design/
-│   │   ├── 01-heap-structure.md
-│   │   ├── 02-heapq-in-python.md
-│   │   ├── 03-min-max-heaps-and-heapify-cost.md
-│   │   ├── 04-top-k-problems.md
-│   │   ├── 05-merging-sorted-streams.md
-│   │   ├── 06-k-way-merge-sorted-linked-lists-and-streams.md
-│   │   ├── 07-two-heaps-and-running-medians.md
-│   │   ├── 08-scheduling-with-priority-queues.md
-│   │   ├── 09-heap-based-search-and-selection.md
-│   │   ├── 10-priority-queue-design-tradeoffs.md
-│   │   ├── 11-lazy-deletion-and-stale-heap-entries.md
-│   │   ├── 12-tournament-trees-and-k-way-selection.md
-│   │   ├── 13-indexed-priority-queues-and-decrease-key.md
-│   │   ├── 14-designing-data-structures-with-combined-components.md
-│   │   ├── 15-lru-cache-design.md
-│   │   ├── 16-lfu-cache-design.md
-│   │   ├── 17-time-based-key-value-store-and-design-problems.md
-│   │   ├── 18-randomized-set-o1-insert-delete-and-sample.md
-│   │   ├── 19-design-streaming-median-and-frequency-trackers.md
-│   │   ├── 20-design-rate-limiter-and-cache-followups.md
-│   │   ├── PROMPT-Heaps-Priority-Queues-and-Data-Structure-Design.md
-│   │   ├── Projects/
-│   │   │   ├── 01-top-k-streaming-tracker.md
-│   │   │   ├── 02-running-median-service.md
-│   │   │   ├── 03-implement-an-lru-cache.md
-│   │   │   ├── 04-implement-an-lfu-cache.md
-│   │   │   ├── 05-composite-data-structure-interview-lab.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 18-Graphs-BFS-DFS-Union-Find-and-Core-Shortest-Paths/
-│   │   ├── 01-graph-representations.md
-│   │   ├── 02-directed-vs-undirected-and-weighted-vs-unweighted-graphs.md
-│   │   ├── 03-adjacency-list-matrix-edge-list-and-space-costs.md
-│   │   ├── 04-breadth-first-search.md
-│   │   ├── 05-depth-first-search.md
-│   │   ├── 06-connected-components-and-cycle-detection.md
-│   │   ├── 07-grid-and-matrix-graph-problems.md
-│   │   ├── 08-flood-fill-and-connected-regions.md
-│   │   ├── 09-multi-source-bfs-and-distance-transform.md
-│   │   ├── 10-shortest-path-in-unweighted-graphs.md
-│   │   ├── 11-bfs-state-space-and-visited-state-design.md
-│   │   ├── 12-bipartite-graphs-and-two-coloring.md
-│   │   ├── 13-topological-sort.md
-│   │   ├── 14-kahn-algorithm-and-dfs-topological-sort.md
-│   │   ├── 15-union-find.md
-│   │   ├── 16-union-by-rank-size-and-path-compression.md
-│   │   ├── 17-disjoint-set-connectivity-and-cycle-detection.md
-│   │   ├── 18-dijkstra-shortest-paths.md
-│   │   ├── 19-dijkstra-stale-entries-path-reconstruction-and-negative-edge-counterexample.md
-│   │   ├── 20-graph-cloning-and-implicit-graphs.md
-│   │   ├── PROMPT-Graphs-BFS-DFS-Union-Find-and-Core-Shortest-Paths.md
-│   │   ├── Projects/
-│   │   │   ├── 01-dependency-resolver.md
-│   │   │   ├── 02-multi-source-bfs-and-connectivity-lab.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 19-Backtracking-and-Combinatorial-Search/
-│   │   ├── 01-backtracking.md
-│   │   ├── 02-permutations-combinations-and-subsets.md
-│   │   ├── 03-include-exclude-and-choice-loop-templates.md
-│   │   ├── 04-combination-sum-and-reuse-vs-no-reuse.md
-│   │   ├── 05-duplicate-aware-subsets-and-permutations.md
-│   │   ├── 06-constraint-satisfaction-and-pruning.md
-│   │   ├── 07-combinatorial-counting-and-search-space-pruning.md
-│   │   ├── 08-word-search-and-grid-backtracking.md
-│   │   ├── 09-n-queens-and-constraint-propagation.md
-│   │   ├── 10-sudoku-and-search-ordering.md
-│   │   ├── 11-palindrome-partitioning-and-solution-enumeration.md
-│   │   ├── 12-pruning-correctness-and-undoing-state.md
-│   │   ├── PROMPT-Backtracking-and-Combinatorial-Search.md
-│   │   ├── Projects/
-│   │   │   ├── 01-backtracking-puzzle-solver.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 20-Greedy-Algorithms-and-Optimization/
-│   │   ├── 01-greedy-algorithm-fundamentals.md
-│   │   ├── 02-greedy-choice-property-and-correctness.md
-│   │   ├── 03-interval-scheduling-and-activity-selection.md
-│   │   ├── 04-jump-game-and-reachability-patterns.md
-│   │   ├── 05-gas-station-and-circular-optimization-problems.md
-│   │   ├── 06-huffman-coding-and-greedy-construction.md
-│   │   ├── 07-proving-or-disproving-a-greedy-strategy.md
-│   │   ├── 08-greedy-vs-dynamic-programming.md
-│   │   ├── 09-exchange-arguments-stays-ahead-and-cut-property.md
-│   │   ├── 10-sorting-based-greedy-and-resource-assignment.md
-│   │   ├── 11-heap-assisted-greedy-and-task-scheduling.md
-│   │   ├── 12-greedy-failure-counterexamples-and-dp-alternatives.md
-│   │   ├── PROMPT-Greedy-Algorithms-and-Optimization.md
-│   │   ├── Projects/
-│   │   │   ├── 01-interval-scheduling-optimizer.md
-│   │   │   ├── 02-resource-allocation-planner.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 21-Dynamic-Programming-Foundations-and-Core-Patterns/
-│   │   ├── 01-what-dynamic-programming-is.md
-│   │   ├── 02-state-transition-and-base-case-design.md
-│   │   ├── 03-memoization-vs-tabulation.md
-│   │   ├── 04-one-dimensional-dp-patterns.md
-│   │   ├── 05-climbing-stairs-house-robber-and-min-cost-path.md
-│   │   ├── 06-two-dimensional-dp-patterns.md
-│   │   ├── 07-knapsack-and-subset-sum.md
-│   │   ├── 08-zero-one-knapsack-update-order-and-subset-sum.md
-│   │   ├── 09-unbounded-knapsack-and-coin-change.md
-│   │   ├── 10-counting-vs-minimization-and-order-of-combinations.md
-│   │   ├── 11-partition-equal-subset-and-target-sum.md
-│   │   ├── 12-grid-path-and-matrix-dp.md
-│   │   ├── 13-edit-distance-and-sequence-alignment.md
-│   │   ├── 14-longest-common-subsequence-and-longest-common-substring.md
-│   │   ├── 15-longest-increasing-subsequence.md
-│   │   ├── 16-lis-quadratic-dp-and-binary-search-optimization.md
-│   │   ├── 17-reconstructing-optimal-solutions-and-parent-pointers.md
-│   │   ├── 18-space-optimization-in-dynamic-programming.md
-│   │   ├── 19-state-machine-dp-stock-trading-and-maximum-profit.md
-│   │   ├── 20-palindrome-dp-and-minimum-cuts.md
-│   │   ├── 21-word-break-and-segmentation-dp.md
-│   │   ├── 22-impossible-states-infinity-and-overflow-awareness.md
-│   │   ├── PROMPT-Dynamic-Programming-Foundations-and-Core-Patterns.md
-│   │   ├── Projects/
-│   │   │   ├── 01-fuzzy-text-matcher.md
-│   │   │   ├── 02-dynamic-programming-pattern-library.md
-│   │   │   ├── 03-dp-recurrence-derivation-and-brute-force-validation.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 22-Bit-Manipulation-and-Bitwise-Algorithms/
-│   │   ├── 01-binary-representation-and-bitwise-operators.md
-│   │   ├── 02-bit-masks-and-bit-flags.md
-│   │   ├── 03-setting-clearing-toggling-and-checking-bits.md
-│   │   ├── 04-shifts-and-integer-bit-properties.md
-│   │   ├── 05-counting-set-bits-and-hamming-weight.md
-│   │   ├── 06-xor-patterns-and-single-number-problems.md
-│   │   ├── 07-subsets-using-bitmasks.md
-│   │   ├── 08-bitsets-bitmaps-and-set-operations.md
-│   │   ├── 09-bit-tricks-and-common-interview-patterns.md
-│   │   ├── 10-bit-manipulation-correctness-and-edge-cases.md
-│   │   ├── 11-python-unbounded-integers-and-fixed-width-masks.md
-│   │   ├── 12-submask-enumeration-and-bitwise-trie-preview.md
-│   │   ├── PROMPT-Bit-Manipulation-and-Bitwise-Algorithms.md
-│   │   ├── Projects/
-│   │   │   ├── 01-bitwise-utility-library.md
-│   │   │   ├── 02-subset-enumeration-toolkit.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 23-Advanced-Dynamic-Programming-and-State-Space-Optimization/
-│   │   ├── 01-interval-and-partition-dp.md
-│   │   ├── 02-tree-dynamic-programming.md
-│   │   ├── 03-rerooting-dp-and-all-node-answers.md
-│   │   ├── 04-bitmask-dynamic-programming-introduction.md
-│   │   ├── 05-bitmask-dynamic-programming.md
-│   │   ├── 06-digit-dp-tight-leading-zero-and-state-design.md
-│   │   ├── 07-dag-dynamic-programming.md
-│   │   ├── 08-game-theory-state-minimax-and-memoization.md
-│   │   ├── 09-multidimensional-resource-constrained-dp.md
-│   │   ├── 10-dp-with-monotonic-queue-and-binary-search.md
-│   │   ├── 11-divide-and-conquer-dp-optimization-awareness.md
-│   │   ├── 12-convex-hull-trick-awareness-and-preconditions.md
-│   │   ├── PROMPT-Advanced-Dynamic-Programming-and-State-Space-Optimization.md
-│   │   ├── Projects/
-│   │   │   ├── 01-advanced-dp-state-design-and-oracle-lab.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 24-Advanced-Graph-Algorithms-and-Tree-Structures/
-│   │   ├── 01-graph-algorithm-selection-guide.md
-│   │   ├── 02-bellman-ford-shortest-paths.md
-│   │   ├── 03-floyd-warshall-all-pairs-shortest-paths.md
-│   │   ├── 04-minimum-spanning-trees-kruskal-and-prim.md
-│   │   ├── 05-strongly-connected-components.md
-│   │   ├── 06-bridges-and-articulation-points.md
-│   │   ├── 07-advanced-union-find-patterns.md
-│   │   ├── 08-shortest-paths-with-special-constraints.md
-│   │   ├── 09-advanced-topological-ordering-and-dependency-analysis.md
-│   │   ├── 10-a-star-search-and-heuristics.md
-│   │   ├── 11-bidirectional-search-and-0-1-bfs.md
-│   │   ├── 12-eulerian-and-hamiltonian-paths-introduction.md
-│   │   ├── 13-network-flow-and-max-flow-min-cut-introduction.md
-│   │   ├── 14-bipartite-matching-introduction.md
-│   │   ├── 15-hungarian-assignment-algorithm-intuition.md
-│   │   ├── 16-hamiltonian-path-and-np-completeness-awareness.md
-│   │   ├── 17-graph-algorithm-complexity-and-tradeoffs.md
-│   │   ├── 18-avl-trees-and-rotations.md
-│   │   ├── 19-red-black-trees-and-balancing-invariants.md
-│   │   ├── 20-morris-traversal-and-constant-space-traversal.md
-│   │   ├── 21-euler-tour-and-subtree-queries.md
-│   │   ├── 22-binary-lifting-and-fast-lca.md
-│   │   ├── 23-strongly-connected-components-tarjan-vs-kosaraju.md
-│   │   ├── 24-max-flow-edmonds-karp-and-dinic-awareness.md
-│   │   ├── 25-pagerank-and-iterative-graph-ranking.md
-│   │   ├── PROMPT-Advanced-Graph-Algorithms-and-Tree-Structures.md
-│   │   ├── Projects/
-│   │   │   ├── 01-graph-routing-and-algorithm-comparison.md
-│   │   │   ├── 02-dependency-analysis-and-critical-path-tool.md
-│   │   │   ├── 03-advanced-graph-correctness-and-selection-lab.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 25-Range-Query-Data-Structures/
-│   │   ├── 01-range-query-problem-fundamentals.md
-│   │   ├── 02-prefix-sums-for-range-queries.md
-│   │   ├── 03-difference-arrays-and-range-updates.md
-│   │   ├── 04-fenwick-tree-binary-indexed-tree.md
-│   │   ├── 05-fenwick-tree-point-updates-and-prefix-queries.md
-│   │   ├── 06-segment-tree-fundamentals.md
-│   │   ├── 07-segment-tree-range-queries-and-point-updates.md
-│   │   ├── 08-lazy-propagation-for-range-updates.md
-│   │   ├── 09-iterative-segment-trees.md
-│   │   ├── 10-sparse-table-for-static-range-queries.md
-│   │   ├── 11-choosing-between-prefix-sums-fenwick-and-segment-trees.md
-│   │   ├── 12-range-query-complexity-and-correctness.md
-│   │   ├── 13-sqrt-decomposition-and-mos-algorithm.md
-│   │   ├── 14-interval-trees-and-merge-sort-trees.md
-│   │   ├── 15-order-statistics-trees-and-dynamic-rank.md
-│   │   ├── 16-persistent-segment-tree-awareness.md
-│   │   ├── 17-range-minimum-query-and-idempotent-operations.md
-│   │   ├── PROMPT-Range-Query-Data-Structures.md
-│   │   ├── Projects/
-│   │   │   ├── 01-range-query-engine.md
-│   │   │   ├── 02-dynamic-range-statistics-tool.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 26-String-Algorithms-and-Text-Search/
-│   │   ├── 01-string-matching-fundamentals.md
-│   │   ├── 02-kmp-and-prefix-function.md
-│   │   ├── 03-z-algorithm.md
-│   │   ├── 04-rolling-hash-and-rabin-karp.md
-│   │   ├── 05-rabin-karp-and-multi-pattern-hashing.md
-│   │   ├── 06-manacher-and-palindromic-substrings.md
-│   │   ├── 07-aho-corasick-multi-pattern-search.md
-│   │   ├── 08-suffix-arrays-and-suffix-trees-introduction.md
-│   │   ├── 09-longest-common-prefix-and-string-dp-links.md
-│   │   ├── 10-text-processing-for-logs-and-tokenization.md
-│   │   ├── 11-rolling-hash-collision-verification-and-double-hashing.md
-│   │   ├── 12-string-periodicity-borders-and-repeated-patterns.md
-│   │   ├── 13-suffix-array-lcp-construction-awareness.md
-│   │   ├── 14-automata-based-matching-and-tokenization-boundaries.md
-│   │   ├── PROMPT-String-Algorithms-and-Text-Search.md
-│   │   ├── Projects/
-│   │   │   ├── 01-substring-search-engine-benchmark.md
-│   │   │   ├── 02-log-pattern-scanner-with-aho-corasick.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 27-Math-Number-Theory-Combinatorics-and-Geometry/
-│   │   ├── 01-gcd-lcm-and-euclidean-algorithm.md
-│   │   ├── 02-primes-and-sieve-of-eratosthenes.md
-│   │   ├── 03-modular-arithmetic-and-fast-exponentiation.md
-│   │   ├── 04-combinatorics-nCr-and-counting-with-modulo.md
-│   │   ├── 05-probability-and-expected-value-for-interviews.md
-│   │   ├── 06-modular-inverses-and-primality-assumptions.md
-│   │   ├── 07-prime-factorization-and-divisor-enumeration.md
-│   │   ├── 08-integer-square-root-and-overflow-aware-arithmetic.md
-│   │   ├── 09-inclusion-exclusion-and-counting-complements.md
-│   │   ├── 10-basic-computational-geometry-and-line-sweep.md
-│   │   ├── 11-convex-hull-and-closest-pair-introduction.md
-│   │   ├── 12-orientation-cross-product-and-segment-intersection.md
-│   │   ├── PROMPT-Math-Number-Theory-Combinatorics-and-Geometry.md
-│   │   ├── Projects/
-│   │   │   ├── 01-number-theory-toolkit.md
-│   │   │   ├── 02-geometry-problem-set.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 28-Advanced-Problem-Solving-Patterns-and-Hybrid-Algorithms/
-│   │   ├── 01-meet-in-the-middle.md
-│   │   ├── 02-randomized-algorithms-and-hashing-tradeoffs.md
-│   │   ├── 03-game-theory-minimax-and-game-dp.md
-│   │   ├── 04-reservoir-sampling-and-fisher-yates-shuffle.md
-│   │   ├── 05-choosing-between-greedy-dp-and-backtracking.md
-│   │   ├── 06-reducing-one-problem-to-a-known-pattern.md
-│   │   ├── 07-approximating-and-bounding-complexity.md
-│   │   ├── 08-problem-reduction-and-transforming-objectives.md
-│   │   ├── 09-offline-query-processing-and-sort-by-events.md
-│   │   ├── 10-heap-plus-hash-map-and-lazy-deletion.md
-│   │   ├── 11-sliding-window-plus-monotonic-deque.md
-│   │   ├── 12-prefix-sum-plus-hashing-and-binary-search.md
-│   │   ├── 13-binary-search-plus-greedy-feasibility.md
-│   │   ├── 14-sorting-plus-two-pointers-and-interval-sweep.md
-│   │   ├── 15-graph-plus-bitmask-state-search.md
-│   │   ├── 16-trie-plus-dfs-backtracking.md
-│   │   ├── 17-dynamic-programming-plus-binary-search-and-graph-topology.md
-│   │   ├── 18-branch-and-bound-vs-backtracking.md
-│   │   ├── 19-computationally-hard-problem-families-and-exact-solution-limitations.md
-│   │   ├── 20-p-np-np-hard-np-complete-and-polynomial-time-reductions.md
-│   │   ├── 21-approximation-algorithms-guarantees-and-heuristic-tradeoffs.md
-│   │   ├── PROMPT-Advanced-Problem-Solving-Patterns-and-Hybrid-Algorithms.md
-│   │   ├── Projects/
-│   │   │   ├── 01-mixed-pattern-challenge-set.md
-│   │   │   ├── 02-hybrid-pattern-transfer-challenge.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 29-Probabilistic-Streaming-and-Advanced-Data-Structures/
-│   │   ├── 01-why-approximate-data-structures-exist.md
-│   │   ├── 02-bloom-filter-and-counting-bloom-filter.md
-│   │   ├── 03-cuckoo-filters-and-deletion-tradeoffs.md
-│   │   ├── 04-count-min-sketch-and-frequency-estimation.md
-│   │   ├── 05-hyperloglog-and-cardinality-estimation.md
-│   │   ├── 06-quantile-sketches-tdigest-and-kll-intuition.md
-│   │   ├── 07-skip-lists.md
-│   │   ├── 08-cuckoo-and-open-addressing-hash-tables.md
-│   │   ├── 09-consistent-hashing-and-hash-rings.md
-│   │   ├── 10-heavy-hitters-and-streaming-algorithms.md
-│   │   ├── 11-sliding-window-statistics-over-streams.md
-│   │   ├── 12-reservoir-sampling-for-unbounded-streams.md
-│   │   ├── 13-bitmap-and-compressed-bitmap-use-cases.md
-│   │   ├── 14-sliding-window-expiration-and-event-time-intuition.md
-│   │   ├── 15-error-bounds-mergeability-and-memory-budgeting.md
-│   │   ├── PROMPT-Probabilistic-Streaming-and-Advanced-Data-Structures.md
-│   │   ├── Projects/
-│   │   │   ├── 01-bloom-filter-deduplicator.md
-│   │   │   ├── 02-streaming-analytics-sketch-library.md
-│   │   │   ├── 03-consistent-hash-ring-simulator.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 30-Storage-Engine-Indexing-and-Large-Scale-Data-Algorithms/
-│   │   ├── 01-memory-hierarchy-and-io-cost-model.md
-│   │   ├── 02-b-trees-and-b-plus-trees.md
-│   │   ├── 03-lsm-trees-memtables-and-compaction.md
-│   │   ├── 04-external-merge-sort.md
-│   │   ├── 05-hash-joins-sort-merge-joins-and-nested-loops.md
-│   │   ├── 06-partitioning-sharding-and-skew-handling.md
-│   │   ├── 07-columnar-encoding-run-length-and-dictionary.md
-│   │   ├── 08-mapreduce-style-algorithm-design.md
-│   │   ├── 09-inverted-indexes-postings-lists-and-intersection.md
-│   │   ├── 10-merkle-trees-and-integrity-comparison.md
-│   │   ├── 11-partitioned-hash-aggregation-and-spill-handling.md
-│   │   ├── 12-external-memory-algorithms-and-io-aware-complexity.md
-│   │   ├── 13-compression-vs-query-speed-and-write-amplification.md
-│   │   ├── PROMPT-Storage-Engine-Indexing-and-Large-Scale-Data-Algorithms.md
-│   │   ├── Projects/
-│   │   │   ├── 01-mini-lsm-key-value-store.md
-│   │   │   ├── 02-external-sort-for-large-files.md
-│   │   │   ├── 03-join-algorithm-comparison.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 31-Similarity-Search-Retrieval-and-AI-Algorithms/
-│   │   ├── 01-nearest-neighbor-search-fundamentals.md
-│   │   ├── 02-distance-metrics-cosine-dot-product-and-l2.md
-│   │   ├── 03-kd-trees-and-ball-trees.md
-│   │   ├── 04-minhash-and-jaccard-similarity.md
-│   │   ├── 05-locality-sensitive-hashing.md
-│   │   ├── 06-hnsw-and-graph-based-ann-search.md
-│   │   ├── 07-inverted-file-index-ivf-and-clustering-for-ann.md
-│   │   ├── 08-product-quantization-pq-and-compressed-vector-search.md
-│   │   ├── 09-top-k-retrieval-and-reranking-with-heaps.md
-│   │   ├── 10-sparse-matrix-operations-coo-csr-csc-and-nonzero-complexity.md
-│   │   ├── 11-bm25-and-postings-merge-algorithm-intuition.md
-│   │   ├── 12-hybrid-retrieval-and-reciprocal-rank-fusion.md
-│   │   ├── 13-graph-traversal-and-pagerank-for-knowledge-retrieval.md
-│   │   ├── 14-beam-search-and-constrained-decoding.md
-│   │   ├── 15-tokenizer-merge-algorithms-and-priority-queue-intuition.md
-│   │   ├── 16-top-k-top-p-and-seeded-sampling.md
-│   │   ├── 17-recall-latency-memory-benchmark-methodology.md
-│   │   ├── PROMPT-Similarity-Search-Retrieval-and-AI-Algorithms.md
-│   │   ├── Projects/
-│   │   │   ├── 01-mini-vector-search-engine.md
-│   │   │   ├── 02-retrieval-quality-vs-cost-benchmark.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 32-Applied-AI-Agent-Scheduling-and-Resource-Algorithms/
-│   │   ├── 01-dag-scheduling-and-task-planning-search.md
-│   │   ├── 02-rate-limiting-token-bucket-and-leaky-bucket.md
-│   │   ├── 03-agent-workflow-graphs-and-state-machines.md
-│   │   ├── 04-caching-and-memoization-for-llm-applications.md
-│   │   ├── 05-monte-carlo-tree-search-intuition-and-exploration-exploitation.md
-│   │   ├── 06-priority-fairness-deadlines-and-starvation.md
-│   │   ├── 07-bin-packing-and-resource-allocation-heuristics.md
-│   │   ├── 08-batching-and-queue-scheduling-for-inference.md
-│   │   ├── 09-cache-eviction-and-reuse-under-memory-budgets.md
-│   │   ├── 10-graph-dependency-incremental-recomputation.md
-│   │   ├── 11-streaming-usage-metering-and-cost-aggregation.md
-│   │   ├── PROMPT-Applied-AI-Agent-Scheduling-and-Resource-Algorithms.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agent-task-dag-scheduler.md
-│   │   │   ├── 02-rate-limiter-and-llm-request-queue.md
-│   │   │   ├── 03-bounded-agent-scheduler-and-fairness-test.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 33-Interview-Pattern-Recognition-and-Constraint-Driven-Selection/
-│   │   ├── 01-pattern-recognition-and-problem-classification.md
-│   │   ├── 02-pattern-recognition-drills.md
-│   │   ├── 03-reading-constraints-and-estimating-feasible-complexity.md
-│   │   ├── 04-problem-signals-vs-proof-and-false-pattern-matches.md
-│   │   ├── 05-arrays-strings-and-hashing-pattern-selection.md
-│   │   ├── 06-contiguous-window-vs-prefix-sum-vs-kadane.md
-│   │   ├── 07-pattern-selection-for-sorted-and-monotone-search.md
-│   │   ├── 08-linked-list-stack-queue-and-heap-pattern-selection.md
-│   │   ├── 09-tree-graph-and-state-space-pattern-selection.md
-│   │   ├── 10-greedy-vs-backtracking-vs-dp-decision-framework.md
-│   │   ├── 11-brute-force-to-optimized-solution-derivation.md
-│   │   ├── 12-repeated-computation-and-preprocessing-tradeoffs.md
-│   │   ├── 13-correctness-and-invariant-defense-drills.md
-│   │   ├── 14-combined-pattern-selection-and-transfer.md
-│   │   ├── 15-followup-constraints-that-invalidate-the-original-solution.md
-│   │   ├── PROMPT-Interview-Pattern-Recognition-and-Constraint-Driven-Selection.md
-│   │   ├── Projects/
-│   │   │   ├── 01-pattern-recognition-practice-engine.md
-│   │   │   ├── 02-untagged-pattern-classification-and-counterexample-drill.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 34-Online-Assessments-and-Implementation-Debugging/
-│   │   ├── 01-online-assessment-formats-and-platform-specific-rules.md
-│   │   ├── 02-stdin-stdout-parsing-and-multiple-test-cases.md
-│   │   ├── 03-function-only-vs-standalone-program-submissions.md
-│   │   ├── 04-time-budget-and-question-triage.md
-│   │   ├── 05-hidden-test-case-strategy-and-boundary-inputs.md
-│   │   ├── 06-common-python-index-mutation-and-aliasing-bugs.md
-│   │   ├── 07-recursion-depth-and-memory-limit-debugging.md
-│   │   ├── 08-off-by-one-and-infinite-loop-debugging.md
-│   │   ├── 09-graph-visited-state-and-dp-initialization-bugs.md
-│   │   ├── 10-differential-testing-with-small-brute-force-oracles.md
-│   │   ├── 11-randomized-and-adversarial-test-generation.md
-│   │   ├── 12-debugging-time-limit-and-memory-limit-exceeded.md
-│   │   ├── 13-timed-coding-practice-strategy.md
-│   │   ├── 14-honest-assessment-rules-and-no-unauthorized-assistance.md
-│   │   ├── PROMPT-Online-Assessments-and-Implementation-Debugging.md
-│   │   ├── Projects/
-│   │   │   ├── 01-timed-online-assessment-with-hidden-tests.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 35-Live-Coding-Interviews-and-Follow-Up-Variations/
-│   │   ├── 01-mock-interview-routine.md
-│   │   ├── 02-think-aloud-without-narrating-every-keystroke.md
-│   │   ├── 03-clarifying-ambiguous-requirements-and-constraints.md
-│   │   ├── 04-explaining-brute-force-and-alternative-approaches.md
-│   │   ├── 05-interview-time-boxing-and-hint-recovery.md
-│   │   ├── 06-coding-without-autocomplete-or-execution-when-required.md
-│   │   ├── 07-dry-runs-and-counterexamples-under-pressure.md
-│   │   ├── 08-followups-changing-input-size-or-memory-budget.md
-│   │   ├── 09-followups-streaming-online-and-dynamic-updates.md
-│   │   ├── 10-followups-duplicates-negative-values-and-ordering.md
-│   │   ├── 11-followups-reconstructing-solutions-and-reporting-all-answers.md
-│   │   ├── 12-followups-generalizing-one-pattern-to-another.md
-│   │   ├── 13-communicating-uncertainty-and-partial-correctness.md
-│   │   ├── PROMPT-Live-Coding-Interviews-and-Follow-Up-Variations.md
-│   │   ├── Projects/
-│   │   │   ├── 01-live-mock-with-adversarial-followups.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 36-Company-and-Role-Specific-Interview-Preparation/
-│   │   ├── 01-interview-process-verification-and-recruiter-questions.md
-│   │   ├── 02-big-tech-and-product-company-preparation.md
-│   │   ├── 03-gcc-and-global-enterprise-technical-coding-preparation.md
-│   │   ├── 04-private-bank-fintech-and-risk-engineering-preparation.md
-│   │   ├── 05-big-four-consulting-and-it-services-preparation.md
-│   │   ├── 06-startup-and-practical-engineering-coding-preparation.md
-│   │   ├── 07-ai-ml-and-applied-ai-coding-preparation.md
-│   │   ├── 08-backend-data-platform-and-infrastructure-preparation.md
-│   │   ├── 09-role-seniority-and-difficulty-calibration.md
-│   │   ├── 10-machine-coding-vs-dsa-vs-system-design-boundaries.md
-│   │   ├── 11-ai-assisted-assessments-and-employer-permission.md
-│   │   ├── 12-source-dated-company-question-research-and-evidence-limits.md
-│   │   ├── 13-individual-gap-analysis-and-targeted-practice-plan.md
-│   │   ├── PROMPT-Company-and-Role-Specific-Interview-Preparation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-role-specific-interview-preparation-dossier.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 37-Interview-Practice-Bank-Spaced-Repetition-and-Mixed-Problems/
-│   │   ├── 01-spaced-repetition-practice-system.md
-│   │   ├── 02-reviewing-failed-solutions-and-error-patterns.md
-│   │   ├── 03-question-bank-taxonomy-primary-and-secondary-pattern-tags.md
-│   │   ├── 04-guided-to-independent-practice-and-fading-hints.md
-│   │   ├── 05-interleaved-untagged-mixed-topic-practice.md
-│   │   ├── 06-solving-mixed-topic-problems-under-time-limits.md
-│   │   ├── 07-advanced-interview-question-bank.md
-│   │   ├── 08-difficulty-calibration-and-progressive-sets.md
-│   │   ├── 09-review-scheduling-and-error-category-remediation.md
-│   │   ├── 10-independent-re-solve-and-transfer-verification.md
-│   │   ├── 11-unseen-holdout-and-contamination-control.md
-│   │   ├── 12-problem-source-licensing-and-original-question-design.md
-│   │   ├── PROMPT-Interview-Practice-Bank-Spaced-Repetition-and-Mixed-Problems.md
-│   │   ├── Practice_Bank/
-│   │   │   ├── 01-Arrays-Strings-and-Hashing/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-025-problem-slots.md
-│   │   │   │   ├── hard-010-problem-slots.md
-│   │   │   │   ├── medium-045-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 02-Two-Pointers-Sliding-Windows-and-Prefix-Sums/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-015-problem-slots.md
-│   │   │   │   ├── hard-010-problem-slots.md
-│   │   │   │   ├── medium-035-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 03-Binary-Search/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-008-problem-slots.md
-│   │   │   │   ├── hard-005-problem-slots.md
-│   │   │   │   ├── medium-022-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 04-Sorting-Intervals-and-Greedy/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-012-problem-slots.md
-│   │   │   │   ├── hard-007-problem-slots.md
-│   │   │   │   ├── medium-026-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 05-Linked-Lists/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-010-problem-slots.md
-│   │   │   │   ├── hard-003-problem-slots.md
-│   │   │   │   ├── medium-017-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 06-Stacks-and-Queues/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-010-problem-slots.md
-│   │   │   │   ├── hard-005-problem-slots.md
-│   │   │   │   ├── medium-020-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 07-Trees-and-Tries/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-015-problem-slots.md
-│   │   │   │   ├── hard-010-problem-slots.md
-│   │   │   │   ├── medium-035-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 08-Heaps-and-Priority-Queues/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-007-problem-slots.md
-│   │   │   │   ├── hard-005-problem-slots.md
-│   │   │   │   ├── medium-018-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 09-Graphs-and-Union-Find/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-013-problem-slots.md
-│   │   │   │   ├── hard-012-problem-slots.md
-│   │   │   │   ├── medium-035-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 10-Recursion-and-Backtracking/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-008-problem-slots.md
-│   │   │   │   ├── hard-005-problem-slots.md
-│   │   │   │   ├── medium-022-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 11-Dynamic-Programming/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-012-problem-slots.md
-│   │   │   │   ├── hard-015-problem-slots.md
-│   │   │   │   ├── medium-043-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 12-Bit-Manipulation-and-Mathematics/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-008-problem-slots.md
-│   │   │   │   ├── hard-003-problem-slots.md
-│   │   │   │   ├── medium-014-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
-│   │   │   ├── 13-Advanced-and-Mixed-Patterns/
-│   │   │   │   ├── README.md
-│   │   │   │   ├── easy-007-problem-slots.md
-│   │   │   │   ├── hard-010-problem-slots.md
-│   │   │   │   ├── medium-018-problem-slots.md
-│   │   │   │   └── pattern-coverage-and-review-log.md
+│   ├── Category 1 — Algorithmic Foundations and Problem-Solving/
+│   │   ├── 00-Stage-3-Overview/
+│   │   │   ├── PROMPT-Stage-3-Overview.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-algorithm-toolkit-and-benchmark.md
+│   │   │   │   └── README.md
 │   │   │   ├── README.md
-│   │   │   ├── holdout-selection-and-assessment-rules.md
-│   │   │   └── problem-id-registry-and-source-manifest.md
-│   │   ├── Projects/
-│   │   │   ├── 01-practice-log-first-50-problems.md
-│   │   │   ├── 02-advanced-problem-solving-portfolio.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
-│   ├── 38-DSA-Capstones-and-Final-Interview-Readiness/
-│   │   ├── 01-capstone-requirements-and-success-criteria.md
-│   │   ├── 02-building-a-reusable-dsa-algorithm-toolkit.md
-│   │   ├── 03-benchmarking-and-complexity-validation.md
-│   │   ├── 04-weekly-mock-interview-and-review-cycle.md
-│   │   ├── 05-final-readiness-assessment.md
-│   │   ├── 06-gaps-remediation-and-revision-plan.md
-│   │   ├── 07-final-project-documentation-and-demonstration.md
-│   │   ├── 08-system-design-bridge-from-dsa-to-architecture.md
-│   │   ├── 09-final-unseen-mixed-assessment-and-followup-defense.md
-│   │   ├── 10-baseline-vs-optimized-solution-evidence-and-complexity-audit.md
-│   │   ├── 11-interview-readiness-by-role-and-difficulty.md
-│   │   ├── 12-post-assessment-remediation-and-retest.md
-│   │   ├── Assessment_Pack/
+│   │   │   ├── completion-gate.md
+│   │   │   ├── core-advanced-and-specialist-track-map.md
+│   │   │   ├── discrete-mathematics-prerequisite-and-readiness-check.md
+│   │   │   ├── dsa-topic-map-and-interview-coverage.md
+│   │   │   ├── learning-plan.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   ├── pattern-index.md
+│   │   │   ├── practice-bank-manifest.md
+│   │   │   ├── practice-questions.md
+│   │   │   ├── progress-tracker-and-readiness-checklist.md
+│   │   │   ├── role-wise-dsa-relevance-map.md
+│   │   │   └── stage-prerequisites-and-learning-objectives.md
+│   │   ├── 01-Complexity-and-Big-O/
+│   │   │   ├── 01-what-an-algorithm-is.md
+│   │   │   ├── 02-counting-steps-and-growth.md
+│   │   │   ├── 03-big-o-notation.md
+│   │   │   ├── 04-time-vs-space-complexity.md
+│   │   │   ├── 05-big-theta-and-big-omega-bounds.md
+│   │   │   ├── 06-best-average-and-worst-case-analysis.md
+│   │   │   ├── 07-amortized-analysis.md
+│   │   │   ├── 08-complexity-analysis-of-loops-and-recursion.md
+│   │   │   ├── 09-nested-dependent-loops-and-logarithmic-growth.md
+│   │   │   ├── 10-recursion-stack-and-output-sensitive-complexity.md
+│   │   │   ├── 11-comparing-algorithmic-complexities.md
+│   │   │   ├── 12-measuring-real-performance-in-python.md
+│   │   │   ├── 13-constraint-driven-complexity-budgets-and-python-overheads.md
+│   │   │   ├── 14-time-limit-exceeded-vs-memory-limit-exceeded.md
+│   │   │   ├── 15-input-size-cost-models-and-bit-complexity.md
+│   │   │   ├── 16-computability-decidability-and-halting-problem-intuition.md
+│   │   │   ├── PROMPT-Complexity-and-Big-O.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-benchmark-python-collections.md
+│   │   │   │   ├── 02-constraint-budget-and-complexity-audit.md
+│   │   │   │   └── README.md
 │   │   │   ├── README.md
-│   │   │   ├── core-topic-gate-schedule.md
-│   │   │   ├── diagnostic-baseline.md
-│   │   │   ├── followup-variation-bank.md
-│   │   │   ├── live-mock-interview-blueprints.md
-│   │   │   ├── online-assessment-blueprints.md
-│   │   │   ├── readiness-evidence-and-retest-log.md
-│   │   │   ├── role-specific-mock-selection.md
-│   │   │   └── untagged-mixed-assessment-blueprints.md
-│   │   ├── PROMPT-DSA-Capstones-and-Final-Interview-Readiness.md
-│   │   ├── Projects/
-│   │   │   ├── 01-dsa-algorithm-toolkit-capstone.md
-│   │   │   ├── 02-final-timed-interview-simulation.md
-│   │   │   ├── 03-applied-dsa-capstone-and-role-specific-technical-defense.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── pattern-and-prerequisite-map.md
-│   │   └── practice-questions.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 02-Coding-Interview-Method-and-Correctness/
+│   │   │   ├── 01-structured-problem-solving-framework.md
+│   │   │   ├── 02-clarifying-requirements-and-constraints.md
+│   │   │   ├── 03-communicating-while-coding.md
+│   │   │   ├── 04-constructing-examples-and-counterexamples.md
+│   │   │   ├── 05-brute-force-to-optimized-solution.md
+│   │   │   ├── 06-bottleneck-analysis-and-reusing-computation.md
+│   │   │   ├── 07-invariants-and-proof-driven-problem-solving.md
+│   │   │   ├── 08-loop-invariants-and-termination.md
+│   │   │   ├── 09-induction-and-recursive-correctness.md
+│   │   │   ├── 10-exchange-arguments-and-greedy-counterexamples.md
+│   │   │   ├── 11-state-definition-and-proof-obligations.md
+│   │   │   ├── 12-explaining-time-and-space-complexity.md
+│   │   │   ├── 13-testing-and-edge-cases.md
+│   │   │   ├── 14-debugging-under-interview-conditions.md
+│   │   │   ├── 15-how-to-ask-for-and-use-interviewer-hints.md
+│   │   │   ├── 16-partial-solutions-and-recovering-when-stuck.md
+│   │   │   ├── 17-interview-readiness-rubric.md
+│   │   │   ├── PROMPT-Coding-Interview-Method-and-Correctness.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-timed-mock-interview-scorecard.md
+│   │   │   │   ├── 02-baseline-interview-and-correctness-review.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   └── 03-Python-Interview-Coding-Toolkit/
+│   │       ├── 01-python-list-dict-set-tuple-and-operation-costs.md
+│   │       ├── 02-enumerate-zip-range-and-unpacking.md
+│   │       ├── 03-sorting-with-key-and-stability.md
+│   │       ├── 04-counter-defaultdict-and-dict-get.md
+│   │       ├── 05-deque-and-queue-operation-costs.md
+│   │       ├── 06-heapq-priority-tuples-and-tie-breakers.md
+│   │       ├── 07-bisect-left-right-and-insertion-costs.md
+│   │       ├── 08-itertools-combinations-and-permutations.md
+│   │       ├── 09-functools-cache-lru-cache-and-state-hashability.md
+│   │       ├── 10-math-gcd-isqrt-inf-and-integer-arithmetic.md
+│   │       ├── 11-recursion-depth-and-iterative-alternatives.md
+│   │       ├── 12-slicing-copying-aliasing-and-mutation-costs.md
+│   │       ├── 13-integer-bitwise-semantics-and-negative-values.md
+│   │       ├── 14-python-version-and-standard-library-availability.md
+│   │       ├── 15-interview-function-signatures-and-node-classes.md
+│   │       ├── 16-input-parsing-output-and-minimal-local-test-harness.md
+│   │       ├── PROMPT-Python-Interview-Coding-Toolkit.md
+│   │       ├── Projects/
+│   │       │   ├── 01-python-dsa-template-and-test-harness.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── pattern-and-prerequisite-map.md
+│   │       └── practice-questions.md
+│   ├── Category 2 — Sequence, Search, Sorting and Range Patterns/
+│   │   ├── 04-Arrays-Strings-and-Hashing/
+│   │   │   ├── 01-arrays-and-dynamic-arrays.md
+│   │   │   ├── 02-strings-and-immutability.md
+│   │   │   ├── 03-hash-tables-internals.md
+│   │   │   ├── 04-hashing-collisions-and-performance-tradeoffs.md
+│   │   │   ├── 05-hash-map-and-set-patterns.md
+│   │   │   ├── 06-frequency-counting-patterns.md
+│   │   │   ├── 07-string-manipulation-and-patterns.md
+│   │   │   ├── 08-subarrays-substrings-and-subsequences.md
+│   │   │   ├── 09-linear-search-and-linear-scan-invariants.md
+│   │   │   ├── 10-complement-lookup-two-sum-and-pair-counting.md
+│   │   │   ├── 11-anagrams-and-frequency-signatures.md
+│   │   │   ├── 12-set-membership-deduplication-and-longest-consecutive-sequence.md
+│   │   │   ├── 13-in-place-array-compaction-and-stable-removal.md
+│   │   │   ├── 14-cyclic-sort-style-index-placement.md
+│   │   │   ├── 15-in-place-marking-and-missing-duplicate-values.md
+│   │   │   ├── 16-boyer-moore-voting-and-majority-element.md
+│   │   │   ├── 17-dutch-national-flag-and-in-place-partitioning.md
+│   │   │   ├── 18-kadane-and-maximum-subarray-patterns.md
+│   │   │   ├── 19-subarray-vs-subsequence-vs-subset-and-counterexamples.md
+│   │   │   ├── PROMPT-Arrays-Strings-and-Hashing.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-build-a-hash-map-from-scratch.md
+│   │   │   │   ├── 02-array-and-string-problem-toolkit.md
+│   │   │   │   ├── 03-in-place-array-and-hashing-pattern-drill.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 05-Prefix-Suffix-and-Cumulative-Patterns/
+│   │   │   ├── 01-prefix-sums.md
+│   │   │   ├── 02-prefix-suffix-and-cumulative-patterns.md
+│   │   │   ├── 03-prefix-sum-with-hash-map-and-subarray-counts.md
+│   │   │   ├── 04-prefix-remainder-and-divisible-subarrays.md
+│   │   │   ├── 05-prefix-xor-and-xor-subarrays.md
+│   │   │   ├── 06-prefix-suffix-products-without-division.md
+│   │   │   ├── 07-running-minimum-maximum-and-best-difference.md
+│   │   │   ├── 08-difference-arrays-for-basic-range-updates.md
+│   │   │   ├── 09-cumulative-frequency-and-range-counting.md
+│   │   │   ├── 10-zero-based-half-open-range-boundaries.md
+│   │   │   ├── PROMPT-Prefix-Suffix-and-Cumulative-Patterns.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-prefix-sum-and-subarray-oracle.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 06-Two-Pointers-and-Fast-Slow-Patterns/
+│   │   │   ├── 01-two-pointers.md
+│   │   │   ├── 02-opposite-direction-pointers-and-sorted-pair-search.md
+│   │   │   ├── 03-same-direction-pointers-and-in-place-compaction.md
+│   │   │   ├── 04-three-sum-k-sum-and-duplicate-skipping.md
+│   │   │   ├── 05-merging-and-intersection-of-sorted-sequences.md
+│   │   │   ├── 06-partitioning-and-dutch-national-flag-application.md
+│   │   │   ├── 07-fast-and-slow-pointers.md
+│   │   │   ├── 08-floyd-cycle-detection-on-functional-graphs.md
+│   │   │   ├── 09-sorting-and-searching-combinations.md
+│   │   │   ├── 10-pointer-movement-invariants-and-failure-cases.md
+│   │   │   ├── PROMPT-Two-Pointers-and-Fast-Slow-Patterns.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-two-pointer-pattern-library.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 07-Sliding-Window-and-Contiguous-Range-Patterns/
+│   │   │   ├── 01-sliding-window.md
+│   │   │   ├── 02-fixed-window-running-aggregate.md
+│   │   │   ├── 03-variable-window-validity-and-shrinking.md
+│   │   │   ├── 04-frequency-map-window-and-distinct-elements.md
+│   │   │   ├── 05-minimum-window-coverage-pattern.md
+│   │   │   ├── 06-at-most-k-to-exactly-k-counting.md
+│   │   │   ├── 07-longest-shortest-and-counting-windows.md
+│   │   │   ├── 08-advanced-two-pointers-and-sliding-window.md
+│   │   │   ├── 09-negative-values-and-nonmonotone-window-counterexamples.md
+│   │   │   ├── 10-monotonic-deque-window-preview-with-module-12.md
+│   │   │   ├── PROMPT-Sliding-Window-and-Contiguous-Range-Patterns.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-log-window-analyzer.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 08-Binary-Search-and-Monotone-Feasibility/
+│   │   │   ├── 01-binary-search.md
+│   │   │   ├── 02-closed-and-half-open-binary-search-templates.md
+│   │   │   ├── 03-lower-bound-upper-bound-first-and-last-occurrence.md
+│   │   │   ├── 04-duplicates-and-insertion-position.md
+│   │   │   ├── 05-search-in-rotated-sorted-arrays-with-and-without-duplicates.md
+│   │   │   ├── 06-peak-finding-and-mountain-array-search.md
+│   │   │   ├── 07-search-in-sorted-matrices.md
+│   │   │   ├── 08-invariants-and-search-space-reduction.md
+│   │   │   ├── 09-binary-search-on-the-answer.md
+│   │   │   ├── 10-monotonicity-and-binary-search-on-the-answer.md
+│   │   │   ├── 11-constructing-monotone-predicates-and-feasibility-checks.md
+│   │   │   ├── 12-integer-vs-real-valued-search-and-precision.md
+│   │   │   ├── 13-pitfalls-overflow-midpoint-off-by-one-and-infinite-loops.md
+│   │   │   ├── PROMPT-Binary-Search-and-Monotone-Feasibility.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-search-and-window-pattern-library.md
+│   │   │   │   ├── 02-binary-search-boundary-and-feasibility-test-suite.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 10-Sorting-Selection-and-Partitioning/
+│   │   │   ├── 01-sorting-algorithms.md
+│   │   │   ├── 02-insertion-selection-bubble-and-stability-tradeoffs.md
+│   │   │   ├── 03-stable-in-place-and-adaptive-sorting.md
+│   │   │   ├── 04-merge-sort-and-quick-sort.md
+│   │   │   ├── 05-merge-and-partition-loop-invariants.md
+│   │   │   ├── 06-randomized-pivots-and-quicksort-worst-case.md
+│   │   │   ├── 07-selection-algorithms-and-quickselect.md
+│   │   │   ├── 08-quickselect-for-kth-and-top-k.md
+│   │   │   ├── 09-counting-radix-and-bucket-sort.md
+│   │   │   ├── 10-non-comparison-sorting-and-top-k-frequent-patterns.md
+│   │   │   ├── 11-sorting-in-python-timsort-and-custom-comparators.md
+│   │   │   ├── 12-custom-key-multikey-sort-and-sort-then-scan.md
+│   │   │   ├── 13-comparison-sort-lower-bound-and-when-noncomparison-sorts-apply.md
+│   │   │   ├── 14-inversion-counting-with-merge-sort.md
+│   │   │   ├── 15-heapsort-and-in-place-heap-based-sorting.md
+│   │   │   ├── PROMPT-Sorting-Selection-and-Partitioning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-sorting-benchmark.md
+│   │   │   │   ├── 02-sorting-and-selection-differential-benchmark.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 13-Matrices-Grids-and-Simulation/
+│   │   │   ├── 01-multidimensional-arrays-and-matrices.md
+│   │   │   ├── 02-row-column-diagonal-and-boundary-traversal.md
+│   │   │   ├── 03-matrix-transpose-and-in-place-rotation.md
+│   │   │   ├── 04-spiral-and-layer-by-layer-traversal.md
+│   │   │   ├── 05-in-place-matrix-marking-and-set-zeroes.md
+│   │   │   ├── 06-two-dimensional-prefix-sums-and-difference-arrays.md
+│   │   │   ├── 07-matrix-neighbor-coordinates-and-boundary-checking.md
+│   │   │   ├── 08-grid-simulation-and-synchronous-vs-in-place-updates.md
+│   │   │   ├── 09-sparse-matrix-coo-csr-csc-representation-intuition.md
+│   │   │   ├── PROMPT-Matrices-Grids-and-Simulation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-matrix-and-grid-simulation-toolkit.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   └── 14-Intervals-Sweep-Line-and-Ordered-Collections/
+│   │       ├── 01-interval-based-problem-patterns.md
+│   │       ├── 02-merge-intervals-and-interval-optimization.md
+│   │       ├── 03-interval-insertion-intersection-and-complement.md
+│   │       ├── 04-closed-vs-half-open-intervals-and-tie-breaking.md
+│   │       ├── 05-intervals-and-sweep-line-algorithms.md
+│   │       ├── 06-event-sweep-and-active-interval-counts.md
+│   │       ├── 07-meeting-room-and-resource-allocation-problems.md
+│   │       ├── 08-coordinate-compression.md
+│   │       ├── 09-ordered-maps-sets-multisets-and-rank-queries.md
+│   │       ├── 10-python-bisect-costs-and-balanced-tree-alternatives.md
+│   │       ├── 11-interval-greedy-selection-preview-with-module-20.md
+│   │       ├── PROMPT-Intervals-Sweep-Line-and-Ordered-Collections.md
+│   │       ├── Projects/
+│   │       │   ├── 01-interval-sweep-and-room-allocation-lab.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── pattern-and-prerequisite-map.md
+│   │       └── practice-questions.md
+│   ├── Category 3 — Abstract and Advanced Data Structures/
+│   │   ├── 11-Linked-Lists-and-Pointer-Manipulation/
+│   │   │   ├── 01-singly-and-doubly-linked-lists.md
+│   │   │   ├── 02-node-references-and-singly-doubly-circular-list-operations.md
+│   │   │   ├── 03-dummy-head-sentinels-and-boundary-safe-insertion-removal.md
+│   │   │   ├── 04-in-place-iterative-and-recursive-list-reversal.md
+│   │   │   ├── 05-reverse-sublist-and-k-group-reversal.md
+│   │   │   ├── 06-fast-and-slow-pointer-linked-list-problems.md
+│   │   │   ├── 07-cycle-entry-and-cycle-length.md
+│   │   │   ├── 08-middle-node-and-nth-from-end.md
+│   │   │   ├── 09-merge-two-sorted-lists-and-k-way-merge-preview.md
+│   │   │   ├── 10-intersection-by-node-identity.md
+│   │   │   ├── 11-palindrome-list-and-restore-original-structure.md
+│   │   │   ├── 12-copy-list-with-random-pointer.md
+│   │   │   ├── 13-reorder-and-partition-linked-lists.md
+│   │   │   ├── 14-circular-linked-list-traversal-and-josephus-intuition.md
+│   │   │   ├── PROMPT-Linked-Lists-and-Pointer-Manipulation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-linked-list-implementation-and-pointer-invariant-lab.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 12-Stacks-Queues-Deques-and-Monotonic-Structures/
+│   │   │   ├── 01-stacks.md
+│   │   │   ├── 02-queues-and-deques.md
+│   │   │   ├── 03-circular-queues-and-ring-buffers.md
+│   │   │   ├── 04-queue-using-stacks-and-stack-using-queues.md
+│   │   │   ├── 05-min-stack-and-augmented-stacks.md
+│   │   │   ├── 06-expression-parsing-and-balanced-delimiters.md
+│   │   │   ├── 07-expression-evaluation-infix-postfix-and-basic-parser.md
+│   │   │   ├── 08-monotonic-stack.md
+│   │   │   ├── 09-increasing-vs-decreasing-monotonic-stacks.md
+│   │   │   ├── 10-next-greater-smaller-and-previous-element-patterns.md
+│   │   │   ├── 11-daily-temperatures-stock-span-and-circular-next-greater.md
+│   │   │   ├── 12-largest-rectangle-in-histogram-and-maximal-rectangle.md
+│   │   │   ├── 13-monotonic-queues.md
+│   │   │   ├── 14-sliding-window-maximum-and-minimum-with-monotonic-deque.md
+│   │   │   ├── 15-stack-based-string-reduction-and-nested-decoding.md
+│   │   │   ├── 16-amortized-analysis-of-monotonic-structures.md
+│   │   │   ├── PROMPT-Stacks-Queues-Deques-and-Monotonic-Structures.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-build-a-stack-queue-and-deque-toolkit.md
+│   │   │   │   ├── 02-monotonic-stack-and-deque-brute-force-oracle.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 15-Trees-Binary-Search-Trees-and-Traversal-Patterns/
+│   │   │   ├── 01-tree-terminology.md
+│   │   │   ├── 02-binary-tree-node-representation-and-structural-invariants.md
+│   │   │   ├── 03-tree-traversals.md
+│   │   │   ├── 04-preorder-inorder-postorder-recursive-and-iterative.md
+│   │   │   ├── 05-recursive-and-iterative-tree-problems.md
+│   │   │   ├── 06-level-order-and-zigzag-bfs.md
+│   │   │   ├── 07-root-to-leaf-paths-and-path-sums.md
+│   │   │   ├── 08-tree-height-depth-diameter-and-balance.md
+│   │   │   ├── 09-subtree-aggregation-and-postorder-return-values.md
+│   │   │   ├── 10-tree-views-boundaries-and-vertical-order.md
+│   │   │   ├── 11-binary-tree-views-and-tree-properties.md
+│   │   │   ├── 12-binary-search-trees.md
+│   │   │   ├── 13-binary-search-tree-validation-and-operations.md
+│   │   │   ├── 14-bst-kth-smallest-and-inorder-ordering.md
+│   │   │   ├── 15-lowest-common-ancestor.md
+│   │   │   ├── 16-reconstructing-trees-from-traversal-sequences.md
+│   │   │   ├── 17-serialization-and-deserialization-of-trees.md
+│   │   │   ├── 18-balanced-trees-intuition.md
+│   │   │   ├── 19-tree-recursion-global-state-pitfalls.md
+│   │   │   ├── PROMPT-Trees-Binary-Search-Trees-and-Traversal-Patterns.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-binary-tree-algorithm-toolkit.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 16-Tries-Prefix-Trees-and-Compressed-Tries/
+│   │   │   ├── 01-tries-and-prefix-search.md
+│   │   │   ├── 02-trie-insertion-deletion-and-prefix-counting.md
+│   │   │   ├── 03-autocomplete-and-longest-prefix-matching.md
+│   │   │   ├── 04-trie-variants-wildcard-and-xor-tries.md
+│   │   │   ├── 05-compressed-tries-radix-trees-and-memory-tradeoffs.md
+│   │   │   ├── 06-trie-plus-backtracking-word-search.md
+│   │   │   ├── PROMPT-Tries-Prefix-Trees-and-Compressed-Tries.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-autocomplete-with-a-trie.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 17-Heaps-Priority-Queues-and-Data-Structure-Design/
+│   │   │   ├── 01-heap-structure.md
+│   │   │   ├── 02-heapq-in-python.md
+│   │   │   ├── 03-min-max-heaps-and-heapify-cost.md
+│   │   │   ├── 04-top-k-problems.md
+│   │   │   ├── 05-merging-sorted-streams.md
+│   │   │   ├── 06-k-way-merge-sorted-linked-lists-and-streams.md
+│   │   │   ├── 07-two-heaps-and-running-medians.md
+│   │   │   ├── 08-scheduling-with-priority-queues.md
+│   │   │   ├── 09-heap-based-search-and-selection.md
+│   │   │   ├── 10-priority-queue-design-tradeoffs.md
+│   │   │   ├── 11-lazy-deletion-and-stale-heap-entries.md
+│   │   │   ├── 12-tournament-trees-and-k-way-selection.md
+│   │   │   ├── 13-indexed-priority-queues-and-decrease-key.md
+│   │   │   ├── 14-designing-data-structures-with-combined-components.md
+│   │   │   ├── 15-lru-cache-design.md
+│   │   │   ├── 16-lfu-cache-design.md
+│   │   │   ├── 17-time-based-key-value-store-and-design-problems.md
+│   │   │   ├── 18-randomized-set-o1-insert-delete-and-sample.md
+│   │   │   ├── 19-design-streaming-median-and-frequency-trackers.md
+│   │   │   ├── 20-design-rate-limiter-and-cache-followups.md
+│   │   │   ├── PROMPT-Heaps-Priority-Queues-and-Data-Structure-Design.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-top-k-streaming-tracker.md
+│   │   │   │   ├── 02-running-median-service.md
+│   │   │   │   ├── 03-implement-an-lru-cache.md
+│   │   │   │   ├── 04-implement-an-lfu-cache.md
+│   │   │   │   ├── 05-composite-data-structure-interview-lab.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   └── 25-Range-Query-Data-Structures/
+│   │       ├── 01-range-query-problem-fundamentals.md
+│   │       ├── 02-prefix-sums-for-range-queries.md
+│   │       ├── 03-difference-arrays-and-range-updates.md
+│   │       ├── 04-fenwick-tree-binary-indexed-tree.md
+│   │       ├── 05-fenwick-tree-point-updates-and-prefix-queries.md
+│   │       ├── 06-segment-tree-fundamentals.md
+│   │       ├── 07-segment-tree-range-queries-and-point-updates.md
+│   │       ├── 08-lazy-propagation-for-range-updates.md
+│   │       ├── 09-iterative-segment-trees.md
+│   │       ├── 10-sparse-table-for-static-range-queries.md
+│   │       ├── 11-choosing-between-prefix-sums-fenwick-and-segment-trees.md
+│   │       ├── 12-range-query-complexity-and-correctness.md
+│   │       ├── 13-sqrt-decomposition-and-mos-algorithm.md
+│   │       ├── 14-interval-trees-and-merge-sort-trees.md
+│   │       ├── 15-order-statistics-trees-and-dynamic-rank.md
+│   │       ├── 16-persistent-segment-tree-awareness.md
+│   │       ├── 17-range-minimum-query-and-idempotent-operations.md
+│   │       ├── PROMPT-Range-Query-Data-Structures.md
+│   │       ├── Projects/
+│   │       │   ├── 01-range-query-engine.md
+│   │       │   ├── 02-dynamic-range-statistics-tool.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── pattern-and-prerequisite-map.md
+│   │       └── practice-questions.md
+│   ├── Category 4 — Graph Algorithms and Network Optimization/
+│   │   ├── 18-Graphs-BFS-DFS-Union-Find-and-Core-Shortest-Paths/
+│   │   │   ├── 01-graph-representations.md
+│   │   │   ├── 02-directed-vs-undirected-and-weighted-vs-unweighted-graphs.md
+│   │   │   ├── 03-adjacency-list-matrix-edge-list-and-space-costs.md
+│   │   │   ├── 04-breadth-first-search.md
+│   │   │   ├── 05-depth-first-search.md
+│   │   │   ├── 06-connected-components-and-cycle-detection.md
+│   │   │   ├── 07-grid-and-matrix-graph-problems.md
+│   │   │   ├── 08-flood-fill-and-connected-regions.md
+│   │   │   ├── 09-multi-source-bfs-and-distance-transform.md
+│   │   │   ├── 10-shortest-path-in-unweighted-graphs.md
+│   │   │   ├── 11-bfs-state-space-and-visited-state-design.md
+│   │   │   ├── 12-bipartite-graphs-and-two-coloring.md
+│   │   │   ├── 13-topological-sort.md
+│   │   │   ├── 14-kahn-algorithm-and-dfs-topological-sort.md
+│   │   │   ├── 15-union-find.md
+│   │   │   ├── 16-union-by-rank-size-and-path-compression.md
+│   │   │   ├── 17-disjoint-set-connectivity-and-cycle-detection.md
+│   │   │   ├── 18-dijkstra-shortest-paths.md
+│   │   │   ├── 19-dijkstra-stale-entries-path-reconstruction-and-negative-edge-counterexample.md
+│   │   │   ├── 20-graph-cloning-and-implicit-graphs.md
+│   │   │   ├── PROMPT-Graphs-BFS-DFS-Union-Find-and-Core-Shortest-Paths.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-dependency-resolver.md
+│   │   │   │   ├── 02-multi-source-bfs-and-connectivity-lab.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   └── 24-Advanced-Graph-Algorithms-and-Tree-Structures/
+│   │       ├── 01-graph-algorithm-selection-guide.md
+│   │       ├── 02-bellman-ford-shortest-paths.md
+│   │       ├── 03-floyd-warshall-all-pairs-shortest-paths.md
+│   │       ├── 04-minimum-spanning-trees-kruskal-and-prim.md
+│   │       ├── 05-strongly-connected-components.md
+│   │       ├── 06-bridges-and-articulation-points.md
+│   │       ├── 07-advanced-union-find-patterns.md
+│   │       ├── 08-shortest-paths-with-special-constraints.md
+│   │       ├── 09-advanced-topological-ordering-and-dependency-analysis.md
+│   │       ├── 10-a-star-search-and-heuristics.md
+│   │       ├── 11-bidirectional-search-and-0-1-bfs.md
+│   │       ├── 12-eulerian-and-hamiltonian-paths-introduction.md
+│   │       ├── 13-network-flow-and-max-flow-min-cut-introduction.md
+│   │       ├── 14-bipartite-matching-introduction.md
+│   │       ├── 15-hungarian-assignment-algorithm-intuition.md
+│   │       ├── 16-hamiltonian-path-and-np-completeness-awareness.md
+│   │       ├── 17-graph-algorithm-complexity-and-tradeoffs.md
+│   │       ├── 18-avl-trees-and-rotations.md
+│   │       ├── 19-red-black-trees-and-balancing-invariants.md
+│   │       ├── 20-morris-traversal-and-constant-space-traversal.md
+│   │       ├── 21-euler-tour-and-subtree-queries.md
+│   │       ├── 22-binary-lifting-and-fast-lca.md
+│   │       ├── 23-strongly-connected-components-tarjan-vs-kosaraju.md
+│   │       ├── 24-max-flow-edmonds-karp-and-dinic-awareness.md
+│   │       ├── 25-pagerank-and-iterative-graph-ranking.md
+│   │       ├── PROMPT-Advanced-Graph-Algorithms-and-Tree-Structures.md
+│   │       ├── Projects/
+│   │       │   ├── 01-graph-routing-and-algorithm-comparison.md
+│   │       │   ├── 02-dependency-analysis-and-critical-path-tool.md
+│   │       │   ├── 03-advanced-graph-correctness-and-selection-lab.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── pattern-and-prerequisite-map.md
+│   │       └── practice-questions.md
+│   ├── Category 5 — Algorithm Design Paradigms and Optimization/
+│   │   ├── 09-Recursion-and-Divide-and-Conquer/
+│   │   │   ├── 01-recursion-and-the-call-stack.md
+│   │   │   ├── 02-recursion-trees-and-recursive-complexity.md
+│   │   │   ├── 03-base-cases-progress-and-recursive-return-values.md
+│   │   │   ├── 04-recursion-tree-vs-call-stack-and-auxiliary-space.md
+│   │   │   ├── 05-divide-and-conquer.md
+│   │   │   ├── 06-recurrence-relations-and-master-theorem-intuition.md
+│   │   │   ├── 07-recursive-array-and-string-problems.md
+│   │   │   ├── 08-iterative-simulation-with-explicit-stack.md
+│   │   │   ├── 09-divide-and-conquer-combine-invariants.md
+│   │   │   ├── PROMPT-Recursion-and-Divide-and-Conquer.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-recursive-to-iterative-equivalence-lab.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 19-Backtracking-and-Combinatorial-Search/
+│   │   │   ├── 01-backtracking.md
+│   │   │   ├── 02-permutations-combinations-and-subsets.md
+│   │   │   ├── 03-include-exclude-and-choice-loop-templates.md
+│   │   │   ├── 04-combination-sum-and-reuse-vs-no-reuse.md
+│   │   │   ├── 05-duplicate-aware-subsets-and-permutations.md
+│   │   │   ├── 06-constraint-satisfaction-and-pruning.md
+│   │   │   ├── 07-combinatorial-counting-and-search-space-pruning.md
+│   │   │   ├── 08-word-search-and-grid-backtracking.md
+│   │   │   ├── 09-n-queens-and-constraint-propagation.md
+│   │   │   ├── 10-sudoku-and-search-ordering.md
+│   │   │   ├── 11-palindrome-partitioning-and-solution-enumeration.md
+│   │   │   ├── 12-pruning-correctness-and-undoing-state.md
+│   │   │   ├── PROMPT-Backtracking-and-Combinatorial-Search.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-backtracking-puzzle-solver.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 20-Greedy-Algorithms-and-Optimization/
+│   │   │   ├── 01-greedy-algorithm-fundamentals.md
+│   │   │   ├── 02-greedy-choice-property-and-correctness.md
+│   │   │   ├── 03-interval-scheduling-and-activity-selection.md
+│   │   │   ├── 04-jump-game-and-reachability-patterns.md
+│   │   │   ├── 05-gas-station-and-circular-optimization-problems.md
+│   │   │   ├── 06-huffman-coding-and-greedy-construction.md
+│   │   │   ├── 07-proving-or-disproving-a-greedy-strategy.md
+│   │   │   ├── 08-greedy-vs-dynamic-programming.md
+│   │   │   ├── 09-exchange-arguments-stays-ahead-and-cut-property.md
+│   │   │   ├── 10-sorting-based-greedy-and-resource-assignment.md
+│   │   │   ├── 11-heap-assisted-greedy-and-task-scheduling.md
+│   │   │   ├── 12-greedy-failure-counterexamples-and-dp-alternatives.md
+│   │   │   ├── PROMPT-Greedy-Algorithms-and-Optimization.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-interval-scheduling-optimizer.md
+│   │   │   │   ├── 02-resource-allocation-planner.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 21-Dynamic-Programming-Foundations-and-Core-Patterns/
+│   │   │   ├── 01-what-dynamic-programming-is.md
+│   │   │   ├── 02-state-transition-and-base-case-design.md
+│   │   │   ├── 03-memoization-vs-tabulation.md
+│   │   │   ├── 04-one-dimensional-dp-patterns.md
+│   │   │   ├── 05-climbing-stairs-house-robber-and-min-cost-path.md
+│   │   │   ├── 06-two-dimensional-dp-patterns.md
+│   │   │   ├── 07-knapsack-and-subset-sum.md
+│   │   │   ├── 08-zero-one-knapsack-update-order-and-subset-sum.md
+│   │   │   ├── 09-unbounded-knapsack-and-coin-change.md
+│   │   │   ├── 10-counting-vs-minimization-and-order-of-combinations.md
+│   │   │   ├── 11-partition-equal-subset-and-target-sum.md
+│   │   │   ├── 12-grid-path-and-matrix-dp.md
+│   │   │   ├── 13-edit-distance-and-sequence-alignment.md
+│   │   │   ├── 14-longest-common-subsequence-and-longest-common-substring.md
+│   │   │   ├── 15-longest-increasing-subsequence.md
+│   │   │   ├── 16-lis-quadratic-dp-and-binary-search-optimization.md
+│   │   │   ├── 17-reconstructing-optimal-solutions-and-parent-pointers.md
+│   │   │   ├── 18-space-optimization-in-dynamic-programming.md
+│   │   │   ├── 19-state-machine-dp-stock-trading-and-maximum-profit.md
+│   │   │   ├── 20-palindrome-dp-and-minimum-cuts.md
+│   │   │   ├── 21-word-break-and-segmentation-dp.md
+│   │   │   ├── 22-impossible-states-infinity-and-overflow-awareness.md
+│   │   │   ├── PROMPT-Dynamic-Programming-Foundations-and-Core-Patterns.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-fuzzy-text-matcher.md
+│   │   │   │   ├── 02-dynamic-programming-pattern-library.md
+│   │   │   │   ├── 03-dp-recurrence-derivation-and-brute-force-validation.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 23-Advanced-Dynamic-Programming-and-State-Space-Optimization/
+│   │   │   ├── 01-interval-and-partition-dp.md
+│   │   │   ├── 02-tree-dynamic-programming.md
+│   │   │   ├── 03-rerooting-dp-and-all-node-answers.md
+│   │   │   ├── 04-bitmask-dynamic-programming-introduction.md
+│   │   │   ├── 05-bitmask-dynamic-programming.md
+│   │   │   ├── 06-digit-dp-tight-leading-zero-and-state-design.md
+│   │   │   ├── 07-dag-dynamic-programming.md
+│   │   │   ├── 08-game-theory-state-minimax-and-memoization.md
+│   │   │   ├── 09-multidimensional-resource-constrained-dp.md
+│   │   │   ├── 10-dp-with-monotonic-queue-and-binary-search.md
+│   │   │   ├── 11-divide-and-conquer-dp-optimization-awareness.md
+│   │   │   ├── 12-convex-hull-trick-awareness-and-preconditions.md
+│   │   │   ├── PROMPT-Advanced-Dynamic-Programming-and-State-Space-Optimization.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-advanced-dp-state-design-and-oracle-lab.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   └── 28-Advanced-Problem-Solving-Patterns-and-Hybrid-Algorithms/
+│   │       ├── 01-meet-in-the-middle.md
+│   │       ├── 02-randomized-algorithms-and-hashing-tradeoffs.md
+│   │       ├── 03-game-theory-minimax-and-game-dp.md
+│   │       ├── 04-reservoir-sampling-and-fisher-yates-shuffle.md
+│   │       ├── 05-choosing-between-greedy-dp-and-backtracking.md
+│   │       ├── 06-reducing-one-problem-to-a-known-pattern.md
+│   │       ├── 07-approximating-and-bounding-complexity.md
+│   │       ├── 08-problem-reduction-and-transforming-objectives.md
+│   │       ├── 09-offline-query-processing-and-sort-by-events.md
+│   │       ├── 10-heap-plus-hash-map-and-lazy-deletion.md
+│   │       ├── 11-sliding-window-plus-monotonic-deque.md
+│   │       ├── 12-prefix-sum-plus-hashing-and-binary-search.md
+│   │       ├── 13-binary-search-plus-greedy-feasibility.md
+│   │       ├── 14-sorting-plus-two-pointers-and-interval-sweep.md
+│   │       ├── 15-graph-plus-bitmask-state-search.md
+│   │       ├── 16-trie-plus-dfs-backtracking.md
+│   │       ├── 17-dynamic-programming-plus-binary-search-and-graph-topology.md
+│   │       ├── 18-branch-and-bound-vs-backtracking.md
+│   │       ├── 19-computationally-hard-problem-families-and-exact-solution-limitations.md
+│   │       ├── 20-p-np-np-hard-np-complete-and-polynomial-time-reductions.md
+│   │       ├── 21-approximation-algorithms-guarantees-and-heuristic-tradeoffs.md
+│   │       ├── PROMPT-Advanced-Problem-Solving-Patterns-and-Hybrid-Algorithms.md
+│   │       ├── Projects/
+│   │       │   ├── 01-mixed-pattern-challenge-set.md
+│   │       │   ├── 02-hybrid-pattern-transfer-challenge.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── pattern-and-prerequisite-map.md
+│   │       └── practice-questions.md
+│   ├── Category 6 — Specialized Mathematical, Bitwise and String Algorithms/
+│   │   ├── 22-Bit-Manipulation-and-Bitwise-Algorithms/
+│   │   │   ├── 01-binary-representation-and-bitwise-operators.md
+│   │   │   ├── 02-bit-masks-and-bit-flags.md
+│   │   │   ├── 03-setting-clearing-toggling-and-checking-bits.md
+│   │   │   ├── 04-shifts-and-integer-bit-properties.md
+│   │   │   ├── 05-counting-set-bits-and-hamming-weight.md
+│   │   │   ├── 06-xor-patterns-and-single-number-problems.md
+│   │   │   ├── 07-subsets-using-bitmasks.md
+│   │   │   ├── 08-bitsets-bitmaps-and-set-operations.md
+│   │   │   ├── 09-bit-tricks-and-common-interview-patterns.md
+│   │   │   ├── 10-bit-manipulation-correctness-and-edge-cases.md
+│   │   │   ├── 11-python-unbounded-integers-and-fixed-width-masks.md
+│   │   │   ├── 12-submask-enumeration-and-bitwise-trie-preview.md
+│   │   │   ├── PROMPT-Bit-Manipulation-and-Bitwise-Algorithms.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-bitwise-utility-library.md
+│   │   │   │   ├── 02-subset-enumeration-toolkit.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 26-String-Algorithms-and-Text-Search/
+│   │   │   ├── 01-string-matching-fundamentals.md
+│   │   │   ├── 02-kmp-and-prefix-function.md
+│   │   │   ├── 03-z-algorithm.md
+│   │   │   ├── 04-rolling-hash-and-rabin-karp.md
+│   │   │   ├── 05-rabin-karp-and-multi-pattern-hashing.md
+│   │   │   ├── 06-manacher-and-palindromic-substrings.md
+│   │   │   ├── 07-aho-corasick-multi-pattern-search.md
+│   │   │   ├── 08-suffix-arrays-and-suffix-trees-introduction.md
+│   │   │   ├── 09-longest-common-prefix-and-string-dp-links.md
+│   │   │   ├── 10-text-processing-for-logs-and-tokenization.md
+│   │   │   ├── 11-rolling-hash-collision-verification-and-double-hashing.md
+│   │   │   ├── 12-string-periodicity-borders-and-repeated-patterns.md
+│   │   │   ├── 13-suffix-array-lcp-construction-awareness.md
+│   │   │   ├── 14-automata-based-matching-and-tokenization-boundaries.md
+│   │   │   ├── PROMPT-String-Algorithms-and-Text-Search.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-substring-search-engine-benchmark.md
+│   │   │   │   ├── 02-log-pattern-scanner-with-aho-corasick.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   └── 27-Math-Number-Theory-Combinatorics-and-Geometry/
+│   │       ├── 01-gcd-lcm-and-euclidean-algorithm.md
+│   │       ├── 02-primes-and-sieve-of-eratosthenes.md
+│   │       ├── 03-modular-arithmetic-and-fast-exponentiation.md
+│   │       ├── 04-combinatorics-nCr-and-counting-with-modulo.md
+│   │       ├── 05-probability-and-expected-value-for-interviews.md
+│   │       ├── 06-modular-inverses-and-primality-assumptions.md
+│   │       ├── 07-prime-factorization-and-divisor-enumeration.md
+│   │       ├── 08-integer-square-root-and-overflow-aware-arithmetic.md
+│   │       ├── 09-inclusion-exclusion-and-counting-complements.md
+│   │       ├── 10-basic-computational-geometry-and-line-sweep.md
+│   │       ├── 11-convex-hull-and-closest-pair-introduction.md
+│   │       ├── 12-orientation-cross-product-and-segment-intersection.md
+│   │       ├── PROMPT-Math-Number-Theory-Combinatorics-and-Geometry.md
+│   │       ├── Projects/
+│   │       │   ├── 01-number-theory-toolkit.md
+│   │       │   ├── 02-geometry-problem-set.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── pattern-and-prerequisite-map.md
+│   │       └── practice-questions.md
+│   ├── Category 7 — Applied DSA for Data, Systems and AI Engineering/
+│   │   ├── 29-Probabilistic-Streaming-and-Advanced-Data-Structures/
+│   │   │   ├── 01-why-approximate-data-structures-exist.md
+│   │   │   ├── 02-bloom-filter-and-counting-bloom-filter.md
+│   │   │   ├── 03-cuckoo-filters-and-deletion-tradeoffs.md
+│   │   │   ├── 04-count-min-sketch-and-frequency-estimation.md
+│   │   │   ├── 05-hyperloglog-and-cardinality-estimation.md
+│   │   │   ├── 06-quantile-sketches-tdigest-and-kll-intuition.md
+│   │   │   ├── 07-skip-lists.md
+│   │   │   ├── 08-cuckoo-and-open-addressing-hash-tables.md
+│   │   │   ├── 09-consistent-hashing-and-hash-rings.md
+│   │   │   ├── 10-heavy-hitters-and-streaming-algorithms.md
+│   │   │   ├── 11-sliding-window-statistics-over-streams.md
+│   │   │   ├── 12-reservoir-sampling-for-unbounded-streams.md
+│   │   │   ├── 13-bitmap-and-compressed-bitmap-use-cases.md
+│   │   │   ├── 14-sliding-window-expiration-and-event-time-intuition.md
+│   │   │   ├── 15-error-bounds-mergeability-and-memory-budgeting.md
+│   │   │   ├── PROMPT-Probabilistic-Streaming-and-Advanced-Data-Structures.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-bloom-filter-deduplicator.md
+│   │   │   │   ├── 02-streaming-analytics-sketch-library.md
+│   │   │   │   ├── 03-consistent-hash-ring-simulator.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 30-Storage-Engine-Indexing-and-Large-Scale-Data-Algorithms/
+│   │   │   ├── 01-memory-hierarchy-and-io-cost-model.md
+│   │   │   ├── 02-b-trees-and-b-plus-trees.md
+│   │   │   ├── 03-lsm-trees-memtables-and-compaction.md
+│   │   │   ├── 04-external-merge-sort.md
+│   │   │   ├── 05-hash-joins-sort-merge-joins-and-nested-loops.md
+│   │   │   ├── 06-partitioning-sharding-and-skew-handling.md
+│   │   │   ├── 07-columnar-encoding-run-length-and-dictionary.md
+│   │   │   ├── 08-mapreduce-style-algorithm-design.md
+│   │   │   ├── 09-inverted-indexes-postings-lists-and-intersection.md
+│   │   │   ├── 10-merkle-trees-and-integrity-comparison.md
+│   │   │   ├── 11-partitioned-hash-aggregation-and-spill-handling.md
+│   │   │   ├── 12-external-memory-algorithms-and-io-aware-complexity.md
+│   │   │   ├── 13-compression-vs-query-speed-and-write-amplification.md
+│   │   │   ├── PROMPT-Storage-Engine-Indexing-and-Large-Scale-Data-Algorithms.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-mini-lsm-key-value-store.md
+│   │   │   │   ├── 02-external-sort-for-large-files.md
+│   │   │   │   ├── 03-join-algorithm-comparison.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 31-Similarity-Search-Retrieval-and-AI-Algorithms/
+│   │   │   ├── 01-nearest-neighbor-search-fundamentals.md
+│   │   │   ├── 02-distance-metrics-cosine-dot-product-and-l2.md
+│   │   │   ├── 03-kd-trees-and-ball-trees.md
+│   │   │   ├── 04-minhash-and-jaccard-similarity.md
+│   │   │   ├── 05-locality-sensitive-hashing.md
+│   │   │   ├── 06-hnsw-and-graph-based-ann-search.md
+│   │   │   ├── 07-inverted-file-index-ivf-and-clustering-for-ann.md
+│   │   │   ├── 08-product-quantization-pq-and-compressed-vector-search.md
+│   │   │   ├── 09-top-k-retrieval-and-reranking-with-heaps.md
+│   │   │   ├── 10-sparse-matrix-operations-coo-csr-csc-and-nonzero-complexity.md
+│   │   │   ├── 11-bm25-and-postings-merge-algorithm-intuition.md
+│   │   │   ├── 12-hybrid-retrieval-and-reciprocal-rank-fusion.md
+│   │   │   ├── 13-graph-traversal-and-pagerank-for-knowledge-retrieval.md
+│   │   │   ├── 14-beam-search-and-constrained-decoding.md
+│   │   │   ├── 15-tokenizer-merge-algorithms-and-priority-queue-intuition.md
+│   │   │   ├── 16-top-k-top-p-and-seeded-sampling.md
+│   │   │   ├── 17-recall-latency-memory-benchmark-methodology.md
+│   │   │   ├── PROMPT-Similarity-Search-Retrieval-and-AI-Algorithms.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-mini-vector-search-engine.md
+│   │   │   │   ├── 02-retrieval-quality-vs-cost-benchmark.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   └── 32-Applied-AI-Agent-Scheduling-and-Resource-Algorithms/
+│   │       ├── 01-dag-scheduling-and-task-planning-search.md
+│   │       ├── 02-rate-limiting-token-bucket-and-leaky-bucket.md
+│   │       ├── 03-agent-workflow-graphs-and-state-machines.md
+│   │       ├── 04-caching-and-memoization-for-llm-applications.md
+│   │       ├── 05-monte-carlo-tree-search-intuition-and-exploration-exploitation.md
+│   │       ├── 06-priority-fairness-deadlines-and-starvation.md
+│   │       ├── 07-bin-packing-and-resource-allocation-heuristics.md
+│   │       ├── 08-batching-and-queue-scheduling-for-inference.md
+│   │       ├── 09-cache-eviction-and-reuse-under-memory-budgets.md
+│   │       ├── 10-graph-dependency-incremental-recomputation.md
+│   │       ├── 11-streaming-usage-metering-and-cost-aggregation.md
+│   │       ├── PROMPT-Applied-AI-Agent-Scheduling-and-Resource-Algorithms.md
+│   │       ├── Projects/
+│   │       │   ├── 01-agent-task-dag-scheduler.md
+│   │       │   ├── 02-rate-limiter-and-llm-request-queue.md
+│   │       │   ├── 03-bounded-agent-scheduler-and-fairness-test.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── pattern-and-prerequisite-map.md
+│   │       └── practice-questions.md
+│   ├── Category 8 — Interview Preparation, Practice and Integrated Capstones/
+│   │   ├── 33-Interview-Pattern-Recognition-and-Constraint-Driven-Selection/
+│   │   │   ├── 01-pattern-recognition-and-problem-classification.md
+│   │   │   ├── 02-pattern-recognition-drills.md
+│   │   │   ├── 03-reading-constraints-and-estimating-feasible-complexity.md
+│   │   │   ├── 04-problem-signals-vs-proof-and-false-pattern-matches.md
+│   │   │   ├── 05-arrays-strings-and-hashing-pattern-selection.md
+│   │   │   ├── 06-contiguous-window-vs-prefix-sum-vs-kadane.md
+│   │   │   ├── 07-pattern-selection-for-sorted-and-monotone-search.md
+│   │   │   ├── 08-linked-list-stack-queue-and-heap-pattern-selection.md
+│   │   │   ├── 09-tree-graph-and-state-space-pattern-selection.md
+│   │   │   ├── 10-greedy-vs-backtracking-vs-dp-decision-framework.md
+│   │   │   ├── 11-brute-force-to-optimized-solution-derivation.md
+│   │   │   ├── 12-repeated-computation-and-preprocessing-tradeoffs.md
+│   │   │   ├── 13-correctness-and-invariant-defense-drills.md
+│   │   │   ├── 14-combined-pattern-selection-and-transfer.md
+│   │   │   ├── 15-followup-constraints-that-invalidate-the-original-solution.md
+│   │   │   ├── PROMPT-Interview-Pattern-Recognition-and-Constraint-Driven-Selection.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-pattern-recognition-practice-engine.md
+│   │   │   │   ├── 02-untagged-pattern-classification-and-counterexample-drill.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 34-Online-Assessments-and-Implementation-Debugging/
+│   │   │   ├── 01-online-assessment-formats-and-platform-specific-rules.md
+│   │   │   ├── 02-stdin-stdout-parsing-and-multiple-test-cases.md
+│   │   │   ├── 03-function-only-vs-standalone-program-submissions.md
+│   │   │   ├── 04-time-budget-and-question-triage.md
+│   │   │   ├── 05-hidden-test-case-strategy-and-boundary-inputs.md
+│   │   │   ├── 06-common-python-index-mutation-and-aliasing-bugs.md
+│   │   │   ├── 07-recursion-depth-and-memory-limit-debugging.md
+│   │   │   ├── 08-off-by-one-and-infinite-loop-debugging.md
+│   │   │   ├── 09-graph-visited-state-and-dp-initialization-bugs.md
+│   │   │   ├── 10-differential-testing-with-small-brute-force-oracles.md
+│   │   │   ├── 11-randomized-and-adversarial-test-generation.md
+│   │   │   ├── 12-debugging-time-limit-and-memory-limit-exceeded.md
+│   │   │   ├── 13-timed-coding-practice-strategy.md
+│   │   │   ├── 14-honest-assessment-rules-and-no-unauthorized-assistance.md
+│   │   │   ├── PROMPT-Online-Assessments-and-Implementation-Debugging.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-timed-online-assessment-with-hidden-tests.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 35-Live-Coding-Interviews-and-Follow-Up-Variations/
+│   │   │   ├── 01-mock-interview-routine.md
+│   │   │   ├── 02-think-aloud-without-narrating-every-keystroke.md
+│   │   │   ├── 03-clarifying-ambiguous-requirements-and-constraints.md
+│   │   │   ├── 04-explaining-brute-force-and-alternative-approaches.md
+│   │   │   ├── 05-interview-time-boxing-and-hint-recovery.md
+│   │   │   ├── 06-coding-without-autocomplete-or-execution-when-required.md
+│   │   │   ├── 07-dry-runs-and-counterexamples-under-pressure.md
+│   │   │   ├── 08-followups-changing-input-size-or-memory-budget.md
+│   │   │   ├── 09-followups-streaming-online-and-dynamic-updates.md
+│   │   │   ├── 10-followups-duplicates-negative-values-and-ordering.md
+│   │   │   ├── 11-followups-reconstructing-solutions-and-reporting-all-answers.md
+│   │   │   ├── 12-followups-generalizing-one-pattern-to-another.md
+│   │   │   ├── 13-communicating-uncertainty-and-partial-correctness.md
+│   │   │   ├── PROMPT-Live-Coding-Interviews-and-Follow-Up-Variations.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-live-mock-with-adversarial-followups.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 36-Company-and-Role-Specific-Interview-Preparation/
+│   │   │   ├── 01-interview-process-verification-and-recruiter-questions.md
+│   │   │   ├── 02-big-tech-and-product-company-preparation.md
+│   │   │   ├── 03-gcc-and-global-enterprise-technical-coding-preparation.md
+│   │   │   ├── 04-private-bank-fintech-and-risk-engineering-preparation.md
+│   │   │   ├── 05-big-four-consulting-and-it-services-preparation.md
+│   │   │   ├── 06-startup-and-practical-engineering-coding-preparation.md
+│   │   │   ├── 07-ai-ml-and-applied-ai-coding-preparation.md
+│   │   │   ├── 08-backend-data-platform-and-infrastructure-preparation.md
+│   │   │   ├── 09-role-seniority-and-difficulty-calibration.md
+│   │   │   ├── 10-machine-coding-vs-dsa-vs-system-design-boundaries.md
+│   │   │   ├── 11-ai-assisted-assessments-and-employer-permission.md
+│   │   │   ├── 12-source-dated-company-question-research-and-evidence-limits.md
+│   │   │   ├── 13-individual-gap-analysis-and-targeted-practice-plan.md
+│   │   │   ├── PROMPT-Company-and-Role-Specific-Interview-Preparation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-role-specific-interview-preparation-dossier.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   ├── 37-Interview-Practice-Bank-Spaced-Repetition-and-Mixed-Problems/
+│   │   │   ├── 01-spaced-repetition-practice-system.md
+│   │   │   ├── 02-reviewing-failed-solutions-and-error-patterns.md
+│   │   │   ├── 03-question-bank-taxonomy-primary-and-secondary-pattern-tags.md
+│   │   │   ├── 04-guided-to-independent-practice-and-fading-hints.md
+│   │   │   ├── 05-interleaved-untagged-mixed-topic-practice.md
+│   │   │   ├── 06-solving-mixed-topic-problems-under-time-limits.md
+│   │   │   ├── 07-advanced-interview-question-bank.md
+│   │   │   ├── 08-difficulty-calibration-and-progressive-sets.md
+│   │   │   ├── 09-review-scheduling-and-error-category-remediation.md
+│   │   │   ├── 10-independent-re-solve-and-transfer-verification.md
+│   │   │   ├── 11-unseen-holdout-and-contamination-control.md
+│   │   │   ├── 12-problem-source-licensing-and-original-question-design.md
+│   │   │   ├── PROMPT-Interview-Practice-Bank-Spaced-Repetition-and-Mixed-Problems.md
+│   │   │   ├── Practice_Bank/
+│   │   │   │   ├── 01-Arrays-Strings-and-Hashing/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-025-problem-slots.md
+│   │   │   │   │   ├── hard-010-problem-slots.md
+│   │   │   │   │   ├── medium-045-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 02-Two-Pointers-Sliding-Windows-and-Prefix-Sums/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-015-problem-slots.md
+│   │   │   │   │   ├── hard-010-problem-slots.md
+│   │   │   │   │   ├── medium-035-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 03-Binary-Search/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-008-problem-slots.md
+│   │   │   │   │   ├── hard-005-problem-slots.md
+│   │   │   │   │   ├── medium-022-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 04-Sorting-Intervals-and-Greedy/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-012-problem-slots.md
+│   │   │   │   │   ├── hard-007-problem-slots.md
+│   │   │   │   │   ├── medium-026-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 05-Linked-Lists/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-010-problem-slots.md
+│   │   │   │   │   ├── hard-003-problem-slots.md
+│   │   │   │   │   ├── medium-017-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 06-Stacks-and-Queues/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-010-problem-slots.md
+│   │   │   │   │   ├── hard-005-problem-slots.md
+│   │   │   │   │   ├── medium-020-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 07-Trees-and-Tries/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-015-problem-slots.md
+│   │   │   │   │   ├── hard-010-problem-slots.md
+│   │   │   │   │   ├── medium-035-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 08-Heaps-and-Priority-Queues/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-007-problem-slots.md
+│   │   │   │   │   ├── hard-005-problem-slots.md
+│   │   │   │   │   ├── medium-018-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 09-Graphs-and-Union-Find/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-013-problem-slots.md
+│   │   │   │   │   ├── hard-012-problem-slots.md
+│   │   │   │   │   ├── medium-035-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 10-Recursion-and-Backtracking/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-008-problem-slots.md
+│   │   │   │   │   ├── hard-005-problem-slots.md
+│   │   │   │   │   ├── medium-022-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 11-Dynamic-Programming/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-012-problem-slots.md
+│   │   │   │   │   ├── hard-015-problem-slots.md
+│   │   │   │   │   ├── medium-043-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 12-Bit-Manipulation-and-Mathematics/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-008-problem-slots.md
+│   │   │   │   │   ├── hard-003-problem-slots.md
+│   │   │   │   │   ├── medium-014-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── 13-Advanced-and-Mixed-Patterns/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── easy-007-problem-slots.md
+│   │   │   │   │   ├── hard-010-problem-slots.md
+│   │   │   │   │   ├── medium-018-problem-slots.md
+│   │   │   │   │   └── pattern-coverage-and-review-log.md
+│   │   │   │   ├── README.md
+│   │   │   │   ├── holdout-selection-and-assessment-rules.md
+│   │   │   │   └── problem-id-registry-and-source-manifest.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-practice-log-first-50-problems.md
+│   │   │   │   ├── 02-advanced-problem-solving-portfolio.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── pattern-and-prerequisite-map.md
+│   │   │   └── practice-questions.md
+│   │   └── 38-DSA-Capstones-and-Final-Interview-Readiness/
+│   │       ├── 01-capstone-requirements-and-success-criteria.md
+│   │       ├── 02-building-a-reusable-dsa-algorithm-toolkit.md
+│   │       ├── 03-benchmarking-and-complexity-validation.md
+│   │       ├── 04-weekly-mock-interview-and-review-cycle.md
+│   │       ├── 05-final-readiness-assessment.md
+│   │       ├── 06-gaps-remediation-and-revision-plan.md
+│   │       ├── 07-final-project-documentation-and-demonstration.md
+│   │       ├── 08-system-design-bridge-from-dsa-to-architecture.md
+│   │       ├── 09-final-unseen-mixed-assessment-and-followup-defense.md
+│   │       ├── 10-baseline-vs-optimized-solution-evidence-and-complexity-audit.md
+│   │       ├── 11-interview-readiness-by-role-and-difficulty.md
+│   │       ├── 12-post-assessment-remediation-and-retest.md
+│   │       ├── Assessment_Pack/
+│   │       │   ├── README.md
+│   │       │   ├── core-topic-gate-schedule.md
+│   │       │   ├── diagnostic-baseline.md
+│   │       │   ├── followup-variation-bank.md
+│   │       │   ├── live-mock-interview-blueprints.md
+│   │       │   ├── online-assessment-blueprints.md
+│   │       │   ├── readiness-evidence-and-retest-log.md
+│   │       │   ├── role-specific-mock-selection.md
+│   │       │   └── untagged-mixed-assessment-blueprints.md
+│   │       ├── PROMPT-DSA-Capstones-and-Final-Interview-Readiness.md
+│   │       ├── Projects/
+│   │       │   ├── 01-dsa-algorithm-toolkit-capstone.md
+│   │       │   ├── 02-final-timed-interview-simulation.md
+│   │       │   ├── 03-applied-dsa-capstone-and-role-specific-technical-defense.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── pattern-and-prerequisite-map.md
+│   │       └── practice-questions.md
 │   ├── README.md
 │   ├── core-advanced-and-specialist-boundaries.md
 │   ├── curriculum-map.md
