@@ -1025,43 +1025,118 @@
 │   │   │   ├── PROMPT-Overview.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-learning-environment-smoke-test.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── stage-bootstrap-acceptance-criteria.md
 │   │   │   ├── README.md
+│   │   │   ├── core-conditional-elective-and-revisit-matrix.md
 │   │   │   ├── learning-plan.md
+│   │   │   ├── ordered-prerequisite-and-downstream-handoff-map.md
 │   │   │   ├── prerequisites-and-success-criteria.md
+│   │   │   ├── sandbox-budget-data-rights-and-cleanup-policy.md
+│   │   │   ├── source-and-tool-version-register.md
+│   │   │   ├── stage-exit-assessment-and-remediation.md
 │   │   │   └── tools-and-environment-setup.md
 │   │   ├── 01-Machine-Learning-Fundamentals-and-Problem-Framing/
-│   │   │   ├── 01-rules-vs-machine-learning-and-ai-ml-dl.md
-│   │   │   ├── 02-learning-paradigms-and-task-types.md
-│   │   │   ├── 03-features-labels-parameters-and-hyperparameters.md
-│   │   │   ├── 04-training-inference-and-generalization.md
-│   │   │   ├── 05-batch-online-and-incremental-learning.md
-│   │   │   ├── 06-parametric-vs-nonparametric-and-generative-vs-discriminative-models.md
-│   │   │   ├── 07-business-problem-framing-baselines-and-success-metrics.md
-│   │   │   ├── 08-ml-lifecycle-and-when-not-to-use-ml.md
+│   │   │   ├── 01-define-target-population-observation-unit-and-prediction-time.md
+│   │   │   ├── 02-rules-vs-machine-learning-and-ai-ml-dl.md
+│   │   │   ├── 03-learning-paradigms-and-task-types.md
+│   │   │   ├── 04-features-labels-parameters-and-hyperparameters.md
+│   │   │   ├── 05-training-inference-and-generalization.md
+│   │   │   ├── 06-batch-online-and-incremental-learning.md
+│   │   │   ├── 07-parametric-vs-nonparametric-and-generative-vs-discriminative-models.md
+│   │   │   ├── 08-business-problem-framing-baselines-and-success-metrics.md
+│   │   │   ├── 09-ml-lifecycle-and-when-not-to-use-ml.md
+│   │   │   ├── 10-supervised-unsupervised-semi-supervised-self-supervised-and-rl-boundaries.md
+│   │   │   ├── 11-prediction-vs-decision-and-cost-of-errors.md
 │   │   │   ├── PROMPT-Machine-Learning-Fundamentals-and-Problem-Framing.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-ml-problem-framing-and-baseline.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 02-Data-Understanding-EDA-and-Data-Quality/
-│   │   │   ├── 01-dataset-structure-and-variable-types.md
-│   │   │   ├── 02-univariate-eda.md
-│   │   │   ├── 03-bivariate-and-multivariate-eda.md
-│   │   │   ├── 04-missing-data-duplicates-and-invalid-values.md
-│   │   │   ├── 05-outlier-investigation.md
-│   │   │   ├── 06-target-distribution-and-class-imbalance-diagnosis.md
-│   │   │   ├── 07-sampling-bias-representativeness-and-correlation-pitfalls.md
-│   │   │   ├── 08-dataset-shift-and-data-quality-validation.md
-│   │   │   ├── 09-data-dictionaries-and-dataset-documentation.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 02-ML-Scientific-Python-and-Estimator-Workflow/
+│   │   │   ├── 01-numpy-pandas-and-scipy-array-table-workflow.md
+│   │   │   ├── 02-scikit-learn-estimator-fit-predict-predict-proba-and-transform.md
+│   │   │   ├── 03-notebook-to-script-and-reusable-functions.md
+│   │   │   ├── 04-synthetic-datasets-and-builtin-dataset-loaders.md
+│   │   │   ├── 05-dataset-licenses-and-safe-local-environment.md
+│   │   │   ├── PROMPT-ML-Scientific-Python-and-Estimator-Workflow.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-reproducible-scikit-learn-smoke-test.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 03-Experiment-Tracking-and-Reproducibility-Basics/
+│   │   │   ├── 01-why-experiments-fail-to-reproduce-and-random-seeds.md
+│   │   │   ├── 02-dataset-snapshots-and-code-config-versioning-basics.md
+│   │   │   ├── 03-tracking-runs-with-a-simple-logger-and-experiment-reports.md
+│   │   │   ├── 04-systematic-run-comparison-and-avoiding-cherry-picking.md
+│   │   │   ├── 05-environment-lock-and-dataset-hash.md
+│   │   │   ├── 06-split-manifest-and-run-id.md
+│   │   │   ├── 07-repeat-seeds-and-variance-of-results.md
+│   │   │   ├── PROMPT-Experiment-Tracking-and-Reproducibility-Basics.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-tracked-experiment-suite.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 04-Dataset-Splitting-Leakage-and-Baseline-Protocol/
+│   │   │   ├── 01-prediction-time-and-label-availability-contract.md
+│   │   │   ├── 02-random-stratified-group-and-temporal-holdout.md
+│   │   │   ├── 03-duplicate-entity-and-target-leakage-checks.md
+│   │   │   ├── 04-immutable-split-manifest-and-test-set-access-policy.md
+│   │   │   ├── 05-dummy-classification-and-regression-baselines.md
+│   │   │   ├── PROMPT-Dataset-Splitting-Leakage-and-Baseline-Protocol.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-leakage-safe-split-and-baseline-workbook.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 05-Data-Understanding-EDA-and-Data-Quality/
+│   │   │   ├── 01-dataset-provenance-license-consent-and-dataset-card.md
+│   │   │   ├── 02-train-only-eda-and-holdout-isolation.md
+│   │   │   ├── 03-dataset-structure-and-variable-types.md
+│   │   │   ├── 04-univariate-eda.md
+│   │   │   ├── 05-bivariate-and-multivariate-eda.md
+│   │   │   ├── 06-missing-data-duplicates-and-invalid-values.md
+│   │   │   ├── 07-outlier-investigation.md
+│   │   │   ├── 08-target-distribution-and-class-imbalance-diagnosis.md
+│   │   │   ├── 09-sampling-bias-representativeness-and-correlation-pitfalls.md
+│   │   │   ├── 10-dataset-shift-and-data-quality-validation.md
+│   │   │   ├── 11-data-dictionaries-and-dataset-documentation.md
+│   │   │   ├── 12-duplicate-entity-and-temporal-overlap-audit.md
 │   │   │   ├── PROMPT-Data-Understanding-EDA-and-Data-Quality.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-eda-and-data-quality-report.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 03-Data-Preprocessing-and-Feature-Engineering/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 06-Data-Preprocessing-and-Feature-Engineering/
 │   │   │   ├── 01-train-validation-test-and-splitting-strategies.md
 │   │   │   ├── 02-missing-value-imputation.md
 │   │   │   ├── 03-outlier-treatment-and-robust-transformations.md
@@ -1075,14 +1150,72 @@
 │   │   │   ├── 11-scikit-learn-pipelines-and-column-transformers.md
 │   │   │   ├── 12-data-leakage-and-training-serving-skew.md
 │   │   │   ├── 13-custom-transformers-and-feature-validation.md
+│   │   │   ├── 14-fit-transform-vs-transform-and-unseen-categories.md
+│   │   │   ├── 15-imputation-indicators-and-missingness-assumptions.md
+│   │   │   ├── 16-sparse-vs-dense-memory-and-column-dtypes.md
+│   │   │   ├── 17-target-encoding-out-of-fold-and-temporal-safety.md
 │   │   │   ├── PROMPT-Data-Preprocessing-and-Feature-Engineering.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-reusable-preprocessing-pipeline.md
 │   │   │   │   ├── 02-data-leakage-hunt.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 04-Regression-Algorithms/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 07-Model-Evaluation-and-Metrics/
+│   │   │   ├── 01-loss-vs-metric-vs-business-utility.md
+│   │   │   ├── 02-test-set-lock-and-metric-contract.md
+│   │   │   ├── 03-training-validation-and-test-performance.md
+│   │   │   ├── 04-confusion-matrix-and-the-limits-of-accuracy.md
+│   │   │   ├── 05-precision-recall-f1-and-averaging.md
+│   │   │   ├── 06-specificity-sensitivity-and-balanced-accuracy.md
+│   │   │   ├── 07-roc-auc-and-precision-recall-curves.md
+│   │   │   ├── 08-log-loss-and-probabilistic-scoring.md
+│   │   │   ├── 09-regression-metrics-and-mape-limitations.md
+│   │   │   ├── 10-subgroup-metrics-and-confidence-intervals.md
+│   │   │   ├── 11-metric-selection-for-business-outcomes.md
+│   │   │   ├── 12-mae-rmse-r2-and-baseline-comparison.md
+│   │   │   ├── 13-macro-micro-weighted-and-multilabel-metrics.md
+│   │   │   ├── 14-average-precision-vs-trapezoidal-pr-auc.md
+│   │   │   ├── 15-regression-and-classification-metric-edge-cases.md
+│   │   │   ├── PROMPT-Model-Evaluation-and-Metrics.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-metric-selection-and-evaluation-report.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 08-Generalization-and-Model-Selection/
+│   │   │   ├── 01-underfitting-overfitting-and-generalization-error.md
+│   │   │   ├── 02-bias-variance-tradeoff-in-practice.md
+│   │   │   ├── 03-cross-validation-fundamentals.md
+│   │   │   ├── 04-stratified-group-and-time-aware-validation.md
+│   │   │   ├── 05-grid-search-and-randomized-search.md
+│   │   │   ├── 06-learning-and-validation-curves.md
+│   │   │   ├── 07-pipelines-in-cross-validation-and-leakage-safe-tuning.md
+│   │   │   ├── 08-holdout-vs-cross-validation-and-repeated-splits.md
+│   │   │   ├── 09-early-stopping-validation-only.md
+│   │   │   ├── 10-final-refit-and-one-time-holdout-evaluation.md
+│   │   │   ├── PROMPT-Generalization-and-Model-Selection.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-diagnose-an-overfit-model.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 09-Regression-Algorithms/
 │   │   │   ├── 01-regression-baselines.md
 │   │   │   ├── 02-linear-regression-and-assumptions.md
 │   │   │   ├── 03-coefficients-intercepts-and-residual-analysis.md
@@ -1093,59 +1226,52 @@
 │   │   │   ├── 08-generalized-linear-models-for-count-and-skewed-targets.md
 │   │   │   ├── 09-log-ordinal-and-bounded-target-handling.md
 │   │   │   ├── 10-quantile-regression-and-prediction-intervals.md
+│   │   │   ├── 11-ordinary-least-squares-qr-svd-and-sklearn-linearregression.md
+│   │   │   ├── 12-sgd-regression-and-online-updates.md
+│   │   │   ├── 13-knn-regression.md
+│   │   │   ├── 14-support-vector-regression-and-epsilon-insensitive-loss.md
+│   │   │   ├── 15-poisson-gamma-and-tweedie-regression-links.md
+│   │   │   ├── 16-regression-tree-handoff-to-ensemble-module.md
 │   │   │   ├── PROMPT-Regression-Algorithms.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-regression-model-benchmark.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── 02-linear-ridge-and-knn-regression-from-scratch-vs-library.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 05-Classification-Algorithms/
-│   │   │   ├── 01-binary-multiclass-and-multilabel-classification.md
-│   │   │   ├── 02-logistic-regression-and-decision-boundaries.md
-│   │   │   ├── 03-multiclass-strategies-and-softmax.md
-│   │   │   ├── 04-probability-scores-and-default-thresholds.md
-│   │   │   ├── 05-knn-distance-metrics-and-feature-scaling.md
-│   │   │   ├── 06-naive-bayes-and-conditional-independence.md
-│   │   │   ├── 07-support-vector-machines-margins-and-kernels.md
-│   │   │   ├── 08-discriminant-analysis-lda-and-qda.md
-│   │   │   ├── 09-computational-cost-and-failure-modes-of-classical-algorithms.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 10-Classification-Algorithms/
+│   │   │   ├── 01-dummy-classifiers-and-prior-baselines.md
+│   │   │   ├── 02-binary-multiclass-and-multilabel-classification.md
+│   │   │   ├── 03-logistic-regression-and-decision-boundaries.md
+│   │   │   ├── 04-multiclass-strategies-and-softmax.md
+│   │   │   ├── 05-probability-scores-and-default-thresholds.md
+│   │   │   ├── 06-knn-distance-metrics-and-feature-scaling.md
+│   │   │   ├── 07-naive-bayes-and-conditional-independence.md
+│   │   │   ├── 08-support-vector-machines-margins-and-kernels.md
+│   │   │   ├── 09-discriminant-analysis-lda-and-qda.md
+│   │   │   ├── 10-computational-cost-and-failure-modes-of-classical-algorithms.md
+│   │   │   ├── 11-perceptron-and-linear-sgd-classifiers.md
+│   │   │   ├── 12-gaussian-multinomial-bernoulli-and-complement-naive-bayes.md
+│   │   │   ├── 13-linear-vs-rbf-svm-and-margin-scaling.md
+│   │   │   ├── 14-multilabel-one-vs-rest-and-multioutput-basics.md
 │   │   │   ├── PROMPT-Classification-Algorithms.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-classification-algorithm-comparison.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── 02-knn-and-naive-bayes-from-scratch-vs-library.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 06-Model-Evaluation-and-Metrics/
-│   │   │   ├── 01-training-validation-and-test-performance.md
-│   │   │   ├── 02-confusion-matrix-and-the-limits-of-accuracy.md
-│   │   │   ├── 03-precision-recall-f1-and-averaging.md
-│   │   │   ├── 04-specificity-sensitivity-and-balanced-accuracy.md
-│   │   │   ├── 05-roc-auc-and-precision-recall-curves.md
-│   │   │   ├── 06-log-loss-and-probabilistic-scoring.md
-│   │   │   ├── 07-regression-metrics-and-mape-limitations.md
-│   │   │   ├── 08-subgroup-metrics-and-confidence-intervals.md
-│   │   │   ├── 09-metric-selection-for-business-outcomes.md
-│   │   │   ├── PROMPT-Model-Evaluation-and-Metrics.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-metric-selection-and-evaluation-report.md
-│   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 07-Generalization-and-Model-Selection/
-│   │   │   ├── 01-underfitting-overfitting-and-generalization-error.md
-│   │   │   ├── 02-bias-variance-tradeoff-in-practice.md
-│   │   │   ├── 03-cross-validation-fundamentals.md
-│   │   │   ├── 04-stratified-group-and-time-aware-validation.md
-│   │   │   ├── 05-grid-search-and-randomized-search.md
-│   │   │   ├── 06-learning-and-validation-curves.md
-│   │   │   ├── 07-pipelines-in-cross-validation-and-leakage-safe-tuning.md
-│   │   │   ├── PROMPT-Generalization-and-Model-Selection.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-diagnose-an-overfit-model.md
-│   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 08-Trees-Ensembles-and-Gradient-Boosting/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 11-Trees-Ensembles-and-Gradient-Boosting/
 │   │   │   ├── 01-decision-tree-structure-and-splitting.md
 │   │   │   ├── 02-gini-entropy-information-gain-and-variance-reduction.md
 │   │   │   ├── 03-tree-depth-pruning-and-leaf-constraints.md
@@ -1158,13 +1284,24 @@
 │   │   │   ├── 10-monotonic-constraints-and-categorical-handling-in-boosting.md
 │   │   │   ├── 11-hyperparameter-tuning-and-missing-value-handling.md
 │   │   │   ├── 12-feature-importance-introduction.md
+│   │   │   ├── 13-cart-classification-and-regression-trees-from-scratch.md
+│   │   │   ├── 14-adaboost-and-exponential-loss.md
+│   │   │   ├── 15-histogram-gradient-boosting.md
+│   │   │   ├── 16-out-of-fold-stacking-and-blending-validation.md
+│   │   │   ├── 17-classical-ensemble-resource-and-inference-tradeoffs.md
 │   │   │   ├── PROMPT-Trees-Ensembles-and-Gradient-Boosting.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-tabular-model-benchmark.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── 02-decision-tree-and-adaboost-from-scratch.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 09-Unsupervised-Learning-and-Clustering/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 12-Unsupervised-Learning-and-Clustering/
 │   │   │   ├── 01-what-unsupervised-learning-can-establish.md
 │   │   │   ├── 02-k-means-initialization-and-cluster-count.md
 │   │   │   ├── 03-hierarchical-clustering-and-dendrograms.md
@@ -1172,13 +1309,40 @@
 │   │   │   ├── 05-gaussian-mixture-models-and-em-intuition.md
 │   │   │   ├── 06-clustering-metrics-and-stability.md
 │   │   │   ├── 07-cluster-interpretation-and-profiling.md
+│   │   │   ├── 08-kmeans-plus-plus-and-mini-batch-kmeans.md
+│   │   │   ├── 09-agglomerative-linkage-distance-and-scaling.md
+│   │   │   ├── 10-gaussian-mixture-em-covariance-and-convergence.md
+│   │   │   ├── 11-cluster-count-silhouette-and-stability-limitations.md
+│   │   │   ├── 12-spectral-clustering-and-mean-shift-awareness.md
 │   │   │   ├── PROMPT-Unsupervised-Learning-and-Clustering.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-customer-segmentation.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 10-Classical-NLP-and-Text-Classification/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 13-Dimensionality-Reduction-and-PCA-Foundations/
+│   │   │   ├── 01-variance-and-feature-scaling-revisit-from-math.md
+│   │   │   ├── 02-pca-fit-transform-and-explained-variance.md
+│   │   │   ├── 03-svd-based-pca-and-reconstruction.md
+│   │   │   ├── 04-truncated-svd-and-sparse-data-intuition.md
+│   │   │   ├── 05-pca-as-preprocessing-inside-cross-validation.md
+│   │   │   ├── PROMPT-Dimensionality-Reduction-and-PCA-Foundations.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-pca-from-math-to-sklearn.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 14-Classical-NLP-and-Text-Classification/
 │   │   │   ├── 01-text-normalization-and-cleaning.md
 │   │   │   ├── 02-tokenization-vocabulary-and-n-grams.md
 │   │   │   ├── 03-stop-words-stemming-and-lemmatization.md
@@ -1187,24 +1351,21 @@
 │   │   │   ├── 06-naive-bayes-logistic-regression-and-linear-svm-for-text.md
 │   │   │   ├── 07-text-evaluation-and-error-analysis.md
 │   │   │   ├── 08-rare-terms-vocabulary-drift-and-pipeline.md
+│   │   │   ├── 09-character-ngrams-and-oov-handling.md
+│   │   │   ├── 10-hashing-vectorizer-and-linear-online-text-models.md
+│   │   │   ├── 11-group-and-time-split-for-duplicate-text.md
 │   │   │   ├── PROMPT-Classical-NLP-and-Text-Classification.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-support-ticket-classifier-baseline.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 11-Experiment-Tracking-and-Reproducibility-Basics/
-│   │   │   ├── 01-why-experiments-fail-to-reproduce-and-random-seeds.md
-│   │   │   ├── 02-dataset-snapshots-and-code-config-versioning-basics.md
-│   │   │   ├── 03-tracking-runs-with-a-simple-logger-and-experiment-reports.md
-│   │   │   ├── 04-systematic-run-comparison-and-avoiding-cherry-picking.md
-│   │   │   ├── PROMPT-Experiment-Tracking-and-Reproducibility-Basics.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-tracked-experiment-suite.md
-│   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 12-Error-Analysis-Debugging-and-Model-Improvement/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 15-Error-Analysis-Debugging-and-Model-Improvement/
 │   │   │   ├── 01-confusion-matrix-driven-error-analysis.md
 │   │   │   ├── 02-false-positive-and-false-negative-inspection.md
 │   │   │   ├── 03-performance-slices-and-subgroups.md
@@ -1212,29 +1373,53 @@
 │   │   │   ├── 05-label-noise-and-data-errors.md
 │   │   │   ├── 06-data-centric-vs-model-centric-improvement.md
 │   │   │   ├── 07-ablation-studies-and-impact-prioritization.md
+│   │   │   ├── 08-slice-sample-size-and-uncertainty.md
+│   │   │   ├── 09-stress-tests-missingness-noise-and-out-of-distribution.md
+│   │   │   ├── 10-model-card-and-limitations-handoff.md
 │   │   │   ├── PROMPT-Error-Analysis-Debugging-and-Model-Improvement.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-error-analysis-and-improvement-report.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 13-Stage-5A-Capstone/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 16-Stage-5A-Capstone/
 │   │   │   ├── 01-end-to-end-classification-with-error-analysis.md
 │   │   │   ├── 02-foundation-capstone-and-reproducible-report.md
 │   │   │   ├── 03-stage-5a-readiness-assessment.md
+│   │   │   ├── 04-stage-exit-evidence-and-downstream-handoff.md
 │   │   │   ├── PROMPT-Stage-5A-Capstone.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-stage-integrated-implementation-and-evidence.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-standards-and-rubric.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   ├── project-standards-and-rubric.md
+│   │   │   └── source-and-section-register.md
 │   │   └── README.md
 │   ├── 02-Advanced Machine Learning/
 │   │   ├── 00-Stage-Overview/
 │   │   │   ├── PROMPT-Overview.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-advanced-experiment-design.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── stage-bootstrap-acceptance-criteria.md
 │   │   │   ├── README.md
+│   │   │   ├── core-conditional-elective-and-revisit-matrix.md
 │   │   │   ├── learning-plan.md
-│   │   │   └── prerequisites-and-exit-criteria.md
+│   │   │   ├── ordered-prerequisite-and-downstream-handoff-map.md
+│   │   │   ├── prerequisites-and-exit-criteria.md
+│   │   │   ├── sandbox-budget-data-rights-and-cleanup-policy.md
+│   │   │   ├── source-and-tool-version-register.md
+│   │   │   └── stage-exit-assessment-and-remediation.md
 │   │   ├── 01-Advanced-Validation-and-Model-Selection/
 │   │   │   ├── 01-nested-validation-and-selection-bias.md
 │   │   │   ├── 02-distribution-aware-validation-and-adversarial-validation.md
@@ -1242,13 +1427,98 @@
 │   │   │   ├── 04-compute-aware-search-and-multi-fidelity-tuning.md
 │   │   │   ├── 05-robustness-and-sensitivity-analysis.md
 │   │   │   ├── 06-comparing-models-across-folds-and-datasets.md
+│   │   │   ├── 07-nested-cv-inner-outer-split-design.md
+│   │   │   ├── 08-optuna-style-bayesian-search-and-pruning.md
+│   │   │   ├── 09-multiple-comparisons-and-paired-uncertainty.md
+│   │   │   ├── 10-grouped-temporal-nested-validation.md
 │   │   │   ├── PROMPT-Advanced-Validation-and-Model-Selection.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-compute-aware-model-selection.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 02-Probabilistic-Prediction-and-Uncertainty-in-Practice/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 02-Advanced-Kernel-Methods-and-Nonlinear-Models/
+│   │   │   ├── 01-kernel-ridge-regression.md
+│   │   │   ├── 02-kernel-trick-and-kernel-parameter-selection.md
+│   │   │   ├── 03-radial-basis-functions-and-nystrom-approximation.md
+│   │   │   ├── 04-generalized-additive-models-and-splines.md
+│   │   │   ├── 05-isotonic-and-monotonic-nonlinear-regression.md
+│   │   │   ├── PROMPT-Advanced-Kernel-Methods-and-Nonlinear-Models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-nonlinear-regression-and-kernel-benchmark.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 03-Advanced-Ensemble-Learning-and-Boosting/
+│   │   │   ├── 01-histogram-binning-and-regularization-in-boosting.md
+│   │   │   ├── 02-xgboost-lightgbm-catboost-objectives-and-categorical-strategies.md
+│   │   │   ├── 03-custom-objectives-and-metric-mismatch.md
+│   │   │   ├── 04-monotonic-and-interaction-constraints.md
+│   │   │   ├── 05-out-of-fold-stacking-with-diverse-base-models.md
+│   │   │   ├── 06-resource-aware-ensemble-pruning-and-distillation-awareness.md
+│   │   │   ├── PROMPT-Advanced-Ensemble-Learning-and-Boosting.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-advanced-tabular-boosting-benchmark.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 04-Probability-Calibration-and-Reliability/
+│   │   │   ├── 01-calibration-vs-discrimination.md
+│   │   │   ├── 02-reliability-diagrams-and-brier-score.md
+│   │   │   ├── 03-platt-scaling-and-temperature-scaling.md
+│   │   │   ├── 04-isotonic-regression-and-multiclass-calibration.md
+│   │   │   ├── 05-calibration-data-and-leakage-prevention.md
+│   │   │   ├── 06-calibration-intercept-slope-and-ece-limitations.md
+│   │   │   ├── 07-calibration-with-cross-validation-and-independent-test.md
+│   │   │   ├── 08-calibration-under-prevalence-shift.md
+│   │   │   ├── PROMPT-Probability-Calibration-and-Reliability.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-calibrated-risk-scoring-model.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 05-Imbalanced-Learning-and-Decision-Thresholds/
+│   │   │   ├── 01-rare-event-problem-framing.md
+│   │   │   ├── 02-class-weights-and-cost-sensitive-learning.md
+│   │   │   ├── 03-under-and-oversampling-and-smote-limitations.md
+│   │   │   ├── 04-resampling-inside-training-folds.md
+│   │   │   ├── 05-expected-cost-and-threshold-optimization.md
+│   │   │   ├── 06-alert-capacity-and-review-limits.md
+│   │   │   ├── 07-precision-recall-baseline-at-prevalence.md
+│   │   │   ├── 08-balanced-ensembles-and-focal-loss-awareness.md
+│   │   │   ├── 09-cost-matrix-and-capacity-constrained-decision.md
+│   │   │   ├── PROMPT-Imbalanced-Learning-and-Decision-Thresholds.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-rare-event-classification.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 06-Probabilistic-Prediction-and-Uncertainty-in-Practice/
 │   │   │   ├── 01-probabilistic-classifiers-and-predictive-distributions.md
 │   │   │   ├── 02-bayesian-linear-and-logistic-regression-in-practice.md
 │   │   │   ├── 03-ensembles-and-bootstrap-for-prediction-uncertainty.md
@@ -1256,51 +1526,47 @@
 │   │   │   ├── 05-split-conformal-prediction.md
 │   │   │   ├── 06-conformalized-quantile-regression-and-adaptive-intervals.md
 │   │   │   ├── 07-uncertainty-aware-abstention-and-human-review.md
+│   │   │   ├── 08-predictive-vs-parameter-uncertainty.md
+│   │   │   ├── 09-gaussian-process-kernels-and-noise.md
+│   │   │   ├── 10-conformal-classification-prediction-sets.md
+│   │   │   ├── 11-marginal-vs-conditional-coverage-and-exchangeability.md
+│   │   │   ├── 12-interval-width-coverage-and-shift-stress-test.md
 │   │   │   ├── PROMPT-Probabilistic-Prediction-and-Uncertainty-in-Practice.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-probabilistic-prediction-report.md
 │   │   │   │   ├── 02-conformal-prediction-lab.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 03-Imbalanced-Learning-and-Decision-Thresholds/
-│   │   │   ├── 01-rare-event-problem-framing.md
-│   │   │   ├── 02-class-weights-and-cost-sensitive-learning.md
-│   │   │   ├── 03-under-and-oversampling-and-smote-limitations.md
-│   │   │   ├── 04-resampling-inside-training-folds.md
-│   │   │   ├── 05-expected-cost-and-threshold-optimization.md
-│   │   │   ├── 06-alert-capacity-and-review-limits.md
-│   │   │   ├── PROMPT-Imbalanced-Learning-and-Decision-Thresholds.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-rare-event-classification.md
-│   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 04-Probability-Calibration-and-Reliability/
-│   │   │   ├── 01-calibration-vs-discrimination.md
-│   │   │   ├── 02-reliability-diagrams-and-brier-score.md
-│   │   │   ├── 03-platt-scaling-and-temperature-scaling.md
-│   │   │   ├── 04-isotonic-regression-and-multiclass-calibration.md
-│   │   │   ├── 05-calibration-data-and-leakage-prevention.md
-│   │   │   ├── PROMPT-Probability-Calibration-and-Reliability.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-calibrated-risk-scoring-model.md
-│   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 05-Dimensionality-Reduction-and-Representation/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 07-Dimensionality-Reduction-and-Representation/
 │   │   │   ├── 01-pca-in-practice-and-explained-variance.md
 │   │   │   ├── 02-random-projection-and-ica-overview.md
 │   │   │   ├── 03-tsne-and-umap.md
 │   │   │   ├── 04-reconstruction-error-and-information-loss.md
 │   │   │   ├── 05-leakage-and-visualization-limitations.md
+│   │   │   ├── 06-incremental-and-randomized-pca.md
+│   │   │   ├── 07-truncated-svd-for-sparse-data.md
+│   │   │   ├── 08-kernel-pca-and-manifold-learning-isomap-lle.md
+│   │   │   ├── 09-factor-analysis-nmf-and-dictionary-learning.md
+│   │   │   ├── 10-supervised-lda-vs-unsupervised-pca.md
+│   │   │   ├── 11-biclustering-and-cross-decomposition-pls-awareness.md
 │   │   │   ├── PROMPT-Dimensionality-Reduction-and-Representation.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-dimensionality-reduction-comparison.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 06-Anomaly-and-Novelty-Detection/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 08-Anomaly-and-Novelty-Detection/
 │   │   │   ├── 01-anomalies-outliers-and-novelty.md
 │   │   │   ├── 02-statistical-and-distance-based-methods.md
 │   │   │   ├── 03-isolation-forest.md
@@ -1309,13 +1575,21 @@
 │   │   │   ├── 06-density-and-reconstruction-based-methods.md
 │   │   │   ├── 07-thresholding-with-scarce-labels.md
 │   │   │   ├── 08-anomaly-drift-and-alert-quality.md
+│   │   │   ├── 09-robust-covariance-and-mahalanobis-distance.md
+│   │   │   ├── 10-novelty-vs-outlier-training-protocol.md
+│   │   │   ├── 11-event-level-metrics-and-alert-deduplication.md
 │   │   │   ├── PROMPT-Anomaly-and-Novelty-Detection.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-fraud-or-system-anomaly-detection.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 07-Feature-Selection-Interpretability-and-Explainability/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 09-Feature-Selection-Interpretability-and-Explainability/
 │   │   │   ├── 01-feature-selection-filter-wrapper-and-embedded-methods.md
 │   │   │   ├── 02-variance-correlation-and-mutual-information.md
 │   │   │   ├── 03-recursive-feature-elimination-and-lasso-selection.md
@@ -1326,13 +1600,22 @@
 │   │   │   ├── 08-partial-dependence-and-ice.md
 │   │   │   ├── 09-explanation-stability-and-causal-limitations.md
 │   │   │   ├── 10-counterfactual-explanations-and-recourse.md
+│   │   │   ├── 11-embedded-tree-selection-and-stability-selection.md
+│   │   │   ├── 12-correlated-features-permutation-and-shap-limitations.md
+│   │   │   ├── 13-global-vs-local-explanation-sanity-checks.md
+│   │   │   ├── 14-fairness-metrics-and-subgroup-uncertainty.md
 │   │   │   ├── PROMPT-Feature-Selection-Interpretability-and-Explainability.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-explainability-and-model-risk-audit.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 08-Time-Series-Analysis-and-Forecasting/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 10-Time-Series-Analysis-and-Forecasting/
 │   │   │   ├── 01-trend-seasonality-and-residuals.md
 │   │   │   ├── 02-naive-and-seasonal-naive-baselines.md
 │   │   │   ├── 03-lag-features-and-rolling-statistics.md
@@ -1345,13 +1628,25 @@
 │   │   │   ├── 10-probabilistic-forecasting-and-forecast-intervals.md
 │   │   │   ├── 11-rolling-origin-backtesting-and-forecast-metrics.md
 │   │   │   ├── 12-missing-timestamps-intermittent-demand-and-drift.md
+│   │   │   ├── 13-stationarity-differencing-acf-pacf-and-residual-diagnostics.md
+│   │   │   ├── 14-fit-ar-arma-arima-sarima-and-sarimax.md
+│   │   │   ├── 15-ets-holt-winters-and-state-space-forecasting.md
+│   │   │   ├── 16-exogenous-features-known-at-prediction-time.md
+│   │   │   ├── 17-intermittent-demand-croston-baseline.md
+│   │   │   ├── 18-forecast-interval-calibration-and-reconciliation.md
+│   │   │   ├── 19-mase-smape-wape-and-metric-failure-cases.md
 │   │   │   ├── PROMPT-Time-Series-Analysis-and-Forecasting.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-demand-or-traffic-forecasting.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 09-Recommender-Systems-and-Learning-to-Rank/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 11-Recommender-Systems-and-Learning-to-Rank/
 │   │   │   ├── 01-recommendation-problems-and-baselines.md
 │   │   │   ├── 02-user-item-matrices-and-feedback-types.md
 │   │   │   ├── 03-collaborative-filtering.md
@@ -1363,53 +1658,80 @@
 │   │   │   ├── 09-precision-recall-at-k-map-and-ndcg.md
 │   │   │   ├── 10-offline-vs-online-evaluation.md
 │   │   │   ├── 11-popularity-bias-diversity-and-feedback-loops.md
+│   │   │   ├── 12-implicit-feedback-als-and-bpr.md
+│   │   │   ├── 13-item-knn-and-popularity-baselines.md
+│   │   │   ├── 14-lambdamart-and-ranking-groups.md
+│   │   │   ├── 15-negative-sampling-and-temporal-offline-splits.md
+│   │   │   ├── 16-retrieval-vs-reranking-evaluation-and-exposure-bias.md
 │   │   │   ├── PROMPT-Recommender-Systems-and-Learning-to-Rank.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-recommender-and-ranking-evaluation.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 10-Causal-Inference-and-Product-Experimentation/
-│   │   │   ├── 01-prediction-vs-causal-inference.md
-│   │   │   ├── 02-confounding-and-causal-diagrams.md
-│   │   │   ├── 03-treatment-effects-and-selection-bias.md
-│   │   │   ├── 04-propensity-scores-matching-and-weighting.md
-│   │   │   ├── 05-difference-in-differences-and-synthetic-control.md
-│   │   │   ├── 06-uplift-modeling-and-heterogeneous-treatment-effects.md
-│   │   │   ├── 07-instrumental-variables-and-regression-discontinuity-introduction.md
-│   │   │   ├── 08-variance-reduction-cuped-and-sequential-testing.md
-│   │   │   ├── 09-bandits-and-off-policy-evaluation.md
-│   │   │   ├── PROMPT-Causal-Inference-and-Product-Experimentation.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-causal-effect-estimation-study.md
-│   │   │   │   ├── 02-uplift-modeling-lab.md
-│   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 11-Semi-Supervised-Active-and-Weak-Supervision/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 12-Semi-Supervised-Active-and-Weak-Supervision/
 │   │   │   ├── 01-labeled-vs-unlabeled-data.md
 │   │   │   ├── 02-pseudo-labeling-and-self-training.md
 │   │   │   ├── 03-active-learning-and-query-strategies.md
 │   │   │   ├── 04-weak-supervision-and-noisy-labels.md
+│   │   │   ├── 05-label-propagation-and-label-spreading.md
+│   │   │   ├── 06-self-training-confidence-and-confirmation-bias.md
+│   │   │   ├── 07-uncertainty-diversity-and-batch-active-learning.md
+│   │   │   ├── 08-weak-label-aggregation-and-gold-set-evaluation.md
 │   │   │   ├── PROMPT-Semi-Supervised-Active-and-Weak-Supervision.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-label-efficiency-study.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 12-Graph-Machine-Learning/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 13-Online-Incremental-and-Streaming-Learning/
+│   │   │   ├── 01-partial-fit-and-incremental-sgd-naive-bayes-and-clustering.md
+│   │   │   ├── 02-prequential-test-then-train-evaluation.md
+│   │   │   ├── 03-concept-drift-and-windowed-forgetting.md
+│   │   │   ├── 04-online-feature-scaling-and-label-delay.md
+│   │   │   ├── 05-streaming-learning-vs-periodic-batch-retraining.md
+│   │   │   ├── PROMPT-Online-Incremental-and-Streaming-Learning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-online-learning-with-simulated-drift.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 14-Graph-Machine-Learning/
 │   │   │   ├── 01-graph-data-and-graph-features.md
 │   │   │   ├── 02-node-embeddings-deepwalk-and-node2vec.md
 │   │   │   ├── 03-link-prediction-and-graph-based-fraud-detection.md
 │   │   │   ├── 04-graph-laplacian-and-message-passing-gnn-basics.md
 │   │   │   ├── 05-graph-ml-evaluation-and-scaling.md
+│   │   │   ├── 06-graph-construction-temporal-edges-and-leakage.md
+│   │   │   ├── 07-centrality-community-and-graph-kernel-baselines.md
+│   │   │   ├── 08-negative-sampling-and-transductive-vs-inductive-splits.md
 │   │   │   ├── PROMPT-Graph-Machine-Learning.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-graph-based-fraud-detection.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 13-Reinforcement-Learning-Foundations/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 15-Reinforcement-Learning-Foundations/
 │   │   │   ├── 01-mdps-and-bellman-equations.md
 │   │   │   ├── 02-value-and-policy-iteration.md
 │   │   │   ├── 03-monte-carlo-and-temporal-difference-learning.md
@@ -1417,48 +1739,125 @@
 │   │   │   ├── 05-policy-gradients-and-reinforce.md
 │   │   │   ├── 06-actor-critic-and-ppo-intuition.md
 │   │   │   ├── 07-reward-design-exploration-and-rl-in-practice.md
+│   │   │   ├── 08-multi-armed-bandits-epsilon-greedy-ucb-and-thompson-sampling.md
+│   │   │   ├── 09-policy-evaluation-and-dynamic-programming.md
+│   │   │   ├── 10-sarsa-vs-q-learning.md
+│   │   │   ├── 11-on-policy-vs-off-policy-and-importance-sampling.md
+│   │   │   ├── 12-exploration-seeds-and-return-uncertainty.md
 │   │   │   ├── PROMPT-Reinforcement-Learning-Foundations.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-tabular-q-learning-agent.md
 │   │   │   │   ├── 02-policy-gradient-agent.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 14-Specialist-ML-Electives/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 16-Causal-Inference-and-Product-Experimentation/
+│   │   │   ├── 01-potential-outcomes-ate-att-and-identifiability-assumptions.md
+│   │   │   ├── 02-prediction-vs-causal-inference.md
+│   │   │   ├── 03-confounding-and-causal-diagrams.md
+│   │   │   ├── 04-treatment-effects-and-selection-bias.md
+│   │   │   ├── 05-propensity-scores-matching-and-weighting.md
+│   │   │   ├── 06-difference-in-differences-and-synthetic-control.md
+│   │   │   ├── 07-uplift-modeling-and-heterogeneous-treatment-effects.md
+│   │   │   ├── 08-instrumental-variables-and-regression-discontinuity-introduction.md
+│   │   │   ├── 09-variance-reduction-cuped-and-sequential-testing.md
+│   │   │   ├── 10-bandits-and-off-policy-evaluation.md
+│   │   │   ├── 11-outcome-regression-ipw-and-doubly-robust-estimation.md
+│   │   │   ├── 12-overlap-positivity-and-sensitivity-analysis.md
+│   │   │   ├── 13-randomization-unit-interference-and-sample-ratio-mismatch.md
+│   │   │   ├── 14-causal-forests-and-meta-learners-introduction.md
+│   │   │   ├── PROMPT-Causal-Inference-and-Product-Experimentation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-causal-effect-estimation-study.md
+│   │   │   │   ├── 02-uplift-modeling-lab.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 17-Specialist-ML-Electives/
 │   │   │   ├── 01-survival-analysis-concepts.md
 │   │   │   ├── 02-hidden-markov-models-and-kalman-filters-introduction.md
 │   │   │   ├── 03-selecting-specialist-methods.md
+│   │   │   ├── 04-kaplan-meier-and-censoring.md
+│   │   │   ├── 05-cox-proportional-hazards-and-concordance.md
+│   │   │   ├── 06-hmm-forward-backward-and-viterbi.md
+│   │   │   ├── 07-kalman-filter-prediction-update-and-state-estimation.md
+│   │   │   ├── 08-multi-output-ordinal-and-multitask-classical-models.md
+│   │   │   ├── 09-apriori-fp-growth-and-association-rule-support-confidence-lift.md
+│   │   │   ├── 10-random-survival-forests-and-censoring-aware-evaluation.md
 │   │   │   ├── PROMPT-Specialist-ML-Electives.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-fit-and-evaluate-one-specialist-model.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 15-Stage-5B-Capstones/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 18-Stage-5B-Capstones/
 │   │   │   ├── 01-rare-event-model-with-calibration-and-conformal-uncertainty.md
 │   │   │   ├── 02-time-series-forecasting-and-backtesting.md
 │   │   │   ├── 03-recommender-system-with-ranking-metrics.md
 │   │   │   ├── 04-advanced-ml-capstone.md
+│   │   │   ├── 05-stage-exit-evidence-and-downstream-handoff.md
 │   │   │   ├── PROMPT-Stage-5B-Capstones.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-stage-integrated-implementation-and-evidence.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── project-standards-and-rubric.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   ├── project-standards-and-rubric.md
+│   │   │   └── source-and-section-register.md
 │   │   └── README.md
 │   ├── 03-Deep Learning & Transformers/
 │   │   ├── 00-Stage-Overview/
 │   │   │   ├── PROMPT-Overview.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-train-a-small-gpt-and-write-the-report.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── stage-bootstrap-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── learning-plan.md
+│   │   │   ├── core-conditional-elective-and-revisit-matrix.md
+│   │   │   ├── learning-plan.md
+│   │   │   ├── ordered-prerequisite-and-downstream-handoff-map.md
+│   │   │   ├── sandbox-budget-data-rights-and-cleanup-policy.md
+│   │   │   ├── source-and-tool-version-register.md
+│   │   │   └── stage-exit-assessment-and-remediation.md
 │   │   ├── 01-Neural-Networks-and-Backpropagation/
 │   │   │   ├── 01-the-neuron-and-perceptron.md
 │   │   │   ├── 02-layers-and-activations.md
 │   │   │   ├── 03-forward-pass-and-loss-computation.md
 │   │   │   ├── 04-backpropagation-in-practice.md
+│   │   │   ├── 05-binary-multiclass-and-regression-output-loss-pairing.md
+│   │   │   ├── 06-vectorized-mlp-and-batched-forward-backward.md
+│   │   │   ├── 07-finite-difference-gradient-check-and-nondifferentiable-points.md
+│   │   │   ├── 08-universal-approximation-does-not-guarantee-trainability.md
 │   │   │   ├── PROMPT-Neural-Networks-and-Backpropagation.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-mlp-from-scratch-in-numpy.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
 │   │   ├── 02-PyTorch-Fundamentals/
 │   │   │   ├── 01-tensors.md
 │   │   │   ├── 02-autograd-in-practice.md
@@ -1466,12 +1865,22 @@
 │   │   │   ├── 04-datasets-and-dataloaders.md
 │   │   │   ├── 05-gpu-and-device-management.md
 │   │   │   ├── 06-saving-and-loading-models-in-pytorch.md
+│   │   │   ├── 07-tensor-shapes-broadcasting-and-dtypes.md
+│   │   │   ├── 08-training-vs-evaluation-mode-and-no-grad.md
+│   │   │   ├── 09-loss-reductions-and-batched-metrics.md
+│   │   │   ├── 10-state-dict-and-trusted-checkpoints.md
+│   │   │   ├── 11-seeding-dataloader-workers-and-reproducibility-limits.md
 │   │   │   ├── PROMPT-PyTorch-Fundamentals.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-mnist-mlp-in-pytorch.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
 │   │   ├── 03-Training-Deep-Networks/
 │   │   │   ├── 01-the-training-loop.md
 │   │   │   ├── 02-optimizers-and-learning-rate-schedules-in-practice.md
@@ -1481,49 +1890,130 @@
 │   │   │   ├── 06-gradient-clipping-and-gradient-accumulation.md
 │   │   │   ├── 07-deep-learning-tuning-playbook-learning-rate-batch-size-and-budget.md
 │   │   │   ├── 08-debugging-training-runs.md
+│   │   │   ├── 09-train-validation-loop-and-early-stopping.md
+│   │   │   ├── 10-overfit-one-batch-and-gradient-diagnostics.md
+│   │   │   ├── 11-weight-decay-vs-l2-and-adamw.md
+│   │   │   ├── 12-loss-scaling-overflow-and-precision-fallback.md
+│   │   │   ├── 13-checkpoint-optimizer-scheduler-and-rng-state.md
+│   │   │   ├── 14-profiling-data-loader-vs-compute-bottlenecks.md
+│   │   │   ├── 15-teacher-student-knowledge-distillation-and-soft-targets.md
 │   │   │   ├── PROMPT-Training-Deep-Networks.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-training-diagnostics-dashboard.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 04-Computer-Vision-Essentials/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 04-TensorFlow-and-Keras-Engineering/
+│   │   │   ├── 01-keras-sequential-functional-and-subclassed-models.md
+│   │   │   ├── 02-tf-data-and-batched-training.md
+│   │   │   ├── 03-model-fit-callbacks-and-custom-training-loop.md
+│   │   │   ├── 04-keras-model-save-load-and-export.md
+│   │   │   ├── 05-pytorch-vs-keras-parity-and-framework-selection.md
+│   │   │   ├── PROMPT-TensorFlow-and-Keras-Engineering.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-keras-reimplementation-of-small-pytorch-classifier.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 05-Computer-Vision-Essentials/
 │   │   │   ├── 01-convolutions-in-practice-and-feature-maps.md
 │   │   │   ├── 02-cnn-architectures-and-residual-connections.md
 │   │   │   ├── 03-transfer-learning-and-fine-tuning.md
 │   │   │   ├── 04-object-detection.md
 │   │   │   ├── 05-image-segmentation.md
 │   │   │   ├── 06-detection-and-segmentation-metrics.md
+│   │   │   ├── 07-padding-stride-dilation-pooling-and-shape-calculation.md
+│   │   │   ├── 08-lenet-alexnet-vgg-resnet-and-modern-cnn-comparison.md
+│   │   │   ├── 09-image-augmentation-and-class-imbalance.md
+│   │   │   ├── 10-anchor-based-vs-anchor-free-detection-and-nms.md
+│   │   │   ├── 11-unet-and-semantic-vs-instance-segmentation.md
+│   │   │   ├── 12-transfer-learning-freeze-unfreeze-and-domain-shift.md
 │   │   │   ├── PROMPT-Computer-Vision-Essentials.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-transfer-learning-image-classifier.md
 │   │   │   │   ├── 02-object-detection-mini-project.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── 03-tiny-semantic-segmentation-and-iou-evaluation.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 05-Sequence-Models-and-Tabular-Deep-Learning/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 06-Sequence-Models-and-Tabular-Deep-Learning/
 │   │   │   ├── 01-recurrent-networks-in-practice.md
 │   │   │   ├── 02-why-rnns-struggle-and-gated-units.md
 │   │   │   ├── 03-deep-learning-for-time-series-and-tabular-data.md
+│   │   │   ├── 04-sequence-padding-packing-masks-and-variable-length-batches.md
+│   │   │   ├── 05-vanilla-rnn-lstm-and-gru-from-scratch-or-library.md
+│   │   │   ├── 06-teacher-forcing-and-seq2seq.md
+│   │   │   ├── 07-temporal-convolutions-and-neural-forecasting-baselines.md
+│   │   │   ├── 08-tabular-mlp-and-feature-embeddings.md
 │   │   │   ├── PROMPT-Sequence-Models-and-Tabular-Deep-Learning.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-tabular-deep-learning-vs-gradient-boosting.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 06-Embeddings-and-Representation-Learning/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 07-Tokenization/
+│   │   │   ├── 01-why-tokenization-matters.md
+│   │   │   ├── 02-characters-words-and-subwords.md
+│   │   │   ├── 03-byte-pair-encoding.md
+│   │   │   ├── 04-tokenizer-quirks-and-costs.md
+│   │   │   ├── 05-wordpiece-unigram-and-byte-level-tokenization.md
+│   │   │   ├── 06-special-tokens-padding-truncation-and-chat-template.md
+│   │   │   ├── 07-tokenizer-training-only-on-approved-training-corpus.md
+│   │   │   ├── 08-multilingual-token-efficiency-and-roundtrip-tests.md
+│   │   │   ├── PROMPT-Tokenization.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-build-a-bpe-tokenizer.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 08-Embeddings-and-Representation-Learning/
 │   │   │   ├── 01-one-hot-vs-dense-embeddings.md
 │   │   │   ├── 02-word2vec-intuition.md
 │   │   │   ├── 03-contrastive-learning.md
 │   │   │   ├── 04-sentence-embeddings.md
 │   │   │   ├── 05-autoencoders-and-representation-learning.md
+│   │   │   ├── 06-skipgram-cbow-and-negative-sampling.md
+│   │   │   ├── 07-triplet-infonce-and-positive-negative-pair-design.md
+│   │   │   ├── 08-siamese-and-two-tower-networks.md
+│   │   │   ├── 09-denoising-and-masked-self-supervised-learning.md
+│   │   │   ├── 10-embedding-retrieval-recall-and-hard-negative-evaluation.md
 │   │   │   ├── PROMPT-Embeddings-and-Representation-Learning.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-train-small-word-embeddings.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 07-Attention-and-the-Transformer/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 09-Attention-and-the-Transformer/
 │   │   │   ├── 01-the-attention-idea.md
 │   │   │   ├── 02-queries-keys-values-and-scaled-dot-product-attention.md
 │   │   │   ├── 03-multi-head-attention-and-masking.md
@@ -1532,324 +2022,737 @@
 │   │   │   ├── 06-encoder-decoder-and-decoder-only-architectures.md
 │   │   │   ├── 07-efficient-attention-and-flashattention.md
 │   │   │   ├── 08-architecture-variants-mixture-of-experts-and-state-space-models.md
+│   │   │   ├── 09-attention-shapes-and-padding-causal-mask-tests.md
+│   │   │   ├── 10-pre-norm-post-norm-residuals-ffn-and-rmsnorm.md
+│   │   │   ├── 11-absolute-relative-and-rotary-position-encodings.md
+│   │   │   ├── 12-multi-query-and-grouped-query-attention.md
+│   │   │   ├── 13-attention-complexity-and-memory-profiling.md
 │   │   │   ├── PROMPT-Attention-and-the-Transformer.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-transformer-block-in-pytorch.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 08-Tokenization/
-│   │   │   ├── 01-why-tokenization-matters.md
-│   │   │   ├── 02-characters-words-and-subwords.md
-│   │   │   ├── 03-byte-pair-encoding.md
-│   │   │   ├── 04-tokenizer-quirks-and-costs.md
-│   │   │   ├── PROMPT-Tokenization.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 10-Neural-NLP-and-Pretrained-Encoder-Decoder-Models/
+│   │   │   ├── 01-bert-style-masked-language-model-and-encoder-representations.md
+│   │   │   ├── 02-encoder-fine-tuning-for-classification-and-token-labeling.md
+│   │   │   ├── 03-sequence-to-sequence-translation-and-summarization.md
+│   │   │   ├── 04-padding-label-alignment-and-attention-masks.md
+│   │   │   ├── 05-task-metrics-f1-exact-match-rouge-and-limitations.md
+│   │   │   ├── PROMPT-Neural-NLP-and-Pretrained-Encoder-Decoder-Models.md
 │   │   │   ├── Projects/
-│   │   │   │   ├── 01-build-a-bpe-tokenizer.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── 01-small-pretrained-encoder-fine-tuning.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 09-Build-a-GPT-From-Scratch/
-│   │   │   ├── 01-bigram-language-model.md
-│   │   │   ├── 02-self-attention-head.md
-│   │   │   ├── 03-full-gpt-model.md
-│   │   │   ├── 04-training-on-a-text-corpus.md
-│   │   │   ├── 05-scaling-it-up.md
-│   │   │   ├── PROMPT-Build-a-GPT-From-Scratch.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-nano-gpt-on-custom-corpus.md
-│   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 10-Pretraining-Scaling-Laws-and-Compute/
-│   │   │   ├── 01-pretraining-objectives.md
-│   │   │   ├── 02-pretraining-data.md
-│   │   │   ├── 03-scaling-laws.md
-│   │   │   ├── 04-compute-flops-and-memory.md
-│   │   │   ├── 05-distributed-training-ddp-fsdp-and-activation-checkpointing.md
-│   │   │   ├── 06-long-context-and-training-stability.md
-│   │   │   ├── PROMPT-Pretraining-Scaling-Laws-and-Compute.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-scaling-mini-experiment.md
-│   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 11-Post-Training-SFT-RLHF-DPO-and-Constitutional-AI/
-│   │   │   ├── 01-from-base-model-to-assistant.md
-│   │   │   ├── 02-supervised-fine-tuning.md
-│   │   │   ├── 03-reward-models-and-rlhf.md
-│   │   │   ├── 04-dpo-and-preference-optimization.md
-│   │   │   ├── 05-constitutional-ai-and-rlaif.md
-│   │   │   ├── 06-reinforcement-learning-for-reasoning.md
-│   │   │   ├── PROMPT-Post-Training-SFT-RLHF-DPO-and-Constitutional-AI.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-compare-base-vs-instruct-models.md
-│   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 12-Decoding-and-Sampling/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 11-Decoding-and-Sampling/
 │   │   │   ├── 01-greedy-and-sampling-based-decoding.md
 │   │   │   ├── 02-temperature.md
 │   │   │   ├── 03-top-k-top-p-and-min-p.md
 │   │   │   ├── 04-kv-cache-intuition.md
 │   │   │   ├── 05-speculative-decoding-intuition.md
+│   │   │   ├── 06-beam-search-and-length-bias.md
+│   │   │   ├── 07-stop-sequences-max-tokens-and-repetition-controls.md
+│   │   │   ├── 08-sampling-seeds-and-quality-latency-tradeoff.md
+│   │   │   ├── 09-structured-output-constrained-decoding-intuition.md
 │   │   │   ├── PROMPT-Decoding-and-Sampling.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-sampling-parameters-experiment.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 13-Reasoning-Models-and-Test-Time-Compute/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 12-Deep-Learning-and-Foundation-Model-Evaluation/
+│   │   │   ├── 01-train-validation-test-contamination-and-deduplication.md
+│   │   │   ├── 02-perplexity-task-metrics-and-generation-quality.md
+│   │   │   ├── 03-classification-vision-audio-and-generation-evaluation-contracts.md
+│   │   │   ├── 04-human-rubrics-and-judge-bias-awareness.md
+│   │   │   ├── 05-robustness-safety-bias-and-abstention-tests.md
+│   │   │   ├── 06-model-card-resource-report-and-claim-limits.md
+│   │   │   ├── PROMPT-Deep-Learning-and-Foundation-Model-Evaluation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-foundation-model-evaluation-harness.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 13-Build-a-GPT-From-Scratch/
+│   │   │   ├── 01-document-level-train-validation-split-and-contamination-check.md
+│   │   │   ├── 02-bigram-language-model.md
+│   │   │   ├── 03-self-attention-head.md
+│   │   │   ├── 04-full-gpt-model.md
+│   │   │   ├── 05-training-on-a-text-corpus.md
+│   │   │   ├── 06-scaling-it-up.md
+│   │   │   ├── 07-causal-language-model-batches-shifted-targets-and-padding.md
+│   │   │   ├── 08-weight-tying-and-parameter-count.md
+│   │   │   ├── 09-tiny-gpt-overfit-one-batch-and-generation-tests.md
+│   │   │   ├── 10-checkpoint-resume-and-perplexity-report.md
+│   │   │   ├── PROMPT-Build-a-GPT-From-Scratch.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-nano-gpt-on-custom-corpus.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 14-Pretraining-Scaling-Laws-and-Compute/
+│   │   │   ├── 01-corpus-license-deduplication-filtering-and-contamination.md
+│   │   │   ├── 02-pretraining-objectives.md
+│   │   │   ├── 03-pretraining-data.md
+│   │   │   ├── 04-scaling-laws.md
+│   │   │   ├── 05-compute-flops-and-memory.md
+│   │   │   ├── 06-distributed-training-ddp-fsdp-and-activation-checkpointing.md
+│   │   │   ├── 07-long-context-and-training-stability.md
+│   │   │   ├── 08-masked-vs-causal-language-model-objectives.md
+│   │   │   ├── 09-tokens-parameters-flops-and-memory-budget-estimation.md
+│   │   │   ├── 10-data-parallel-vs-tensor-pipeline-and-sharded-training.md
+│   │   │   ├── 11-distributed-checkpoint-and-failure-recovery.md
+│   │   │   ├── 12-learning-curve-and-compute-budget-reporting.md
+│   │   │   ├── PROMPT-Pretraining-Scaling-Laws-and-Compute.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-scaling-mini-experiment.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 15-Deep-Reinforcement-Learning/
+│   │   │   ├── 01-dqn-replay-buffer-target-network-and-double-dqn.md
+│   │   │   ├── 02-policy-gradients-and-reinforce-with-neural-policy.md
+│   │   │   ├── 03-actor-critic-advantage-estimation-and-ppo.md
+│   │   │   ├── 04-offline-rl-distribution-shift-awareness.md
+│   │   │   ├── 05-reward-hacking-and-evaluation-across-seeds.md
+│   │   │   ├── PROMPT-Deep-Reinforcement-Learning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-tiny-deep-rl-simulator.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 16-Post-Training-SFT-RLHF-DPO-and-Constitutional-AI/
+│   │   │   ├── 01-instruction-formatting-and-loss-masking.md
+│   │   │   ├── 02-from-base-model-to-assistant.md
+│   │   │   ├── 03-supervised-fine-tuning.md
+│   │   │   ├── 04-reward-models-and-rlhf.md
+│   │   │   ├── 05-dpo-and-preference-optimization.md
+│   │   │   ├── 06-constitutional-ai-and-rlaif.md
+│   │   │   ├── 07-reinforcement-learning-for-reasoning.md
+│   │   │   ├── 08-full-fine-tuning-vs-adapters-and-lora.md
+│   │   │   ├── 09-qlora-and-quantized-base-training.md
+│   │   │   ├── 10-preference-pair-quality-and-reward-model-evaluation.md
+│   │   │   ├── 11-dpo-reference-model-and-beta-sensitivity.md
+│   │   │   ├── 12-ppo-and-grpo-overview-with-simulator-only.md
+│   │   │   ├── 13-catastrophic-forgetting-and-regression-evaluation.md
+│   │   │   ├── PROMPT-Post-Training-SFT-RLHF-DPO-and-Constitutional-AI.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-compare-base-vs-instruct-models.md
+│   │   │   │   ├── 02-small-open-weight-lora-adaptation-and-held-out-evaluation.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 17-Reasoning-Models-and-Test-Time-Compute/
 │   │   │   ├── 01-chain-of-thought.md
 │   │   │   ├── 02-test-time-compute-and-inference-scaling.md
 │   │   │   ├── 03-when-reasoning-helps-and-hurts.md
 │   │   │   ├── 04-reasoning-budgets-and-cost.md
+│   │   │   ├── 05-verifiable-answer-evaluation-and-test-time-budget.md
+│   │   │   ├── 06-self-consistency-and-best-of-n-with-verifier-limitations.md
+│   │   │   ├── 07-quality-latency-cost-pareto-and-leakage-safe-benchmarks.md
 │   │   │   ├── PROMPT-Reasoning-Models-and-Test-Time-Compute.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-reasoning-budget-vs-accuracy.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 14-Multimodal-Models/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 18-Deep-Generative-Models-and-Latent-Representations/
+│   │   │   ├── 01-variational-autoencoder-elbo-and-reparameterization.md
+│   │   │   ├── 02-gan-generator-discriminator-and-mode-collapse.md
+│   │   │   ├── 03-normalizing-flow-invertibility-and-change-of-variables.md
+│   │   │   ├── 04-diffusion-forward-noising-and-reverse-denoising.md
+│   │   │   ├── 05-ddpm-training-and-sampling-on-tiny-images.md
+│   │   │   ├── 06-generative-evaluation-fid-diversity-and-small-sample-limitations.md
+│   │   │   ├── 07-flow-matching-and-score-based-model-awareness.md
+│   │   │   ├── PROMPT-Deep-Generative-Models-and-Latent-Representations.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-vae-gan-and-tiny-diffusion-lab.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 19-Multimodal-Models/
 │   │   │   ├── 01-vision-transformers.md
 │   │   │   ├── 02-clip-and-image-text-alignment.md
 │   │   │   ├── 03-vision-language-models.md
 │   │   │   ├── 04-audio-and-speech-models.md
 │   │   │   ├── 05-diffusion-models-in-practice.md
+│   │   │   ├── 06-audio-waveforms-spectrograms-and-feature-extraction.md
+│   │   │   ├── 07-asr-ctc-and-wer-cer.md
+│   │   │   ├── 08-vision-language-projection-and-cross-modal-retrieval.md
+│   │   │   ├── 09-multimodal-dataset-alignment-and-missing-modalities.md
+│   │   │   ├── 10-multimodal-evaluation-and-safety-limitations.md
 │   │   │   ├── PROMPT-Multimodal-Models.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-zero-shot-image-classification-with-clip.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── 02-small-audio-classifier-or-asr-evaluation.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
-│   │   ├── 15-Reading-and-Reproducing-ML-Papers/
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 20-Graph-Neural-Networks-and-Deep-Graph-Learning/
+│   │   │   ├── 01-message-passing-and-neighborhood-aggregation.md
+│   │   │   ├── 02-gcn-graphsage-and-gat.md
+│   │   │   ├── 03-graph-batching-and-node-edge-graph-tasks.md
+│   │   │   ├── 04-inductive-and-transductive-splits-and-edge-leakage.md
+│   │   │   ├── 05-oversmoothing-neighbor-sampling-and-scalability.md
+│   │   │   ├── PROMPT-Graph-Neural-Networks-and-Deep-Graph-Learning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-gcn-node-classification-vs-classical-baseline.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 21-Reading-and-Reproducing-ML-Papers/
 │   │   │   ├── 01-how-to-read-a-paper.md
 │   │   │   ├── 02-the-essential-paper-list.md
 │   │   │   ├── 03-reproducing-results.md
 │   │   │   ├── 04-writing-paper-summaries.md
+│   │   │   ├── 05-baseline-reproduction-and-hyperparameter-budget.md
+│   │   │   ├── 06-ablation-and-multiple-seed-reporting.md
+│   │   │   ├── 07-reproducibility-checklist-data-license-code-and-claims.md
 │   │   │   ├── PROMPT-Reading-and-Reproducing-ML-Papers.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-reproduce-a-small-paper-result.md
-│   │   │   │   └── README.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
 │   │   │   ├── README.md
-│   │   │   └── practice-questions.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 22-Stage-5C-Deep-Learning-Capstone/
+│   │   │   ├── 01-neural-model-training-and-reproducible-checkpoint.md
+│   │   │   ├── 02-tiny-language-model-and-held-out-evaluation.md
+│   │   │   ├── 03-model-adaptation-and-quality-regression-report.md
+│   │   │   ├── 04-stage-5c-readiness-assessment-and-5d-handoff.md
+│   │   │   ├── PROMPT-Stage-5C-Deep-Learning-Capstone.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-deep-learning-to-mlops-handoff-package.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
 │   │   └── README.md
-│   └── 04-MLOps/
-│       ├── 00-Stage-Overview/
-│       │   ├── PROMPT-Overview.md
-│       │   ├── Projects/
-│       │   │   ├── 01-local-mlops-environment.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   ├── architecture-and-tooling-map.md
-│       │   ├── learning-plan.md
-│       │   └── prerequisites-and-exit-criteria.md
-│       ├── 01-Production-ML-Lifecycle-and-System-Design/
-│       │   ├── 01-notebook-to-production.md
-│       │   ├── 02-ml-system-requirements-and-batch-vs-online-decision.md
-│       │   ├── 03-production-ml-system-components.md
-│       │   ├── 04-non-functional-requirements-latency-throughput-and-cost-budgets.md
-│       │   ├── 05-failure-modes-and-risk-assessment-for-ml-systems.md
-│       │   ├── PROMPT-Production-ML-Lifecycle-and-System-Design.md
-│       │   ├── Projects/
-│       │   │   ├── 01-production-ml-system-design.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 02-Code-Quality-Testing-and-Project-Structure/
-│       │   ├── 01-package-structure-and-configuration.md
-│       │   ├── 02-type-hints-linting-and-formatting.md
-│       │   ├── 03-unit-tests-for-features-and-transformations.md
-│       │   ├── 04-integration-and-contract-tests.md
-│       │   ├── 05-data-and-model-behavior-tests.md
-│       │   ├── 06-logging-exceptions-and-error-handling.md
-│       │   ├── PROMPT-Code-Quality-Testing-and-Project-Structure.md
-│       │   ├── Projects/
-│       │   │   ├── 01-tested-ml-training-package.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 03-Data-and-Feature-Pipeline-Engineering/
-│       │   ├── 01-data-contracts-and-schema-validation.md
-│       │   ├── 02-data-quality-gates-and-failure-policies.md
-│       │   ├── 03-idempotency-retries-and-backfills.md
-│       │   ├── 04-point-in-time-correctness.md
-│       │   ├── 05-feature-pipeline-reproducibility-and-data-versioning.md
-│       │   ├── 06-batch-and-online-feature-computation.md
-│       │   ├── 07-feature-stores-in-practice.md
-│       │   ├── PROMPT-Data-and-Feature-Pipeline-Engineering.md
-│       │   ├── Projects/
-│       │   │   ├── 01-reliable-feature-pipeline.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 04-Workflow-Orchestration-and-Scheduling/
-│       │   ├── 01-dags-tasks-dependencies-and-scheduling.md
-│       │   ├── 02-airflow-orchestration-fundamentals.md
-│       │   ├── 03-task-timeouts-alerts-and-failure-handling-in-dags.md
-│       │   ├── 04-parameterized-and-reusable-pipelines.md
-│       │   ├── 05-workflow-testing-and-local-development.md
-│       │   ├── PROMPT-Workflow-Orchestration-and-Scheduling.md
-│       │   ├── Projects/
-│       │   │   ├── 01-orchestrated-training-and-batch-scoring.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 05-Experiment-Tracking-Model-Registry-and-Lineage/
-│       │   ├── 01-mlflow-tracking-and-experiment-runs.md
-│       │   ├── 02-parameters-metrics-and-artifacts.md
-│       │   ├── 03-model-packaging-and-serialization.md
-│       │   ├── 04-model-registry-and-versioning.md
-│       │   ├── 05-model-lineage-and-provenance.md
-│       │   ├── 06-approval-and-promotion-workflows.md
-│       │   ├── PROMPT-Experiment-Tracking-Model-Registry-and-Lineage.md
-│       │   ├── Projects/
-│       │   │   ├── 01-registered-model-with-lineage.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 06-Reproducible-Training-and-Resource-Management/
-│       │   ├── 01-reproducible-training-runs-and-lockfiles.md
-│       │   ├── 02-cpu-memory-gpu-and-storage-profiling.md
-│       │   ├── 03-parallelism-and-resource-limits.md
-│       │   ├── 04-checkpointing-and-resuming-training.md
-│       │   ├── PROMPT-Reproducible-Training-and-Resource-Management.md
-│       │   ├── Projects/
-│       │   │   ├── 01-resource-aware-training.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 07-Containers-for-ML/
-│       │   ├── 01-docker-images-for-ml-gpu-and-cuda.md
-│       │   ├── 02-dependency-and-layer-caching-for-ml-images.md
-│       │   ├── 03-docker-compose-for-local-ml-services.md
-│       │   ├── PROMPT-Containers-for-ML.md
-│       │   ├── Projects/
-│       │   │   ├── 01-containerized-training-and-inference.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 08-CI-CD-and-Release-Automation-for-ML/
-│       │   ├── 01-ci-cd-for-machine-learning-what-is-different.md
-│       │   ├── 02-model-quality-gates-and-regression-checks-in-ci.md
-│       │   ├── 03-release-strategies-canary-blue-green-and-shadow.md
-│       │   ├── 04-rollback-and-release-recovery.md
-│       │   ├── PROMPT-CI-CD-and-Release-Automation-for-ML.md
-│       │   ├── Projects/
-│       │   │   ├── 01-ci-cd-for-an-ml-model.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 09-Model-Serving-and-Inference-APIs/
-│       │   ├── 01-batch-scoring-jobs.md
-│       │   ├── 02-online-inference-service-design.md
-│       │   ├── 03-fastapi-request-response-and-validation.md
-│       │   ├── 04-model-loading-warmup-and-process-lifecycle.md
-│       │   ├── 05-input-output-schemas-and-compatibility.md
-│       │   ├── 06-concurrency-timeouts-and-resource-limits.md
-│       │   ├── 07-authentication-and-rate-limiting.md
-│       │   ├── 08-model-serving-frameworks-bentoml-torchserve-and-triton.md
-│       │   ├── 09-serving-on-kubernetes-with-kserve.md
-│       │   ├── 10-load-testing-latency-and-throughput.md
-│       │   ├── PROMPT-Model-Serving-and-Inference-APIs.md
-│       │   ├── Projects/
-│       │   │   ├── 01-batch-inference-pipeline.md
-│       │   │   ├── 02-online-prediction-api.md
-│       │   │   ├── 03-model-server-framework-comparison.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 10-Inference-Optimization-and-Model-Compression/
-│       │   ├── 01-profiling-inference-bottlenecks.md
-│       │   ├── 02-model-export-and-onnx.md
-│       │   ├── 03-onnx-runtime-tensorrt-and-torch-compile.md
-│       │   ├── 04-quantization-and-pruning-for-non-llm-models.md
-│       │   ├── 05-gpu-inference-and-dynamic-batching.md
-│       │   ├── 06-prediction-and-feature-caching-for-inference.md
-│       │   ├── 07-edge-and-on-device-deployment-basics.md
-│       │   ├── 08-cost-per-prediction-and-optimization-tradeoffs.md
-│       │   ├── 09-autoscaling-and-capacity-planning.md
-│       │   ├── PROMPT-Inference-Optimization-and-Model-Compression.md
-│       │   ├── Projects/
-│       │   │   ├── 01-inference-performance-benchmark.md
-│       │   │   ├── 02-onnx-and-quantization-lab.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 11-Cloud-Deployment-for-ML/
-│       │   ├── 01-cloud-ml-deployment-architecture.md
-│       │   ├── 02-object-storage-and-model-artifacts.md
-│       │   ├── 03-managed-training-and-inference-options.md
-│       │   ├── 04-environment-separation-and-configuration-for-ml.md
-│       │   ├── 05-cost-controls-and-resource-cleanup.md
-│       │   ├── PROMPT-Cloud-Deployment-for-ML.md
-│       │   ├── Projects/
-│       │   │   ├── 01-cloud-deployed-ml-workflow.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 12-Data-Model-and-Service-Monitoring/
-│       │   ├── 01-logs-metrics-and-traces-for-ml-services.md
-│       │   ├── 02-data-quality-and-schema-drift-monitoring.md
-│       │   ├── 03-feature-and-prediction-distribution-monitoring.md
-│       │   ├── 04-data-drift-vs-concept-drift.md
-│       │   ├── 05-delayed-labels-and-real-world-performance.md
-│       │   ├── 06-monitoring-tools-evidently-prometheus-and-grafana.md
-│       │   ├── 07-service-latency-errors-and-saturation.md
-│       │   ├── 08-alerts-runbooks-and-operational-reports.md
-│       │   ├── PROMPT-Data-Model-and-Service-Monitoring.md
-│       │   ├── Projects/
-│       │   │   ├── 01-model-and-service-monitoring-dashboard.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 13-Retraining-Continuous-Training-and-Feedback-Loops/
-│       │   ├── 01-retraining-triggers-and-policy.md
-│       │   ├── 02-scheduled-vs-event-driven-retraining.md
-│       │   ├── 03-training-windows-and-label-maturity.md
-│       │   ├── 04-retraining-validation-against-the-champion-model.md
-│       │   ├── 05-labeling-and-feedback-loops-in-production.md
-│       │   ├── PROMPT-Retraining-Continuous-Training-and-Feedback-Loops.md
-│       │   ├── Projects/
-│       │   │   ├── 01-automated-retraining-pipeline.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 14-Production-Reliability-Security-and-Governance/
-│       │   ├── 01-slis-slos-and-error-budgets-for-ml-services.md
-│       │   ├── 02-circuit-breakers-fallbacks-and-graceful-degradation.md
-│       │   ├── 03-sensitive-data-privacy-and-retention.md
-│       │   ├── 04-model-cards-dataset-cards-and-audit-trails.md
-│       │   ├── 05-fairness-monitoring-and-responsible-deployment.md
-│       │   ├── 06-disaster-recovery-and-incident-response-for-ml.md
-│       │   ├── 07-ml-specific-security-model-extraction-adversarial-inputs-and-data-poisoning.md
-│       │   ├── PROMPT-Production-Reliability-Security-and-Governance.md
-│       │   ├── Projects/
-│       │   │   ├── 01-production-readiness-and-risk-review.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 15-Production-ML-Architecture-Patterns/
-│       │   ├── 01-reference-architectures-batch-and-real-time-scoring.md
-│       │   ├── 02-streaming-prediction-patterns.md
-│       │   ├── 03-human-in-the-loop-review-pattern.md
-│       │   ├── 04-champion-challenger-and-multi-model-routing.md
-│       │   ├── 05-architecture-case-studies-and-trade-off-reviews.md
-│       │   ├── PROMPT-Production-ML-Architecture-Patterns.md
-│       │   ├── Projects/
-│       │   │   ├── 01-production-architecture-comparison.md
-│       │   │   └── README.md
-│       │   ├── README.md
-│       │   └── practice-questions.md
-│       ├── 16-Stage-5D-Production-Projects-and-Capstone/
-│       │   ├── 01-reproducible-training-and-registry-pipeline.md
-│       │   ├── 02-containerized-online-and-batch-serving.md
-│       │   ├── 03-monitoring-retraining-and-rollback-loop.md
-│       │   ├── 04-final-production-mlops-capstone.md
-│       │   ├── PROMPT-Stage-5D-Production-Projects-and-Capstone.md
-│       │   ├── README.md
-│       │   └── production-project-rubric.md
-│       └── README.md
+│   ├── 04-MLOps/
+│   │   ├── 00-Stage-Overview/
+│   │   │   ├── PROMPT-Overview.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-local-mlops-environment.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── stage-bootstrap-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── architecture-and-tooling-map.md
+│   │   │   ├── core-conditional-elective-and-revisit-matrix.md
+│   │   │   ├── learning-plan.md
+│   │   │   ├── ordered-prerequisite-and-downstream-handoff-map.md
+│   │   │   ├── prerequisites-and-exit-criteria.md
+│   │   │   ├── sandbox-budget-data-rights-and-cleanup-policy.md
+│   │   │   ├── source-and-tool-version-register.md
+│   │   │   └── stage-exit-assessment-and-remediation.md
+│   │   ├── 01-Production-ML-Lifecycle-and-System-Design/
+│   │   │   ├── 01-notebook-to-production.md
+│   │   │   ├── 02-ml-system-requirements-and-batch-vs-online-decision.md
+│   │   │   ├── 03-production-ml-system-components.md
+│   │   │   ├── 04-non-functional-requirements-latency-throughput-and-cost-budgets.md
+│   │   │   ├── 05-failure-modes-and-risk-assessment-for-ml-systems.md
+│   │   │   ├── 06-model-system-boundary-and-ownership-raci.md
+│   │   │   ├── 07-batch-online-streaming-and-edge-decision-matrix.md
+│   │   │   ├── 08-model-data-service-quality-and-business-slos.md
+│   │   │   ├── 09-baseline-fallback-and-human-review-design.md
+│   │   │   ├── PROMPT-Production-ML-Lifecycle-and-System-Design.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-production-ml-system-design.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 02-Code-Quality-Testing-and-Project-Structure/
+│   │   │   ├── 01-package-structure-and-configuration.md
+│   │   │   ├── 02-type-hints-linting-and-formatting.md
+│   │   │   ├── 03-unit-tests-for-features-and-transformations.md
+│   │   │   ├── 04-integration-and-contract-tests.md
+│   │   │   ├── 05-data-and-model-behavior-tests.md
+│   │   │   ├── 06-logging-exceptions-and-error-handling.md
+│   │   │   ├── 07-deterministic-fixtures-and-property-based-feature-tests.md
+│   │   │   ├── 08-golden-predictions-and-tolerance-based-regression-tests.md
+│   │   │   ├── 09-training-serving-parity-and-serialization-roundtrip.md
+│   │   │   ├── 10-model-smoke-tests-and-adversarial-data-fixtures.md
+│   │   │   ├── PROMPT-Code-Quality-Testing-and-Project-Structure.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-tested-ml-training-package.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 03-Data-and-Feature-Pipeline-Engineering/
+│   │   │   ├── 01-data-contracts-and-schema-validation.md
+│   │   │   ├── 02-data-quality-gates-and-failure-policies.md
+│   │   │   ├── 03-idempotency-retries-and-backfills.md
+│   │   │   ├── 04-point-in-time-correctness.md
+│   │   │   ├── 05-feature-pipeline-reproducibility-and-data-versioning.md
+│   │   │   ├── 06-batch-and-online-feature-computation.md
+│   │   │   ├── 07-feature-stores-in-practice.md
+│   │   │   ├── 08-offline-online-feature-parity-and-point-in-time-join-tests.md
+│   │   │   ├── 09-feature-freshness-ttl-defaults-and-backfill-consistency.md
+│   │   │   ├── 10-label-delay-immutable-training-snapshot-and-lineage.md
+│   │   │   ├── PROMPT-Data-and-Feature-Pipeline-Engineering.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-reliable-feature-pipeline.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 04-Experiment-Tracking-Model-Registry-and-Lineage/
+│   │   │   ├── 01-mlflow-tracking-and-experiment-runs.md
+│   │   │   ├── 02-parameters-metrics-and-artifacts.md
+│   │   │   ├── 03-model-packaging-and-serialization.md
+│   │   │   ├── 04-model-registry-and-versioning.md
+│   │   │   ├── 05-model-lineage-and-provenance.md
+│   │   │   ├── 06-approval-and-promotion-workflows.md
+│   │   │   ├── 07-model-signature-input-example-and-artifact-manifest.md
+│   │   │   ├── 08-immutable-model-versions-and-registry-aliases.md
+│   │   │   ├── 09-versioned-dataset-code-env-and-eval-manifest.md
+│   │   │   ├── 10-registry-authorization-and-approval-evidence.md
+│   │   │   ├── PROMPT-Experiment-Tracking-Model-Registry-and-Lineage.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-registered-model-with-lineage.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 05-Reproducible-Training-and-Resource-Management/
+│   │   │   ├── 01-reproducible-training-runs-and-lockfiles.md
+│   │   │   ├── 02-cpu-memory-gpu-and-storage-profiling.md
+│   │   │   ├── 03-parallelism-and-resource-limits.md
+│   │   │   ├── 04-checkpointing-and-resuming-training.md
+│   │   │   ├── 05-cpu-vs-gpu-device-selection-and-budget.md
+│   │   │   ├── 06-training-job-queue-resource-quota-and-preemption.md
+│   │   │   ├── 07-distributed-ddp-smoke-test-and-checkpoint-restore.md
+│   │   │   ├── 08-reproducibility-vs-bitwise-determinism.md
+│   │   │   ├── 09-training-cost-per-run-and-artifact-retention.md
+│   │   │   ├── PROMPT-Reproducible-Training-and-Resource-Management.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-resource-aware-training.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 06-Containers-for-ML/
+│   │   │   ├── 01-docker-images-for-ml-gpu-and-cuda.md
+│   │   │   ├── 02-dependency-and-layer-caching-for-ml-images.md
+│   │   │   ├── 03-docker-compose-for-local-ml-services.md
+│   │   │   ├── 04-pinned-runtime-cuda-driver-and-library-compatibility.md
+│   │   │   ├── 05-cpu-gpu-image-variants-and-nonroot-runtime.md
+│   │   │   ├── 06-artifact-download-integrity-and-no-secrets-in-images.md
+│   │   │   ├── 07-image-sbom-signing-and-vulnerability-gate-handoff.md
+│   │   │   ├── PROMPT-Containers-for-ML.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-containerized-training-and-inference.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 07-Workflow-Orchestration-and-Scheduling/
+│   │   │   ├── 01-dags-tasks-dependencies-and-scheduling.md
+│   │   │   ├── 02-airflow-orchestration-fundamentals.md
+│   │   │   ├── 03-task-timeouts-alerts-and-failure-handling-in-dags.md
+│   │   │   ├── 04-parameterized-and-reusable-pipelines.md
+│   │   │   ├── 05-workflow-testing-and-local-development.md
+│   │   │   ├── 06-pipeline-artifact-contracts-and-cached-step-invalidation.md
+│   │   │   ├── 07-retries-idempotent-writes-and-resumable-training-jobs.md
+│   │   │   ├── 08-workflow-lineage-and-reconciliation-after-failure.md
+│   │   │   ├── 09-kubeflow-pipelines-or-managed-equivalent-awareness.md
+│   │   │   ├── PROMPT-Workflow-Orchestration-and-Scheduling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-orchestrated-training-and-batch-scoring.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 08-Model-Validation-and-Production-Quality-Gates/
+│   │   │   ├── 01-offline-candidate-vs-champion-and-threshold-contract.md
+│   │   │   ├── 02-dataset-schema-statistics-and-slice-gates.md
+│   │   │   ├── 03-calibration-robustness-fairness-and-uncertainty-gates.md
+│   │   │   ├── 04-quality-latency-cost-and-resource-acceptance.md
+│   │   │   ├── 05-approval-reject-path-and-evaluation-evidence.md
+│   │   │   ├── PROMPT-Model-Validation-and-Production-Quality-Gates.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-candidate-promotion-gate-with-failing-fixtures.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 09-Model-Serving-and-Inference-APIs/
+│   │   │   ├── 01-torchserve-legacy-status-and-maintained-serving-framework-selection.md
+│   │   │   ├── 02-batch-scoring-jobs.md
+│   │   │   ├── 03-online-inference-service-design.md
+│   │   │   ├── 04-fastapi-request-response-and-validation.md
+│   │   │   ├── 05-model-loading-warmup-and-process-lifecycle.md
+│   │   │   ├── 06-input-output-schemas-and-compatibility.md
+│   │   │   ├── 07-concurrency-timeouts-and-resource-limits.md
+│   │   │   ├── 08-authentication-and-rate-limiting.md
+│   │   │   ├── 09-model-serving-frameworks-bentoml-torchserve-and-triton.md
+│   │   │   ├── 10-serving-on-kubernetes-with-kserve.md
+│   │   │   ├── 11-load-testing-latency-and-throughput.md
+│   │   │   ├── 12-model-server-health-readiness-and-version-endpoints.md
+│   │   │   ├── 13-batch-vs-online-prediction-parity-and-idempotent-batch-jobs.md
+│   │   │   ├── 14-grpc-and-async-inference-contract-awareness.md
+│   │   │   ├── 15-model-version-routing-and-backpressure.md
+│   │   │   ├── PROMPT-Model-Serving-and-Inference-APIs.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-batch-inference-pipeline.md
+│   │   │   │   ├── 02-online-prediction-api.md
+│   │   │   │   ├── 03-model-server-framework-comparison.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 10-Deep-Learning-Serving-and-Accelerator-Lifecycle/
+│   │   │   ├── 01-pytorch-and-keras-artifacts-and-preprocessing-parity.md
+│   │   │   ├── 02-onnx-runtime-or-maintained-native-runtime-selection.md
+│   │   │   ├── 03-gpu-resource-requests-readiness-and-memory-budget.md
+│   │   │   ├── 04-dynamic-batching-and-queue-timeouts.md
+│   │   │   ├── 05-multi-model-loading-and-warmup.md
+│   │   │   ├── 06-small-language-model-serving-streaming-and-token-metrics-bridge.md
+│   │   │   ├── PROMPT-Deep-Learning-Serving-and-Accelerator-Lifecycle.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-deploy-classical-and-neural-models-with-load-tests.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 11-Inference-Optimization-and-Model-Compression/
+│   │   │   ├── 01-profiling-inference-bottlenecks.md
+│   │   │   ├── 02-model-export-and-onnx.md
+│   │   │   ├── 03-onnx-runtime-tensorrt-and-torch-compile.md
+│   │   │   ├── 04-quantization-and-pruning-for-non-llm-models.md
+│   │   │   ├── 05-gpu-inference-and-dynamic-batching.md
+│   │   │   ├── 06-prediction-and-feature-caching-for-inference.md
+│   │   │   ├── 07-edge-and-on-device-deployment-basics.md
+│   │   │   ├── 08-cost-per-prediction-and-optimization-tradeoffs.md
+│   │   │   ├── 09-autoscaling-and-capacity-planning.md
+│   │   │   ├── 10-post-training-quantization-vs-quantization-aware-training.md
+│   │   │   ├── 11-knowledge-distillation-and-compression-quality-gates.md
+│   │   │   ├── 12-export-dynamic-shapes-operator-compatibility-and-parity.md
+│   │   │   ├── 13-p50-p95-p99-warm-cold-latency-and-throughput.md
+│   │   │   ├── 14-benchmark-quality-adjusted-cost-and-hardware-utilization.md
+│   │   │   ├── PROMPT-Inference-Optimization-and-Model-Compression.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-inference-performance-benchmark.md
+│   │   │   │   ├── 02-onnx-and-quantization-lab.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 12-ML-Serving-Scalability-and-Capacity-Engineering/
+│   │   │   ├── 01-workload-arrival-distributions-and-service-time.md
+│   │   │   ├── 02-capacity-sizing-replica-count-and-memory-headroom.md
+│   │   │   ├── 03-horizontal-autoscaling-and-scale-down-cold-starts.md
+│   │   │   ├── 04-batch-scheduling-queueing-and-overload-protection.md
+│   │   │   ├── 05-multi-model-resource-isolation-and-load-shedding.md
+│   │   │   ├── 06-cost-per-successful-prediction-and-slo-tradeoffs.md
+│   │   │   ├── PROMPT-ML-Serving-Scalability-and-Capacity-Engineering.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-load-test-and-autoscale-model-service.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 13-Data-Model-and-Service-Monitoring/
+│   │   │   ├── 01-logs-metrics-and-traces-for-ml-services.md
+│   │   │   ├── 02-data-quality-and-schema-drift-monitoring.md
+│   │   │   ├── 03-feature-and-prediction-distribution-monitoring.md
+│   │   │   ├── 04-data-drift-vs-concept-drift.md
+│   │   │   ├── 05-delayed-labels-and-real-world-performance.md
+│   │   │   ├── 06-monitoring-tools-evidently-prometheus-and-grafana.md
+│   │   │   ├── 07-service-latency-errors-and-saturation.md
+│   │   │   ├── 08-alerts-runbooks-and-operational-reports.md
+│   │   │   ├── 09-training-serving-skew-and-feature-freshness-detection.md
+│   │   │   ├── 10-drift-metrics-psi-ks-js-and-sample-size-limitations.md
+│   │   │   ├── 11-join-delayed-labels-by-prediction-id-and-event-time.md
+│   │   │   ├── 12-slice-calibration-and-confidence-interval-monitoring.md
+│   │   │   ├── 13-model-versioned-metrics-and-privacy-safe-logging.md
+│   │   │   ├── 14-alert-fatigue-and-synthetic-incident-replay.md
+│   │   │   ├── PROMPT-Data-Model-and-Service-Monitoring.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-model-and-service-monitoring-dashboard.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 14-Production-Reliability-Security-and-Governance/
+│   │   │   ├── 01-slis-slos-and-error-budgets-for-ml-services.md
+│   │   │   ├── 02-circuit-breakers-fallbacks-and-graceful-degradation.md
+│   │   │   ├── 03-sensitive-data-privacy-and-retention.md
+│   │   │   ├── 04-model-cards-dataset-cards-and-audit-trails.md
+│   │   │   ├── 05-fairness-monitoring-and-responsible-deployment.md
+│   │   │   ├── 06-disaster-recovery-and-incident-response-for-ml.md
+│   │   │   ├── 07-ml-specific-security-model-extraction-adversarial-inputs-and-data-poisoning.md
+│   │   │   ├── 08-untrusted-pickle-checkpoints-and-model-artifact-integrity.md
+│   │   │   ├── 09-model-access-authorization-and-tenant-data-boundaries.md
+│   │   │   ├── 10-privacy-safe-telemetry-and-data-retention-deletion.md
+│   │   │   ├── 11-risk-register-model-approval-and-accountability.md
+│   │   │   ├── 12-backup-restore-rpo-rto-and-incident-game-day.md
+│   │   │   ├── PROMPT-Production-Reliability-Security-and-Governance.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-production-readiness-and-risk-review.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 15-CI-CD-and-Release-Automation-for-ML/
+│   │   │   ├── 01-ci-cd-ct-trigger-and-artifact-promotion-matrix.md
+│   │   │   ├── 02-ci-cd-for-machine-learning-what-is-different.md
+│   │   │   ├── 03-model-quality-gates-and-regression-checks-in-ci.md
+│   │   │   ├── 04-release-strategies-canary-blue-green-and-shadow.md
+│   │   │   ├── 05-rollback-and-release-recovery.md
+│   │   │   ├── 06-offline-quality-gates-and-champion-challenger-policy.md
+│   │   │   ├── 07-shadow-canary-metrics-and-automated-abort.md
+│   │   │   ├── 08-model-feature-schema-and-image-coordinated-rollback.md
+│   │   │   ├── 09-approval-and-auditable-release-evidence.md
+│   │   │   ├── PROMPT-CI-CD-and-Release-Automation-for-ML.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ci-cd-for-an-ml-model.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 16-Cloud-Deployment-for-ML/
+│   │   │   ├── 01-cloud-ml-deployment-architecture.md
+│   │   │   ├── 02-object-storage-and-model-artifacts.md
+│   │   │   ├── 03-managed-training-and-inference-options.md
+│   │   │   ├── 04-environment-separation-and-configuration-for-ml.md
+│   │   │   ├── 05-cost-controls-and-resource-cleanup.md
+│   │   │   ├── 06-local-first-and-one-cloud-managed-vs-self-hosted-decision.md
+│   │   │   ├── 07-least-privilege-artifact-access-private-networking-and-secrets.md
+│   │   │   ├── 08-infrastructure-as-code-reuse-and-teardown-verification.md
+│   │   │   ├── 09-cloud-quota-budget-alerts-and-hard-spend-control-limitations.md
+│   │   │   ├── PROMPT-Cloud-Deployment-for-ML.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-cloud-deployed-ml-workflow.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 17-Retraining-Continuous-Training-and-Feedback-Loops/
+│   │   │   ├── 01-retraining-triggers-and-policy.md
+│   │   │   ├── 02-scheduled-vs-event-driven-retraining.md
+│   │   │   ├── 03-training-windows-and-label-maturity.md
+│   │   │   ├── 04-retraining-validation-against-the-champion-model.md
+│   │   │   ├── 05-labeling-and-feedback-loops-in-production.md
+│   │   │   ├── 06-feedback-label-quality-selection-bias-and-poisoning.md
+│   │   │   ├── 07-new-data-validation-and-retraining-eligibility.md
+│   │   │   ├── 08-candidate-evaluation-and-reject-keep-champion-path.md
+│   │   │   ├── 09-approval-canary-and-rollback-after-retraining.md
+│   │   │   ├── 10-retraining-idempotency-budget-and-audit-history.md
+│   │   │   ├── PROMPT-Retraining-Continuous-Training-and-Feedback-Loops.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-automated-retraining-pipeline.md
+│   │   │   │   ├── 02-bad-label-rejection-and-approved-neural-model-retraining.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 18-Production-ML-Architecture-Patterns/
+│   │   │   ├── 01-reference-architectures-batch-and-real-time-scoring.md
+│   │   │   ├── 02-streaming-prediction-patterns.md
+│   │   │   ├── 03-human-in-the-loop-review-pattern.md
+│   │   │   ├── 04-champion-challenger-and-multi-model-routing.md
+│   │   │   ├── 05-architecture-case-studies-and-trade-off-reviews.md
+│   │   │   ├── 06-model-routing-versioning-and-per-tenant-isolation.md
+│   │   │   ├── 07-online-offline-feature-and-prediction-consistency.md
+│   │   │   ├── 08-async-batch-and-streaming-idempotency-patterns.md
+│   │   │   ├── 09-capacity-estimation-queueing-backpressure-and-cost.md
+│   │   │   ├── PROMPT-Production-ML-Architecture-Patterns.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-production-architecture-comparison.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 19-Model-Lifecycle-Operations-and-Decommissioning/
+│   │   │   ├── 01-model-inventory-dependencies-and-owner-register.md
+│   │   │   ├── 02-scheduled-quality-review-and-model-expiry.md
+│   │   │   ├── 03-model-retirement-deprecation-and-consumer-migration.md
+│   │   │   ├── 04-data-deletion-and-artifact-retention-policy.md
+│   │   │   ├── 05-incident-review-and-operational-handoff.md
+│   │   │   ├── PROMPT-Model-Lifecycle-Operations-and-Decommissioning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-retire-old-model-with-consumer-migration.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── source-and-section-register.md
+│   │   ├── 20-Stage-5D-Production-Projects-and-Capstone/
+│   │   │   ├── 01-reproducible-training-and-registry-pipeline.md
+│   │   │   ├── 02-containerized-online-and-batch-serving.md
+│   │   │   ├── 03-monitoring-retraining-and-rollback-loop.md
+│   │   │   ├── 04-final-production-mlops-capstone.md
+│   │   │   ├── 05-stage-exit-evidence-and-downstream-handoff.md
+│   │   │   ├── PROMPT-Stage-5D-Production-Projects-and-Capstone.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-stage-integrated-implementation-and-evidence.md
+│   │   │   │   ├── 02-deep-learning-deployment-load-test-monitoring-and-rollback.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── guided-lab-and-independent-exercises.md
+│   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   ├── practice-questions.md
+│   │   │   ├── production-project-rubric.md
+│   │   │   └── source-and-section-register.md
+│   │   └── README.md
+│   ├── README.md
+│   ├── authoritative-source-and-version-register.md
+│   ├── compute-budget-and-safe-lab-policy.md
+│   ├── core-conditional-elective-and-revisit-policy.md
+│   ├── cross-roadmap-topic-ownership-and-reuse-map.md
+│   ├── dataset-model-and-license-register-template.md
+│   ├── evaluation-and-reproducibility-standard.md
+│   ├── four-stage-dependency-and-handoff-map.md
+│   ├── learning-progress-and-mastery-tracker.md
+│   └── lesson-and-project-template.md
 ├── 03-AI_Engineering_and_Solution_Architecture/
 │   └── 03-AI Product Engineering and Enterprise AI Solution Architecture/
 │       ├── 00-Stage-6-Overview/
