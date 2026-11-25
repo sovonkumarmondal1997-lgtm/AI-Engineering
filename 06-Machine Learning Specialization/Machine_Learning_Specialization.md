@@ -2,4410 +2,4412 @@
 
 ```text
 06-Machine Learning Specialization/
-├── 01-Classical_Applied_ML/
-│   ├── 00-Classical_Applied_ML_Overview/
-│   │   ├── 01-g1-scope-and-how-it-differs-from-stages-5a-5d.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-dataset-and-tooling-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g1-environment-and-benchmark-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Multi-Output-Multi-Label-and-Non-Standard-Targets/
-│   │   ├── 01-multi-output-regression.md
-│   │   ├── 02-multi-label-decomposition.md
-│   │   ├── 03-multi-label-metrics.md
-│   │   ├── 04-label-dependence-analysis.md
-│   │   ├── 05-ordinal-classification.md
-│   │   ├── 06-ordinal-evaluation.md
-│   │   ├── 07-hierarchical-classification.md
-│   │   ├── 08-extreme-classification.md
-│   │   ├── 09-compositional-targets.md
-│   │   ├── 10-target-formulation-guide.md
-│   │   ├── Projects/
-│   │   │   ├── 01-multi-label-benchmark-on-emotions-and-yeast.md
-│   │   │   ├── 02-ordinal-vs-nominal-modeling-of-wine-quality.md
-│   │   │   ├── 03-hierarchical-text-classifier-on-20-newsgroups.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 01_Classical and Applied ML.md
-│   ├── 02-Censored-Noisy-and-Partially-Observed-Labels/
-│   │   ├── 01-censoring-and-truncation.md
-│   │   ├── 02-cox-proportional-hazards-in-practice.md
-│   │   ├── 03-accelerated-failure-time-models.md
-│   │   ├── 04-survival-forests-and-boosted-survival-models.md
-│   │   ├── 05-survival-evaluation.md
-│   │   ├── 06-competing-risks-and-recurrent-events.md
-│   │   ├── 07-positive-unlabeled-learning.md
-│   │   ├── 08-learning-with-noisy-labels.md
-│   │   ├── 09-selection-bias-in-labels.md
-│   │   ├── 10-label-quality-audit-protocol.md
-│   │   ├── Projects/
-│   │   │   ├── 01-survival-models-on-whas500-and-rossi.md
-│   │   │   ├── 02-pu-learning-from-hidden-positives.md
-│   │   │   ├── 03-label-noise-injection-and-recovery-with-cleanlab.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Advanced-Gradient-Boosting-Engineering/
-│   │   ├── 01-histogram-splits.md
-│   │   ├── 02-newton-boosting.md
-│   │   ├── 03-custom-objectives-and-metrics.md
-│   │   ├── 04-non-gaussian-objectives.md
-│   │   ├── 05-catboost-internals.md
-│   │   ├── 06-lightgbm-options.md
-│   │   ├── 07-regularization-playbook.md
-│   │   ├── 08-early-stopping-and-seed-variance.md
-│   │   ├── 09-gpu-boosting.md
-│   │   ├── 10-tree-ensemble-compilation.md
-│   │   ├── 11-model-size-reduction.md
-│   │   ├── Projects/
-│   │   │   ├── 01-gradient-boosting-from-scratch.md
-│   │   │   ├── 02-asymmetric-business-loss-with-custom-objectives.md
-│   │   │   ├── 03-tree-inference-compilation-benchmark.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Advanced-Feature-Engineering-and-Tabular-Representation/
-│   │   ├── 01-deep-feature-synthesis.md
-│   │   ├── 02-multi-table-feature-engineering.md
-│   │   ├── 03-interaction-discovery.md
-│   │   ├── 04-entity-embeddings.md
-│   │   ├── 05-numerical-embeddings.md
-│   │   ├── 06-out-of-fold-feature-frameworks.md
-│   │   ├── 07-advanced-feature-selection.md
-│   │   ├── 08-text-plus-tabular-models.md
-│   │   ├── 09-feature-ablation-by-group.md
-│   │   ├── 10-feature-gain-accounting.md
-│   │   ├── Projects/
-│   │   │   ├── 01-multi-table-credit-features-with-home-credit.md
-│   │   │   ├── 02-feature-selection-method-shootout.md
-│   │   │   ├── 03-text-plus-tabular-price-model.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Ensembling-Stacking-and-Model-Combination-at-Depth/
-│   │   ├── 01-why-ensembles-work.md
-│   │   ├── 02-oof-prediction-protocol.md
-│   │   ├── 03-multi-level-stacking.md
-│   │   ├── 04-greedy-ensemble-selection.md
-│   │   ├── 05-averaging-schemes.md
-│   │   ├── 06-diversity-sources.md
-│   │   ├── 07-ensembles-under-group-and-time-aware-validation.md
-│   │   ├── 08-ensemble-calibration.md
-│   │   ├── 09-cost-of-ensembles.md
-│   │   ├── 10-ensemble-distillation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-multi-level-stacking-pipeline.md
-│   │   │   ├── 02-ensemble-distillation-study.md
-│   │   │   ├── 03-leaky-stacking-reproduction-and-fix.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Interpretable-and-Glass-Box-Models/
-│   │   ├── 01-glass-box-rationale.md
-│   │   ├── 02-generalized-additive-models.md
-│   │   ├── 03-explainable-boosting-machines.md
-│   │   ├── 04-optimal-binning.md
-│   │   ├── 05-logistic-scorecards.md
-│   │   ├── 06-rule-based-models.md
-│   │   ├── 07-sparse-integer-risk-scores.md
-│   │   ├── 08-monotonic-and-constrained-models-as-glass-box-compromises.md
-│   │   ├── 09-adverse-action-reason-codes.md
-│   │   ├── 10-the-rashomon-effect.md
-│   │   ├── Projects/
-│   │   │   ├── 01-credit-scorecard-with-reason-codes.md
-│   │   │   ├── 02-ebm-vs-gbdt-vs-gam-benchmark.md
-│   │   │   ├── 03-sparse-integer-risk-score-for-heart-disease.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Deep-Learning-and-Foundation-Models-for-Tabular-Data/
-│   │   ├── 01-evidence-review.md
-│   │   ├── 02-strong-mlp-baselines.md
-│   │   ├── 03-numerical-feature-embeddings.md
-│   │   ├── 04-attention-based-tabular-models.md
-│   │   ├── 05-tabnet-and-node.md
-│   │   ├── 06-tabm.md
-│   │   ├── 07-retrieval-based-tabular-models.md
-│   │   ├── 08-self-supervised-pretraining-for-tabular-data.md
-│   │   ├── 09-in-context-tabular-foundation-models.md
-│   │   ├── 10-decision-guide.md
-│   │   ├── Projects/
-│   │   │   ├── 01-tabular-benchmark-harness.md
-│   │   │   ├── 02-small-data-learning-curves.md
-│   │   │   ├── 03-self-supervised-pretraining-with-few-labels.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Scaling-Tabular-ML-Beyond-a-Single-Machine-Core/
-│   │   ├── 01-how-much-data-do-you-need.md
-│   │   ├── 02-external-memory-boosting.md
-│   │   ├── 03-distributed-boosting.md
-│   │   ├── 04-dask-ml-and-joblib.md
-│   │   ├── 05-gpu-data-science.md
-│   │   ├── 06-distributed-hyperparameter-search.md
-│   │   ├── 07-cost-performance-benchmarking.md
-│   │   ├── 08-scaling-pitfalls.md
-│   │   ├── Projects/
-│   │   │   ├── 01-train-on-data-larger-than-memory.md
-│   │   │   ├── 02-cpu-vs-gpu-cost-report.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Applied-ML-Problem-Discovery-and-Scoping/
-│   │   ├── 01-decision-mapping.md
-│   │   ├── 02-opportunity-assessment.md
-│   │   ├── 03-ml-canvas-and-stakeholder-interview-protocol.md
-│   │   ├── 04-success-metric-trees.md
-│   │   ├── 05-label-and-outcome-design.md
-│   │   ├── 06-estimating-value-before-building.md
-│   │   ├── 07-build-vs-buy-vs-rules-vs-analytics.md
-│   │   ├── 08-data-audit-for-applied-projects.md
-│   │   ├── 09-scoping-documents-milestones-and-uncertainty-aware-estimation.md
-│   │   ├── 10-ethics-and-harm-screening-at-scoping-time.md
-│   │   ├── Projects/
-│   │   │   ├── 01-three-case-scoping-packets.md
-│   │   │   ├── 02-roi-model-with-sensitivity-analysis.md
-│   │   │   ├── 03-churn-label-definition-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-Decision-Focused-Evaluation-and-Pilots/
-│   │   ├── 01-lift-gain-ks-gini-and-decile-analysis.md
-│   │   ├── 02-profit-curves.md
-│   │   ├── 03-offline-to-business-translation.md
-│   │   ├── 04-pilot-design.md
-│   │   ├── 05-silent-launch-and-phased-business-evaluation.md
-│   │   ├── 06-human-in-the-loop-analysis.md
-│   │   ├── 07-decision-environment-drift.md
-│   │   ├── 08-executive-reporting.md
-│   │   ├── Projects/
-│   │   │   ├── 01-campaign-targeting-simulator.md
-│   │   │   ├── 02-pilot-power-analysis-and-readout.md
-│   │   │   ├── 03-executive-model-readout.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Applied-Customer-and-Marketing-ML/
-│   │   ├── 01-behavioral-segmentation.md
-│   │   ├── 02-churn-modeling-in-practice.md
-│   │   ├── 03-customer-lifetime-value.md
-│   │   ├── 04-ml-based-lifetime-value.md
-│   │   ├── 05-propensity-and-lead-scoring.md
-│   │   ├── 06-next-best-action.md
-│   │   ├── 07-marketing-mix-modeling.md
-│   │   ├── 08-price-and-promotion-elasticity.md
-│   │   ├── 09-customer-data-pitfalls.md
-│   │   ├── Projects/
-│   │   │   ├── 01-customer-lifetime-value-on-cdnow-and-online-retail-ii.md
-│   │   │   ├── 02-churn-and-survival-on-telco.md
-│   │   │   ├── 03-marketing-mix-model-with-known-ground-truth.md
-│   │   │   ├── 04-price-elasticity-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Applied-Operations-ML-and-Entity-Resolution/
-│   │   ├── 01-predictive-triage.md
-│   │   ├── 02-operational-risk-prediction.md
-│   │   ├── 03-entity-resolution-fundamentals.md
-│   │   ├── 04-probabilistic-record-linkage-with-splink.md
-│   │   ├── 05-learned-matching.md
-│   │   ├── 06-deduplication-and-master-data.md
-│   │   ├── 07-messy-enterprise-extracts.md
-│   │   ├── 08-matching-evaluation.md
-│   │   ├── 09-operating-applied-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-splink-deduplication-on-historical-and-febrl-data.md
-│   │   │   ├── 02-complaint-triage-priority-queue.md
-│   │   │   ├── 03-messy-erp-extract-cleaning-project.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-Applied-ML-Delivery-Communication-and-Stakeholder-Practice/
-│   │   ├── 01-ml-design-documents-and-decision-memos.md
-│   │   ├── 02-rapid-prototypes.md
-│   │   ├── 03-data-storytelling.md
-│   │   ├── 04-ownership-and-handoff.md
-│   │   ├── 05-value-tracking.md
-│   │   ├── 06-hidden-technical-debt-in-ml-systems.md
-│   │   ├── 07-managing-expectations.md
-│   │   ├── 08-case-study-writing.md
-│   │   ├── Projects/
-│   │   │   ├── 01-design-document-and-decision-memo.md
-│   │   │   ├── 02-stakeholder-prototype-with-feedback-loop.md
-│   │   │   ├── 03-post-launch-review-simulation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-AutoML-Foundations-and-Search-Spaces/
-│   │   ├── 01-the-automl-problem.md
-│   │   ├── 02-search-space-design.md
-│   │   ├── 03-search-strategies.md
-│   │   ├── 04-bandit-based-budget-allocation.md
-│   │   ├── 05-meta-learning-and-warm-starting.md
-│   │   ├── 06-post-hoc-ensembling-and-stacking-inside-automl.md
-│   │   ├── 07-budget-semantics.md
-│   │   ├── 08-automl-benchmarking.md
-│   │   ├── Projects/
-│   │   │   ├── 01-hpo-algorithms-from-scratch.md
-│   │   │   ├── 02-meta-learning-warm-start-study.md
-│   │   │   ├── 03-search-space-design-critique.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-AutoML-Frameworks-and-HPO-Systems/
-│   │   ├── 01-optuna.md
-│   │   ├── 02-ray-tune.md
-│   │   ├── 03-smac3-hyperopt-and-keras-tuner-compared.md
-│   │   ├── 04-autogluon-tabular.md
-│   │   ├── 05-flaml-h2o-automl-and-auto-sklearn.md
-│   │   ├── 06-cloud-automl-services.md
-│   │   ├── 07-customizing-automl.md
-│   │   ├── 08-experiment-tracking.md
-│   │   ├── 09-automl-failure-modes.md
-│   │   ├── 10-automl-governance.md
-│   │   ├── Projects/
-│   │   │   ├── 01-five-framework-comparison-under-equal-budget.md
-│   │   │   ├── 02-distributed-multi-objective-optuna-study.md
-│   │   │   ├── 03-automl-audit-with-injected-leakage.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 16-Build-Your-Own-AutoML-System/
-│   │   ├── 01-automl-system-design.md
-│   │   ├── 02-data-profiling.md
-│   │   ├── 03-preprocessing-generation.md
-│   │   ├── 04-model-zoo-and-scheduler.md
-│   │   ├── 05-experiment-store.md
-│   │   ├── 06-ensembling-and-final-model-selection.md
-│   │   ├── 07-automatic-reports.md
-│   │   ├── 08-serving-and-cli.md
-│   │   ├── 09-testing-and-benchmarking.md
-│   │   ├── Projects/
-│   │   │   ├── 01-automl-mvp.md
-│   │   │   ├── 02-automl-benchmark-against-frameworks.md
-│   │   │   ├── 03-refusal-and-safety-tests.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 17-Neural-Architecture-Search/
-│   │   ├── 01-nas-formulation.md
-│   │   ├── 02-search-spaces.md
-│   │   ├── 03-nas-benchmarks.md
-│   │   ├── 04-reinforcement-learning-and-evolutionary-nas.md
-│   │   ├── 05-one-shot-nas.md
-│   │   ├── 06-differentiable-nas.md
-│   │   ├── 07-cheap-performance-estimation.md
-│   │   ├── 08-hardware-aware-and-multi-objective-nas.md
-│   │   ├── 09-nas-tooling.md
-│   │   ├── 10-honest-nas-evaluation.md
-│   │   ├── 11-when-not-to-use-nas.md
-│   │   ├── Projects/
-│   │   │   ├── 01-nas-bench-201-search-strategy-comparison.md
-│   │   │   ├── 02-darts-instability-reproduction.md
-│   │   │   ├── 03-hardware-aware-search-under-latency-budget.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 18-G1-Capstones/
-│   │   ├── 01-tabular-model-benchmark-and-decision-report.md
-│   │   ├── 02-end-to-end-applied-business-case.md
-│   │   ├── 03-glass-box-scoring-system-with-monitoring.md
-│   │   ├── 04-automl-and-nas-engineering-study.md
-│   │   ├── 05-g1-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 02-Deep_Learning_Modality/
-│   ├── 00-Deep_Learning_Modality-Overview/
-│   │   ├── 01-g2-scope-and-boundaries-with-stage-5c-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-dataset-and-tooling-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g2-gpu-environment-and-evaluation-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Deep-Learning-Engineering-Craft/
-│   │   ├── 01-custom-autograd-functions.md
-│   │   ├── 02-hooks-and-model-surgery.md
-│   │   ├── 03-training-frameworks.md
-│   │   ├── 04-configuration-management.md
-│   │   ├── 05-compiling-and-profiling.md
-│   │   ├── 06-efficient-data-pipelines.md
-│   │   ├── 07-reproducibility-on-gpus.md
-│   │   ├── 08-checkpointing-for-long-runs.md
-│   │   ├── 09-debugging-silent-failures.md
-│   │   ├── 10-experiment-logging.md
-│   │   ├── Projects/
-│   │   │   ├── 01-custom-autograd-op-and-gradient-check.md
-│   │   │   ├── 02-lightning-and-hydra-training-template.md
-│   │   │   ├── 03-training-performance-audit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Architecture-Design-and-Optimization-Beyond-the-Basics/
-│   │   ├── 01-architecture-design-principles.md
-│   │   ├── 02-modernized-convolutional-networks.md
-│   │   ├── 03-normalization-and-activation-choices.md
-│   │   ├── 04-regularization-recipes.md
-│   │   ├── 05-optimizer-variants.md
-│   │   ├── 06-learning-rate-science.md
-│   │   ├── 07-loss-design.md
-│   │   ├── 08-long-tailed-and-imbalanced-deep-learning.md
-│   │   ├── 09-training-recipes.md
-│   │   ├── Projects/
-│   │   │   ├── 01-recipe-ablation-from-baseline-to-modern.md
-│   │   │   ├── 02-long-tailed-classification-study.md
-│   │   │   ├── 03-multi-task-loss-weighting-experiment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02_Deep Learning by Modality.md
-│   ├── 03-Representation-Learning-and-Self-Supervision/
-│   │   ├── 01-why-self-supervision-works.md
-│   │   ├── 02-contrastive-methods.md
-│   │   ├── 03-non-contrastive-methods.md
-│   │   ├── 04-distillation-based-and-masked-methods.md
-│   │   ├── 05-joint-embedding-predictive-architectures.md
-│   │   ├── 06-metric-learning.md
-│   │   ├── 07-evaluating-representations.md
-│   │   ├── 08-self-supervision-beyond-images.md
-│   │   ├── Projects/
-│   │   │   ├── 01-simclr-vs-mae-small-scale-study.md
-│   │   │   ├── 02-face-or-product-retrieval-with-metric-learning.md
-│   │   │   ├── 03-self-supervised-features-for-small-labeled-data.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Transfer-Domain-Adaptation-and-Continual-Learning/
-│   │   ├── 01-kinds-of-shift.md
-│   │   ├── 02-unsupervised-domain-adaptation.md
-│   │   ├── 03-test-time-adaptation.md
-│   │   ├── 04-few-shot-learning.md
-│   │   ├── 05-meta-learning.md
-│   │   ├── 06-continual-learning.md
-│   │   ├── 07-evaluation-under-shift.md
-│   │   ├── 08-choosing-an-adaptation-strategy.md
-│   │   ├── Projects/
-│   │   │   ├── 01-domain-shift-benchmark-digits-and-corruptions.md
-│   │   │   ├── 02-few-shot-fine-grained-classification.md
-│   │   │   ├── 03-continual-learning-replay-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Interpreting-Probing-and-Stress-Testing-Deep-Models/
-│   │   ├── 01-saliency-methods.md
-│   │   ├── 02-sanity-checks-for-attribution.md
-│   │   ├── 03-attention-analysis.md
-│   │   ├── 04-probing-classifiers.md
-│   │   ├── 05-concept-based-explanations.md
-│   │   ├── 06-spurious-correlations.md
-│   │   ├── 07-robustness-testing.md
-│   │   ├── 08-out-of-distribution-detection.md
-│   │   ├── Projects/
-│   │   │   ├── 01-attribution-sanity-check-study.md
-│   │   │   ├── 02-shortcut-learning-detection.md
-│   │   │   ├── 03-ood-detection-benchmark.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-NLP-Encoder-Models-and-Text-Understanding/
-│   │   ├── 01-encoder-pretraining-objectives.md
-│   │   ├── 02-the-encoder-family.md
-│   │   ├── 03-fine-tuning-for-text-classification.md
-│   │   ├── 04-long-documents.md
-│   │   ├── 05-continued-pretraining.md
-│   │   ├── 06-few-label-text-classification.md
-│   │   ├── 07-multi-label-and-hierarchical-text-classification-with-encoders.md
-│   │   ├── 08-calibration-and-error-analysis-of-text-classifiers.md
-│   │   ├── 09-comparing-encoder-fine-tuning-with-classical-tf-idf-baselines-from-stage-5a-and-with-prompting.md
-│   │   ├── Projects/
-│   │   │   ├── 01-encoder-finetuning-benchmark.md
-│   │   │   ├── 02-domain-adaptive-pretraining-study.md
-│   │   │   ├── 03-few-label-text-classification-with-setfit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Sequence-Labeling-and-Information-Extraction/
-│   │   ├── 01-sequence-labeling.md
-│   │   ├── 02-named-entity-recognition-with-encoders.md
-│   │   ├── 03-evaluation-of-extraction.md
-│   │   ├── 04-span-based-models-and-nested-entities.md
-│   │   ├── 05-relation-extraction-and-event-extraction.md
-│   │   ├── 06-entity-linking-and-normalization-to-knowledge-bases.md
-│   │   ├── 07-zero-shot-and-generalist-extraction-models-such-as-gliner.md
-│   │   ├── 08-annotation-workflows.md
-│   │   ├── 09-weak-supervision-for-text.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ner-from-scratch-to-production-quality.md
-│   │   │   ├── 02-annotate-and-model-a-custom-extraction-task.md
-│   │   │   ├── 03-weak-supervision-labeling-function-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Semantic-Matching-Question-Answering-and-Inference/
-│   │   ├── 01-sentence-pair-modeling.md
-│   │   ├── 02-training-sentence-embeddings.md
-│   │   ├── 03-semantic-textual-similarity-and-paraphrase-detection.md
-│   │   ├── 04-natural-language-inference.md
-│   │   ├── 05-extractive-question-answering.md
-│   │   ├── 06-duplicate-and-near-duplicate-detection-at-scale.md
-│   │   ├── 07-zero-shot-classification-via-entailment.md
-│   │   ├── 08-evaluating-semantic-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-sentence-embedding-finetuning-study.md
-│   │   │   ├── 02-extractive-qa-on-squad-2.md
-│   │   │   ├── 03-duplicate-detection-pipeline.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Sequence-to-Sequence-NLP-Translation-and-Summarization/
-│   │   ├── 01-encoder-decoder-models.md
-│   │   ├── 02-fine-tuning-seq2seq-models.md
-│   │   ├── 03-machine-translation-fundamentals.md
-│   │   ├── 04-abstractive-and-extractive-summarization-compared.md
-│   │   ├── 05-constrained-and-controlled-generation.md
-│   │   ├── 06-automatic-metrics.md
-│   │   ├── 07-faithfulness-and-hallucination-in-summaries.md
-│   │   ├── 08-human-evaluation-design.md
-│   │   ├── Projects/
-│   │   │   ├── 01-fine-tune-a-summarizer-and-audit-faithfulness.md
-│   │   │   ├── 02-domain-adapted-translation-system.md
-│   │   │   ├── 03-metric-vs-human-judgement-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-Multilingual-and-Indic-Language-NLP/
-│   │   ├── 01-indian-language-landscape.md
-│   │   ├── 02-tokenization-for-indic-scripts.md
-│   │   ├── 03-normalization-and-transliteration.md
-│   │   ├── 04-code-mixed-text-such-as-hinglish.md
-│   │   ├── 05-multilingual-encoders.md
-│   │   ├── 06-cross-lingual-transfer.md
-│   │   ├── 07-indic-translation.md
-│   │   ├── 08-evaluating-across-languages.md
-│   │   ├── Projects/
-│   │   │   ├── 01-multilingual-classification-and-transfer-study.md
-│   │   │   ├── 02-tokenizer-fragmentation-audit.md
-│   │   │   ├── 03-hinglish-sentiment-system.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Applied-NLP-Systems/
-│   │   ├── 01-text-classification-at-scale.md
-│   │   ├── 02-sentiment-and-aspect-based-analysis.md
-│   │   ├── 03-content-moderation.md
-│   │   ├── 04-pii-detection-and-redaction.md
-│   │   ├── 05-topic-discovery.md
-│   │   ├── 06-document-processing-pipelines.md
-│   │   ├── 07-human-review-workflows-and-active-learning-for-text.md
-│   │   ├── 08-nlp-error-monitoring-in-production.md
-│   │   ├── Projects/
-│   │   │   ├── 01-pii-redaction-pipeline.md
-│   │   │   ├── 02-toxicity-moderation-with-bias-audit.md
-│   │   │   ├── 03-topic-discovery-and-evaluation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Modern-Vision-Backbones-and-Training-Recipes/
-│   │   ├── 01-backbone-landscape.md
-│   │   ├── 02-data-efficient-transformers.md
-│   │   ├── 03-using-timm.md
-│   │   ├── 04-augmentation-policies.md
-│   │   ├── 05-resolution-and-aspect-ratio.md
-│   │   ├── 06-fine-grained-recognition.md
-│   │   ├── 07-ensembling-and-calibration-for-image-classifiers.md
-│   │   ├── 08-choosing-a-backbone.md
-│   │   ├── Projects/
-│   │   │   ├── 01-backbone-selection-benchmark.md
-│   │   │   ├── 02-augmentation-policy-study.md
-│   │   │   ├── 03-fine-grained-recognition-project.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-Advanced-Detection-Segmentation-and-Tracking/
-│   │   ├── 01-real-time-detectors.md
-│   │   ├── 02-transformer-detectors.md
-│   │   ├── 03-instance-and-panoptic-segmentation.md
-│   │   ├── 04-promptable-segmentation.md
-│   │   ├── 05-open-vocabulary-detection.md
-│   │   ├── 06-multi-object-tracking.md
-│   │   ├── 07-pose-estimation-and-keypoints.md
-│   │   ├── 08-detection-error-analysis.md
-│   │   ├── 09-small-object-and-crowded-scene-detection.md
-│   │   ├── Projects/
-│   │   │   ├── 01-detector-comparison-on-custom-data.md
-│   │   │   ├── 02-sam-assisted-labeling-pipeline.md
-│   │   │   ├── 03-multi-object-tracking-system.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-Video-and-Temporal-Visual-Understanding/
-│   │   ├── 01-video-data-fundamentals.md
-│   │   ├── 02-two-stream-and-3d-convolution-models.md
-│   │   ├── 03-video-transformers.md
-│   │   ├── 04-optical-flow-and-motion-cues.md
-│   │   ├── 05-temporal-action-localization.md
-│   │   ├── 06-efficient-video-inference.md
-│   │   ├── 07-video-self-supervision-and-pretraining.md
-│   │   ├── 08-evaluating-video-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-action-recognition-benchmark.md
-│   │   │   ├── 02-frame-sampling-efficiency-study.md
-│   │   │   ├── 03-scene-bias-diagnostic.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-OCR-Document-and-Visual-Text-Understanding/
-│   │   ├── 01-text-detection.md
-│   │   ├── 02-text-recognition.md
-│   │   ├── 03-transformer-ocr.md
-│   │   ├── 04-layout-analysis.md
-│   │   ├── 05-table-detection-and-structure-recognition.md
-│   │   ├── 06-handwriting-recognition.md
-│   │   ├── 07-indic-script-ocr.md
-│   │   ├── 08-ocr-evaluation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-receipt-and-invoice-extraction.md
-│   │   │   ├── 02-crnn-ctc-recognizer-from-scratch.md
-│   │   │   ├── 03-table-extraction-pipeline.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 16-Vision-Data-Pipelines-and-Annotation-Engineering/
-│   │   ├── 01-annotation-formats.md
-│   │   ├── 02-annotation-tooling-and-guidelines-for-boxes-masks-and-keypoints.md
-│   │   ├── 03-label-quality-in-vision.md
-│   │   ├── 04-augmentation-libraries.md
-│   │   ├── 05-fast-data-loading.md
-│   │   ├── 06-image-quality-issues.md
-│   │   ├── 07-privacy-in-vision-data.md
-│   │   ├── 08-dataset-versioning-and-splits-for-images.md
-│   │   ├── Projects/
-│   │   │   ├── 01-annotation-format-converter-and-validator.md
-│   │   │   ├── 02-near-duplicate-leakage-audit.md
-│   │   │   ├── 03-dataloader-throughput-optimization.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 17-Audio-Signal-Foundations-and-Representations/
-│   │   ├── 01-digital-audio.md
-│   │   ├── 02-spectrograms.md
-│   │   ├── 03-mel-scales-and-features.md
-│   │   ├── 04-audio-tooling.md
-│   │   ├── 05-audio-augmentation.md
-│   │   ├── 06-learned-audio-representations.md
-│   │   ├── 07-audio-datasets-and-licensing.md
-│   │   ├── 08-common-audio-bugs.md
-│   │   ├── Projects/
-│   │   │   ├── 01-feature-extraction-from-first-principles.md
-│   │   │   ├── 02-augmentation-ablation-for-audio-classification.md
-│   │   │   ├── 03-audio-bug-hunt.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 18-Audio-Classification-Enhancement-and-Source-Separation/
-│   │   ├── 01-audio-classification-with-cnns-on-spectrograms.md
-│   │   ├── 02-audio-transformers-and-pretrained-audio-models.md
-│   │   ├── 03-sound-event-detection.md
-│   │   ├── 04-keyword-spotting.md
-│   │   ├── 05-speech-enhancement-and-denoising.md
-│   │   ├── 06-source-separation.md
-│   │   ├── 07-music-information-retrieval-basics.md
-│   │   ├── 08-audio-quality-evaluation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-urban-sound-event-detection.md
-│   │   │   ├── 02-keyword-spotting-system.md
-│   │   │   ├── 03-speech-enhancement-evaluation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 19-Automatic-Speech-Recognition/
-│   │   ├── 01-asr-problem-and-history.md
-│   │   ├── 02-ctc.md
-│   │   ├── 03-rnn-transducer-and-attention-encoder-decoder-models.md
-│   │   ├── 04-self-supervised-speech-models.md
-│   │   ├── 05-whisper.md
-│   │   ├── 06-language-model-fusion-and-decoding-with-beam-search.md
-│   │   ├── 07-streaming-asr.md
-│   │   ├── 08-speaker-diarization-and-punctuation-restoration.md
-│   │   ├── 09-evaluating-asr.md
-│   │   ├── 10-indic-asr.md
-│   │   ├── Projects/
-│   │   │   ├── 01-finetune-wav2vec2-and-whisper.md
-│   │   │   ├── 02-streaming-asr-latency-study.md
-│   │   │   ├── 03-accent-and-noise-robustness-audit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 20-Text-to-Speech-Voice-and-Speaker-Systems/
-│   │   ├── 01-tts-pipeline.md
-│   │   ├── 02-acoustic-models.md
-│   │   ├── 03-neural-vocoders.md
-│   │   ├── 04-end-to-end-tts.md
-│   │   ├── 05-multi-speaker-and-expressive-speech.md
-│   │   ├── 06-speaker-verification.md
-│   │   ├── 07-voice-conversion-and-its-risks.md
-│   │   ├── 08-evaluating-tts.md
-│   │   ├── 09-synthetic-speech-detection-and-consent-policy.md
-│   │   ├── Projects/
-│   │   │   ├── 01-single-speaker-tts-system.md
-│   │   │   ├── 02-speaker-verification-system.md
-│   │   │   ├── 03-synthetic-speech-detector-and-consent-policy.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 21-Multimodal-Alignment-and-Fusion/
-│   │   ├── 01-fusion-strategies.md
-│   │   ├── 02-contrastive-alignment.md
-│   │   ├── 03-extending-alignment.md
-│   │   ├── 04-missing-and-noisy-modalities.md
-│   │   ├── 05-modality-imbalance.md
-│   │   ├── 06-multimodal-pretraining-objectives.md
-│   │   ├── 07-tabular-and-sensor-fusion-with-images-or-text.md
-│   │   ├── 08-evaluating-fusion.md
-│   │   ├── Projects/
-│   │   │   ├── 01-small-clip-from-scratch.md
-│   │   │   ├── 02-missing-modality-robustness-study.md
-│   │   │   ├── 03-image-plus-tabular-fusion.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 22-Vision-Language-Tasks-and-Models/
-│   │   ├── 01-image-captioning.md
-│   │   ├── 02-visual-question-answering.md
-│   │   ├── 03-visual-grounding-and-referring-expressions.md
-│   │   ├── 04-image-text-retrieval.md
-│   │   ├── 05-vision-language-model-architectures.md
-│   │   ├── 06-adapting-a-vision-language-model-to-a-task-with-a-small-trainable-adapter.md
-│   │   ├── 07-hallucination-in-vision-language-models.md
-│   │   ├── 08-document-and-chart-question-answering.md
-│   │   ├── Projects/
-│   │   │   ├── 01-vqa-with-bias-analysis.md
-│   │   │   ├── 02-domain-specific-captioning.md
-│   │   │   ├── 03-vlm-hallucination-probe.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 23-Audio-Video-and-Cross-Modal-Systems/
-│   │   ├── 01-audio-captioning-and-audio-text-retrieval.md
-│   │   ├── 02-video-text-retrieval-and-video-captioning.md
-│   │   ├── 03-video-question-answering.md
-│   │   ├── 04-audio-visual-speech-recognition-and-active-speaker-detection.md
-│   │   ├── 05-speech-translation.md
-│   │   ├── 06-multimodal-emotion-and-sentiment-analysis.md
-│   │   ├── 07-time-alignment-across-modalities.md
-│   │   ├── 08-cost-of-multimodal-inference.md
-│   │   ├── Projects/
-│   │   │   ├── 01-audio-text-retrieval-system.md
-│   │   │   ├── 02-cascaded-vs-end-to-end-speech-translation.md
-│   │   │   ├── 03-video-text-retrieval-prototype.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 24-Multimodal-Evaluation-Robustness-and-Responsible-Use/
-│   │   ├── 01-multimodal-benchmark-landscape-and-contamination-risks.md
-│   │   ├── 02-modality-bias-and-shortcut-detection.md
-│   │   ├── 03-robustness.md
-│   │   ├── 04-bias-and-fairness-across-demographic-groups-in-vision-and-speech-models.md
-│   │   ├── 05-privacy-and-consent-for-faces-voices-and-documents.md
-│   │   ├── 06-deepfake-and-synthetic-media-risks-and-detection-limits.md
-│   │   ├── 07-evaluation-reporting.md
-│   │   ├── 08-deployment-checklist-for-multimodal-products.md
-│   │   ├── Projects/
-│   │   │   ├── 01-modality-ablation-and-bias-audit.md
-│   │   │   ├── 02-benchmark-contamination-check.md
-│   │   │   ├── 03-multimodal-failure-catalog.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 25-G2-Capstones/
-│   │   ├── 01-modality-specialist-project-nlp.md
-│   │   ├── 02-modality-specialist-project-vision.md
-│   │   ├── 03-modality-specialist-project-speech.md
-│   │   ├── 04-multimodal-system-project.md
-│   │   ├── 05-g2-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 03-Generative_and_Foundation_Models/
-│   ├── 00-Generative_and_Foundation_Models-Overview/
-│   │   ├── 01-g3-scope-and-boundaries-with-stage-5c-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-dataset-and-tooling-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g3-environment-and-api-budget-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Transformer-Architecture-Engineering/
-│   │   ├── 01-reading-a-model-config.md
-│   │   ├── 02-context-extension.md
-│   │   ├── 03-attention-head-sharing.md
-│   │   ├── 04-block-design-choices.md
-│   │   ├── 05-attention-patterns.md
-│   │   ├── 06-mixture-of-experts-engineering.md
-│   │   ├── 07-hybrid-and-state-space-architectures.md
-│   │   ├── 08-small-scale-architecture-experiments.md
-│   │   ├── 09-reimplementing-a-published-architecture.md
-│   │   ├── Projects/
-│   │   │   ├── 01-llama-style-model-from-config.md
-│   │   │   ├── 02-long-context-extension-experiment.md
-│   │   │   ├── 03-moe-layer-and-routing-diagnostics.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Multimodal-Transformer-Architecture-Design/
-│   │   ├── 01-modality-tokenization.md
-│   │   ├── 02-connector-designs.md
-│   │   ├── 03-early-fusion-vs-late-fusion-vs-cross-attention-in-a-single-backbone.md
-│   │   ├── 04-any-to-any-and-unified-token-models.md
-│   │   ├── 05-training-stages-for-multimodal-models.md
-│   │   ├── 06-resolution-and-token-count.md
-│   │   ├── 07-reading-multimodal-model-papers-and-reproducing-the-connector-ablations-at-small-scale.md
-│   │   ├── Projects/
-│   │   │   ├── 01-connector-ablation-at-small-scale.md
-│   │   │   ├── 02-token-budget-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Pretraining-Data-Tokenizers-and-Small-Scale-Training-Recipes/
-│   │   ├── 01-pretraining-data-sources-and-licensing.md
-│   │   ├── 02-text-extraction-and-cleaning-pipelines-for-web-scale-data.md
-│   │   ├── 03-deduplication.md
-│   │   ├── 04-quality-filtering.md
-│   │   ├── 05-data-mixtures-and-curriculum.md
-│   │   ├── 06-training-a-tokenizer.md
-│   │   ├── 07-training-stability-recipes.md
-│   │   ├── 08-fitting-your-own-scaling-laws-at-small-scale-and-extrapolating-with-error-bars.md
-│   │   ├── 09-continued-pretraining.md
-│   │   ├── 10-contamination.md
-│   │   ├── Projects/
-│   │   │   ├── 01-dedup-and-quality-filter-pipeline.md
-│   │   │   ├── 02-train-a-small-model-and-fit-scaling-laws.md
-│   │   │   ├── 03-indic-tokenizer-training.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03_Generative and Foundation Models.md
-│   ├── 04-Fine-Tuning-and-Parameter-Efficient-Adaptation/
-│   │   ├── 01-choosing-between-prompting-retrieval-fine-tuning-and-continued-pretraining.md
-│   │   ├── 02-full-fine-tuning-vs-parameter-efficient-methods.md
-│   │   ├── 03-lora-qlora-and-dora-in-practice.md
-│   │   ├── 04-other-adapters.md
-│   │   ├── 05-tooling.md
-│   │   ├── 06-instruction-data.md
-│   │   ├── 07-data-quality-for-tuning.md
-│   │   ├── 08-forgetting-and-regression.md
-│   │   ├── 09-merging-and-combining-models.md
-│   │   ├── 10-serving-many-adapters.md
-│   │   ├── Projects/
-│   │   │   ├── 01-lora-vs-full-finetune-study.md
-│   │   │   ├── 02-chat-template-and-loss-masking-bug-hunt.md
-│   │   │   ├── 03-model-merging-experiment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Preference-Optimization-and-Reasoning-Post-Training-in-Practice/
-│   │   ├── 01-preference-data.md
-│   │   ├── 02-training-with-trl.md
-│   │   ├── 03-reward-model-training.md
-│   │   ├── 04-reinforcement-learning-with-verifiable-rewards.md
-│   │   ├── 05-reward-hacking.md
-│   │   ├── 06-rejection-sampling-and-best-of-n-distillation.md
-│   │   ├── 07-synthetic-training-data-from-stronger-models.md
-│   │   ├── 08-safety-tuning.md
-│   │   ├── 09-cost-and-compute-planning-for-post-training-runs.md
-│   │   ├── Projects/
-│   │   │   ├── 01-dpo-run-with-before-after-evaluation.md
-│   │   │   ├── 02-grpo-on-verifiable-math-tasks.md
-│   │   │   ├── 03-reward-model-evaluation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Transformer-Interpretability-and-Debugging/
-│   │   ├── 01-the-residual-stream-view.md
-│   │   ├── 02-logit-lens-and-tuned-lens.md
-│   │   ├── 03-attention-head-analysis.md
-│   │   ├── 04-activation-patching-and-causal-tracing.md
-│   │   ├── 05-sparse-autoencoders-for-features.md
-│   │   ├── 06-tooling.md
-│   │   ├── 07-debugging-numerical-and-implementation-mismatches-between-frameworks-and-precisions.md
-│   │   ├── 08-limits-of-interpretability-claims.md
-│   │   ├── Projects/
-│   │   │   ├── 01-induction-head-investigation.md
-│   │   │   ├── 02-activation-patching-on-a-factual-recall-task.md
-│   │   │   ├── 03-precision-and-framework-mismatch-debug.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Prompting-Context-and-Structured-Output-Engineering/
-│   │   ├── 01-llm-api-fundamentals.md
-│   │   ├── 02-prompt-design.md
-│   │   ├── 03-prompt-testing-and-versioning.md
-│   │   ├── 04-context-window-management.md
-│   │   ├── 05-prompt-caching-and-cost-aware-prompt-layout.md
-│   │   ├── 06-structured-outputs.md
-│   │   ├── 07-constrained-decoding.md
-│   │   ├── 08-function-and-tool-calling-in-a-single-request.md
-│   │   ├── 09-reliability-engineering.md
-│   │   ├── 10-choosing-a-model.md
-│   │   ├── Projects/
-│   │   │   ├── 01-prompt-regression-test-suite.md
-│   │   │   ├── 02-schema-validated-extraction-service.md
-│   │   │   ├── 03-model-selection-cost-quality-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Retrieval-Augmented-Generation-Engineering/
-│   │   ├── 01-rag-architecture-and-when-it-beats-fine-tuning-or-long-context.md
-│   │   ├── 02-document-ingestion.md
-│   │   ├── 03-chunking-strategies.md
-│   │   ├── 04-embedding-model-selection.md
-│   │   ├── 05-vector-stores.md
-│   │   ├── 06-hybrid-retrieval.md
-│   │   ├── 07-reranking-with-cross-encoders-from-g2-and-query-rewriting.md
-│   │   ├── 08-grounded-generation.md
-│   │   ├── 09-index-maintenance.md
-│   │   ├── 10-beyond-flat-chunks.md
-│   │   ├── 11-rag-evaluation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-rag-over-a-real-document-set.md
-│   │   │   ├── 02-chunking-and-embedding-ablation.md
-│   │   │   ├── 03-rag-failure-taxonomy.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-LLM-Evaluation-for-Applications/
-│   │   ├── 01-building-evaluation-sets.md
-│   │   ├── 02-metrics-by-task-type.md
-│   │   ├── 03-llm-as-judge.md
-│   │   ├── 04-calibrating-a-judge-against-human-labels-and-reporting-agreement.md
-│   │   ├── 05-pairwise-comparison-and-rating-systems-for-model-and-prompt-comparison.md
-│   │   ├── 06-human-evaluation.md
-│   │   ├── 07-evaluation-harnesses.md
-│   │   ├── 08-evaluation-in-ci.md
-│   │   ├── 09-online-evaluation.md
-│   │   ├── 10-statistical-rigor-for-llm-evals.md
-│   │   ├── Projects/
-│   │   │   ├── 01-judge-calibration-against-human-labels.md
-│   │   │   ├── 02-eval-gated-release-pipeline.md
-│   │   │   ├── 03-llm-eval-variance-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-LLM-Application-Security-and-Guardrails/
-│   │   ├── 01-threat-model-for-llm-applications.md
-│   │   ├── 02-prompt-injection.md
-│   │   ├── 03-jailbreaks-and-policy-bypass.md
-│   │   ├── 04-information-disclosure.md
-│   │   ├── 05-output-handling.md
-│   │   ├── 06-input-and-output-guardrails.md
-│   │   ├── 07-pii-handling.md
-│   │   ├── 08-least-privilege-for-tool-calls-and-per-request-permission-design.md
-│   │   ├── 09-red-teaming-for-applications.md
-│   │   ├── 10-the-owasp-top-10-for-llm-applications-as-a-review-checklist.md
-│   │   ├── Projects/
-│   │   │   ├── 01-indirect-injection-lab.md
-│   │   │   ├── 02-guardrail-layer-evaluation.md
-│   │   │   ├── 03-owasp-llm-top-10-review.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-LLM-Production-Integration-Cost-and-Reliability/
-│   │   ├── 01-llm-gateway-pattern.md
-│   │   ├── 02-cost-accounting.md
-│   │   ├── 03-caching.md
-│   │   ├── 04-model-routing-and-cascades.md
-│   │   ├── 05-latency-engineering.md
-│   │   ├── 06-tracing-and-observability.md
-│   │   ├── 07-versioning-and-rollout-of-prompts-and-models.md
-│   │   ├── 08-asynchronous-and-batch-pipelines.md
-│   │   ├── 09-privacy-data-residency-and-vendor-terms.md
-│   │   ├── 10-failure-handling.md
-│   │   ├── Projects/
-│   │   │   ├── 01-gateway-with-routing-and-fallback.md
-│   │   │   ├── 02-semantic-cache-risk-study.md
-│   │   │   ├── 03-llm-observability-dashboard.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Open-Weight-Models-in-Practice/
-│   │   ├── 01-open-weight-landscape.md
-│   │   ├── 02-indic-focused-and-multilingual-open-models.md
-│   │   ├── 03-gpu-memory-arithmetic.md
-│   │   ├── 04-running-models-with-hugging-face-transformers-and-pipelines.md
-│   │   ├── 05-local-runtimes.md
-│   │   ├── 06-serving-with-vllm.md
-│   │   ├── 07-api-vs-self-hosting.md
-│   │   ├── 08-model-cards-safety-evaluations-and-license-compliance-checks.md
-│   │   ├── Projects/
-│   │   │   ├── 01-api-vs-self-hosted-cost-model.md
-│   │   │   ├── 02-open-model-bakeoff-on-your-task.md
-│   │   │   ├── 03-local-llm-memory-planner.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-LLM-Applications-in-Code-SQL-Extraction-and-Multilingual-Settings/
-│   │   ├── 01-code-generation.md
-│   │   ├── 02-code-benchmarks-and-their-limits.md
-│   │   ├── 03-text-to-sql.md
-│   │   ├── 04-information-extraction-at-scale.md
-│   │   ├── 05-long-document-pipelines.md
-│   │   ├── 06-llms-vs-fine-tuned-encoders.md
-│   │   ├── 07-multilingual-and-indic-use.md
-│   │   ├── 08-human-in-the-loop-designs.md
-│   │   ├── Projects/
-│   │   │   ├── 01-text-to-sql-with-execution-evaluation.md
-│   │   │   ├── 02-llm-vs-encoder-classification-comparison.md
-│   │   │   ├── 03-indic-language-llm-quality-audit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-Generative-Modeling-Implementations-and-Evaluation/
-│   │   ├── 01-generative-model-families-compared.md
-│   │   ├── 02-implementing-a-vae.md
-│   │   ├── 03-implementing-a-gan.md
-│   │   ├── 04-normalizing-flows-and-autoregressive-image-models.md
-│   │   ├── 05-evaluation-metrics.md
-│   │   ├── 06-text-conditioned-evaluation.md
-│   │   ├── 07-memorization-and-privacy-in-generative-models.md
-│   │   ├── 08-choosing-a-family-for-a-product-requirement.md
-│   │   ├── Projects/
-│   │   │   ├── 01-vae-and-gan-on-a-small-image-set.md
-│   │   │   ├── 02-fid-reliability-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-Diffusion-and-Flow-Model-Engineering/
-│   │   ├── 01-implementing-ddpm-and-ddim.md
-│   │   ├── 02-noise-schedules-and-loss-weighting.md
-│   │   ├── 03-fast-samplers.md
-│   │   ├── 04-latent-diffusion.md
-│   │   ├── 05-denoiser-architectures.md
-│   │   ├── 06-conditioning.md
-│   │   ├── 07-flow-matching-and-rectified-flow.md
-│   │   ├── 08-distillation-for-few-step-generation.md
-│   │   ├── 09-using-the-diffusers-library-and-reproducing-published-pipelines.md
-│   │   ├── 10-training-on-small-datasets.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ddpm-from-scratch-on-mnist-and-cifar.md
-│   │   │   ├── 02-flow-matching-vs-ddpm.md
-│   │   │   ├── 03-classifier-free-guidance-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 16-Controllable-Image-Generation-and-Editing/
-│   │   ├── 01-prompting-image-models.md
-│   │   ├── 02-personalization.md
-│   │   ├── 03-spatial-control.md
-│   │   ├── 04-image-prompt-adapters.md
-│   │   ├── 05-editing.md
-│   │   ├── 06-instruction-based-editing-models.md
-│   │   ├── 07-super-resolution-and-restoration-pipelines.md
-│   │   ├── 08-workflow-tooling.md
-│   │   ├── 09-evaluating-controllability.md
-│   │   ├── Projects/
-│   │   │   ├── 01-personalization-comparison.md
-│   │   │   ├── 02-controlnet-product-image-pipeline.md
-│   │   │   ├── 03-inpainting-quality-audit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 17-Video-and-3D-Generation/
-│   │   ├── 01-video-diffusion.md
-│   │   ├── 02-image-to-video-and-text-to-video-pipelines-and-their-conditioning.md
-│   │   ├── 03-temporal-consistency.md
-│   │   ├── 04-video-generation-evaluation.md
-│   │   ├── 05-compute-and-cost-of-video-generation.md
-│   │   ├── 06-neural-radiance-fields-and-3d-gaussian-splatting-for-scene-reconstruction.md
-│   │   ├── 07-text-to-3d-and-image-to-3d-approaches-and-datasets-such-as-objaverse.md
-│   │   ├── 08-practical-limits-and-failure-catalogs.md
-│   │   ├── Projects/
-│   │   │   ├── 01-image-to-video-pipeline-and-consistency-audit.md
-│   │   │   ├── 02-gaussian-splatting-reconstruction.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 18-Music-and-General-Audio-Generation/
-│   │   ├── 01-neural-audio-codecs.md
-│   │   ├── 02-autoregressive-audio-generation-over-codec-tokens.md
-│   │   ├── 03-text-to-music-and-text-to-audio-models-such-as-musicgen.md
-│   │   ├── 04-diffusion-based-audio-generation.md
-│   │   ├── 05-conditioning.md
-│   │   ├── 06-evaluating-generated-audio.md
-│   │   ├── 07-rights-licensing-and-artist-consent-for-music-data.md
-│   │   ├── Projects/
-│   │   │   ├── 01-codec-reconstruction-and-token-study.md
-│   │   │   ├── 02-text-to-audio-generation-evaluation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 19-Generative-Content-Provenance-Safety-and-Governance/
-│   │   ├── 01-misuse-landscape.md
-│   │   ├── 02-content-safety-filtering-for-generated-images-audio-and-text.md
-│   │   ├── 03-provenance-and-watermarking.md
-│   │   ├── 04-detection-limits.md
-│   │   ├── 05-copyright-and-training-data-questions.md
-│   │   ├── 06-disclosure-and-consent-policy-for-synthetic-media.md
-│   │   ├── 07-india-specific-considerations.md
-│   │   ├── 08-incident-response-for-generative-products.md
-│   │   ├── Projects/
-│   │   │   ├── 01-provenance-and-watermark-robustness-test.md
-│   │   │   ├── 02-safety-filter-evaluation-for-image-generation.md
-│   │   │   ├── 03-generative-product-governance-pack.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 20-G3-Capstones/
-│   │   ├── 01-train-and-adapt-a-small-foundation-model.md
-│   │   ├── 02-production-rag-and-llm-application.md
-│   │   ├── 03-controllable-generative-image-product.md
-│   │   ├── 04-transformer-research-reproduction.md
-│   │   ├── 05-g3-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 04-Agents_and_Sequential_Decisions/
-│   ├── 00-Agents_and_Sequential_Decisions-Overview/
-│   │   ├── 01-g4-scope-and-boundaries-with-stage-5b-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-dataset-and-tooling-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g4-environment-simulator-and-budget-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-RL-Engineering-Foundations-and-Experiment-Protocol/
-│   │   ├── 01-environment-interface.md
-│   │   ├── 02-writing-a-custom-environment.md
-│   │   ├── 03-vectorized-environments-and-seeding.md
-│   │   ├── 04-library-landscape.md
-│   │   ├── 05-why-rl-results-are-unreliable.md
-│   │   ├── 06-reporting-protocol.md
-│   │   ├── 07-debugging-rl.md
-│   │   ├── 08-logging-and-monitoring-a-run.md
-│   │   ├── Projects/
-│   │   │   ├── 01-custom-environment-with-validation-suite.md
-│   │   │   ├── 02-seed-variance-and-reporting-study.md
-│   │   │   ├── 03-rl-debugging-playbook-on-broken-agents.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Deep-Value-Based-Reinforcement-Learning/
-│   │   ├── 01-dqn.md
-│   │   ├── 02-double-dqn-and-the-overestimation-problem.md
-│   │   ├── 03-dueling-networks-and-prioritized-experience-replay.md
-│   │   ├── 04-multi-step-returns-and-noisy-networks.md
-│   │   ├── 05-distributional-rl.md
-│   │   ├── 06-rainbow.md
-│   │   ├── 07-atari-preprocessing-frame-stacking-and-evaluation-conventions.md
-│   │   ├── 08-hyperparameters-that-matter.md
-│   │   ├── Projects/
-│   │   │   ├── 01-dqn-from-scratch-on-cartpole-and-atari.md
-│   │   │   ├── 02-rainbow-component-ablation.md
-│   │   │   ├── 03-overestimation-bias-measurement.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Deep-Policy-Gradient-and-Actor-Critic-Methods/
-│   │   ├── 01-a2c-and-generalized-advantage-estimation-in-code.md
-│   │   ├── 02-ppo-implementation-details.md
-│   │   ├── 03-trpo-and-natural-policy-gradients.md
-│   │   ├── 04-continuous-control.md
-│   │   ├── 05-td3.md
-│   │   ├── 06-soft-actor-critic.md
-│   │   ├── 07-action-space-design.md
-│   │   ├── 08-sensitivity-and-tuning.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ppo-from-scratch-with-implementation-detail-ablation.md
-│   │   │   ├── 02-continuous-control-comparison.md
-│   │   │   ├── 03-action-masking-for-structured-decisions.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Exploration-Imitation-and-Goal-Conditioned-Learning/
-│   │   ├── 01-exploration-strategies.md
-│   │   ├── 02-reward-shaping.md
-│   │   ├── 03-sparse-reward-learning.md
-│   │   ├── 04-goal-conditioned-rl-and-hindsight-experience-replay.md
-│   │   ├── 05-behavior-cloning.md
-│   │   ├── 06-dagger.md
-│   │   ├── 07-inverse-rl-and-gail.md
-│   │   ├── 08-combining-demonstrations-with-rl.md
-│   │   ├── Projects/
-│   │   │   ├── 01-sparse-reward-exploration-comparison.md
-│   │   │   ├── 02-her-on-robotic-reaching-tasks.md
-│   │   │   ├── 03-behavior-cloning-vs-dagger.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04_Agents and Sequential Decisions.md
-│   ├── 05-Model-Based-Reinforcement-Learning-and-Planning/
-│   │   ├── 01-why-model-based-rl.md
-│   │   ├── 02-dyna-style-methods.md
-│   │   ├── 03-monte-carlo-tree-search.md
-│   │   ├── 04-alphazero.md
-│   │   ├── 05-muzero.md
-│   │   ├── 06-latent-world-models.md
-│   │   ├── 07-model-predictive-control-with-learned-dynamics.md
-│   │   ├── 08-planning-under-model-uncertainty.md
-│   │   ├── Projects/
-│   │   │   ├── 01-mcts-agent-for-a-board-game.md
-│   │   │   ├── 02-alphazero-lite-on-a-small-game.md
-│   │   │   ├── 03-learned-dynamics-model-error-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Offline-Safe-and-Constrained-Reinforcement-Learning/
-│   │   ├── 01-offline-rl-problem.md
-│   │   ├── 02-conservative-methods.md
-│   │   ├── 03-sequence-modeling-approaches.md
-│   │   ├── 04-offline-datasets-and-benchmarks.md
-│   │   ├── 05-off-policy-evaluation-for-sequential-decisions.md
-│   │   ├── 06-constrained-mdps.md
-│   │   ├── 07-safe-exploration.md
-│   │   ├── 08-from-simulation-to-deployment.md
-│   │   ├── Projects/
-│   │   │   ├── 01-offline-rl-benchmark.md
-│   │   │   ├── 02-sequential-off-policy-evaluation-study.md
-│   │   │   ├── 03-constrained-rl-with-cost-limit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Multi-Agent-Reinforcement-Learning-and-Games/
-│   │   ├── 01-multi-agent-settings.md
-│   │   ├── 02-game-theory-essentials-for-learners.md
-│   │   ├── 03-independent-learning-and-its-failure-modes.md
-│   │   ├── 04-centralized-training-with-decentralized-execution.md
-│   │   ├── 05-self-play-and-population-based-training.md
-│   │   ├── 06-communication-and-coordination.md
-│   │   ├── 07-environments-and-tooling.md
-│   │   ├── 08-evaluating-multi-agent-systems.md
-│   │   ├── Projects/
-│   │   │   ├── 01-cooperative-marl-comparison.md
-│   │   │   ├── 02-poker-exploitability-measurement.md
-│   │   │   ├── 03-self-play-cross-play-evaluation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Scaling-RL-Systems-and-Simulators/
-│   │   ├── 01-where-rl-time-goes.md
-│   │   ├── 02-distributed-actor-learner-architectures.md
-│   │   ├── 03-off-policy-correction.md
-│   │   ├── 04-accelerated-simulation.md
-│   │   ├── 05-gpu-physics-simulation.md
-│   │   ├── 06-throughput-engineering.md
-│   │   ├── 07-cost-accounting.md
-│   │   ├── 08-checkpointing-and-fault-tolerance-for-long-rl-runs.md
-│   │   ├── Projects/
-│   │   │   ├── 01-rl-throughput-optimization.md
-│   │   │   ├── 02-jax-environment-vs-cpu-simulator.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Applied-RL-Problem-Selection-and-Deployment/
-│   │   ├── 01-rl-vs-supervised-learning-vs-bandits-vs-optimization.md
-│   │   ├── 02-formulating-a-business-problem-as-an-mdp.md
-│   │   ├── 03-simulators-for-business-problems.md
-│   │   ├── 04-reward-specification-risks.md
-│   │   ├── 05-application-areas.md
-│   │   ├── 06-safe-deployment.md
-│   │   ├── 07-monitoring-rl-policies-in-production.md
-│   │   ├── 08-case-studies-of-successes-and-failures.md
-│   │   ├── Projects/
-│   │   │   ├── 01-inventory-control-rl-vs-baselines.md
-│   │   │   ├── 02-reward-hacking-case-study.md
-│   │   │   ├── 03-rl-decision-memo.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-Agent-Foundations-Workflows-and-the-Agent-Loop/
-│   │   ├── 01-workflows-vs-agents.md
-│   │   ├── 02-the-agent-loop.md
-│   │   ├── 03-building-a-minimal-agent-from-raw-api-calls-without-a-framework.md
-│   │   ├── 04-stop-conditions-and-budgets.md
-│   │   ├── 05-reflexion-and-self-correction-loops.md
-│   │   ├── 06-autonomy-levels-and-human-oversight.md
-│   │   ├── 07-complexity-cost-and-latency-trade-offs-of-agentic-designs.md
-│   │   ├── 08-choosing-a-model-for-agent-work.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agent-from-scratch-without-a-framework.md
-│   │   │   ├── 02-workflow-vs-agent-comparison.md
-│   │   │   ├── 03-runaway-agent-containment-tests.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Tool-Design-and-the-Model-Context-Protocol/
-│   │   ├── 01-tool-interface-design.md
-│   │   ├── 02-tool-results-and-errors.md
-│   │   ├── 03-idempotency-and-side-effects.md
-│   │   ├── 04-model-context-protocol-architecture.md
-│   │   ├── 05-building-an-mcp-server.md
-│   │   ├── 06-authentication-and-authorization-for-mcp-servers.md
-│   │   ├── 07-code-execution-browser-and-computer-use-tools.md
-│   │   ├── 08-tool-selection-at-scale.md
-│   │   ├── 09-testing-tools.md
-│   │   ├── Projects/
-│   │   │   ├── 01-mcp-server-for-an-internal-data-source.md
-│   │   │   ├── 02-tool-description-ablation.md
-│   │   │   ├── 03-many-tools-selection-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Agent-Memory-and-Context-Engineering/
-│   │   ├── 01-context-as-the-working-memory.md
-│   │   ├── 02-compaction-and-summarization-for-long-running-tasks-and-their-information-loss.md
-│   │   ├── 03-scratchpads-notes-and-files-as-external-memory.md
-│   │   ├── 04-long-term-memory.md
-│   │   ├── 05-memory-read-and-write-policies.md
-│   │   ├── 06-forgetting-staleness-and-privacy-in-memory-stores.md
-│   │   ├── 07-subagents-for-context-isolation.md
-│   │   ├── 08-evaluating-memory.md
-│   │   ├── Projects/
-│   │   │   ├── 01-long-horizon-task-with-compaction.md
-│   │   │   ├── 02-long-term-memory-store-with-evaluation.md
-│   │   │   ├── 03-subagent-context-isolation-experiment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-Planning-Verification-and-Reasoning-in-Agents/
-│   │   ├── 01-task-decomposition.md
-│   │   ├── 02-search-over-plans.md
-│   │   ├── 03-verification.md
-│   │   ├── 04-self-critique-and-reflection.md
-│   │   ├── 05-reasoning-models-inside-agents.md
-│   │   ├── 06-replanning-and-recovery.md
-│   │   ├── 07-specifying-goals.md
-│   │   ├── 08-cost-aware-planning.md
-│   │   ├── Projects/
-│   │   │   ├── 01-verified-code-fixing-agent.md
-│   │   │   ├── 02-plan-and-execute-vs-interleaved.md
-│   │   │   ├── 03-clarifying-question-policy-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-Multi-Agent-Orchestration-and-Frameworks/
-│   │   ├── 01-orchestration-patterns.md
-│   │   ├── 02-when-multiple-agents-help-and-when-a-single-agent-is-better.md
-│   │   ├── 03-debate-and-critic-patterns.md
-│   │   ├── 04-frameworks-compared.md
-│   │   ├── 05-agent-communication-standards.md
-│   │   ├── 06-shared-state-message-passing-and-conflict-resolution.md
-│   │   ├── 07-cost-multiplication-and-coordination-failures-in-multi-agent-systems.md
-│   │   ├── 08-framework-risk.md
-│   │   ├── Projects/
-│   │   │   ├── 01-same-system-three-ways.md
-│   │   │   ├── 02-handoff-and-state-bug-hunt.md
-│   │   │   ├── 03-framework-maintenance-and-portability-audit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-Agent-Reliability-Durable-Execution-and-Human-Oversight/
-│   │   ├── 01-why-agents-fail-in-production.md
-│   │   ├── 02-durable-execution.md
-│   │   ├── 03-retries-timeouts-and-idempotency-keys-across-tool-calls.md
-│   │   ├── 04-human-in-the-loop-design.md
-│   │   ├── 05-budgets-and-circuit-breakers-for-agent-runs.md
-│   │   ├── 06-tracing-agent-runs.md
-│   │   ├── 07-replay-and-debugging.md
-│   │   ├── 08-versioning-agents.md
-│   │   ├── Projects/
-│   │   │   ├── 01-durable-agent-with-crash-recovery.md
-│   │   │   ├── 02-approval-gate-design-and-evaluation.md
-│   │   │   ├── 03-trajectory-replay-debugger.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 16-Agent-Evaluation/
-│   │   ├── 01-what-to-measure.md
-│   │   ├── 02-outcome-based-checks.md
-│   │   ├── 03-trajectory-evaluation.md
-│   │   ├── 04-reliability-metrics.md
-│   │   ├── 05-simulated-users-and-environments-for-conversational-agents.md
-│   │   ├── 06-public-agent-benchmarks.md
-│   │   ├── 07-building-a-custom-agent-test-suite-and-regression-gate.md
-│   │   ├── 08-cost-and-efficiency-evaluation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agent-benchmark-reproduction.md
-│   │   │   ├── 02-custom-agent-test-suite-with-ci-gate.md
-│   │   │   ├── 03-trajectory-judge-calibration.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 17-Agent-Security-Sandboxing-and-Governance/
-│   │   ├── 01-excessive-agency.md
-│   │   ├── 02-indirect-prompt-injection-through-tools-web-pages-and-documents.md
-│   │   ├── 03-the-lethal-trifecta.md
-│   │   ├── 04-sandboxing.md
-│   │   ├── 05-least-privilege-tool-permissions-scoped-credentials-and-secrets-handling.md
-│   │   ├── 06-audit-logs-kill-switches-and-incident-response-for-agents.md
-│   │   ├── 07-computer-use-and-browser-agent-risks.md
-│   │   ├── 08-red-teaming-agents.md
-│   │   ├── 09-governance.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agent-sandbox-escape-tests.md
-│   │   │   ├── 02-lethal-trifecta-audit.md
-│   │   │   ├── 03-agent-red-team-suite.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 18-Agent-Applications-and-Design-Patterns/
-│   │   ├── 01-coding-agents.md
-│   │   ├── 02-research-agents.md
-│   │   ├── 03-data-analysis-agents.md
-│   │   ├── 04-customer-support-and-back-office-agents.md
-│   │   ├── 05-browser-and-computer-use-agents.md
-│   │   ├── 06-enterprise-integration.md
-│   │   ├── 07-agent-unit-economics.md
-│   │   ├── 08-pattern-library-and-anti-patterns-from-real-deployments.md
-│   │   ├── Projects/
-│   │   │   ├── 01-data-analysis-agent-with-validation.md
-│   │   │   ├── 02-support-agent-with-policy-checks.md
-│   │   │   ├── 03-agent-unit-economics-model.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 19-Training-Agents-with-Reinforcement-Learning/
-│   │   ├── 01-from-single-turn-to-multi-turn-rl.md
-│   │   ├── 02-building-training-environments-for-agents.md
-│   │   ├── 03-reward-design-for-agents.md
-│   │   ├── 04-collecting-and-filtering-agent-trajectories.md
-│   │   ├── 05-rejection-sampling-and-iterative-improvement-of-agent-policies.md
-│   │   ├── 06-reinforcement-learning-with-verifiable-rewards-in-agentic-environments.md
-│   │   ├── 07-evaluating-trained-agents.md
-│   │   ├── 08-cost-compute-and-when-prompting-and-scaffolding-beat-training.md
-│   │   ├── Projects/
-│   │   │   ├── 01-trajectory-sft-and-rejection-sampling-for-a-tool-agent.md
-│   │   │   ├── 02-multi-turn-rl-with-verifiable-reward.md
-│   │   │   ├── 03-train-vs-prompt-decision-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 20-G4-Capstones/
-│   │   ├── 01-deep-rl-research-grade-study.md
-│   │   ├── 02-rl-system-for-a-business-decision.md
-│   │   ├── 03-production-grade-agent-system.md
-│   │   ├── 04-trained-tool-using-agent.md
-│   │   ├── 05-g4-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 05-Time_and_Anomaly_Modeling/
-│   ├── 00-Time_and_Anomaly_Modeling-Overview/
-│   │   ├── 01-g5-scope-and-boundaries-with-stage-5b-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-dataset-and-tooling-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g5-time-series-environment-and-benchmark-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Forecast-Data-Layout-Covariates-and-Evaluation-Suites/
-│   │   ├── 01-timestamps-at-scale.md
-│   │   ├── 02-panel-layouts.md
-│   │   ├── 03-covariates.md
-│   │   ├── 04-leakage-patterns-specific-to-forecasting.md
-│   │   ├── 05-scaled-and-relative-metrics.md
-│   │   ├── 06-probabilistic-metrics.md
-│   │   ├── 07-evaluation-across-many-series.md
-│   │   ├── 08-forecast-value-added.md
-│   │   ├── 09-comparing-forecasting-methods-statistically.md
-│   │   ├── 10-benchmark-datasets.md
-│   │   ├── Projects/
-│   │   │   ├── 01-forecast-data-contract-and-leakage-tests.md
-│   │   │   ├── 02-metric-suite-and-metric-failure-demonstration.md
-│   │   │   ├── 03-benchmark-protocol-with-statistical-comparison.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Classical-Statistical-Forecasting-in-Depth/
-│   │   ├── 01-stationarity-testing-and-the-box-jenkins-workflow.md
-│   │   ├── 02-residual-diagnostics.md
-│   │   ├── 03-stl-and-mstl-decomposition-for-multiple-seasonalities.md
-│   │   ├── 04-ets-in-state-space-form.md
-│   │   ├── 05-regression-with-arima-errors.md
-│   │   ├── 06-automatic-model-selection-at-scale-with-statsforecast.md
-│   │   ├── 07-the-theta-method-and-tbats.md
-│   │   ├── 08-vector-autoregression-and-cointegration-for-related-series.md
-│   │   ├── 09-volatility-models.md
-│   │   ├── 10-ensembles-of-statistical-models-and-why-simple-combinations-are-hard-to-beat.md
-│   │   ├── Projects/
-│   │   │   ├── 01-box-jenkins-by-hand-vs-auto-selection.md
-│   │   │   ├── 02-multi-seasonality-forecasting.md
-│   │   │   ├── 03-garch-volatility-forecast-evaluation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-State-Space-Models-and-Kalman-Filtering/
-│   │   ├── 01-state-space-formulation.md
-│   │   ├── 02-local-level-and-local-linear-trend-models.md
-│   │   ├── 03-the-kalman-filter-from-scratch.md
-│   │   ├── 04-smoothing.md
-│   │   ├── 05-parameter-estimation.md
-│   │   ├── 06-missing-observations-and-irregular-spacing-handled-by-the-filter.md
-│   │   ├── 07-structural-time-series.md
-│   │   ├── 08-time-varying-regression-coefficients-and-dynamic-linear-models.md
-│   │   ├── 09-nonlinear-and-non-gaussian-filtering.md
-│   │   ├── 10-regime-switching-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-kalman-filter-from-scratch.md
-│   │   │   ├── 02-structural-model-with-missing-data.md
-│   │   │   ├── 03-regime-switching-detection-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Machine-Learning-Forecasting-at-Scale/
-│   │   ├── 01-feature-design-for-global-models.md
-│   │   ├── 02-multi-horizon-strategies.md
-│   │   ├── 03-tooling.md
-│   │   ├── 04-hierarchical-reconciliation-methods.md
-│   │   ├── 05-cold-start.md
-│   │   ├── 06-intermittent-and-lumpy-demand.md
-│   │   ├── 07-promotions-price-and-cannibalization-effects.md
-│   │   ├── 08-censored-demand.md
-│   │   ├── 09-training-on-millions-of-series.md
-│   │   ├── 10-error-analysis-for-forecasts.md
-│   │   ├── Projects/
-│   │   │   ├── 01-m5-style-global-forecasting-pipeline.md
-│   │   │   ├── 02-hierarchical-reconciliation-study.md
-│   │   │   ├── 03-intermittent-demand-benchmark.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Deep-Learning-Forecasting-Architectures/
-│   │   ├── 01-deep-forecasting-landscape-and-the-case-for-strong-statistical-baselines.md
-│   │   ├── 02-probabilistic-autoregressive-models.md
-│   │   ├── 03-residual-stack-models.md
-│   │   ├── 04-attention-based-models.md
-│   │   ├── 05-patch-and-channel-designs.md
-│   │   ├── 06-linear-baselines-that-challenge-transformers.md
-│   │   ├── 07-training-protocol.md
-│   │   ├── 08-tooling.md
-│   │   ├── 09-honest-benchmarking.md
-│   │   ├── 10-when-deep-models-win.md
-│   │   ├── Projects/
-│   │   │   ├── 01-deep-vs-statistical-vs-gbdt-benchmark.md
-│   │   │   ├── 02-temporal-fusion-transformer-with-covariates.md
-│   │   │   ├── 03-long-horizon-benchmark-audit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05_Time and Anomaly Modeling.md
-│   ├── 06-Time-Series-Foundation-Models/
-│   │   ├── 01-what-time-series-foundation-models-are.md
-│   │   ├── 02-the-main-families.md
-│   │   ├── 03-zero-shot-evaluation-protocol.md
-│   │   ├── 04-fine-tuning-and-adapting-pretrained-forecasters.md
-│   │   ├── 05-covariates-and-multivariate-series-in-foundation-models.md
-│   │   ├── 06-benchmarks.md
-│   │   ├── 07-cost-latency-and-licence-considerations-for-production-use.md
-│   │   ├── 08-decision-guide.md
-│   │   ├── Projects/
-│   │   │   ├── 01-zero-shot-foundation-model-bakeoff.md
-│   │   │   ├── 02-fine-tuning-vs-zero-shot-study.md
-│   │   │   ├── 03-licence-and-cost-review.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Probabilistic-Forecasting-and-Decision-Making/
-│   │   ├── 01-distributional-forecasts.md
-│   │   ├── 02-calibration-of-forecast-intervals-over-time.md
-│   │   ├── 03-conformal-prediction-for-time-series.md
-│   │   ├── 04-quantile-crossing-post-processing-and-monotone-quantile-fixes.md
-│   │   ├── 05-scenario-generation-and-path-forecasts.md
-│   │   ├── 06-probabilistic-hierarchical-forecasts-and-reconciliation.md
-│   │   ├── 07-decisions-under-forecast-uncertainty.md
-│   │   ├── 08-evaluating-decisions.md
-│   │   ├── Projects/
-│   │   │   ├── 01-adaptive-conformal-intervals-under-drift.md
-│   │   │   ├── 02-newsvendor-with-probabilistic-forecasts.md
-│   │   │   ├── 03-scenario-generation-for-capacity-planning.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Demand-and-Planning-Applications/
-│   │   ├── 01-retail-and-supply-chain-demand-forecasting-end-to-end.md
-│   │   ├── 02-calendar-effects-for-india.md
-│   │   ├── 03-new-product-forecasting.md
-│   │   ├── 04-from-forecast-to-replenishment.md
-│   │   ├── 05-energy-load-and-renewable-generation-forecasting.md
-│   │   ├── 06-capacity-planning-for-compute-and-web-workloads.md
-│   │   ├── 07-workforce-and-staffing-forecasts.md
-│   │   ├── 08-forecasting-processes.md
-│   │   ├── Projects/
-│   │   │   ├── 01-indian-festival-calendar-feature-set.md
-│   │   │   ├── 02-forecast-to-replenishment-simulation.md
-│   │   │   ├── 03-energy-load-forecasting-system.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Time-Series-Classification-Clustering-and-Representation/
-│   │   ├── 01-time-series-classification-tasks-and-benchmark-archives.md
-│   │   ├── 02-distance-based-methods.md
-│   │   ├── 03-interval-and-shapelet-methods.md
-│   │   ├── 04-convolutional-kernel-methods.md
-│   │   ├── 05-feature-based-methods.md
-│   │   ├── 06-deep-classifiers.md
-│   │   ├── 07-clustering-and-similarity-search.md
-│   │   ├── 08-motifs-and-discords-with-the-matrix-profile.md
-│   │   ├── 09-representation-learning-for-time-series.md
-│   │   ├── 10-human-activity-and-wearable-sensor-recognition.md
-│   │   ├── Projects/
-│   │   │   ├── 01-tsc-benchmark-on-ucr-subset.md
-│   │   │   ├── 02-human-activity-recognition-pipeline.md
-│   │   │   ├── 03-motif-discovery-and-similarity-search.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-Changepoints-Regimes-and-Streaming-Models/
-│   │   ├── 01-changepoint-problem.md
-│   │   ├── 02-cusum-and-page-hinkley-tests.md
-│   │   ├── 03-offline-segmentation.md
-│   │   ├── 04-bayesian-online-changepoint-detection.md
-│   │   ├── 05-concept-drift-detectors-for-streams.md
-│   │   ├── 06-online-learning-for-streams-with-the-river-library.md
-│   │   ├── 07-streaming-forecasting.md
-│   │   ├── 08-evaluating-changepoint-detection.md
-│   │   ├── Projects/
-│   │   │   ├── 01-changepoint-benchmark.md
-│   │   │   ├── 02-online-learning-under-drift.md
-│   │   │   ├── 03-cusum-alarm-design.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Time-Series-Anomaly-Problem-Design-and-Evaluation/
-│   │   ├── 01-anomaly-types-in-sequences.md
-│   │   ├── 02-problem-framing.md
-│   │   ├── 03-why-labels-are-scarce-and-noisy-and-how-to-label-time-series-anomalies.md
-│   │   ├── 04-range-based-precision-and-recall.md
-│   │   ├── 05-the-point-adjustment-trap.md
-│   │   ├── 06-threshold-free-and-robust-metrics.md
-│   │   ├── 07-benchmark-flaws.md
-│   │   ├── 08-benchmark-archives-and-tools.md
-│   │   ├── 09-synthetic-anomaly-injection.md
-│   │   ├── 10-cost-based-alerting.md
-│   │   ├── Projects/
-│   │   │   ├── 01-point-adjust-metric-audit.md
-│   │   │   ├── 02-benchmark-triviality-analysis.md
-│   │   │   ├── 03-anomaly-labeling-protocol-and-agreement.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Statistical-and-Forecast-Based-Anomaly-Detection/
-│   │   ├── 01-residual-based-detection.md
-│   │   ├── 02-robust-seasonal-methods.md
-│   │   ├── 03-statistical-process-control.md
-│   │   ├── 04-matrix-profile-discords-for-subsequence-anomalies.md
-│   │   ├── 05-spectral-residual-and-frequency-domain-detectors.md
-│   │   ├── 06-multivariate-methods.md
-│   │   ├── 07-dynamic-thresholds-from-extreme-value-theory.md
-│   │   ├── 08-seasonality-and-trend-handling-so-periodic-behavior-is-not-flagged.md
-│   │   ├── 09-business-kpi-anomaly-detection.md
-│   │   ├── Projects/
-│   │   │   ├── 01-residual-vs-discord-vs-spc-comparison.md
-│   │   │   ├── 02-kpi-anomaly-detector-with-holiday-effects.md
-│   │   │   ├── 03-evt-threshold-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-Deep-and-Self-Supervised-Anomaly-Detection/
-│   │   ├── 01-reconstruction-based-sequence-models.md
-│   │   ├── 02-forecasting-based-deep-detection.md
-│   │   ├── 03-adversarial-and-adversarially-trained-detectors.md
-│   │   ├── 04-transformer-detectors-and-the-anomaly-transformer.md
-│   │   ├── 05-deep-one-class-methods.md
-│   │   ├── 06-contrastive-and-self-supervised-detectors.md
-│   │   ├── 07-training-on-contaminated-data.md
-│   │   ├── 08-foundation-model-based-detection.md
-│   │   ├── 09-choosing-deep-vs-simple.md
-│   │   ├── Projects/
-│   │   │   ├── 01-deep-vs-simple-detector-benchmark.md
-│   │   │   ├── 02-contamination-robustness-study.md
-│   │   │   ├── 03-foundation-model-anomaly-scoring.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-Anomaly-Detection-for-Images-Logs-and-Event-Sequences/
-│   │   ├── 01-industrial-visual-anomaly-detection.md
-│   │   ├── 02-feature-memory-methods.md
-│   │   ├── 03-reconstruction-and-student-teacher-approaches-for-images.md
-│   │   ├── 04-tooling-and-benchmarks.md
-│   │   ├── 05-evaluating-visual-anomaly-detection.md
-│   │   ├── 06-log-parsing.md
-│   │   ├── 07-sequence-based-log-anomaly-detection.md
-│   │   ├── 08-event-sequence-and-process-anomalies.md
-│   │   ├── 09-anomaly-detection-in-text-streams-and-metadata.md
-│   │   ├── Projects/
-│   │   │   ├── 01-visual-defect-detection-on-mvtec-ad.md
-│   │   │   ├── 02-log-anomaly-detection-pipeline.md
-│   │   │   ├── 03-normal-data-requirements-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-Operating-Forecasting-and-Anomaly-Systems/
-│   │   ├── 01-forecast-pipelines.md
-│   │   ├── 02-forecast-versioning-archiving-and-reconciliation-outputs.md
-│   │   ├── 03-monitoring-forecasts.md
-│   │   ├── 04-retraining-cadence-for-forecasters-and-handling-structural-breaks.md
-│   │   ├── 05-scaling-to-millions-of-series.md
-│   │   ├── 06-alert-design.md
-│   │   ├── 07-root-cause-help-for-anomalies.md
-│   │   ├── 08-feedback-loops.md
-│   │   ├── 09-real-time-scoring.md
-│   │   ├── 10-runbooks-ownership-and-measuring-business-value-of-alerts.md
-│   │   ├── Projects/
-│   │   │   ├── 01-backfill-safe-forecast-pipeline.md
-│   │   │   ├── 02-alert-quality-and-rca-system.md
-│   │   │   ├── 03-forecast-monitoring-dashboard-with-retrain-triggers.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 16-G5-Capstones/
-│   │   ├── 01-forecasting-system-for-a-planning-problem.md
-│   │   ├── 02-foundation-model-and-global-model-benchmark.md
-│   │   ├── 03-anomaly-detection-platform.md
-│   │   ├── 04-streaming-changepoint-and-forecast-monitor.md
-│   │   ├── 05-g5-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 06-Personalization_Search_and_Matching/
-│   ├── 00-Personalization_Search_and_Matching-Overview/
-│   │   ├── 01-g6-scope-and-boundaries-with-stage-5b-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-dataset-and-tooling-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g6-ranking-evaluation-and-simulator-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Lexical-Retrieval-and-Relevance-Engineering/
-│   │   ├── 01-the-bm25-family.md
-│   │   ├── 02-analyzers-in-depth.md
-│   │   ├── 03-language-specific-analysis.md
-│   │   ├── 04-field-design-and-boosting.md
-│   │   ├── 05-query-construction-for-relevance.md
-│   │   ├── 06-test-collections.md
-│   │   ├── 07-search-metrics-for-judged-data.md
-│   │   ├── 08-relevance-tuning-workflow.md
-│   │   ├── 09-tooling-for-experiments.md
-│   │   ├── Projects/
-│   │   │   ├── 01-bm25-and-analyzer-tuning-on-a-test-collection.md
-│   │   │   ├── 02-judgment-list-construction-and-agreement.md
-│   │   │   ├── 03-indic-search-analyzer-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Query-Understanding-and-Search-Experience/
-│   │   ├── 01-query-log-analysis.md
-│   │   ├── 02-spelling-correction.md
-│   │   ├── 03-autocomplete-and-query-suggestion.md
-│   │   ├── 04-query-classification-and-intent-detection.md
-│   │   ├── 05-entity-and-attribute-recognition-in-queries-using-methods-from-g2.md
-│   │   ├── 06-query-rewriting-and-expansion.md
-│   │   ├── 07-mixed-script-and-transliterated-queries-such-as-hinglish.md
-│   │   ├── 08-zero-result-queries-facets-and-filters-and-recovery-strategies.md
-│   │   ├── 09-evaluating-query-understanding.md
-│   │   ├── Projects/
-│   │   │   ├── 01-spell-correction-and-autocomplete-system.md
-│   │   │   ├── 02-query-intent-classifier-for-product-search.md
-│   │   │   ├── 03-hinglish-query-normalization.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Dense-Sparse-and-Hybrid-Retrieval-Models/
-│   │   ├── 01-dense-retriever-training.md
-│   │   ├── 02-negative-mining-and-false-negatives.md
-│   │   ├── 03-late-interaction-retrieval.md
-│   │   ├── 04-learned-sparse-retrieval.md
-│   │   ├── 05-knowledge-distillation-from-cross-encoders-into-retrievers.md
-│   │   ├── 06-domain-adaptation-with-synthetic-queries.md
-│   │   ├── 07-multilingual-and-indic-retrieval.md
-│   │   ├── 08-hybrid-fusion.md
-│   │   ├── 09-retrieval-benchmarks.md
-│   │   ├── 10-choosing-a-retrieval-stack.md
-│   │   ├── Projects/
-│   │   │   ├── 01-train-a-dense-retriever-with-hard-negatives.md
-│   │   │   ├── 02-retrieval-architecture-bakeoff.md
-│   │   │   ├── 03-domain-adaptation-with-synthetic-queries.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Approximate-Nearest-Neighbor-Systems-at-Scale/
-│   │   ├── 01-recall-latency-and-cost.md
-│   │   ├── 02-inverted-file-indexes.md
-│   │   ├── 03-product-quantization-and-optimized-variants.md
-│   │   ├── 04-scalar-and-binary-quantization-and-matryoshka-style-dimension-truncation.md
-│   │   ├── 05-disk-based-search.md
-│   │   ├── 06-anisotropic-quantization-and-scann-style-methods.md
-│   │   ├── 07-filtered-search.md
-│   │   ├── 08-sharding-replication-and-index-updates.md
-│   │   ├── 09-gpu-search-with-faiss-and-cuvs.md
-│   │   ├── 10-benchmarks-and-tooling.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ann-index-benchmark-on-your-embeddings.md
-│   │   │   ├── 02-filtered-search-failure-study.md
-│   │   │   ├── 03-embedding-compression-quality-trade-off.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Learning-to-Rank-and-Reranking-Systems/
-│   │   ├── 01-learning-to-rank-datasets-and-features.md
-│   │   ├── 02-lambdamart-with-lightgbm-and-xgboost.md
-│   │   ├── 03-neural-listwise-ranking.md
-│   │   ├── 04-cross-encoder-rerankers.md
-│   │   ├── 05-llm-rerankers.md
-│   │   ├── 06-cascade-ranking.md
-│   │   ├── 07-multi-objective-ranking.md
-│   │   ├── 08-ranking-feature-engineering-and-leakage-in-click-derived-features.md
-│   │   ├── 09-evaluating-rankers.md
-│   │   ├── Projects/
-│   │   │   ├── 01-lambdamart-ltr-on-mslr-or-istella.md
-│   │   │   ├── 02-three-stage-search-cascade.md
-│   │   │   ├── 03-llm-reranker-cost-quality-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Click-Data-Counterfactual-Ranking-and-Search-Evaluation/
-│   │   ├── 01-what-clicks-mean.md
-│   │   ├── 02-click-models.md
-│   │   ├── 03-position-bias-estimation.md
-│   │   ├── 04-unbiased-learning-to-rank.md
-│   │   ├── 05-counterfactual-evaluation-of-rankings.md
-│   │   ├── 06-interleaving.md
-│   │   ├── 07-online-metrics.md
-│   │   ├── 08-llm-based-relevance-judgments.md
-│   │   ├── 09-offline-online-gap.md
-│   │   ├── Projects/
-│   │   │   ├── 01-click-model-and-position-bias-estimation.md
-│   │   │   ├── 02-unbiased-ltr-vs-naive-click-training.md
-│   │   │   ├── 03-interleaving-vs-ab-sensitivity.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06_Personalization Search and Matching.md
-│   ├── 07-Search-Product-Architecture-and-Generated-Answers/
-│   │   ├── 01-end-to-end-search-architecture.md
-│   │   ├── 02-vertical-and-federated-search.md
-│   │   ├── 03-product-search-specifics.md
-│   │   ├── 04-enterprise-search.md
-│   │   ├── 05-answer-engines.md
-│   │   ├── 06-attribution-and-citation-quality-for-generated-answers.md
-│   │   ├── 07-evaluating-answer-search-systems.md
-│   │   ├── 08-search-cost-model.md
-│   │   ├── Projects/
-│   │   │   ├── 01-product-search-with-attributes-and-substitutes.md
-│   │   │   ├── 02-answer-or-results-decision-policy.md
-│   │   │   ├── 03-search-cost-model.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Industrial-Recommender-Architecture-and-Training-Data/
-│   │   ├── 01-multi-stage-architecture.md
-│   │   ├── 02-impression-logging.md
-│   │   ├── 03-label-definition.md
-│   │   ├── 04-negative-sampling-and-unobserved-is-not-negative.md
-│   │   ├── 05-time-based-data-construction.md
-│   │   ├── 06-id-embeddings-and-the-hashing-trick.md
-│   │   ├── 07-feedback-loops-in-training-data.md
-│   │   ├── 08-experiment-and-data-flywheel-design.md
-│   │   ├── Projects/
-│   │   │   ├── 01-recommender-training-data-pipeline.md
-│   │   │   ├── 02-negative-sampling-effect-study.md
-│   │   │   ├── 03-exposure-bias-demonstration.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Retrieval-and-Candidate-Generation-for-Recommendations/
-│   │   ├── 01-two-tower-training.md
-│   │   ├── 02-mixed-and-hard-negative-strategies-and-their-bias.md
-│   │   ├── 03-multi-interest-models.md
-│   │   ├── 04-item-to-item-retrieval.md
-│   │   ├── 05-session-and-sequence-based-candidate-generation.md
-│   │   ├── 06-content-based-retrieval-for-new-items-using-the-models-from-g2-and-g3.md
-│   │   ├── 07-merging-candidate-sources.md
-│   │   ├── 08-serving-retrieval-with-ann-indexes-from-module-04.md
-│   │   ├── 09-evaluating-retrieval.md
-│   │   ├── Projects/
-│   │   │   ├── 01-two-tower-with-logq-correction.md
-│   │   │   ├── 02-multi-source-candidate-merging.md
-│   │   │   ├── 03-cold-start-item-retrieval-with-content-embeddings.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-CTR-Prediction-and-Multi-Objective-Ranking-Models/
-│   │   ├── 01-feature-interactions.md
-│   │   ├── 02-wide-and-deep-deepfm-and-dcn-v2.md
-│   │   ├── 03-dlrm-style-architectures.md
-│   │   ├── 04-user-behavior-sequence-models.md
-│   │   ├── 05-multi-task-learning.md
-│   │   ├── 06-conversion-modeling-with-sample-selection-bias.md
-│   │   ├── 07-calibration-for-ctr-models.md
-│   │   ├── 08-combining-objectives.md
-│   │   ├── 09-training-with-very-large-embedding-tables.md
-│   │   ├── 10-delayed-conversion-feedback-and-label-correction.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ctr-model-zoo-on-criteo-or-avazu.md
-│   │   │   ├── 02-multi-task-click-and-conversion-model.md
-│   │   │   ├── 03-calibration-and-blending-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Sequential-Session-Based-and-Generative-Recommendation/
-│   │   ├── 01-session-based-baselines.md
-│   │   ├── 02-recurrent-and-convolutional-sequence-models.md
-│   │   ├── 03-transformer-sequence-models.md
-│   │   ├── 04-long-user-histories.md
-│   │   ├── 05-generative-recommenders.md
-│   │   ├── 06-semantic-ids-and-generative-retrieval.md
-│   │   ├── 07-llm-based-sequential-recommendation.md
-│   │   ├── 08-evaluation-traps.md
-│   │   ├── 09-scaling-behavior.md
-│   │   ├── Projects/
-│   │   │   ├── 01-sequential-model-comparison-with-honest-baselines.md
-│   │   │   ├── 02-sampled-vs-full-metrics-demonstration.md
-│   │   │   ├── 03-semantic-id-generative-retrieval-prototype.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Recommender-Evaluation-Rigor-and-Reproducibility/
-│   │   ├── 01-why-recommender-progress-is-hard-to-verify.md
-│   │   ├── 02-dataset-selection.md
-│   │   ├── 03-splitting-protocols.md
-│   │   ├── 04-beyond-accuracy-metrics.md
-│   │   ├── 05-statistical-testing-for-recommender-comparisons-and-multiple-comparison-problems.md
-│   │   ├── 06-counterfactual-evaluation-for-slates.md
-│   │   ├── 07-simulators-for-recommender-research-and-their-validity-limits.md
-│   │   ├── 08-frameworks-and-tooling.md
-│   │   ├── 09-user-studies-and-satisfaction-surveys-alongside-logs.md
-│   │   ├── Projects/
-│   │   │   ├── 01-baseline-strength-audit.md
-│   │   │   ├── 02-slate-off-policy-evaluation-study.md
-│   │   │   ├── 03-beyond-accuracy-evaluation-suite.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-Fairness-Diversity-and-Marketplace-Effects/
-│   │   ├── 01-whose-interests-count.md
-│   │   ├── 02-exposure-fairness.md
-│   │   ├── 03-user-side-fairness.md
-│   │   ├── 04-popularity-bias-and-its-mitigation.md
-│   │   ├── 05-diversity-re-ranking.md
-│   │   ├── 06-filter-bubbles-and-feedback-loops.md
-│   │   ├── 07-two-sided-marketplace-dynamics.md
-│   │   ├── 08-long-term-effects.md
-│   │   ├── 09-transparency-and-user-control.md
-│   │   ├── Projects/
-│   │   │   ├── 01-exposure-fairness-reranker.md
-│   │   │   ├── 02-feedback-loop-simulation.md
-│   │   │   ├── 03-diversity-reranking-comparison.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-User-Modeling-and-Personalization-Algorithms/
-│   │   ├── 01-user-representation-learning.md
-│   │   ├── 02-context-aware-personalization.md
-│   │   ├── 03-preference-elicitation-and-onboarding.md
-│   │   ├── 04-cross-domain-and-transfer-learning-for-personalization.md
-│   │   ├── 05-privacy-preserving-personalization.md
-│   │   ├── 06-llm-based-personalization.md
-│   │   ├── 07-conversational-recommendation.md
-│   │   ├── 08-explainable-recommendation.md
-│   │   ├── 09-long-term-value-and-satisfaction-as-objectives.md
-│   │   ├── 10-research-method.md
-│   │   ├── Projects/
-│   │   │   ├── 01-onboarding-preference-elicitation-study.md
-│   │   │   ├── 02-llm-recommender-evaluation.md
-│   │   │   ├── 03-research-reproduction-and-extension.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-Bandits-Counterfactual-Learning-and-RL-for-Personalization/
-│   │   ├── 01-contextual-bandits-in-production.md
-│   │   ├── 02-slate-and-ranking-bandits.md
-│   │   ├── 03-off-policy-learning.md
-│   │   ├── 04-learning-from-logged-bandit-feedback-with-propensity-logging-requirements.md
-│   │   ├── 05-delayed-and-long-term-rewards-in-personalization.md
-│   │   ├── 06-reinforcement-learning-for-recommendation.md
-│   │   ├── 07-simulators-and-sim-to-real-gaps-for-recommendation-research.md
-│   │   ├── 08-safe-exploration.md
-│   │   ├── 09-open-bandit-pipeline-and-experiment-tooling.md
-│   │   ├── Projects/
-│   │   │   ├── 01-contextual-bandit-with-logged-data.md
-│   │   │   ├── 02-exploration-budget-study.md
-│   │   │   ├── 03-safe-exploration-guardrails.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 16-Matching-Markets-and-Assignment-Foundations/
-│   │   ├── 01-matching-problem-types.md
-│   │   ├── 02-assignment-problem.md
-│   │   ├── 03-stable-matching.md
-│   │   ├── 04-capacity-and-fairness-constraints-in-matching.md
-│   │   ├── 05-online-and-batched-matching.md
-│   │   ├── 06-reciprocal-recommendation.md
-│   │   ├── 07-learning-preferences-for-matching.md
-│   │   ├── 08-congestion-and-market-thickness.md
-│   │   ├── 09-solving-with-or-tools-and-scipy-and-knowing-when-to-hand-over-to-g8-methods.md
-│   │   ├── Projects/
-│   │   │   ├── 01-dispatch-matching-simulator.md
-│   │   │   ├── 02-stable-matching-and-incentives.md
-│   │   │   ├── 03-capacity-constrained-assignment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 17-Job-Candidate-and-Resource-Matching-Systems/
-│   │   ├── 01-document-understanding-for-matching.md
-│   │   ├── 02-skills-and-taxonomy-normalization.md
-│   │   ├── 03-two-sided-scoring.md
-│   │   ├── 04-candidate-job-retrieval-and-ranking-pipelines.md
-│   │   ├── 05-hiring-specific-fairness-and-legal-considerations.md
-│   │   ├── 06-explanations-and-recourse-for-candidates-and-recruiters.md
-│   │   ├── 07-request-to-resource-matching.md
-│   │   ├── 08-spam-gaming-and-abuse-in-marketplaces.md
-│   │   ├── 09-evaluating-matching.md
-│   │   ├── Projects/
-│   │   │   ├── 01-resume-job-matching-pipeline.md
-│   │   │   ├── 02-adverse-impact-audit.md
-│   │   │   ├── 03-support-routing-system.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 18-Auctions-Ads-Ranking-and-Budget-Pacing/
-│   │   ├── 01-ad-ranking.md
-│   │   ├── 02-auction-basics.md
-│   │   ├── 03-bid-shading-and-bidding-strategies-in-first-price-settings.md
-│   │   ├── 04-budget-pacing-and-delivery-smoothing.md
-│   │   ├── 05-calibration-requirements-for-auction-models.md
-│   │   ├── 06-bidding-and-allocation-as-constrained-optimization.md
-│   │   ├── 07-experimentation-in-ads.md
-│   │   ├── 08-brand-safety-policy-and-quality-filters.md
-│   │   ├── Projects/
-│   │   │   ├── 01-auction-simulator-and-bidding-strategies.md
-│   │   │   ├── 02-budget-pacing-controller.md
-│   │   │   ├── 03-calibration-impact-on-auction-revenue.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 19-Decision-Systems-Policies-Constraints-and-Human-Review/
-│   │   ├── 01-from-score-to-action.md
-│   │   ├── 02-policy-layers.md
-│   │   ├── 03-predict-then-optimize-in-practice-and-when-decision-focused-learning-is-worth-it.md
-│   │   ├── 04-queues-and-capacity.md
-│   │   ├── 05-decision-logging-for-later-counterfactual-learning.md
-│   │   ├── 06-simulating-policies-before-launch.md
-│   │   ├── 07-explaining-and-contesting-decisions.md
-│   │   ├── 08-long-term-effects-and-strategic-behavior-of-the-people-being-decided-about.md
-│   │   ├── 09-decision-system-failures.md
-│   │   ├── Projects/
-│   │   │   ├── 01-score-to-decision-policy-with-constraints.md
-│   │   │   ├── 02-decision-logging-for-counterfactual-learning.md
-│   │   │   ├── 03-strategic-behavior-simulation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 20-Operating-Personalization-Search-and-Matching-Systems/
-│   │   ├── 01-latency-budgets-and-caching-for-ranked-results.md
-│   │   ├── 02-feature-freshness-and-real-time-user-features.md
-│   │   ├── 03-embedding-and-index-versioning.md
-│   │   ├── 04-experimentation-platform-requirements.md
-│   │   ├── 05-north-star-and-guardrail-metric-design.md
-│   │   ├── 06-monitoring-ranking-systems.md
-│   │   ├── 07-privacy-consent-and-data-retention-for-behavioral-data-under-the-dpdp-act.md
-│   │   ├── 08-incident-handling-for-bad-rankings-and-recommendation-failures.md
-│   │   ├── 09-cost-management-for-large-scale-retrieval-and-ranking.md
-│   │   ├── Projects/
-│   │   │   ├── 01-embedding-and-index-version-rollout.md
-│   │   │   ├── 02-ranking-system-monitoring-with-injected-regressions.md
-│   │   │   ├── 03-guardrail-metric-design-workshop.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 21-G6-Capstones/
-│   │   ├── 01-search-system-from-lexical-to-learned-ranking.md
-│   │   ├── 02-recommender-system-with-rigorous-evaluation.md
-│   │   ├── 03-matching-and-decision-platform.md
-│   │   ├── 04-personalization-research-project.md
-│   │   ├── 05-g6-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 07-Statistical_Reasoning/
-│   ├── 00-Statistical_Reasoning-Overview/
-│   │   ├── 01-g7-scope-and-boundaries-with-stage-4-5b-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-dataset-and-tooling-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g7-probabilistic-and-causal-simulation-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Applied-Statistical-Inference-for-ML-Practitioners/
-│   │   ├── 01-multiple-testing.md
-│   │   ├── 02-multiplicity-in-ml-work.md
-│   │   ├── 03-permutation-and-randomization-tests.md
-│   │   ├── 04-nonparametric-tests.md
-│   │   ├── 05-robust-and-clustered-standard-errors.md
-│   │   ├── 06-multilevel-data-and-mixed-effects-models-in-the-frequentist-framework.md
-│   │   ├── 07-model-diagnostics-and-misspecification.md
-│   │   ├── 08-researcher-degrees-of-freedom.md
-│   │   ├── 09-meta-analysis.md
-│   │   ├── 10-frequentist-or-bayesian-reporting.md
-│   │   ├── Projects/
-│   │   │   ├── 01-multiple-testing-simulation-and-correction.md
-│   │   │   ├── 02-clustered-data-analysis.md
-│   │   │   ├── 03-p-hacking-demonstration-and-preregistered-analysis.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Bayesian-Workflow-and-Probabilistic-Programming/
-│   │   ├── 01-probabilistic-programming-languages.md
-│   │   ├── 02-specifying-models.md
-│   │   ├── 03-prior-predictive-checks.md
-│   │   ├── 04-mcmc-diagnostics.md
-│   │   ├── 05-posterior-predictive-checks.md
-│   │   ├── 06-model-comparison.md
-│   │   ├── 07-prior-sensitivity-analysis-and-robustness-of-conclusions.md
-│   │   ├── 08-reparameterization-for-geometry.md
-│   │   ├── 09-the-bayesian-workflow-as-an-iterative-process-and-documenting-it.md
-│   │   ├── 10-tooling.md
-│   │   ├── Projects/
-│   │   │   ├── 01-full-bayesian-workflow-on-a-real-dataset.md
-│   │   │   ├── 02-prior-sensitivity-study.md
-│   │   │   ├── 03-ppl-comparison.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Hierarchical-and-Multilevel-Bayesian-Models/
-│   │   ├── 01-partial-pooling.md
-│   │   ├── 02-varying-intercepts-and-slopes-with-correlated-random-effects.md
-│   │   ├── 03-hierarchical-bayesian-a-b-testing-and-many-experiment-shrinkage.md
-│   │   ├── 04-small-area-estimation-and-multilevel-regression-with-poststratification.md
-│   │   ├── 05-bayesian-generalized-linear-models.md
-│   │   ├── 06-measurement-error-and-missing-data-models.md
-│   │   ├── 07-rating-and-comparison-models.md
-│   │   ├── 08-bayesian-survival-and-censored-data-models.md
-│   │   ├── 09-checking-hierarchical-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-partial-pooling-for-many-small-groups.md
-│   │   │   ├── 02-hierarchical-ab-testing-across-experiments.md
-│   │   │   ├── 03-mrp-survey-estimation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Advanced-Inference-Algorithms-and-Simulation-Based-Inference/
-│   │   ├── 01-hamiltonian-monte-carlo-and-nuts.md
-│   │   ├── 02-posterior-geometry-pathologies.md
-│   │   ├── 03-stochastic-variational-inference-and-automatic-differentiation-vi-with-numpyro-and-pyro.md
-│   │   ├── 04-richer-variational-families.md
-│   │   ├── 05-laplace-approximations-and-when-they-are-enough.md
-│   │   ├── 06-sequential-monte-carlo-and-particle-methods.md
-│   │   ├── 07-approximate-bayesian-computation-for-simulator-models.md
-│   │   ├── 08-neural-simulation-based-inference.md
-│   │   ├── 09-validating-inference.md
-│   │   ├── 10-scaling-bayesian-inference.md
-│   │   ├── Projects/
-│   │   │   ├── 01-nuts-vs-vi-vs-laplace-accuracy-study.md
-│   │   │   ├── 02-simulation-based-inference-for-a-simulator.md
-│   │   │   ├── 03-funnel-and-reparameterization-lab.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Gaussian-Processes-and-Bayesian-Optimization-in-Practice/
-│   │   ├── 01-kernel-design.md
-│   │   ├── 02-hyperparameter-learning-and-the-marginal-likelihood.md
-│   │   ├── 03-scalable-gaussian-processes.md
-│   │   ├── 04-non-gaussian-likelihoods-and-classification-with-gps.md
-│   │   ├── 05-multi-output-and-multi-fidelity-gps.md
-│   │   ├── 06-deep-kernel-learning-and-when-it-overfits.md
-│   │   ├── 07-bayesian-optimization-in-practice.md
-│   │   ├── 08-multi-objective-and-high-dimensional-bayesian-optimization.md
-│   │   ├── 09-where-gps-fail.md
-│   │   ├── Projects/
-│   │   │   ├── 01-gp-kernel-design-on-real-series.md
-│   │   │   ├── 02-scalable-gp-vs-gbdt-with-uncertainty.md
-│   │   │   ├── 03-bayesian-optimization-for-an-expensive-simulator.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Neural-Network-and-LLM-Uncertainty/
-│   │   ├── 01-aleatoric-and-epistemic-uncertainty-in-deep-regression.md
-│   │   ├── 02-monte-carlo-dropout-and-its-limits.md
-│   │   ├── 03-deep-ensembles.md
-│   │   ├── 04-weight-space-approximations.md
-│   │   ├── 05-last-layer-bayesian-methods-and-evidential-approaches-with-their-critiques.md
-│   │   ├── 06-selective-prediction.md
-│   │   ├── 07-uncertainty-under-dataset-shift.md
-│   │   ├── 08-language-model-confidence.md
-│   │   ├── 09-semantic-entropy-and-hallucination-detection.md
-│   │   ├── 10-calibration-and-abstention-for-llm-systems.md
-│   │   ├── Projects/
-│   │   │   ├── 01-deep-uncertainty-method-comparison.md
-│   │   │   ├── 02-llm-confidence-calibration-study.md
-│   │   │   ├── 03-selective-prediction-system.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Conformal-Prediction-and-Distribution-Free-Guarantees/
-│   │   ├── 01-coverage-guarantees-revisited.md
-│   │   ├── 02-beyond-split-conformal.md
-│   │   ├── 03-classification-sets.md
-│   │   ├── 04-class-conditional-and-group-conditional-coverage.md
-│   │   ├── 05-weighted-conformal-prediction-under-covariate-shift.md
-│   │   ├── 06-conformal-risk-control-for-general-losses.md
-│   │   ├── 07-conformal-methods-for-structured-outputs-and-language-models.md
-│   │   ├── 08-local-and-adaptive-nonconformity-scores.md
-│   │   ├── 09-limits-of-distribution-free-inference.md
-│   │   ├── 10-tooling.md
-│   │   ├── Projects/
-│   │   │   ├── 01-conformal-classification-with-group-coverage.md
-│   │   │   ├── 02-weighted-conformal-under-shift.md
-│   │   │   ├── 03-conformal-risk-control-for-a-business-loss.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07_Statistical Reasoning.md
-│   ├── 08-Uncertainty-Evaluation-and-Decision-Making/
-│   │   ├── 01-proper-scoring-rules.md
-│   │   ├── 02-calibration-metrics-and-their-flaws.md
-│   │   ├── 03-sharpness-versus-calibration.md
-│   │   ├── 04-coverage-and-width-trade-offs-for-intervals-and-sets.md
-│   │   ├── 05-benchmarking-uncertainty-methods-fairly.md
-│   │   ├── 06-bayesian-decision-theory.md
-│   │   ├── 07-value-of-information.md
-│   │   ├── 08-risk-sensitive-decisions.md
-│   │   ├── 09-communicating-uncertainty.md
-│   │   ├── 10-monitoring-uncertainty-in-production.md
-│   │   ├── Projects/
-│   │   │   ├── 01-scoring-rule-and-ece-pitfalls-demonstration.md
-│   │   │   ├── 02-value-of-information-analysis.md
-│   │   │   ├── 03-uncertainty-communication-experiment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Latent-Variable-Models-and-Bayesian-Nonparametrics/
-│   │   ├── 01-topic-models.md
-│   │   ├── 02-poisson-factorization-and-probabilistic-matrix-factorization.md
-│   │   ├── 03-dirichlet-process-mixtures-and-the-chinese-restaurant-process.md
-│   │   ├── 04-hierarchical-dirichlet-processes-and-choosing-the-number-of-components.md
-│   │   ├── 05-bayesian-mixture-models-in-practice-with-scikit-learn-and-pymc.md
-│   │   ├── 06-copulas.md
-│   │   ├── 07-evaluating-latent-variable-models.md
-│   │   ├── 08-identifiability-and-label-switching.md
-│   │   ├── Projects/
-│   │   │   ├── 01-topic-model-comparison-and-stability.md
-│   │   │   ├── 02-dirichlet-process-clustering.md
-│   │   │   ├── 03-copula-dependence-modeling.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-Causal-Foundations-Structural-Models-and-Identification/
-│   │   ├── 01-structural-causal-models.md
-│   │   ├── 02-d-separation-and-conditional-independence-implications.md
-│   │   ├── 03-the-do-operator-and-identification.md
-│   │   ├── 04-the-do-calculus.md
-│   │   ├── 05-mediation.md
-│   │   ├── 06-counterfactuals.md
-│   │   ├── 07-collider-selection-and-measurement-error-traps-in-practice.md
-│   │   ├── 08-target-trial-emulation.md
-│   │   ├── 09-invariance-and-distribution-shift.md
-│   │   ├── 10-dowhy-workflow.md
-│   │   ├── Projects/
-│   │   │   ├── 01-identification-exercises-with-dags.md
-│   │   │   ├── 02-collider-and-selection-bias-simulation.md
-│   │   │   ├── 03-target-trial-emulation-protocol.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Observational-Estimation-Doubly-Robust-and-Double-ML/
-│   │   ├── 01-overlap-and-positivity.md
-│   │   ├── 02-balance-diagnostics-and-balancing-methods.md
-│   │   ├── 03-augmented-inverse-probability-weighting-and-doubly-robust-estimation.md
-│   │   ├── 04-targeted-maximum-likelihood-estimation.md
-│   │   ├── 05-double-machine-learning.md
-│   │   ├── 06-confidence-intervals-for-ml-based-causal-estimators.md
-│   │   ├── 07-bad-controls-and-variable-selection-for-adjustment.md
-│   │   ├── 08-negative-controls-and-falsification-tests.md
-│   │   ├── 09-sensitivity-analysis-for-unmeasured-confounding.md
-│   │   ├── 10-benchmarking-against-randomized-results.md
-│   │   ├── 11-tooling.md
-│   │   ├── Projects/
-│   │   │   ├── 01-doubly-robust-vs-naive-vs-ipw-benchmark.md
-│   │   │   ├── 02-sensitivity-analysis-report.md
-│   │   │   ├── 03-negative-control-falsification-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Heterogeneous-Effects-and-Policy-Learning/
-│   │   ├── 01-meta-learners.md
-│   │   ├── 02-causal-forests-and-generalized-random-forests.md
-│   │   ├── 03-neural-cate-models.md
-│   │   ├── 04-honest-estimation-and-confidence-intervals-for-individual-effects.md
-│   │   ├── 05-evaluating-cate-models.md
-│   │   ├── 06-calibration-of-effect-estimates-and-detecting-spurious-heterogeneity.md
-│   │   ├── 07-policy-learning.md
-│   │   ├── 08-budget-constrained-and-fairness-constrained-targeting.md
-│   │   ├── 09-transportability.md
-│   │   ├── 10-interpreting-heterogeneity.md
-│   │   ├── Projects/
-│   │   │   ├── 01-cate-estimator-benchmark.md
-│   │   │   ├── 02-budget-constrained-treatment-policy.md
-│   │   │   ├── 03-spurious-heterogeneity-test.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-Quasi-Experiments-and-Panel-Methods/
-│   │   ├── 01-two-way-fixed-effects-and-why-staggered-adoption-breaks-it.md
-│   │   ├── 02-modern-difference-in-differences-estimators.md
-│   │   ├── 03-event-studies.md
-│   │   ├── 04-sensitivity-to-parallel-trends-violations.md
-│   │   ├── 05-synthetic-control-extensions.md
-│   │   ├── 06-regression-discontinuity-in-practice.md
-│   │   ├── 07-instrumental-variables-with-machine-learning.md
-│   │   ├── 08-interrupted-time-series-and-bayesian-structural-time-series-approaches.md
-│   │   ├── 09-placebo-tests-falsification-and-inference-with-few-treated-units.md
-│   │   ├── 10-tooling.md
-│   │   ├── Projects/
-│   │   │   ├── 01-staggered-did-failure-and-fix.md
-│   │   │   ├── 02-rdd-with-robustness.md
-│   │   │   ├── 03-synthetic-control-for-a-policy-or-launch.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-Experimentation-at-Scale-and-Online-Controlled-Experiments/
-│   │   ├── 01-randomization-units-and-sample-ratio-mismatch-checks.md
-│   │   ├── 02-ratio-metrics-and-the-delta-method.md
-│   │   ├── 03-variance-reduction-beyond-cuped.md
-│   │   ├── 04-many-metrics-and-many-experiments.md
-│   │   ├── 05-interference-and-network-effects.md
-│   │   ├── 06-switchback-and-geo-experiments-for-marketplaces-and-operations.md
-│   │   ├── 07-two-sided-marketplace-experimentation.md
-│   │   ├── 08-long-term-effects.md
-│   │   ├── 09-novelty-and-primacy-effects-and-experiment-duration.md
-│   │   ├── 10-bayesian-experimentation-and-decision-rules.md
-│   │   ├── 11-experiment-platform-architecture-and-organizational-pitfalls.md
-│   │   ├── Projects/
-│   │   │   ├── 01-experiment-analysis-pipeline-with-srm-checks.md
-│   │   │   ├── 02-interference-and-switchback-simulation.md
-│   │   │   ├── 03-surrogate-index-long-term-effect-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-Causal-Discovery-and-Causal-Reasoning-with-Unstructured-Data/
-│   │   ├── 01-causal-discovery.md
-│   │   ├── 02-score-based-and-functional-methods.md
-│   │   ├── 03-what-discovery-can-and-cannot-identify.md
-│   │   ├── 04-discovery-for-time-series.md
-│   │   ├── 05-graph-based-root-cause-analysis-for-systems-and-incidents.md
-│   │   ├── 06-text-and-images-in-causal-analysis.md
-│   │   ├── 07-adjusting-with-learned-representations.md
-│   │   ├── 08-language-models-and-causal-reasoning.md
-│   │   ├── 09-tooling.md
-│   │   ├── Projects/
-│   │   │   ├── 01-causal-discovery-benchmark-on-synthetic-and-real-graphs.md
-│   │   │   ├── 02-root-cause-analysis-on-a-service-graph.md
-│   │   │   ├── 03-text-confounding-adjustment-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 16-Applied-Causal-ML-Projects-and-Communication/
-│   │   ├── 01-scoping-causal-questions-with-stakeholders.md
-│   │   ├── 02-triangulation.md
-│   │   ├── 03-marketing-incrementality.md
-│   │   ├── 04-pricing-and-promotion-effects.md
-│   │   ├── 05-intervention-policies-for-retention-and-growth.md
-│   │   ├── 06-causal-inference-in-health-and-public-policy.md
-│   │   ├── 07-writing-causal-analyses.md
-│   │   ├── 08-pre-analysis-plans-replication-and-review.md
-│   │   ├── Projects/
-│   │   │   ├── 01-incrementality-measurement-with-geo-lift.md
-│   │   │   ├── 02-pricing-effect-estimation-with-confounding.md
-│   │   │   ├── 03-causal-analysis-review-and-replication.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 17-G7-Capstones/
-│   │   ├── 01-bayesian-modeling-project-with-full-workflow.md
-│   │   ├── 02-uncertainty-quantification-system-for-deployed-models.md
-│   │   ├── 03-causal-effect-estimation-and-policy-study.md
-│   │   ├── 04-experimentation-platform-and-analysis-toolkit.md
-│   │   ├── 05-g7-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 08-Graphs_and_Optimization/
-│   ├── 00-Graphs_and_Optimization-Overview/
-│   │   ├── 01-g8-scope-and-boundaries-with-stage-3-5b-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-dataset-and-tooling-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g8-graph-and-solver-environment-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Graph-Data-Engineering-and-Graph-Stores/
-│   │   ├── 01-deciding-what-is-a-node-and-what-is-an-edge.md
-│   │   ├── 02-building-graphs-from-tabular-event-and-document-data.md
-│   │   ├── 03-property-graphs-vs-rdf-triples.md
-│   │   ├── 04-graph-stores-in-ml-pipelines.md
-│   │   ├── 05-graph-processing-engines.md
-│   │   ├── 06-heterogeneous-and-multi-relational-schemas.md
-│   │   ├── 07-temporal-graph-construction.md
-│   │   ├── 08-leakage-in-graph-learning.md
-│   │   ├── 09-graph-data-quality.md
-│   │   ├── 10-graph-store-selection-and-maintenance-risk.md
-│   │   ├── Projects/
-│   │   │   ├── 01-transaction-graph-builder-with-quality-checks.md
-│   │   │   ├── 02-graph-split-leakage-demonstration.md
-│   │   │   ├── 03-graph-engine-scale-benchmark.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Graph-Analytics-and-Network-Science/
-│   │   ├── 01-centrality-measures.md
-│   │   ├── 02-pagerank-and-personalized-pagerank.md
-│   │   ├── 03-community-detection.md
-│   │   ├── 04-label-propagation-and-spectral-clustering-on-graphs.md
-│   │   ├── 05-structural-features.md
-│   │   ├── 06-graph-similarity-and-kernels.md
-│   │   ├── 07-random-graph-models.md
-│   │   ├── 08-diffusion-and-influence-on-networks.md
-│   │   ├── 09-evaluating-communities-and-centralities-without-ground-truth.md
-│   │   ├── Projects/
-│   │   │   ├── 01-community-detection-comparison-with-ground-truth.md
-│   │   │   ├── 02-graph-features-for-gbdt.md
-│   │   │   ├── 03-influence-and-cascade-simulation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Graph-Neural-Network-Architectures/
-│   │   ├── 01-the-message-passing-framework.md
-│   │   ├── 02-graph-convolutional-networks.md
-│   │   ├── 03-graphsage.md
-│   │   ├── 04-graph-attention-networks.md
-│   │   ├── 05-graph-isomorphism-networks-and-expressive-power-bounded-by-the-weisfeiler-lehman-test.md
-│   │   ├── 06-over-smoothing-and-over-squashing.md
-│   │   ├── 07-positional-and-structural-encodings.md
-│   │   ├── 08-graph-transformers.md
-│   │   ├── 09-heterophily.md
-│   │   ├── 10-implementation-with-pytorch-geometric-and-dgl-and-library-maintenance-checks.md
-│   │   ├── 11-benchmarking-pitfalls.md
-│   │   ├── Projects/
-│   │   │   ├── 01-gnn-from-scratch-then-library.md
-│   │   │   ├── 02-gnn-benchmark-with-strong-baselines.md
-│   │   │   ├── 03-over-smoothing-and-depth-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Scalable-and-Temporal-Graph-Learning/
-│   │   ├── 01-why-full-batch-gnn-training-fails-at-scale.md
-│   │   ├── 02-sampling-based-training.md
-│   │   ├── 03-precomputation-methods.md
-│   │   ├── 04-graph-partitioning-and-distributed-gnn-training.md
-│   │   ├── 05-gpu-graph-processing-and-memory-management.md
-│   │   ├── 06-temporal-graphs.md
-│   │   ├── 07-dynamic-link-prediction-evaluation.md
-│   │   ├── 08-streaming-graph-updates-and-online-embedding-refresh.md
-│   │   ├── 09-serving-gnn-predictions.md
-│   │   ├── Projects/
-│   │   │   ├── 01-sampling-vs-full-batch-on-ogbn.md
-│   │   │   ├── 02-temporal-link-prediction-with-honest-evaluation.md
-│   │   │   ├── 03-gnn-inference-service.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Knowledge-Graphs-Link-Prediction-and-Heterogeneous-Graphs/
-│   │   ├── 01-knowledge-graph-embeddings.md
-│   │   ├── 02-knowledge-graph-completion-evaluation.md
-│   │   ├── 03-relational-gnns.md
-│   │   ├── 04-heterogeneous-graph-networks.md
-│   │   ├── 05-constructing-knowledge-graphs-from-text-using-extraction-models-from-g2-and-language-models.md
-│   │   ├── 06-entity-alignment-and-merging-graphs-from-several-sources.md
-│   │   ├── 07-ontologies-and-querying.md
-│   │   ├── 08-graph-based-retrieval-augmented-generation.md
-│   │   ├── 09-rules-reasoning-and-combining-symbolic-and-neural-methods.md
-│   │   ├── Projects/
-│   │   │   ├── 01-kg-completion-benchmark.md
-│   │   │   ├── 02-kg-from-documents-pipeline.md
-│   │   │   ├── 03-graph-rag-vs-plain-rag.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Graph-Applications-Fraud-Rings-Anomalies-and-Recommenders/
-│   │   ├── 01-fraud-ring-and-collusion-detection.md
-│   │   ├── 02-graph-anomaly-detection.md
-│   │   ├── 03-camouflage-and-adversarial-behavior-in-graph-fraud.md
-│   │   ├── 04-social-network-analysis.md
-│   │   ├── 05-graph-recommenders.md
-│   │   ├── 06-spatio-temporal-graph-forecasting.md
-│   │   ├── 07-molecular-and-scientific-graphs.md
-│   │   ├── 08-supply-chain-and-infrastructure-networks.md
-│   │   ├── 09-choosing-between-a-graph-model-and-a-feature-engineered-tabular-model.md
-│   │   ├── Projects/
-│   │   │   ├── 01-graph-fraud-detection-benchmark.md
-│   │   │   ├── 02-graph-recommender-vs-simple-baselines.md
-│   │   │   ├── 03-molecular-property-prediction.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Graph-Self-Supervision-Explanation-and-Graph-Foundation-Models/
-│   │   ├── 01-graph-self-supervision.md
-│   │   ├── 02-masked-graph-autoencoders.md
-│   │   ├── 03-pretraining-on-molecules-and-transfer-across-graphs.md
-│   │   ├── 04-text-attributed-graphs.md
-│   │   ├── 05-graph-foundation-models.md
-│   │   ├── 06-explaining-gnn-predictions.md
-│   │   ├── 07-robustness.md
-│   │   ├── 08-fairness-and-privacy-in-graph-learning.md
-│   │   ├── Projects/
-│   │   │   ├── 01-graph-self-supervised-pretraining-study.md
-│   │   │   ├── 02-lm-plus-gnn-on-text-attributed-graphs.md
-│   │   │   ├── 03-gnn-explanation-reliability-test.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Optimization-Modeling-Linear-and-Integer-Programming/
-│   │   ├── 01-modeling-language.md
-│   │   ├── 02-linear-programming.md
-│   │   ├── 03-duality-in-practice.md
-│   │   ├── 04-mixed-integer-modeling.md
-│   │   ├── 05-classic-formulations-as-integer-programs.md
-│   │   ├── 06-network-flow-formulations.md
-│   │   ├── 07-piecewise-linear-and-nonconvex-modeling-tricks.md
-│   │   ├── 08-branch-and-bound-and-cutting-planes.md
-│   │   ├── 09-solver-tooling.md
-│   │   ├── 10-debugging-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-formulation-workbook-ten-classic-problems.md
-│   │   │   ├── 02-model-debugging-clinic.md
-│   │   │   ├── 03-sensitivity-analysis-for-a-business-plan.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08_Graphs and Optimization.md
-│   ├── 09-Convex-and-Nonlinear-Optimization-in-Practice/
-│   │   ├── 01-disciplined-convex-programming-with-cvxpy.md
-│   │   ├── 02-quadratic-programming.md
-│   │   ├── 03-second-order-cone-and-semidefinite-programming-in-practice.md
-│   │   ├── 04-solver-choice-and-settings.md
-│   │   ├── 05-nonlinear-programming-with-ipopt-through-pyomo-or-casadi.md
-│   │   ├── 06-derivative-free-and-black-box-optimization.md
-│   │   ├── 07-constraint-handling-and-reformulation.md
-│   │   ├── 08-differentiable-optimization-layers.md
-│   │   ├── 09-numerical-issues.md
-│   │   ├── Projects/
-│   │   │   ├── 01-portfolio-and-allocation-with-cvxpy.md
-│   │   │   ├── 02-solver-comparison-on-convex-problems.md
-│   │   │   ├── 03-black-box-optimization-comparison.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-Combinatorial-Optimization-Routing-and-Scheduling/
-│   │   ├── 01-routing-problems.md
-│   │   ├── 02-routing-with-or-tools-and-pyvrp.md
-│   │   ├── 03-local-search.md
-│   │   ├── 04-metaheuristics.md
-│   │   ├── 05-constraint-programming-with-cp-sat.md
-│   │   ├── 06-job-shop-and-workforce-scheduling.md
-│   │   ├── 07-bin-packing-and-cutting-stock.md
-│   │   ├── 08-benchmark-instance-libraries.md
-│   │   ├── 09-exact-vs-heuristic.md
-│   │   ├── Projects/
-│   │   │   ├── 01-vrp-solver-comparison-on-benchmark-instances.md
-│   │   │   ├── 02-shift-scheduling-with-cp-sat.md
-│   │   │   ├── 03-metaheuristic-vs-exact-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Optimization-Under-Uncertainty/
-│   │   ├── 01-stochastic-programming.md
-│   │   ├── 02-sample-average-approximation-and-the-number-of-scenarios-needed.md
-│   │   ├── 03-robust-optimization.md
-│   │   ├── 04-chance-constraints-and-their-approximations.md
-│   │   ├── 05-distributionally-robust-optimization-introduction.md
-│   │   ├── 06-multi-period-planning-and-rolling-horizon-re-optimization.md
-│   │   ├── 07-inventory-models-under-demand-uncertainty-using-forecasts-from-g5.md
-│   │   ├── 08-simulation-optimization.md
-│   │   ├── 09-evaluating-plans-under-uncertainty.md
-│   │   ├── Projects/
-│   │   │   ├── 01-two-stage-stochastic-vs-deterministic-planning.md
-│   │   │   ├── 02-scenario-count-study.md
-│   │   │   ├── 03-rolling-horizon-replanning-simulation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Predict-then-Optimize-and-Learning-to-Optimize/
-│   │   ├── 01-predict-then-optimize-pipelines-and-how-prediction-error-becomes-decision-regret.md
-│   │   ├── 02-decision-focused-learning.md
-│   │   ├── 03-implicit-differentiation-through-optimization-problems.md
-│   │   ├── 04-regret-as-the-evaluation-metric-and-comparison-with-prediction-accuracy.md
-│   │   ├── 05-surrogate-models-for-expensive-simulations.md
-│   │   ├── 06-neural-combinatorial-optimization.md
-│   │   ├── 07-machine-learning-inside-solvers.md
-│   │   ├── 08-graph-neural-networks-for-combinatorial-problems-using-the-models-from-modules-03-to-05.md
-│   │   ├── 09-fair-comparison-with-strong-solvers.md
-│   │   ├── Projects/
-│   │   │   ├── 01-two-stage-vs-decision-focused-learning.md
-│   │   │   ├── 02-learned-heuristic-vs-solver-benchmark.md
-│   │   │   ├── 03-warm-start-and-solver-acceleration.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-Operations-Applications-Logistics-Supply-Chain-and-Resource-Allocation/
-│   │   ├── 01-supply-chain-network-design-and-facility-location.md
-│   │   ├── 02-inventory-routing-and-replenishment-planning.md
-│   │   ├── 03-last-mile-delivery.md
-│   │   ├── 04-pricing-and-revenue-management-under-capacity-constraints.md
-│   │   ├── 05-assortment-and-promotion-planning-with-constraints.md
-│   │   ├── 06-workforce-and-fleet-scheduling.md
-│   │   ├── 07-energy-dispatch-and-unit-commitment.md
-│   │   ├── 08-cloud-and-cluster-resource-allocation.md
-│   │   ├── 09-case-study-method.md
-│   │   ├── Projects/
-│   │   │   ├── 01-last-mile-routing-with-real-constraints.md
-│   │   │   ├── 02-network-design-case-study.md
-│   │   │   ├── 03-dynamic-pricing-under-capacity.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-Optimization-Systems-Engineering-and-Deployment/
-│   │   ├── 01-optimization-pipelines.md
-│   │   ├── 02-solver-performance.md
-│   │   ├── 03-anytime-behavior-and-fallback-solutions-when-time-runs-out.md
-│   │   ├── 04-decomposition.md
-│   │   ├── 05-testing-optimization-code.md
-│   │   ├── 06-explaining-solutions.md
-│   │   ├── 07-deployment-patterns.md
-│   │   ├── 08-human-override-and-planner-workflows.md
-│   │   ├── 09-monitoring.md
-│   │   ├── 10-licensing-and-cost.md
-│   │   ├── Projects/
-│   │   │   ├── 01-optimization-service-with-fallbacks.md
-│   │   │   ├── 02-optimization-regression-test-suite.md
-│   │   │   ├── 03-licensing-and-solver-selection-review.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-G8-Capstones/
-│   │   ├── 01-graph-learning-system-for-a-real-network.md
-│   │   ├── 02-knowledge-graph-and-graph-rag-application.md
-│   │   ├── 03-operations-optimization-platform.md
-│   │   ├── 04-predict-and-optimize-decision-system.md
-│   │   ├── 05-g8-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 09-Industry_Domain_ML/
-│   ├── 00-Industry_Domain_ML-Overview/
-│   │   ├── 01-g9-scope-and-boundaries-with-earlier-stages-and-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-dataset-and-tooling-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g9-domain-data-register-and-validation-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Fraud-and-Financial-Crime-Detection-Systems/
-│   │   ├── 01-fraud-taxonomy.md
-│   │   ├── 02-label-delay-and-label-bias.md
-│   │   ├── 03-adversarial-adaptation.md
-│   │   ├── 04-behavioral-and-device-features.md
-│   │   ├── 05-rules-plus-models.md
-│   │   ├── 06-real-time-decision-constraints.md
-│   │   ├── 07-case-management.md
-│   │   ├── 08-anti-money-laundering.md
-│   │   ├── 09-sanctions-and-watchlist-screening.md
-│   │   ├── 10-payment-rail-specifics-for-india.md
-│   │   ├── 11-evaluating-under-delay.md
-│   │   ├── Projects/
-│   │   │   ├── 01-delayed-label-fraud-model-with-maturation-windows.md
-│   │   │   ├── 02-aml-transaction-monitoring-triage.md
-│   │   │   ├── 03-name-matching-for-sanctions-screening.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Credit-Risk-and-Lending-ML/
-│   │   ├── 01-credit-risk-components.md
-│   │   ├── 02-expected-credit-loss-and-provisioning-concepts-under-ifrs-9-and-similar-standards.md
-│   │   ├── 03-application-vs-behavioral-scoring-and-the-lending-lifecycle.md
-│   │   ├── 04-thin-file-and-alternative-data-borrowers.md
-│   │   ├── 05-loss-given-default-and-exposure-modeling-with-censored-and-long-horizon-outcomes.md
-│   │   ├── 06-vintage-and-cohort-analysis.md
-│   │   ├── 07-backtesting-and-monitoring-credit-models.md
-│   │   ├── 08-stress-testing-and-macro-scenarios-for-portfolios.md
-│   │   ├── 09-collections-and-early-warning-models.md
-│   │   ├── 10-fair-lending-and-explainability-obligations-with-india-s-digital-lending-rules-to-be-checked-in-primary-sources.md
-│   │   ├── Projects/
-│   │   │   ├── 01-pd-model-with-vintage-and-calibration-analysis.md
-│   │   │   ├── 02-loss-given-default-and-ecl-estimation.md
-│   │   │   ├── 03-credit-model-stress-test.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Model-Risk-Management-and-Regulated-Model-Governance/
-│   │   ├── 01-model-risk.md
-│   │   ├── 02-model-lifecycle-governance.md
-│   │   ├── 03-independent-validation.md
-│   │   ├── 04-ongoing-monitoring.md
-│   │   ├── 05-documentation-standards.md
-│   │   ├── 06-challenger-models-and-benchmarking-as-validation-tools.md
-│   │   ├── 07-ai-specific-governance-frameworks.md
-│   │   ├── 08-explainability-and-adverse-decision-communication-in-regulated-settings.md
-│   │   ├── 09-third-party-and-vendor-model-risk.md
-│   │   ├── 10-incident-reporting-and-audit-trails.md
-│   │   ├── Projects/
-│   │   │   ├── 01-model-validation-report-for-your-own-credit-model.md
-│   │   │   ├── 02-model-inventory-and-tiering-system.md
-│   │   │   ├── 03-governance-gap-analysis-against-free-ai.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Financial-Time-Series-and-Market-Data-ML/
-│   │   ├── 01-market-data-structure.md
-│   │   ├── 02-information-driven-bars-and-sampling.md
-│   │   ├── 03-labeling.md
-│   │   ├── 04-stationarity-with-memory.md
-│   │   ├── 05-backtest-overfitting.md
-│   │   ├── 06-purged-and-embargoed-cross-validation-for-overlapping-labels.md
-│   │   ├── 07-transaction-costs-slippage-and-capacity.md
-│   │   ├── 08-factor-models-and-portfolio-construction-with-shrinkage-covariance-estimates.md
-│   │   ├── 09-risk-measures.md
-│   │   ├── 10-market-regimes-and-non-stationarity.md
-│   │   ├── 11-indian-market-context.md
-│   │   ├── Projects/
-│   │   │   ├── 01-backtest-overfitting-demonstration.md
-│   │   │   ├── 02-triple-barrier-labeling-and-purged-cv-pipeline.md
-│   │   │   ├── 03-factor-model-and-risk-report.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Insurance-Pricing-and-Quantitative-Risk-Models/
-│   │   ├── 01-insurance-data-and-exposure.md
-│   │   ├── 02-frequency-severity-and-pure-premium-modeling-with-glms-and-gradient-boosting.md
-│   │   ├── 03-claims-development-and-reserving.md
-│   │   ├── 04-telematics-and-usage-based-pricing-features.md
-│   │   ├── 05-pricing-governance.md
-│   │   ├── 06-claims-triage-and-fraud-signals-in-insurance.md
-│   │   ├── 07-catastrophe-and-tail-risk.md
-│   │   ├── 08-portfolio-risk-aggregation-and-dependence-with-copulas-from-g7.md
-│   │   ├── 09-evaluating-pricing-models.md
-│   │   ├── 10-insurance-regulation-in-india.md
-│   │   ├── Projects/
-│   │   │   ├── 01-frequency-severity-pricing-model.md
-│   │   │   ├── 02-loss-reserving-with-triangles.md
-│   │   │   ├── 03-tail-risk-with-evt.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Geospatial-Data-Foundations/
-│   │   ├── 01-coordinate-reference-systems-and-projections.md
-│   │   ├── 02-vector-data.md
-│   │   ├── 03-spatial-joins-indexes-and-the-r-tree.md
-│   │   ├── 04-discrete-global-grids.md
-│   │   ├── 05-postgis-basics.md
-│   │   ├── 06-raster-data.md
-│   │   ├── 07-catalogs-and-access.md
-│   │   ├── 08-geocoding-and-address-handling.md
-│   │   ├── 09-gps-traces.md
-│   │   ├── 10-spatial-data-quality.md
-│   │   ├── Projects/
-│   │   │   ├── 01-projection-and-area-error-audit.md
-│   │   │   ├── 02-h3-aggregation-and-spatial-join-pipeline.md
-│   │   │   ├── 03-address-geocoding-quality-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Spatial-Statistics-and-Spatial-Machine-Learning/
-│   │   ├── 01-spatial-autocorrelation.md
-│   │   ├── 02-why-random-cross-validation-fails-on-spatial-data-and-spatial-block-validation.md
-│   │   ├── 03-geographically-weighted-regression-and-spatial-lag-and-error-models.md
-│   │   ├── 04-kriging-and-geostatistics-as-spatial-gaussian-processes.md
-│   │   ├── 05-hotspot-analysis-and-kernel-density-estimation.md
-│   │   ├── 06-spatial-feature-engineering.md
-│   │   ├── 07-location-intelligence.md
-│   │   ├── 08-mobility-data.md
-│   │   ├── 09-evaluating-spatial-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-spatial-cv-vs-random-cv-leakage-study.md
-│   │   │   ├── 02-site-selection-model.md
-│   │   │   ├── 03-kriging-vs-ml-interpolation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Remote-Sensing-and-Earth-Observation-ML/
-│   │   ├── 01-satellite-sensors-and-products.md
-│   │   ├── 02-preprocessing.md
-│   │   ├── 03-spectral-indices.md
-│   │   ├── 04-scene-classification-and-land-cover-segmentation-with-torchgeo.md
-│   │   ├── 05-change-detection-and-image-time-series.md
-│   │   ├── 06-synthetic-aperture-radar.md
-│   │   ├── 07-geospatial-foundation-models.md
-│   │   ├── 08-labels-for-earth-observation.md
-│   │   ├── 09-domain-shift-across-regions-seasons-and-sensors.md
-│   │   ├── 10-applications-with-indian-relevance.md
-│   │   ├── Projects/
-│   │   │   ├── 01-crop-type-mapping-from-time-series-imagery.md
-│   │   │   ├── 02-flood-mapping-with-sar.md
-│   │   │   ├── 03-geospatial-foundation-model-evaluation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Clinical-Data-and-Healthcare-ML-Foundations/
-│   │   ├── 01-healthcare-data-landscape.md
-│   │   ├── 02-medical-coding-systems.md
-│   │   ├── 03-interoperability.md
-│   │   ├── 04-india-s-digital-health-context.md
-│   │   ├── 05-de-identification-and-privacy.md
-│   │   ├── 06-defining-cohorts-and-labels.md
-│   │   ├── 07-irregular-and-informative-measurement.md
-│   │   ├── 08-healthcare-specific-leakage.md
-│   │   ├── 09-access-and-ethics.md
-│   │   ├── Projects/
-│   │   │   ├── 01-omop-style-cohort-and-label-pipeline.md
-│   │   │   ├── 02-coding-system-mapping-exercise.md
-│   │   │   ├── 03-deidentification-risk-assessment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09_Industry Domain ML.md
-│   ├── 10-Clinical-Prediction-and-Decision-Support-Models/
-│   │   ├── 01-clinical-prediction-targets.md
-│   │   ├── 02-reporting-and-bias-standards.md
-│   │   ├── 03-time-aware-design.md
-│   │   ├── 04-decision-curve-analysis.md
-│   │   ├── 05-external-and-temporal-validation.md
-│   │   ├── 06-calibration-drift-and-updating-models.md
-│   │   ├── 07-subgroup-performance-and-equity-checks-across-patient-groups.md
-│   │   ├── 08-alerting-and-workflow.md
-│   │   ├── 09-case-study.md
-│   │   ├── 10-uncertainty-and-abstention-for-clinical-use-using-methods-from-g7.md
-│   │   ├── Projects/
-│   │   │   ├── 01-sepsis-early-warning-with-clinical-validation.md
-│   │   │   ├── 02-tripod-ai-and-probast-self-audit.md
-│   │   │   ├── 03-calibration-drift-and-model-updating-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Medical-Imaging-and-Biosignal-ML/
-│   │   ├── 01-medical-image-formats-and-handling.md
-│   │   ├── 02-modalities.md
-│   │   ├── 03-annotation-in-medicine.md
-│   │   ├── 04-3d-and-volumetric-segmentation.md
-│   │   ├── 05-whole-slide-pathology.md
-│   │   ├── 06-medical-foundation-models.md
-│   │   ├── 07-biosignals.md
-│   │   ├── 08-shortcut-learning-in-medical-imaging.md
-│   │   ├── 09-evaluation.md
-│   │   ├── 10-explainability-limits-and-failure-analysis-for-medical-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-chest-xray-classification-with-shortcut-audit.md
-│   │   │   ├── 02-volumetric-segmentation-with-nnu-net.md
-│   │   │   ├── 03-ecg-classification-with-patient-level-evaluation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Biomedical-and-Life-Science-ML/
-│   │   ├── 01-biology-for-ml-engineers.md
-│   │   ├── 02-protein-ml.md
-│   │   ├── 03-drug-discovery-pipeline.md
-│   │   ├── 04-realistic-evaluation-in-drug-discovery.md
-│   │   ├── 05-generative-chemistry.md
-│   │   ├── 06-omics-data.md
-│   │   ├── 07-biomedical-text-mining.md
-│   │   ├── 08-clinical-trial-ml.md
-│   │   ├── 09-biostatistics-essentials.md
-│   │   ├── Projects/
-│   │   │   ├── 01-admet-prediction-with-honest-splits.md
-│   │   │   ├── 02-batch-effect-detection-in-omics.md
-│   │   │   ├── 03-biomedical-literature-mining-pipeline.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-Healthcare-Regulation-Safety-and-Deployment/
-│   │   ├── 01-software-as-a-medical-device.md
-│   │   ├── 02-india-s-medical-device-rules-and-software-guidance-to-be-checked-in-primary-sources.md
-│   │   ├── 03-united-states-and-european-frameworks.md
-│   │   ├── 04-icmr-ethical-guidance-for-ai-in-health-and-ethics-committee-review.md
-│   │   ├── 05-evidence-generation.md
-│   │   ├── 06-reporting-guidelines.md
-│   │   ├── 07-safety-engineering.md
-│   │   ├── 08-post-market-monitoring-and-updates.md
-│   │   ├── 09-equity.md
-│   │   ├── 10-privacy-security-and-consent-in-clinical-deployment.md
-│   │   ├── Projects/
-│   │   │   ├── 01-regulatory-classification-and-evidence-plan.md
-│   │   │   ├── 02-hazard-analysis-for-a-clinical-model.md
-│   │   │   ├── 03-silent-trial-protocol-and-monitoring-plan.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-Scientific-ML-Surrogates-and-Physics-Informed-Learning/
-│   │   ├── 01-when-ml-helps-in-science.md
-│   │   ├── 02-scientific-data-formats.md
-│   │   ├── 03-surrogate-modeling-of-expensive-simulators-with-sampling-design-and-uncertainty-from-g7.md
-│   │   ├── 04-physics-informed-neural-networks.md
-│   │   ├── 05-neural-operators.md
-│   │   ├── 06-evaluating-scientific-surrogates.md
-│   │   ├── 07-equation-discovery.md
-│   │   ├── 08-differentiable-simulation-with-jax.md
-│   │   ├── 09-weather-and-climate-ml.md
-│   │   ├── 10-data-assimilation-and-its-link-to-the-kalman-filtering-of-g5.md
-│   │   ├── Projects/
-│   │   │   ├── 01-pinn-vs-numerical-solver-benchmark.md
-│   │   │   ├── 02-neural-operator-extrapolation-study.md
-│   │   │   ├── 03-equation-discovery-from-noisy-data.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-Molecular-Materials-and-Simulation-ML/
-│   │   ├── 01-representing-atoms-and-materials.md
-│   │   ├── 02-symmetry-and-equivariance.md
-│   │   ├── 03-machine-learned-interatomic-potentials.md
-│   │   ├── 04-molecular-dynamics-essentials-for-ml-users.md
-│   │   ├── 05-materials-property-prediction.md
-│   │   ├── 06-datasets-and-leakage-in-atomistic-ml.md
-│   │   ├── 07-active-learning-and-bayesian-optimization-loops-for-discovery-using-g7.md
-│   │   ├── 08-generative-models-for-molecules-and-materials-and-their-validation.md
-│   │   ├── 09-reproducibility-and-baselines-in-scientific-ml.md
-│   │   ├── Projects/
-│   │   │   ├── 01-equivariant-model-vs-descriptor-baseline.md
-│   │   │   ├── 02-materials-property-benchmark.md
-│   │   │   ├── 03-active-learning-for-discovery.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 16-Industrial-Sensor-Data-and-Condition-Monitoring/
-│   │   ├── 01-industrial-data-sources.md
-│   │   ├── 02-vibration-analysis.md
-│   │   ├── 03-temperature-current-pressure-and-acoustic-signals-as-condition-indicators.md
-│   │   ├── 04-sensor-data-quality.md
-│   │   ├── 05-operating-condition-normalization.md
-│   │   ├── 06-failure-labels-from-maintenance-logs-and-work-orders.md
-│   │   ├── 07-health-indicators.md
-│   │   ├── 08-digital-twins.md
-│   │   ├── 09-data-collection-design-for-new-monitoring-programs.md
-│   │   ├── Projects/
-│   │   │   ├── 01-bearing-vibration-feature-engineering.md
-│   │   │   ├── 02-sensor-data-quality-pipeline.md
-│   │   │   ├── 03-maintenance-log-label-extraction.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 17-Failure-Prediction-Remaining-Useful-Life-and-Maintenance-Optimization/
-│   │   ├── 01-problem-forms.md
-│   │   ├── 02-degradation-models.md
-│   │   ├── 03-deep-learning-for-remaining-useful-life-and-the-pitfalls-of-common-benchmark-protocols.md
-│   │   ├── 04-failure-mode-classification-and-root-cause.md
-│   │   ├── 05-alarm-design-and-management.md
-│   │   ├── 06-maintenance-policies.md
-│   │   ├── 07-spare-parts-planning-with-intermittent-demand-methods-from-g5.md
-│   │   ├── 08-rare-failures.md
-│   │   ├── 09-business-value.md
-│   │   ├── Projects/
-│   │   │   ├── 01-rul-on-c-mapss-with-honest-protocol.md
-│   │   │   ├── 02-condition-based-maintenance-cost-simulation.md
-│   │   │   ├── 03-hard-drive-failure-prediction.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 18-Manufacturing-Process-Quality-and-Optimization-ML/
-│   │   ├── 01-process-data-structure.md
-│   │   ├── 02-soft-sensors-and-virtual-metrology.md
-│   │   ├── 03-yield-and-defect-prediction-under-high-dimensionality-and-few-failures.md
-│   │   ├── 04-design-of-experiments-and-response-surface-methods-combined-with-bayesian-optimization.md
-│   │   ├── 05-recipe-and-setpoint-optimization-with-constraints.md
-│   │   ├── 06-wafer-map-and-defect-pattern-classification.md
-│   │   ├── 07-root-cause-analysis-in-processes-using-causal-tools-from-g7.md
-│   │   ├── 08-energy-and-resource-efficiency-optimization.md
-│   │   ├── 09-deploying-models-on-the-shop-floor.md
-│   │   ├── Projects/
-│   │   │   ├── 01-semiconductor-yield-prediction-on-secom.md
-│   │   │   ├── 02-process-fault-detection-on-tennessee-eastman.md
-│   │   │   ├── 03-wafer-map-defect-classification.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 19-Domain-Project-Delivery-and-Cross-Domain-Practice/
-│   │   ├── 01-working-with-domain-experts.md
-│   │   ├── 02-validation-ladder.md
-│   │   ├── 03-domain-specific-metrics.md
-│   │   ├── 04-data-access-contracts-and-sharing-under-confidentiality.md
-│   │   ├── 05-learning-from-small-noisy-and-proprietary-datasets.md
-│   │   ├── 06-safety-cases-and-failure-mode-analysis-for-ml-systems-in-regulated-domains.md
-│   │   ├── 07-documentation-for-audits-across-finance-healthcare-and-industry.md
-│   │   ├── 08-change-management.md
-│   │   ├── 09-choosing-a-first-domain.md
-│   │   ├── Projects/
-│   │   │   ├── 01-expert-elicitation-and-labeling-protocol.md
-│   │   │   ├── 02-validation-ladder-plan.md
-│   │   │   ├── 03-domain-choice-memo.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 20-G9-Capstones/
-│   │   ├── 01-financial-risk-decision-platform.md
-│   │   ├── 02-clinical-ai-study-with-external-validation.md
-│   │   ├── 03-geospatial-earth-observation-system.md
-│   │   ├── 04-industrial-condition-monitoring-and-maintenance-system.md
-│   │   ├── 05-scientific-ml-reproduction-study.md
-│   │   ├── 06-g9-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 10-Efficient_and_Scalable_Systems/
-│   ├── 00-Efficient_and_Scalable_Systems-Overview/
-│   │   ├── 01-g10-scope-and-boundaries-with-stage-5c-5d-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-hardware-dataset-and-tooling-register.md
-│   │   ├── 04-benchmarking-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g10-hardware-and-benchmark-harness-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Hardware-Performance-Modeling-for-ML/
-│   │   ├── 01-the-roofline-model.md
-│   │   ├── 02-gpu-architecture-for-ml.md
-│   │   ├── 03-cpu-performance.md
-│   │   ├── 04-accelerator-families.md
-│   │   ├── 05-interconnects.md
-│   │   ├── 06-numeric-formats.md
-│   │   ├── 07-back-of-envelope-estimation.md
-│   │   ├── 08-benchmarking-method.md
-│   │   ├── 09-measuring-power-and-energy-per-inference.md
-│   │   ├── Projects/
-│   │   │   ├── 01-roofline-measurement-and-prediction.md
-│   │   │   ├── 02-model-latency-estimator.md
-│   │   │   ├── 03-benchmarking-methodology-audit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-GPU-Kernels-and-ML-Compiler-Stacks/
-│   │   ├── 01-cuda-programming-model-for-ml-engineers.md
-│   │   ├── 02-kernel-optimization-patterns.md
-│   │   ├── 03-writing-kernels-in-triton.md
-│   │   ├── 04-operator-fusion.md
-│   │   ├── 05-implementing-a-flashattention-style-tiled-attention-kernel-and-verifying-it-against-a-reference.md
-│   │   ├── 06-how-torch-compile-works.md
-│   │   ├── 07-xla-and-jax-compilation.md
-│   │   ├── 08-compiler-infrastructure-overview.md
-│   │   ├── 09-kernel-level-profiling.md
-│   │   ├── 10-correctness-testing-for-custom-kernels.md
-│   │   ├── Projects/
-│   │   │   ├── 01-triton-fused-kernels-with-benchmarks.md
-│   │   │   ├── 02-tiled-attention-kernel.md
-│   │   │   ├── 03-graph-break-and-compile-debugging-clinic.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Quantization-Pruning-and-Distillation-in-Depth/
-│   │   ├── 01-post-training-quantization-vs-quantization-aware-training.md
-│   │   ├── 02-calibration-for-int8.md
-│   │   ├── 03-weight-only-quantization-for-language-models.md
-│   │   ├── 04-activation-quantization-and-outliers.md
-│   │   ├── 05-low-precision-floating-point.md
-│   │   ├── 06-practical-formats.md
-│   │   ├── 07-kv-cache-quantization-and-long-context-degradation.md
-│   │   ├── 08-evaluating-compressed-models.md
-│   │   ├── 09-pruning.md
-│   │   ├── 10-knowledge-distillation.md
-│   │   ├── 11-other-compression.md
-│   │   ├── Projects/
-│   │   │   ├── 01-llm-quantization-quality-and-speed-matrix.md
-│   │   │   ├── 02-distillation-vs-training-small-from-scratch.md
-│   │   │   ├── 03-structured-sparsity-on-tensor-cores.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-LLM-Inference-Engines-and-Serving-Optimization/
-│   │   ├── 01-prefill-and-decode.md
-│   │   ├── 02-kv-cache-memory-management.md
-│   │   ├── 03-continuous-batching-and-chunked-prefill.md
-│   │   ├── 04-prefix-caching-and-prompt-reuse.md
-│   │   ├── 05-speculative-decoding-in-practice.md
-│   │   ├── 06-tensor-parallel-inference-and-disaggregating-prefill-from-decode.md
-│   │   ├── 07-long-context-serving.md
-│   │   ├── 08-multi-adapter-serving.md
-│   │   ├── 09-engines-compared.md
-│   │   ├── 10-serving-metrics.md
-│   │   ├── 11-capacity-planning-and-autoscaling-for-llm-replicas.md
-│   │   ├── Projects/
-│   │   │   ├── 01-llm-serving-benchmark-under-slo.md
-│   │   │   ├── 02-kv-cache-memory-budget-study.md
-│   │   │   ├── 03-speculative-decoding-gain-analysis.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Edge-and-On-Device-ML-Foundations/
-│   │   ├── 01-edge-constraints.md
-│   │   ├── 02-device-classes.md
-│   │   ├── 03-runtimes.md
-│   │   ├── 04-accelerators-on-devices.md
-│   │   ├── 05-conversion-pipelines.md
-│   │   ├── 06-efficient-architectures-for-the-edge.md
-│   │   ├── 07-on-device-benchmarking.md
-│   │   ├── 08-packaging-and-updating-models-inside-applications.md
-│   │   ├── 09-privacy-and-security-benefits-and-risks-of-on-device-inference.md
-│   │   ├── Projects/
-│   │   │   ├── 01-convert-and-benchmark-across-runtimes.md
-│   │   │   ├── 02-thermal-throttling-study.md
-│   │   │   ├── 03-operator-gap-debugging.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-TinyML-and-Microcontroller-Machine-Learning/
-│   │   ├── 01-microcontroller-constraints.md
-│   │   ├── 02-sensor-pipelines.md
-│   │   ├── 03-tensorflow-lite-for-microcontrollers-and-cmsis-nn.md
-│   │   ├── 04-integer-only-quantization-and-binary-or-very-low-bit-networks.md
-│   │   ├── 05-keyword-spotting-and-sensor-anomaly-detection-on-microcontrollers-using-models-from-g2-and-g5.md
-│   │   ├── 06-power-management.md
-│   │   ├── 07-firmware-integration.md
-│   │   ├── 08-hardware-in-the-loop-testing-and-field-validation.md
-│   │   ├── 09-benchmarks-and-platforms.md
-│   │   ├── Projects/
-│   │   │   ├── 01-keyword-spotting-on-a-microcontroller.md
-│   │   │   ├── 02-sensor-anomaly-detector-on-device.md
-│   │   │   ├── 03-memory-budget-planning-tool.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-On-Device-Language-Vision-and-Speech-Models/
-│   │   ├── 01-small-language-models-for-devices.md
-│   │   ├── 02-running-language-models-locally.md
-│   │   ├── 03-in-browser-inference-with-webgpu-and-webassembly.md
-│   │   ├── 04-on-device-speech-recognition.md
-│   │   ├── 05-real-time-vision-on-mobile.md
-│   │   ├── 06-edge-cloud-split-inference.md
-│   │   ├── 07-on-device-personalization-and-adaptation-with-brief-links-to-federated-learning-in-g12.md
-│   │   ├── 08-battery-and-thermal-cost-of-generative-workloads.md
-│   │   ├── 09-evaluating-the-user-experience.md
-│   │   ├── Projects/
-│   │   │   ├── 01-on-device-assistant-feasibility-study.md
-│   │   │   ├── 02-edge-cloud-offloading-policy.md
-│   │   │   ├── 03-real-time-camera-pipeline.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Edge-Fleet-Operations-and-Deployment/
-│   │   ├── 01-over-the-air-model-updates.md
-│   │   ├── 02-device-heterogeneity.md
-│   │   ├── 03-telemetry-under-bandwidth-limits.md
-│   │   ├── 04-monitoring-without-labels-at-the-edge.md
-│   │   ├── 05-secure-delivery.md
-│   │   ├── 06-offline-first-design-and-edge-cloud-synchronization.md
-│   │   ├── 07-collecting-edge-data-for-retraining-safely.md
-│   │   ├── 08-edge-orchestration-with-lightweight-kubernetes-distributions-and-gateways.md
-│   │   ├── 09-regulated-and-safety-relevant-edge-systems.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ota-model-update-with-rollback.md
-│   │   │   ├── 02-edge-drift-monitoring-under-bandwidth-limits.md
-│   │   │   ├── 03-signed-model-delivery.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Distributed-Training-Fundamentals-and-Communication/
-│   │   ├── 01-data-parallelism-in-detail.md
-│   │   ├── 02-collective-communication.md
-│   │   ├── 03-topology-awareness.md
-│   │   ├── 04-launching-and-orchestration.md
-│   │   ├── 05-scaling-efficiency.md
-│   │   ├── 06-debugging-distributed-jobs.md
-│   │   ├── 07-fault-tolerance.md
-│   │   ├── 08-sharded-and-asynchronous-checkpointing-at-scale.md
-│   │   ├── 09-reproducibility-and-numerical-differences-across-parallel-configurations.md
-│   │   ├── 10-measuring-efficiency.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ddp-scaling-study.md
-│   │   │   ├── 02-distributed-hang-debugging-clinic.md
-│   │   │   ├── 03-elastic-and-resumable-training.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-Model-Parallelism-Tensor-Pipeline-Sequence-and-Expert/
-│   │   ├── 01-why-data-parallelism-is-not-enough.md
-│   │   ├── 02-optimizer-state-sharding.md
-│   │   ├── 03-tensor-parallelism.md
-│   │   ├── 04-pipeline-parallelism.md
-│   │   ├── 05-sequence-and-context-parallelism.md
-│   │   ├── 06-expert-parallelism-for-mixture-of-experts-models.md
-│   │   ├── 07-combining-strategies.md
-│   │   ├── 08-frameworks.md
-│   │   ├── 09-activation-recomputation-and-offloading-trade-offs.md
-│   │   ├── 10-testing-parallel-correctness.md
-│   │   ├── Projects/
-│   │   │   ├── 01-tensor-and-pipeline-parallel-from-scratch.md
-│   │   │   ├── 02-parallelism-configuration-planner.md
-│   │   │   ├── 03-fsdp2-vs-zero-comparison.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10_Efficient and Scalable Systems.md
-│   ├── 11-Large-Scale-Data-Loading-and-Training-Pipelines/
-│   │   ├── 01-why-data-loading-limits-training.md
-│   │   ├── 02-sharded-storage-formats.md
-│   │   ├── 03-streaming-datasets.md
-│   │   ├── 04-object-storage-throughput-and-local-caching-tiers.md
-│   │   ├── 05-shuffling-at-scale-and-its-effect-on-convergence.md
-│   │   ├── 06-tokenization-and-preprocessing-pipelines-at-scale.md
-│   │   ├── 07-ray-data-and-distributed-preprocessing.md
-│   │   ├── 08-data-pipeline-testing.md
-│   │   ├── 09-cost-of-data-movement.md
-│   │   ├── Projects/
-│   │   │   ├── 01-streaming-dataset-pipeline-with-resume.md
-│   │   │   ├── 02-input-pipeline-bottleneck-study.md
-│   │   │   ├── 03-shuffle-quality-vs-throughput.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Distributed-Frameworks-and-Cluster-Scheduling/
-│   │   ├── 01-ray-for-training-tuning-and-serving.md
-│   │   ├── 02-parameter-server-and-all-reduce-architectures-compared.md
-│   │   ├── 03-cluster-schedulers.md
-│   │   ├── 04-gang-scheduling-priorities-and-preemption-for-training-jobs.md
-│   │   ├── 05-multi-tenancy.md
-│   │   ├── 06-hyperparameter-search-at-cluster-scale.md
-│   │   ├── 07-spot-and-preemptible-capacity.md
-│   │   ├── 08-running-distributed-jobs-on-kubernetes-with-operators-for-training-jobs.md
-│   │   ├── 09-choosing-a-framework.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ray-vs-kubernetes-jobs-comparison.md
-│   │   │   ├── 02-gpu-job-queue-with-fair-share.md
-│   │   │   ├── 03-preemptible-training-cost-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-GPU-Cluster-Operations-and-AI-Compute-Economics/
-│   │   ├── 01-gpu-cluster-architecture.md
-│   │   ├── 02-gpu-partitioning-and-sharing.md
-│   │   ├── 03-gpu-health-and-monitoring.md
-│   │   ├── 04-failure-handling.md
-│   │   ├── 05-capacity-planning.md
-│   │   ├── 06-cost-of-a-training-run-and-cost-per-token-served.md
-│   │   ├── 07-energy-and-carbon-accounting-for-ml-workloads.md
-│   │   ├── 08-accessing-compute-in-india.md
-│   │   ├── 09-procurement-and-total-cost-of-ownership-modeling.md
-│   │   ├── Projects/
-│   │   │   ├── 01-gpu-utilization-and-waste-audit.md
-│   │   │   ├── 02-training-run-cost-and-carbon-model.md
-│   │   │   ├── 03-buy-vs-rent-vs-credits-decision-memo.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-Efficiency-Measurement-Benchmarking-and-Capacity-Planning/
-│   │   ├── 01-efficiency-metrics.md
-│   │   ├── 02-accuracy-efficiency-pareto-analysis-and-how-to-report-it.md
-│   │   ├── 03-public-benchmarks.md
-│   │   ├── 04-fair-comparison-pitfalls.md
-│   │   ├── 05-load-modeling-and-queueing-basics-for-inference-capacity.md
-│   │   ├── 06-forecasting-compute-demand-and-budgeting.md
-│   │   ├── 07-efficiency-regression-testing-in-ci.md
-│   │   ├── 08-writing-performance-reports-and-decision-records.md
-│   │   ├── 09-responsible-reporting.md
-│   │   ├── Projects/
-│   │   │   ├── 01-efficiency-regression-test-in-ci.md
-│   │   │   ├── 02-queueing-model-vs-load-test.md
-│   │   │   ├── 03-pareto-report-for-a-deployment-decision.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-G10-Capstones/
-│   │   ├── 01-inference-optimization-study-for-a-production-model.md
-│   │   ├── 02-edge-deployment-of-a-model-to-real-hardware.md
-│   │   ├── 03-multi-gpu-training-system.md
-│   │   ├── 04-accuracy-efficiency-pareto-research-project.md
-│   │   ├── 05-g10-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 11-MLOps_and_Reliability/
-│   ├── 00-MLOps_and_Reliability-Overview/
-│   │   ├── 01-g11-scope-and-boundaries-with-stage-5d-2e-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-tooling-and-maintenance-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g11-platform-sandbox-and-fault-injection-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-ML-Platform-Product-Design-and-Operating-Model/
-│   │   ├── 01-platform-as-a-product.md
-│   │   ├── 02-personas-and-journeys.md
-│   │   ├── 03-maturity-models.md
-│   │   ├── 04-golden-paths-and-escape-hatches.md
-│   │   ├── 05-platform-scope-decisions.md
-│   │   ├── 06-build-buy-or-assemble.md
-│   │   ├── 07-platform-interfaces.md
-│   │   ├── 08-multi-tenancy-design.md
-│   │   ├── 09-platform-metrics.md
-│   │   ├── 10-organization-design.md
-│   │   ├── Projects/
-│   │   │   ├── 01-platform-user-research-and-journey-maps.md
-│   │   │   ├── 02-build-buy-assemble-decision-record.md
-│   │   │   ├── 03-golden-path-template-and-adoption-experiment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Workflow-and-Pipeline-Platforms-Beyond-Airflow/
-│   │   ├── 01-what-ml-pipelines-need-that-data-pipelines-do-not.md
-│   │   ├── 02-kubernetes-native-pipeline-systems.md
-│   │   ├── 03-python-first-ml-systems.md
-│   │   ├── 04-artifact-passing-and-content-addressed-caching.md
-│   │   ├── 05-dynamic-and-conditional-pipelines.md
-│   │   ├── 06-pipeline-portability.md
-│   │   ├── 07-scaling-pipelines.md
-│   │   ├── 08-testing-pipelines.md
-│   │   ├── 09-choosing-and-migrating-between-orchestrators-including-maintenance-and-ownership-checks.md
-│   │   ├── Projects/
-│   │   │   ├── 01-same-pipeline-on-three-orchestrators.md
-│   │   │   ├── 02-pipeline-caching-correctness-tests.md
-│   │   │   ├── 03-orchestrator-migration-plan.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Feature-Platform-Engineering/
-│   │   ├── 01-feature-platform-architecture.md
-│   │   ├── 02-online-store-design.md
-│   │   ├── 03-materialization-and-backfill-at-scale.md
-│   │   ├── 04-consistency-between-offline-and-online-values.md
-│   │   ├── 05-streaming-features.md
-│   │   ├── 06-feature-discovery-ownership-and-deprecation.md
-│   │   ├── 07-feature-versioning-and-compatibility-between-models-and-feature-definitions.md
-│   │   ├── 08-feature-platform-reliability.md
-│   │   ├── 09-cost-model.md
-│   │   ├── 10-tool-landscape.md
-│   │   ├── Projects/
-│   │   │   ├── 01-feature-platform-with-skew-detection.md
-│   │   │   ├── 02-streaming-feature-pipeline-with-freshness-slo.md
-│   │   │   ├── 03-feature-deprecation-and-impact-analysis.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Metadata-Registry-and-Dataset-Platforms/
-│   │   ├── 01-metadata-architecture.md
-│   │   ├── 02-operating-a-multi-team-tracking-and-registry-service.md
-│   │   ├── 03-model-registry-governance-at-organization-scale.md
-│   │   ├── 04-dataset-registry-and-versioning.md
-│   │   ├── 05-end-to-end-lineage-across-data-features-models-and-predictions-with-openlineage.md
-│   │   ├── 06-evaluation-results-as-first-class-records.md
-│   │   ├── 07-labeling-operations.md
-│   │   ├── 08-search-and-reuse.md
-│   │   ├── 09-migrating-or-federating-metadata-stores-without-losing-history.md
-│   │   ├── Projects/
-│   │   │   ├── 01-end-to-end-lineage-from-prediction-to-raw-data.md
-│   │   │   ├── 02-multi-team-registry-with-access-control-and-retention.md
-│   │   │   ├── 03-dataset-versioning-comparison.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Training-Environment-and-Compute-Platform/
-│   │   ├── 01-developer-environments.md
-│   │   ├── 02-base-image-strategy.md
-│   │   ├── 03-job-submission-abstractions.md
-│   │   ├── 04-reproducibility-as-a-platform-guarantee.md
-│   │   ├── 05-quotas-priorities-and-fair-sharing-from-the-user-s-point-of-view.md
-│   │   ├── 06-cost-visibility-and-attribution.md
-│   │   ├── 07-data-access-from-training-jobs.md
-│   │   ├── 08-environment-promotion.md
-│   │   ├── 09-platform-support-model.md
-│   │   ├── Projects/
-│   │   │   ├── 01-job-submission-cli-with-cost-attribution.md
-│   │   │   ├── 02-rebuild-and-reproduce-test-service.md
-│   │   │   ├── 03-base-image-lifecycle-automation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Model-Serving-and-Inference-Platform-Engineering/
-│   │   ├── 01-serving-platform-requirements.md
-│   │   ├── 02-multi-model-serving.md
-│   │   ├── 03-model-gateway.md
-│   │   ├── 04-autoscaling-beyond-cpu.md
-│   │   ├── 05-model-specific-canary-analysis.md
-│   │   ├── 06-request-and-response-logging-for-ml.md
-│   │   ├── 07-batch-inference-platform.md
-│   │   ├── 08-serving-platform-failure-modes.md
-│   │   ├── 09-cost-allocation-and-capacity-planning-for-shared-serving.md
-│   │   ├── Projects/
-│   │   │   ├── 01-multi-model-serving-platform-prototype.md
-│   │   │   ├── 02-automated-canary-analysis.md
-│   │   │   ├── 03-batch-inference-contract-and-backfill-tool.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-ML-Supply-Chain-Security-Policy-as-Code-and-Compliance-Automation/
-│   │   ├── 01-ml-supply-chain.md
-│   │   ├── 02-unsafe-model-formats-and-deserialization-risks.md
-│   │   ├── 03-model-and-artifact-signing.md
-│   │   ├── 04-extending-the-sbom-of-earlier-stages-to-ai-and-ml-bills-of-materials.md
-│   │   ├── 05-applying-license-scanning-to-models-and-datasets-which-have-different-license-types-from-code.md
-│   │   ├── 06-policy-as-code-for-ml.md
-│   │   ├── 07-secrets-and-identity-for-training-and-serving-workloads.md
-│   │   ├── 08-compliance-automation.md
-│   │   ├── 09-access-control-and-audit-logging-across-data-features-and-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-signed-model-promotion-pipeline.md
-│   │   │   ├── 02-ml-bom-generator-and-license-audit.md
-│   │   │   ├── 03-policy-as-code-promotion-gates.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-LLMOps-and-Agent-Platform-Operations/
-│   │   ├── 01-what-changes-for-the-platform.md
-│   │   ├── 02-prompt-and-configuration-registry.md
-│   │   ├── 03-evaluation-as-a-platform-service.md
-│   │   ├── 04-fine-tuning-as-a-platform-service.md
-│   │   ├── 05-vector-index-operations.md
-│   │   ├── 06-shared-llm-gateway-and-policy-enforcement-for-many-teams.md
-│   │   ├── 07-spend-governance.md
-│   │   ├── 08-agent-platform-services.md
-│   │   ├── 09-platform-risk-for-generative-workloads.md
-│   │   ├── Projects/
-│   │   │   ├── 01-prompt-and-eval-registry-with-release-gates.md
-│   │   │   ├── 02-llm-spend-governance-dashboard.md
-│   │   │   ├── 03-agent-tool-registry-and-sandbox-service.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Infrastructure-as-Code-and-GitOps-for-ML-Platforms/
-│   │   ├── 01-ml-infrastructure-modules.md
-│   │   ├── 02-environment-promotion-for-ml-systems.md
-│   │   ├── 03-ephemeral-environments.md
-│   │   ├── 04-gitops-for-model-and-configuration-releases.md
-│   │   ├── 05-testing-infrastructure-code-and-platform-upgrades.md
-│   │   ├── 06-upgrade-management.md
-│   │   ├── 07-platform-backup-restore-and-disaster-recovery-for-metadata-and-registries.md
-│   │   ├── 08-multi-cloud-and-exit-planning.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ml-platform-infrastructure-modules-with-tests.md
-│   │   │   ├── 02-platform-upgrade-rehearsal.md
-│   │   │   ├── 03-metadata-store-disaster-recovery-drill.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-ML-Observability-Architecture-and-Telemetry-Design/
-│   │   ├── 01-observability-questions-for-ml.md
-│   │   ├── 02-prediction-logging-schema.md
-│   │   ├── 03-joining-outcomes-to-predictions.md
-│   │   ├── 04-logging-at-scale.md
-│   │   ├── 05-profiles-and-sketches.md
-│   │   ├── 06-monitoring-stack-choices.md
-│   │   ├── 07-standard-telemetry-formats.md
-│   │   ├── 08-dashboards-that-answer-questions.md
-│   │   ├── 09-observability-as-code.md
-│   │   ├── Projects/
-│   │   │   ├── 01-prediction-log-and-outcome-join-pipeline.md
-│   │   │   ├── 02-distribution-sketch-monitoring.md
-│   │   │   ├── 03-monitors-as-code-with-tests.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Drift-Detection-Performance-Estimation-and-Slice-Monitoring/
-│   │   ├── 01-multivariate-drift-detection.md
-│   │   ├── 02-embedding-and-representation-drift-for-text-image-and-other-unstructured-inputs.md
-│   │   ├── 03-estimating-model-performance-without-labels.md
-│   │   ├── 04-detecting-concept-drift-from-delayed-or-partial-labels.md
-│   │   ├── 05-slice-discovery-and-slice-monitoring.md
-│   │   ├── 06-attribution-drift.md
-│   │   ├── 07-alert-statistics.md
-│   │   ├── 08-choosing-detection-windows-and-reference-data.md
-│   │   ├── 09-evaluating-monitors.md
-│   │   ├── Projects/
-│   │   │   ├── 01-drift-detector-benchmark-with-injected-shifts.md
-│   │   │   ├── 02-label-free-performance-estimation-study.md
-│   │   │   ├── 03-slice-monitoring-with-false-alarm-control.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11_MLOps and Reliability.md
-│   ├── 12-Alerting-SLOs-and-Reliability-Engineering-for-ML/
-│   │   ├── 01-quality-slos.md
-│   │   ├── 02-multi-window-multi-burn-rate-alerting-applied-to-ml-signals.md
-│   │   ├── 03-model-and-feature-staleness-objectives.md
-│   │   ├── 04-dependency-mapping.md
-│   │   ├── 05-degradation-ladders.md
-│   │   ├── 06-load-shedding-backpressure-and-retry-storm-control-for-inference-services.md
-│   │   ├── 07-reliability-reviews.md
-│   │   ├── 08-the-cost-of-unreliability.md
-│   │   ├── 09-reliability-roadmaps-and-error-budget-policy.md
-│   │   ├── Projects/
-│   │   │   ├── 01-quality-slo-design-and-burn-rate-alerts.md
-│   │   │   ├── 02-degradation-ladder-implementation.md
-│   │   │   ├── 03-model-launch-readiness-review.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-Chaos-Engineering-and-Resilience-Testing-for-ML-Systems/
-│   │   ├── 01-ml-failure-taxonomy.md
-│   │   ├── 02-failure-mode-and-effects-analysis-for-ml-systems.md
-│   │   ├── 03-fault-injection-for-data.md
-│   │   ├── 04-fault-injection-for-infrastructure.md
-│   │   ├── 05-silent-failures.md
-│   │   ├── 06-game-days.md
-│   │   ├── 07-testing-monitors-and-runbooks-by-injecting-known-faults.md
-│   │   ├── 08-safety-limits-for-experiments.md
-│   │   ├── 09-resilience-scorecards-and-tracking-improvement-over-time.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ml-chaos-experiment-suite.md
-│   │   │   ├── 02-silent-failure-hunt.md
-│   │   │   ├── 03-game-day-runbook-and-retrospective.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-Incident-Management-and-Root-Cause-Analysis-for-ML/
-│   │   ├── 01-ml-incident-types-and-severity.md
-│   │   ├── 02-triage-playbooks.md
-│   │   ├── 03-diagnosis-workflow.md
-│   │   ├── 04-lineage-based-impact-analysis.md
-│   │   ├── 05-mitigation-options.md
-│   │   ├── 06-communication-during-incidents.md
-│   │   ├── 07-blameless-postmortems-for-ml.md
-│   │   ├── 08-learning-from-incidents.md
-│   │   ├── 09-incident-databases-and-trend-analysis.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ml-incident-simulator-and-triage-playbook.md
-│   │   │   ├── 02-lineage-based-blast-radius-tool.md
-│   │   │   ├── 03-postmortem-library-and-trend-analysis.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-LLM-and-Agent-Observability-and-Online-Evaluation/
-│   │   ├── 01-what-to-observe-in-llm-systems.md
-│   │   ├── 02-tracing-conventions-for-generative-systems-and-span-design.md
-│   │   ├── 03-online-quality-monitoring.md
-│   │   ├── 04-calibrating-and-auditing-judges-in-production.md
-│   │   ├── 05-hallucination-refusal-and-safety-event-rates-as-monitored-metrics.md
-│   │   ├── 06-cost-and-latency-anomaly-detection.md
-│   │   ├── 07-privacy-safe-logging-of-prompts-and-outputs.md
-│   │   ├── 08-closing-the-loop.md
-│   │   ├── 09-alerting-on-quality-with-noisy-metrics.md
-│   │   ├── Projects/
-│   │   │   ├── 01-production-quality-monitor-with-judge-audit.md
-│   │   │   ├── 02-failure-to-eval-case-pipeline.md
-│   │   │   ├── 03-privacy-safe-llm-logging.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 16-Reliability-of-Learning-Loops-and-Safe-Retraining/
-│   │   ├── 01-feedback-loop-failures.md
-│   │   ├── 02-poisoned-and-low-quality-feedback-data.md
-│   │   ├── 03-retraining-guardrails.md
-│   │   ├── 04-evaluation-drift.md
-│   │   ├── 05-safe-exploration-data-collection-to-break-feedback-loops.md
-│   │   ├── 06-rollback-of-learned-systems.md
-│   │   ├── 07-monitoring-the-loop.md
-│   │   ├── 08-human-oversight-of-automatic-retraining.md
-│   │   ├── Projects/
-│   │   │   ├── 01-feedback-loop-degradation-simulation.md
-│   │   │   ├── 02-poisoned-feedback-detection.md
-│   │   │   ├── 03-safe-retraining-pipeline-with-staged-promotion.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 17-MLOps-Operating-Practices-Teams-Costs-and-Maturity/
-│   │   ├── 01-ownership-and-on-call-for-models.md
-│   │   ├── 02-delivery-metrics-for-ml-teams.md
-│   │   ├── 03-cost-governance-for-ml.md
-│   │   ├── 04-technical-debt-in-ml-systems.md
-│   │   ├── 05-migration-from-ad-hoc-to-platform-based-workflows.md
-│   │   ├── 06-vendor-selection-and-contract-risks-for-ml-tools.md
-│   │   ├── 07-documentation-onboarding-and-knowledge-transfer.md
-│   │   ├── 08-metrics-that-matter.md
-│   │   ├── 09-career-paths-and-skills-for-mlops-and-ml-reliability-engineers.md
-│   │   ├── Projects/
-│   │   │   ├── 01-mlops-maturity-assessment-and-roadmap.md
-│   │   │   ├── 02-ml-delivery-metrics-dashboard.md
-│   │   │   ├── 03-technical-debt-register-and-prioritization.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 18-G11-Capstones/
-│   │   ├── 01-internal-ml-platform-mvp.md
-│   │   ├── 02-ml-observability-and-reliability-program.md
-│   │   ├── 03-llmops-platform-extension.md
-│   │   ├── 04-mlops-operating-model-and-roadmap.md
-│   │   ├── 05-g11-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 12-Trustworthy_ML/
-│   ├── 00-Trustworthy_ML-Overview/
-│   │   ├── 01-g12-scope-and-boundaries-with-stages-2d-5b-5d-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-ethics-and-safe-handling-rules.md
-│   │   ├── 04-tooling-and-legal-source-register.md
-│   │   ├── 05-evaluation-and-reporting-standards.md
-│   │   ├── 06-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g12-trust-evaluation-and-isolated-attack-lab-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Responsible-AI-Foundations-Harms-and-Risk-Assessment/
-│   │   ├── 01-harm-taxonomies.md
-│   │   ├── 02-sociotechnical-framing.md
-│   │   ├── 03-stakeholder-mapping-and-participatory-methods.md
-│   │   ├── 04-impact-assessments.md
-│   │   ├── 05-risk-frameworks.md
-│   │   ├── 06-risk-registers.md
-│   │   ├── 07-red-lines-and-go-or-no-go-criteria.md
-│   │   ├── 08-documentation-beyond-the-model-and-dataset-cards-of-stage-5d.md
-│   │   ├── 09-roles-and-review-bodies.md
-│   │   ├── 10-india-context.md
-│   │   ├── Projects/
-│   │   │   ├── 01-harm-and-stakeholder-analysis-for-three-systems.md
-│   │   │   ├── 02-algorithmic-impact-assessment-document.md
-│   │   │   ├── 03-system-card-for-an-end-to-end-system.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Fairness-Measurement-and-Mitigation/
-│   │   ├── 01-fairness-definitions.md
-│   │   ├── 02-impossibility-results.md
-│   │   ├── 03-defining-groups.md
-│   │   ├── 04-india-specific-fairness-questions.md
-│   │   ├── 05-measurement-uncertainty.md
-│   │   ├── 06-pre-processing-mitigation.md
-│   │   ├── 07-in-processing-mitigation.md
-│   │   ├── 08-post-processing-mitigation.md
-│   │   ├── 09-fairness-under-distribution-shift-and-over-time.md
-│   │   ├── 10-fairness-for-language-and-generative-models.md
-│   │   ├── 11-documenting-fairness-decisions.md
-│   │   ├── Projects/
-│   │   │   ├── 01-fairness-audit-with-uncertainty.md
-│   │   │   ├── 02-mitigation-comparison-and-trade-off-curves.md
-│   │   │   ├── 03-proxy-and-missing-attribute-analysis.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Explanation-Quality-Faithfulness-and-Accountability/
-│   │   ├── 01-what-an-explanation-is-for.md
-│   │   ├── 02-evaluating-explanations.md
-│   │   ├── 03-explanation-disagreement.md
-│   │   ├── 04-explanations-for-decision-subjects.md
-│   │   ├── 05-explanation-user-studies.md
-│   │   ├── 06-explanation-misuse.md
-│   │   ├── 07-language-model-explanations.md
-│   │   ├── 08-legal-and-regulatory-expectations-for-explanations-to-be-read-from-primary-sources.md
-│   │   ├── 09-when-to-avoid-post-hoc-explanation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-explanation-faithfulness-benchmark.md
-│   │   │   ├── 02-explanation-comprehension-study.md
-│   │   │   ├── 03-fairwashing-demonstration.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-AI-Safety-Evaluation-and-Red-Teaming-of-Models/
-│   │   ├── 01-model-behavior-risks.md
-│   │   ├── 02-red-teaming-methodology.md
-│   │   ├── 03-safety-benchmarks.md
-│   │   ├── 04-refusal-calibration.md
-│   │   ├── 05-jailbreak-robustness-evaluation.md
-│   │   ├── 06-evaluating-dangerous-capability-risks-at-the-policy-level.md
-│   │   ├── 07-safety-cases-and-frontier-safety-frameworks-published-by-ai-developers-read-from-primary-sources.md
-│   │   ├── 08-monitoring-and-incident-reporting-for-deployed-models.md
-│   │   ├── 09-responsible-disclosure-and-handling-sensitive-findings.md
-│   │   ├── 10-alignment-evaluation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-structured-red-team-exercise.md
-│   │   │   ├── 02-refusal-calibration-evaluation.md
-│   │   │   ├── 03-safety-case-for-a-deployment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-AI-Governance-Regulation-and-Assurance/
-│   │   ├── 01-regulatory-landscape.md
-│   │   ├── 02-data-protection-law-for-ml.md
-│   │   ├── 03-standards-and-assurance.md
-│   │   ├── 04-algorithmic-audits.md
-│   │   ├── 05-documentation-and-traceability-required-for-high-risk-systems.md
-│   │   ├── 06-post-market-monitoring-and-incident-reporting-duties.md
-│   │   ├── 07-procurement-and-vendor-assurance-for-third-party-models.md
-│   │   ├── 08-liability-and-accountability.md
-│   │   ├── 09-producing-compliance-evidence-from-the-ml-platform-using-the-policy-as-code-of-g11.md
-│   │   ├── Projects/
-│   │   │   ├── 01-regulatory-mapping-for-a-product.md
-│   │   │   ├── 02-algorithmic-audit-of-a-public-model.md
-│   │   │   ├── 03-compliance-evidence-automation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Adversarial-Examples-and-Robustness-Evaluation/
-│   │   ├── 01-threat-models.md
-│   │   ├── 02-gradient-based-evasion-attacks.md
-│   │   ├── 03-black-box-attacks.md
-│   │   ├── 04-physical-world-and-patch-attacks-and-their-limits.md
-│   │   ├── 05-adversarial-training-and-its-costs.md
-│   │   ├── 06-certified-robustness.md
-│   │   ├── 07-evaluating-defenses-correctly.md
-│   │   ├── 08-robustness-benchmarks-and-standardized-evaluation-with-autoattack-style-suites.md
-│   │   ├── 09-adversarial-examples-beyond-images.md
-│   │   ├── 10-robustness-accuracy-trade-offs-and-when-robustness-is-worth-its-cost.md
-│   │   ├── Projects/
-│   │   │   ├── 01-pgd-attack-and-adversarial-training-study.md
-│   │   │   ├── 02-broken-defense-reproduction.md
-│   │   │   ├── 03-certified-robustness-with-randomized-smoothing.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Data-Poisoning-Backdoors-and-Training-Time-Attacks/
-│   │   ├── 01-poisoning-goals.md
-│   │   ├── 02-backdoors-and-trojans.md
-│   │   ├── 03-clean-label-and-data-supply-attacks-on-web-scale-and-crowdsourced-data.md
-│   │   ├── 04-poisoning-language-models.md
-│   │   ├── 05-detection.md
-│   │   ├── 06-defenses.md
-│   │   ├── 07-evaluating-defenses-against-adaptive-attackers.md
-│   │   ├── 08-pretrained-model-risks.md
-│   │   ├── 09-differential-privacy-and-certified-defenses-as-limits-on-poisoning.md
-│   │   ├── Projects/
-│   │   │   ├── 01-backdoor-injection-and-detection-lab.md
-│   │   │   ├── 02-poisoning-rate-vs-damage-study.md
-│   │   │   ├── 03-third-party-model-behavior-audit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Privacy-Attacks-Model-Extraction-and-Inference-Threats/
-│   │   ├── 01-what-models-leak.md
-│   │   ├── 02-membership-inference.md
-│   │   ├── 03-attribute-inference-and-model-inversion.md
-│   │   ├── 04-training-data-extraction-from-language-models-and-measuring-memorization.md
-│   │   ├── 05-model-extraction-and-stealing-through-query-access.md
-│   │   ├── 06-defenses.md
-│   │   ├── 07-model-watermarking-and-fingerprinting-for-ownership-claims.md
-│   │   ├── 08-attacks-on-embeddings-and-retrieval-systems.md
-│   │   ├── 09-privacy-auditing.md
-│   │   ├── Projects/
-│   │   │   ├── 01-membership-inference-audit.md
-│   │   │   ├── 02-language-model-memorization-measurement.md
-│   │   │   ├── 03-model-extraction-and-query-monitoring.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-ML-Security-Engineering-Threat-Modeling-and-Red-Team-Operations/
-│   │   ├── 01-threat-modeling-for-ml-systems.md
-│   │   ├── 02-knowledge-bases.md
-│   │   ├── 03-secure-ml-development-lifecycle.md
-│   │   ├── 04-security-testing-tools.md
-│   │   ├── 05-detecting-attacks-in-production.md
-│   │   ├── 06-incident-response-for-ml-attacks-and-coordination-with-security-teams.md
-│   │   ├── 07-purple-teaming.md
-│   │   ├── 08-vulnerability-disclosure-and-bug-bounty-practice-for-ml-systems.md
-│   │   ├── 09-security-metrics-and-reporting-to-leadership.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ml-system-threat-model-and-attack-tree.md
-│   │   │   ├── 02-purple-team-exercise-on-your-own-system.md
-│   │   │   ├── 03-ml-security-testing-in-ci.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-Differential-Privacy-Foundations-and-Practice/
-│   │   ├── 01-the-definition.md
-│   │   ├── 02-basic-mechanisms.md
-│   │   ├── 03-sensitivity-and-clipping.md
-│   │   ├── 04-composition-and-privacy-accounting.md
-│   │   ├── 05-dp-sgd.md
-│   │   ├── 06-utility-under-privacy.md
-│   │   ├── 07-differentially-private-statistics-and-tabular-models.md
-│   │   ├── 08-local-central-and-shuffle-models-and-real-deployments.md
-│   │   ├── 09-pitfalls.md
-│   │   ├── 10-empirical-privacy-auditing-of-dp-implementations.md
-│   │   ├── Projects/
-│   │   │   ├── 01-dp-sgd-utility-privacy-frontier.md
-│   │   │   ├── 02-dp-mechanisms-from-scratch-with-tests.md
-│   │   │   ├── 03-dp-implementation-audit.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Federated-Learning-Systems/
-│   │   ├── 01-cross-device-and-cross-silo-settings-and-when-each-applies.md
-│   │   ├── 02-federated-averaging-and-the-effect-of-non-identical-client-data.md
-│   │   ├── 03-client-drift-remedies.md
-│   │   ├── 04-communication-efficiency.md
-│   │   ├── 05-personalization.md
-│   │   ├── 06-secure-aggregation.md
-│   │   ├── 07-federated-learning-with-differential-privacy.md
-│   │   ├── 08-system-heterogeneity.md
-│   │   ├── 09-attacks-on-federated-systems.md
-│   │   ├── 10-frameworks.md
-│   │   ├── 11-evaluation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-federated-learning-benchmark-with-non-iid-data.md
-│   │   │   ├── 02-cross-silo-healthcare-style-simulation.md
-│   │   │   ├── 03-gradient-inversion-risk-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Cryptographic-and-Hardware-Privacy-Techniques/
-│   │   ├── 01-threat-models-for-private-computation.md
-│   │   ├── 02-secret-sharing-and-secure-multi-party-computation-basics.md
-│   │   ├── 03-homomorphic-encryption.md
-│   │   ├── 04-private-set-intersection-and-private-data-joins.md
-│   │   ├── 05-trusted-execution-environments-and-confidential-computing-for-cpus-and-gpus.md
-│   │   ├── 06-zero-knowledge-proofs-for-ml.md
-│   │   ├── 07-private-inference-and-encrypted-retrieval.md
-│   │   ├── 08-data-clean-rooms-and-privacy-preserving-analytics-products.md
-│   │   ├── 09-decision-framework.md
-│   │   ├── Projects/
-│   │   │   ├── 01-encrypted-inference-feasibility-study.md
-│   │   │   ├── 02-private-set-intersection-for-record-matching.md
-│   │   │   ├── 03-privacy-technique-decision-memo.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12_Trustworthy ML.md
-│   ├── 13-Privacy-Engineering-and-Privacy-Risk-Management-for-ML/
-│   │   ├── 01-privacy-by-design-for-ml-systems.md
-│   │   ├── 02-privacy-risk-assessment-for-models.md
-│   │   ├── 03-anonymization-limits.md
-│   │   ├── 04-machine-unlearning.md
-│   │   ├── 05-deletion-requests-and-trained-models.md
-│   │   ├── 06-synthetic-data-and-privacy-claims.md
-│   │   ├── 07-privacy-budgets-as-governance.md
-│   │   ├── 08-privacy-breach-response-for-ml-systems-and-notification-duties-to-be-confirmed-from-primary-sources.md
-│   │   ├── 09-privacy-in-on-device-and-edge-ml-with-links-to-g10.md
-│   │   ├── Projects/
-│   │   │   ├── 01-reidentification-risk-study.md
-│   │   │   ├── 02-machine-unlearning-evaluation.md
-│   │   │   ├── 03-synthetic-data-privacy-test.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 14-Trustworthy-ML-Practice-Integration-and-Assurance-Cases/
-│   │   ├── 01-assurance-cases.md
-│   │   ├── 02-tensions-between-goals.md
-│   │   ├── 03-trustworthiness-requirements-in-the-project-lifecycle.md
-│   │   ├── 04-release-gates-for-trust-properties-and-exception-processes.md
-│   │   ├── 05-review-boards-and-independent-challenge.md
-│   │   ├── 06-incident-learning.md
-│   │   ├── 07-case-studies.md
-│   │   ├── 08-communicating-limits-and-risks-to-users-and-the-public.md
-│   │   ├── 09-building-a-culture-that-surfaces-concerns.md
-│   │   ├── Projects/
-│   │   │   ├── 01-assurance-case-for-a-high-stakes-model.md
-│   │   │   ├── 02-trade-off-analysis-across-trust-goals.md
-│   │   │   ├── 03-trust-failure-case-study-library.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-G12-Capstones/
-│   │   ├── 01-responsible-ai-review-of-a-high-stakes-system.md
-│   │   ├── 02-model-safety-and-red-team-report.md
-│   │   ├── 03-adversarial-robustness-and-security-evaluation.md
-│   │   ├── 04-privacy-preserving-training-system.md
-│   │   ├── 05-g12-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 13-Data_and_Evaluation/
-│   ├── 00-Data_and_Evaluation-Overview/
-│   │   ├── 01-g13-scope-and-boundaries-with-stages-2c-5a-5b-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-dataset-and-tooling-register.md
-│   │   ├── 04-evaluation-and-reporting-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g13-data-versioning-and-evaluation-harness-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Data-Centric-AI-Workflow-and-Dataset-Diagnostics/
-│   │   ├── 01-the-data-centric-iteration-loop.md
-│   │   ├── 02-training-dynamics-diagnostics.md
-│   │   ├── 03-embedding-space-diagnostics.md
-│   │   ├── 04-coverage-analysis.md
-│   │   ├── 05-data-requirement-specification.md
-│   │   ├── 06-estimating-how-much-more-data-will-help.md
-│   │   ├── 07-label-taxonomy-design-and-evolution.md
-│   │   ├── 08-data-debt.md
-│   │   ├── 09-measuring-the-effect-of-a-data-fix.md
-│   │   ├── Projects/
-│   │   │   ├── 01-dataset-cartography-and-label-issue-discovery.md
-│   │   │   ├── 02-coverage-gap-analysis-and-targeted-collection.md
-│   │   │   ├── 03-data-requirements-document.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Data-Valuation-Attribution-Selection-and-Mixtures/
-│   │   ├── 01-data-attribution.md
-│   │   ├── 02-data-valuation.md
-│   │   ├── 03-data-pruning-and-coreset-selection.md
-│   │   ├── 04-curriculum-and-ordering.md
-│   │   ├── 05-active-learning-at-scale.md
-│   │   ├── 06-data-mixture-optimization.md
-│   │   ├── 07-selecting-high-quality-instruction-and-fine-tuning-data-for-language-models.md
-│   │   ├── 08-dataset-distillation-and-compression-overview.md
-│   │   ├── 09-evaluating-data-selection-methods.md
-│   │   ├── Projects/
-│   │   │   ├── 01-data-valuation-and-pruning-study.md
-│   │   │   ├── 02-batch-active-learning-benchmark.md
-│   │   │   ├── 03-instruction-data-selection-experiment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Labeling-Operations-Annotation-Quality-and-Human-Feedback/
-│   │   ├── 01-labeling-as-a-system.md
-│   │   ├── 02-quality-control.md
-│   │   ├── 03-aggregation-models.md
-│   │   ├── 04-agreement-statistics.md
-│   │   ├── 05-disagreement-as-signal.md
-│   │   ├── 06-annotation-budget-allocation.md
-│   │   ├── 07-llm-assisted-labeling.md
-│   │   ├── 08-collecting-preference-and-feedback-data-for-language-models.md
-│   │   ├── 09-ethics-and-labor.md
-│   │   ├── 10-privacy-and-security-in-labeling-pipelines.md
-│   │   ├── Projects/
-│   │   │   ├── 01-annotator-aggregation-comparison.md
-│   │   │   ├── 02-llm-assisted-labeling-audit.md
-│   │   │   ├── 03-labeling-operations-playbook.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Synthetic-Data-Generation-Methods-and-Augmentation/
-│   │   ├── 01-why-generate-data.md
-│   │   ├── 02-tabular-synthesis.md
-│   │   ├── 03-simulation-based-data.md
-│   │   ├── 04-image-synthesis-for-training.md
-│   │   ├── 05-text-synthesis.md
-│   │   ├── 06-conditional-generation-for-rare-classes-and-edge-cases.md
-│   │   ├── 07-augmentation-versus-synthesis.md
-│   │   ├── 08-time-series-and-graph-synthesis-with-pointers-to-g5-and-g8.md
-│   │   ├── 09-sim-to-real-gaps.md
-│   │   ├── Projects/
-│   │   │   ├── 01-tabular-synthesis-method-comparison.md
-│   │   │   ├── 02-rare-class-synthesis-vs-resampling.md
-│   │   │   ├── 03-sim-to-real-gap-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Synthetic-Data-Evaluation-Fidelity-Utility-and-Privacy/
-│   │   ├── 01-three-axes-of-quality.md
-│   │   ├── 02-fidelity-metrics.md
-│   │   ├── 03-utility-metrics.md
-│   │   ├── 04-privacy-metrics.md
-│   │   ├── 05-differentially-private-synthetic-data.md
-│   │   ├── 06-validity-and-constraints.md
-│   │   ├── 07-bias-amplification-and-fairness-effects-of-synthesis.md
-│   │   ├── 08-model-collapse.md
-│   │   ├── 09-disclosure-documentation-and-legal-status-of-synthetic-data.md
-│   │   ├── Projects/
-│   │   │   ├── 01-synthetic-data-quality-report-card.md
-│   │   │   ├── 02-dp-synthetic-data-utility-privacy-frontier.md
-│   │   │   ├── 03-recursive-training-collapse-experiment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Synthetic-Data-Pipelines-for-Language-Models-and-Agents/
-│   │   ├── 01-pipeline-design.md
-│   │   ├── 02-verification-as-the-quality-gate.md
-│   │   ├── 03-diversity-measurement-and-control-in-generated-data.md
-│   │   ├── 04-judge-based-filtering-and-its-biases.md
-│   │   ├── 05-decontamination.md
-│   │   ├── 06-synthetic-evaluation-sets.md
-│   │   ├── 07-synthetic-tasks-and-environments-for-agents-with-automatic-verifiers.md
-│   │   ├── 08-terms-of-use-licensing-and-provenance-of-generated-data.md
-│   │   ├── 09-cost-and-scaling-of-generation-pipelines.md
-│   │   ├── Projects/
-│   │   │   ├── 01-verified-synthetic-math-and-code-data-pipeline.md
-│   │   │   ├── 02-diversity-and-quality-of-instruction-data.md
-│   │   │   ├── 03-synthetic-eval-set-validity-study.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Evaluation-Design-Validity-and-Test-Set-Engineering/
-│   │   ├── 01-evaluation-as-measurement.md
-│   │   ├── 02-from-goals-to-capabilities.md
-│   │   ├── 03-metric-design-and-goodhart-effects.md
-│   │   ├── 04-test-set-design.md
-│   │   ├── 05-test-set-reuse-and-adaptive-overfitting.md
-│   │   ├── 06-temporal-and-distributional-validity.md
-│   │   ├── 07-power-analysis-for-evaluation.md
-│   │   ├── 08-evaluation-plans.md
-│   │   ├── 09-linking-evaluation-to-decisions.md
-│   │   ├── Projects/
-│   │   │   ├── 01-construct-validity-audit-of-a-metric.md
-│   │   │   ├── 02-test-set-reuse-simulation.md
-│   │   │   ├── 03-evaluation-plan-and-power-analysis.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Benchmark-Construction-Maintenance-and-Contamination/
-│   │   ├── 01-benchmark-purpose-and-scope.md
-│   │   ├── 02-data-sourcing-annotation-and-quality-assurance-for-benchmark-items.md
-│   │   ├── 03-splits-and-secrecy.md
-│   │   ├── 04-difficulty-calibration-and-the-lifecycle-of-a-benchmark.md
-│   │   ├── 05-contamination.md
-│   │   ├── 06-dynamic-and-time-based-benchmarks-as-contamination-defenses.md
-│   │   ├── 07-leaderboard-design-and-gaming.md
-│   │   ├── 08-shortcuts-and-artifacts-in-benchmark-data.md
-│   │   ├── 09-benchmark-documentation-versioning-licensing-and-maintenance.md
-│   │   ├── Projects/
-│   │   │   ├── 01-benchmark-shortcut-and-artifact-audit.md
-│   │   │   ├── 02-contamination-detection-study.md
-│   │   │   ├── 03-build-a-small-benchmark-end-to-end.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Statistical-Methods-for-Model-Comparison/
-│   │   ├── 01-paired-comparison-tests.md
-│   │   ├── 02-dependent-test-items.md
-│   │   ├── 03-multiple-comparisons-across-many-models-metrics-and-benchmarks.md
-│   │   ├── 04-uncertainty-in-rankings.md
-│   │   ├── 05-pairwise-preference-models.md
-│   │   ├── 06-item-response-theory-for-evaluation.md
-│   │   ├── 07-accounting-for-hyperparameter-budgets-and-seeds-when-reporting.md
-│   │   ├── 08-equivalence-testing-and-minimum-detectable-differences.md
-│   │   ├── 09-aggregating-across-tasks.md
-│   │   ├── 10-meta-analysis-of-evaluation-results-across-studies.md
-│   │   ├── Projects/
-│   │   │   ├── 01-comparison-test-calibration-by-simulation.md
-│   │   │   ├── 02-ranking-uncertainty-with-bradley-terry.md
-│   │   │   ├── 03-irt-shortened-benchmark.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-Human-Evaluation-LLM-Judges-and-Meta-Evaluation/
-│   │   ├── 01-human-evaluation-design.md
-│   │   ├── 02-rater-recruitment-training-and-reliability.md
-│   │   ├── 03-converting-judgments-into-scores.md
-│   │   ├── 04-crowdsourced-arena-evaluation.md
-│   │   ├── 05-expert-versus-crowd-raters-and-when-each-is-needed.md
-│   │   ├── 06-cultural-and-language-effects-on-judgments-including-indic-language-raters.md
-│   │   ├── 07-judge-models.md
-│   │   ├── 08-meta-evaluation.md
-│   │   ├── 09-ethics-of-human-evaluation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-human-eval-study-with-reliability-analysis.md
-│   │   │   ├── 02-judge-bias-quantification.md
-│   │   │   ├── 03-meta-evaluation-of-judges.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Evaluating-Foundation-Models/
-│   │   ├── 01-capability-taxonomies-and-the-main-evaluation-families-for-language-models.md
-│   │   ├── 02-evaluation-ecosystems.md
-│   │   ├── 03-sensitivity-to-prompt-format-few-shot-examples-and-decoding-settings.md
-│   │   ├── 04-reproducibility.md
-│   │   ├── 05-capability-elicitation.md
-│   │   ├── 06-evaluating-reasoning-long-context-and-tool-use-with-verifiable-and-unverifiable-tasks.md
-│   │   ├── 07-robustness-and-distribution-shift-evaluation.md
-│   │   ├── 08-multilingual-and-indic-language-evaluation.md
-│   │   ├── 09-multimodal-evaluation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-prompt-and-format-sensitivity-study.md
-│   │   │   ├── 02-reproducing-published-evaluation-numbers.md
-│   │   │   ├── 03-indic-language-evaluation-suite.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-Behavioral-Testing-and-Stress-Evaluation/
-│   │   ├── 01-behavioral-testing-frameworks.md
-│   │   ├── 02-metamorphic-testing.md
-│   │   ├── 03-challenge-sets-and-adversarially-collected-data.md
-│   │   ├── 04-template-and-automated-test-generation-with-validation-of-the-generated-cases.md
-│   │   ├── 05-slice-based-and-disaggregated-evaluation-reports.md
-│   │   ├── 06-stress-tests-for-rare-events-and-the-long-tail.md
-│   │   ├── 07-simulation-based-scenario-evaluation-for-safety-relevant-systems.md
-│   │   ├── 08-turning-incidents-into-permanent-regression-tests.md
-│   │   ├── 09-coverage-criteria-for-test-suites.md
-│   │   ├── Projects/
-│   │   │   ├── 01-checklist-style-suite-for-a-task.md
-│   │   │   ├── 02-metamorphic-relations-catalog.md
-│   │   │   ├── 03-incident-to-regression-test-pipeline.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13-Evaluation-Harness-Engineering-and-Platforms/
-│   │   ├── 01-harness-architecture.md
-│   │   ├── 02-determinism-and-reproducibility.md
-│   │   ├── 03-parallelism-retries-and-rate-limits-for-model-based-evaluation.md
-│   │   ├── 04-cost-control.md
-│   │   ├── 05-sandboxed-execution-for-code-and-tool-using-evaluations.md
-│   │   ├── 06-evaluation-registries-versioning-and-provenance-of-results.md
-│   │   ├── 07-analysis-and-dashboards.md
-│   │   ├── 08-open-harnesses-and-frameworks-including-inspect-and-lm-evaluation-harness-with-maintenance-and-licence-checks.md
-│   │   ├── 09-protecting-private-evaluation-data-and-preventing-leakage-through-the-harness.md
-│   │   ├── Projects/
-│   │   │   ├── 01-evaluation-harness-from-scratch.md
-│   │   │   ├── 02-adaptive-evaluation-cost-reduction.md
-│   │   │   ├── 03-harness-leakage-and-integrity-tests.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 13_Data and Evaluation.md
-│   ├── 14-Evaluation-Practice-Reporting-and-Ecosystem/
-│   │   ├── 01-writing-evaluation-reports.md
-│   │   ├── 02-pre-registered-and-replicated-evaluations.md
-│   │   ├── 03-independent-and-third-party-evaluation.md
-│   │   ├── 04-evaluation-in-procurement-and-regulation.md
-│   │   ├── 05-organizing-an-evaluation-function.md
-│   │   ├── 06-ethics-of-evaluation-research.md
-│   │   ├── 07-indian-ecosystem.md
-│   │   ├── 08-evaluation-research-frontiers-and-open-problems.md
-│   │   ├── 09-portfolio-and-career.md
-│   │   ├── Projects/
-│   │   │   ├── 01-independent-evaluation-report.md
-│   │   │   ├── 02-replication-of-an-evaluation-paper.md
-│   │   │   ├── 03-indic-benchmark-gap-analysis.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 15-G13-Capstones/
-│   │   ├── 01-data-centric-improvement-campaign.md
-│   │   ├── 02-synthetic-data-program-with-quality-gates.md
-│   │   ├── 03-benchmark-and-evaluation-suite-for-a-task.md
-│   │   ├── 04-foundation-model-evaluation-study.md
-│   │   ├── 05-g13-readiness-assessment.md
-│   │   └── README.md
-│   └── README.md
-├── 14-ML_Research/
-│   ├── 00-ML_Research-Overview/
-│   │   ├── 01-g14-scope-and-boundaries-with-stage-5c-and-other-groups.md
-│   │   ├── 02-prerequisite-map-from-the-roadmap.md
-│   │   ├── 03-research-tooling-and-source-register.md
-│   │   ├── 04-research-reporting-and-integrity-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-g14-research-notebook-and-reproducibility-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Research-Foundations-Problem-Selection-and-Literature-Strategy/
-│   │   ├── 01-what-ml-research-is.md
-│   │   ├── 02-choosing-problems.md
-│   │   ├── 03-turning-an-interest-into-a-research-question-and-a-falsifiable-hypothesis.md
-│   │   ├── 04-literature-search.md
-│   │   ├── 05-systematic-literature-review.md
-│   │   ├── 06-tracking-the-state-of-the-art-honestly.md
-│   │   ├── 07-reading-critically-for-weaknesses.md
-│   │   ├── 08-reference-and-note-management.md
-│   │   ├── 09-writing-a-research-proposal.md
-│   │   ├── 10-negative-and-null-results.md
-│   │   ├── Projects/
-│   │   │   ├── 01-systematic-review-of-a-narrow-topic.md
-│   │   │   ├── 02-claim-tracking-and-state-of-the-art-audit.md
-│   │   │   ├── 03-research-proposal-with-risk-analysis.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 02-Experimental-Methodology-and-Research-Engineering/
-│   │   ├── 01-from-hypothesis-to-experiment.md
-│   │   ├── 02-baselines.md
-│   │   ├── 03-ablation-design.md
-│   │   ├── 04-research-debugging.md
-│   │   ├── 05-proxy-tasks-and-small-scale-experiments.md
-│   │   ├── 06-sweeps-and-compute-budgeting.md
-│   │   ├── 07-research-code-structure.md
-│   │   ├── 08-research-logbooks.md
-│   │   ├── 09-analyzing-results.md
-│   │   ├── 10-scaling-up-checks.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ablation-and-baseline-fairness-study.md
-│   │   │   ├── 02-silent-bug-catalog-for-research-code.md
-│   │   │   ├── 03-small-scale-transfer-experiment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 03-Learning-Theory-for-ML-Researchers/
-│   │   ├── 01-the-learning-problem-formalized.md
-│   │   ├── 02-pac-learning-and-sample-complexity.md
-│   │   ├── 03-capacity-measures.md
-│   │   ├── 04-uniform-convergence-and-margin-bounds.md
-│   │   ├── 05-pac-bayes-bounds-and-their-use-for-neural-networks.md
-│   │   ├── 06-algorithmic-stability-and-generalization.md
-│   │   ├── 07-why-classical-bounds-fail-for-deep-networks.md
-│   │   ├── 08-implicit-bias-of-gradient-descent.md
-│   │   ├── 09-neural-tangent-kernel-and-lazy-training.md
-│   │   ├── 10-no-free-lunch-results-and-inductive-bias.md
-│   │   ├── Projects/
-│   │   │   ├── 01-generalization-bound-numerical-study.md
-│   │   │   ├── 02-double-descent-reproduction.md
-│   │   │   ├── 03-implicit-bias-experiment.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 04-Optimization-and-Training-Dynamics-Research/
-│   │   ├── 01-stochastic-gradient-noise-and-its-link-to-generalization.md
-│   │   ├── 02-loss-landscapes-and-sharpness.md
-│   │   ├── 03-edge-of-stability-and-large-learning-rate-dynamics.md
-│   │   ├── 04-convergence-analysis-of-adaptive-methods-and-known-counterexamples.md
-│   │   ├── 05-second-order-and-preconditioned-methods-for-deep-networks.md
-│   │   ├── 06-large-batch-training-and-the-critical-batch-size.md
-│   │   ├── 07-grokking-and-phase-transitions-in-training.md
-│   │   ├── 08-feature-learning-versus-lazy-regimes-and-hyperparameter-transfer-across-width.md
-│   │   ├── 09-benchmarking-optimizers.md
-│   │   ├── 10-designing-and-testing-a-new-optimizer.md
-│   │   ├── Projects/
-│   │   │   ├── 01-optimizer-benchmark-with-fair-tuning.md
-│   │   │   ├── 02-edge-of-stability-and-sharpness-lab.md
-│   │   │   ├── 03-grokking-reproduction-and-ablation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 05-Algorithm-Design-and-Developing-New-Methods/
-│   │   ├── 01-where-methods-come-from.md
-│   │   ├── 02-toy-problems-and-synthetic-tasks-that-isolate-a-phenomenon.md
-│   │   ├── 03-designing-objectives-and-architectures.md
-│   │   ├── 04-case-studies-of-method-evolution.md
-│   │   ├── 05-complexity-and-efficiency-analysis-of-a-new-method.md
-│   │   ├── 06-implementing-a-new-method-in-a-framework.md
-│   │   ├── 07-sensitivity-and-robustness-analysis.md
-│   │   ├── 08-failure-analysis-of-your-own-method.md
-│   │   ├── 09-honest-claims.md
-│   │   ├── 10-from-idea-to-library.md
-│   │   ├── Projects/
-│   │   │   ├── 01-new-method-on-a-toy-problem-then-real-data.md
-│   │   │   ├── 02-method-evolution-case-study.md
-│   │   │   ├── 03-library-grade-implementation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 06-Proofs-Derivations-and-Mathematical-Writing/
-│   │   ├── 01-reading-a-theorem.md
-│   │   ├── 02-proof-techniques-used-in-ml.md
-│   │   ├── 03-typical-proof-structure-in-learning-and-optimization-papers.md
-│   │   ├── 04-checking-derivations-numerically-with-automatic-differentiation-and-simulation.md
-│   │   ├── 05-common-errors-in-proofs-and-derivations-and-how-to-catch-them.md
-│   │   ├── 06-writing-precise-statements.md
-│   │   ├── 07-toy-theory.md
-│   │   ├── 08-the-interplay-of-theory-and-experiments.md
-│   │   ├── 09-formal-checking-tools.md
-│   │   ├── Projects/
-│   │   │   ├── 01-derive-and-verify-five-results.md
-│   │   │   ├── 02-find-the-flaw-exercises.md
-│   │   │   ├── 03-mini-theory-paper.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 07-Research-Areas-Survey-Method-and-Open-Problems/
-│   │   ├── 01-how-to-map-a-research-area.md
-│   │   ├── 02-area-map.md
-│   │   ├── 03-area-map-2.md
-│   │   ├── 04-area-map-3.md
-│   │   ├── 05-area-map-4.md
-│   │   ├── 06-area-map-5.md
-│   │   ├── 07-area-map-6.md
-│   │   ├── 08-area-map-7.md
-│   │   ├── 09-identifying-tractable-open-problems-for-small-teams-and-limited-compute.md
-│   │   ├── 10-choosing-an-area.md
-│   │   ├── Projects/
-│   │   │   ├── 01-area-map-with-open-problem-list.md
-│   │   │   ├── 02-tractability-and-compute-feasibility-analysis.md
-│   │   │   ├── 03-expert-interview-and-reading-group.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 08-Compute-Constrained-Research/
-│   │   ├── 01-questions-that-can-be-answered-at-small-scale-and-questions-that-cannot.md
-│   │   ├── 02-using-public-checkpoints-datasets-and-benchmarks-as-shared-infrastructure.md
-│   │   ├── 03-compute-efficient-experiment-design.md
-│   │   ├── 04-scaling-law-style-extrapolation.md
-│   │   ├── 05-distillation-and-proxy-models-for-studying-large-model-behavior.md
-│   │   ├── 06-accessing-compute.md
-│   │   ├── 07-reproducing-large-scale-results-at-reduced-scale-and-reporting-what-was-changed.md
-│   │   ├── 08-theory-and-analysis-as-low-compute-contributions.md
-│   │   ├── 09-planning-a-research-agenda-around-a-fixed-budget.md
-│   │   ├── Projects/
-│   │   │   ├── 01-small-scale-study-of-a-large-model-phenomenon.md
-│   │   │   ├── 02-scaling-extrapolation-validity-test.md
-│   │   │   ├── 03-research-compute-plan.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 09-Academic-Writing-Peer-Review-and-Publishing/
-│   │   ├── 01-paper-structure.md
-│   │   ├── 02-claims-versus-evidence.md
-│   │   ├── 03-figures-and-tables-that-communicate.md
-│   │   ├── 04-writing-clearly.md
-│   │   ├── 05-reproducibility-and-ethics-checklists-and-statements.md
-│   │   ├── 06-venues-and-tracks.md
-│   │   ├── 07-the-peer-review-process.md
-│   │   ├── 08-writing-a-good-review.md
-│   │   ├── 09-responding-to-reviews-and-handling-rejection.md
-│   │   ├── 10-preprints-code-and-artifact-release.md
-│   │   ├── Projects/
-│   │   │   ├── 01-workshop-style-paper-from-your-own-results.md
-│   │   │   ├── 02-three-peer-reviews.md
-│   │   │   ├── 03-rebuttal-simulation.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 10-Research-Integrity-Ethics-and-Responsible-Release/
-│   │   ├── 01-research-integrity.md
-│   │   ├── 02-reproducibility-problems-in-published-ml-work-and-how-they-arose.md
-│   │   ├── 03-data-and-licensing-ethics-in-research.md
-│   │   ├── 04-dual-use-research.md
-│   │   ├── 05-open-and-staged-release-of-models-code-and-data.md
-│   │   ├── 06-environmental-cost-of-research-and-reporting-it.md
-│   │   ├── 07-authorship-credit-and-collaboration-norms.md
-│   │   ├── 08-conflicts-of-interest-and-industry-academia-relationships.md
-│   │   ├── 09-societal-impact-statements.md
-│   │   ├── Projects/
-│   │   │   ├── 01-reproducibility-audit-of-published-papers.md
-│   │   │   ├── 02-release-decision-memo.md
-│   │   │   ├── 03-research-ethics-case-analyses.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 11-Research-Careers-Collaboration-and-Ecosystem/
-│   │   ├── 01-research-roles.md
-│   │   ├── 02-graduate-study.md
-│   │   ├── 03-research-internships-residencies-and-fellowships.md
-│   │   ├── 04-industry-and-academic-research-groups-in-india.md
-│   │   ├── 05-collaboration-and-mentorship.md
-│   │   ├── 06-open-source-research-software.md
-│   │   ├── 07-building-a-research-profile.md
-│   │   ├── 08-time-management-and-sustainability-in-research-work.md
-│   │   ├── 09-evaluating-opportunities.md
-│   │   ├── Projects/
-│   │   │   ├── 01-research-portfolio-and-profile.md
-│   │   │   ├── 02-opportunity-mapping-and-outreach-plan.md
-│   │   │   ├── 03-open-source-research-contribution.md
-│   │   │   └── README.md
-│   │   └── README.md
-│   ├── 12-G14-Capstones/
-│   │   ├── 01-reproduce-and-extend-a-paper.md
-│   │   ├── 02-original-research-project.md
-│   │   ├── 03-theory-and-optimization-study.md
-│   │   ├── 04-peer-review-and-research-integrity-simulation.md
-│   │   ├── 05-g14-readiness-assessment.md
-│   │   └── README.md
-│   ├── 14_ML Research.md
-│   └── README.md
-├── 15-Agentic_AI_Security_and_Trust_Engineering/
-│   ├── 00-Agentic_AI_Security_Overview/
-│   │   ├── 01-group-15-scope-and-boundaries-with-g4-g11-and-g12.md
-│   │   ├── 02-prerequisite-map-to-agent-tools-memory-and-llm-security.md
-│   │   ├── 03-agentic-threat-taxonomy-and-source-register.md
-│   │   ├── 04-security-test-and-evidence-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agentic-security-lab-and-threat-model-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Agentic-Threat-Modeling-and-Attack-Analysis/
-│   │   ├── 01-agentic-system-assets-and-trust-boundaries.md
-│   │   ├── 02-agent-identity-tool-memory-and-message-attack-surfaces.md
-│   │   ├── 03-agentic-attack-trees-and-abuse-cases.md
-│   │   ├── 04-goal-hijack-and-objective-manipulation.md
-│   │   ├── 05-tool-misuse-and-capability-abuse.md
-│   │   ├── 06-identity-privilege-and-delegation-abuse.md
-│   │   ├── 07-agent-supply-chain-and-dependency-threats.md
-│   │   ├── 08-unexpected-code-execution-and-exfiltration-paths.md
-│   │   ├── 09-memory-context-and-retrieval-poisoning.md
-│   │   ├── 10-inter-agent-message-spoofing-and-trust-abuse.md
-│   │   ├── 11-cascading-failures-and-agent-amplification.md
-│   │   ├── 12-human-agent-trust-and-social-engineering.md
-│   │   ├── 13-rogue-agent-behavior-and-loss-of-control.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agentic-system-threat-model-and-attack-tree.md
-│   │   │   ├── 02-agentic-attack-surface-inventory.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Agentic-Threat-Modeling-and-Attack-Analysis.md
-│   ├── 02-Agent-Identity-Delegation-and-Trust-Models/
-│   │   ├── 01-human-agent-tool-and-service-principal-relationships.md
-│   │   ├── 02-identity-propagation-across-agent-handoffs.md
-│   │   ├── 03-delegated-authority-and-permission-bounds.md
-│   │   ├── 04-confused-deputy-and-privilege-escalation-scenarios.md
-│   │   ├── 05-cross-agent-trust-and-trust-downgrade.md
-│   │   ├── 06-authorization-context-and-purpose-binding.md
-│   │   ├── 07-credential-expiry-revocation-and-session-termination.md
-│   │   ├── 08-testing-authorization-at-the-time-of-action.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agent-delegation-abuse-simulation.md
-│   │   │   ├── 02-agent-identity-and-trust-policy-test-suite.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Agent-Identity-Delegation-and-Trust-Models.md
-│   ├── 03-Secure-Inter-Agent-Communication-Patterns/
-│   │   ├── 01-agent-message-threat-model.md
-│   │   ├── 02-authenticated-agent-discovery-and-registration.md
-│   │   ├── 03-message-integrity-signatures-and-provenance.md
-│   │   ├── 04-replay-protection-nonces-and-message-expiry.md
-│   │   ├── 05-schema-validation-and-contract-versioning.md
-│   │   ├── 06-agent-to-agent-authorization-and-policy-checks.md
-│   │   ├── 07-secure-broker-and-transport-integration.md
-│   │   ├── 08-trace-correlation-and-forensic-message-history.md
-│   │   ├── Projects/
-│   │   │   ├── 01-signed-agent-message-and-replay-defense-lab.md
-│   │   │   ├── 02-inter-agent-trust-boundary-test-harness.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Secure-Inter-Agent-Communication-Patterns.md
-│   ├── 04-Memory-and-Context-Poisoning-Defense/
-│   │   ├── 01-memory-trust-levels-and-source-provenance.md
-│   │   ├── 02-persistent-memory-poisoning-attacks.md
-│   │   ├── 03-retrieved-content-and-indirect-injection-chains.md
-│   │   ├── 04-memory-write-authorization-and-validation.md
-│   │   ├── 05-context-separation-and-untrusted-content-labeling.md
-│   │   ├── 06-memory-expiry-quarantine-and-revocation.md
-│   │   ├── 07-poisoning-detection-and-anomaly-analysis.md
-│   │   ├── 08-memory-integrity-backup-and-safe-restoration.md
-│   │   ├── Projects/
-│   │   │   ├── 01-memory-poisoning-detection-and-recovery-lab.md
-│   │   │   ├── 02-untrusted-context-provenance-enforcement.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Memory-and-Context-Poisoning-Defense.md
-│   ├── 05-Agentic-Supply-Chain-and-Tool-Trust/
-│   │   ├── 01-agent-tool-and-mcp-server-provenance.md
-│   │   ├── 02-tool-registry-approval-and-publisher-identity.md
-│   │   ├── 03-dependency-model-and-artifact-integrity.md
-│   │   ├── 04-tool-permission-manifests-and-capability-declarations.md
-│   │   ├── 05-third-party-agent-and-plugin-assurance.md
-│   │   ├── 06-malicious-tool-update-and-compromise-scenarios.md
-│   │   ├── 07-quarantine-revocation-and-emergency-disablement.md
-│   │   ├── 08-agent-and-tool-supply-chain-evidence.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agent-tool-supply-chain-assessment.md
-│   │   │   ├── 02-untrusted-mcp-server-quarantine-exercise.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Agentic-Supply-Chain-and-Tool-Trust.md
-│   ├── 06-Agentic-Red-Teaming-and-Adversarial-Simulation/
-│   │   ├── 01-agentic-red-team-scope-and-rules-of-engagement.md
-│   │   ├── 02-goal-hijack-and-tool-abuse-test-cases.md
-│   │   ├── 03-delegation-and-privilege-abuse-test-cases.md
-│   │   ├── 04-memory-poisoning-and-context-manipulation-tests.md
-│   │   ├── 05-inter-agent-spoofing-and-replay-tests.md
-│   │   ├── 06-agent-cascade-and-runaway-execution-tests.md
-│   │   ├── 07-human-approval-bypass-and-trust-exploitation-tests.md
-│   │   ├── 08-security-regression-suite-and-ci-integration.md
-│   │   ├── 09-purple-team-remediation-and-retest.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agentic-purple-team-exercise.md
-│   │   │   ├── 02-cascading-agent-failure-chaos-exercise.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Agentic-Red-Teaming-and-Adversarial-Simulation.md
-│   ├── 07-Agentic-Security-Operations-and-Incident-Response/
-│   │   ├── 01-agentic-security-telemetry-and-detection-signals.md
-│   │   ├── 02-agent-behavior-baselines-and-anomaly-detection.md
-│   │   ├── 03-agent-disablement-and-credential-revocation-playbooks.md
-│   │   ├── 04-tool-quarantine-and-network-isolation-procedures.md
-│   │   ├── 05-forensic-preservation-of-agent-runs-and-messages.md
-│   │   ├── 06-incident-severity-escalation-and-human-ownership.md
-│   │   ├── 07-recovery-validation-and-post-incident-learning.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agent-compromise-containment-and-recovery-drill.md
-│   │   │   ├── 02-agentic-security-incident-postmortem.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Agentic-Security-Operations-and-Incident-Response.md
-│   ├── 08-Agentic-Security-Integrated-Capstone/
-│   │   ├── Projects/
-│   │   │   ├── 01-secure-multi-agent-system-with-delegated-authority.md
-│   │   │   ├── 02-agentic-attack-simulation-and-containment-platform.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── capstone-requirements.md
-│   │   ├── evidence-and-completion-gate.md
-│   │   ├── identity-and-authorization-rubric.md
-│   │   ├── inter-agent-communication-rubric.md
-│   │   ├── red-team-and-incident-response-rubric.md
-│   │   ├── runtime-defense-and-containment-rubric.md
-│   │   └── threat-model-and-attack-tree-rubric.md
-│   └── README.md
-├── 16-Enterprise_RAG_and_Knowledge_Operations/
-│   ├── 00-Enterprise_RAG_Operations_Overview/
-│   │   ├── 01-group-16-scope-and-boundaries-with-g3-g4-and-g13.md
-│   │   ├── 02-prerequisite-map-to-existing-rag-and-data-architecture-lessons.md
-│   │   ├── 03-enterprise-knowledge-lifecycle-and-operating-model.md
-│   │   ├── 04-evaluation-and-governance-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-enterprise-knowledge-source-and-risk-inventory.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Enterprise-Knowledge-Source-Connectors/
-│   │   ├── 01-enterprise-knowledge-source-inventory-and-contracts.md
-│   │   ├── 02-connector-architecture-and-source-adapters.md
-│   │   ├── 03-oauth-service-accounts-and-source-authorization.md
-│   │   ├── 04-pagination-rate-limits-and-provider-quotas.md
-│   │   ├── 05-incremental-sync-change-detection-and-checkpoints.md
-│   │   ├── 06-webhooks-polling-and-event-driven-ingestion.md
-│   │   ├── 07-source-schema-mapping-and-normalization.md
-│   │   ├── 08-connector-versioning-health-and-maintenance.md
-│   │   ├── Projects/
-│   │   │   ├── 01-multi-source-enterprise-connector-framework.md
-│   │   │   ├── 02-incremental-sync-and-webhook-ingestion.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Enterprise-Knowledge-Source-Connectors.md
-│   ├── 02-Document-Versioning-Provenance-and-Lineage/
-│   │   ├── 01-document-identities-and-stable-source-references.md
-│   │   ├── 02-document-versioning-and-change-history.md
-│   │   ├── 03-source-provenance-and-trust-labels.md
-│   │   ├── 04-lineage-from-source-to-chunk-to-vector-to-answer.md
-│   │   ├── 05-citation-integrity-and-source-location-preservation.md
-│   │   ├── 06-duplicate-content-and-conflicting-source-resolution.md
-│   │   ├── 07-reproducible-index-builds-and-artifact-manifests.md
-│   │   ├── Projects/
-│   │   │   ├── 01-source-to-answer-provenance-trace.md
-│   │   │   ├── 02-document-version-and-lineage-audit.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Document-Versioning-Provenance-and-Lineage.md
-│   ├── 03-Permission-Synchronization-and-Access-Control/
-│   │   ├── 01-source-acl-and-principal-models.md
-│   │   ├── 02-user-group-role-and-attribute-mapping.md
-│   │   ├── 03-permission-ingestion-and-index-synchronization.md
-│   │   ├── 04-query-time-authorization-and-policy-enforcement.md
-│   │   ├── 05-permission-change-propagation-and-revocation.md
-│   │   ├── 06-tenant-and-security-domain-index-isolation.md
-│   │   ├── 07-row-document-chunk-and-field-level-access-control.md
-│   │   ├── 08-negative-testing-for-cross-user-and-cross-tenant-leakage.md
-│   │   ├── Projects/
-│   │   │   ├── 01-permission-aware-enterprise-retrieval-system.md
-│   │   │   ├── 02-permission-revocation-and-stale-index-security-test.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Permission-Synchronization-and-Access-Control.md
-│   ├── 04-Freshness-Deletion-Retention-and-Knowledge-Lifecycle/
-│   │   ├── 01-freshness-slos-and-source-to-index-lag.md
-│   │   ├── 02-stale-document-and-stale-permission-detection.md
-│   │   ├── 03-source-deletion-and-tombstone-propagation.md
-│   │   ├── 04-index-vector-cache-and-derived-data-deletion.md
-│   │   ├── 05-retention-legal-hold-and-expiry-policies.md
-│   │   ├── 06-reindexing-backfills-and-safe-index-migration.md
-│   │   ├── 07-rollback-and-recovery-of-knowledge-indexes.md
-│   │   ├── 08-knowledge-owner-review-and-deprecation-workflows.md
-│   │   ├── Projects/
-│   │   │   ├── 01-knowledge-freshness-slo-and-staleness-dashboard.md
-│   │   │   ├── 02-end-to-end-document-deletion-and-verification.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Freshness-Deletion-Retention-and-Knowledge-Lifecycle.md
-│   ├── 05-Enterprise-Retrieval-Quality-and-Observability/
-│   │   ├── 01-retrieval-quality-by-source-domain-and-permission.md
-│   │   ├── 02-freshness-coverage-and-source-health-metrics.md
-│   │   ├── 03-retrieval-failure-taxonomy-and-diagnosis.md
-│   │   ├── 04-conflicting-outdated-and-low-confidence-evidence.md
-│   │   ├── 05-structured-unstructured-and-hybrid-knowledge-retrieval.md
-│   │   ├── 06-query-routing-and-domain-specific-retrieval.md
-│   │   ├── 07-answer-provenance-and-evidence-completeness.md
-│   │   ├── 08-rag-quality-slos-and-operational-alerts.md
-│   │   ├── Projects/
-│   │   │   ├── 01-retrieval-quality-segmented-by-user-role.md
-│   │   │   ├── 02-rag-observability-and-failure-investigation.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Enterprise-Retrieval-Quality-and-Observability.md
-│   ├── 06-Enterprise-Knowledge-Governance-and-Operations/
-│   │   ├── 01-knowledge-domain-ownership-and-stewardship.md
-│   │   ├── 02-source-onboarding-review-and-approval.md
-│   │   ├── 03-data-classification-and-sensitive-content-handling.md
-│   │   ├── 04-source-trust-ranking-and-conflict-resolution-policy.md
-│   │   ├── 05-audit-logs-and-access-review-evidence.md
-│   │   ├── 06-knowledge-incident-response-and-breach-investigation.md
-│   │   ├── 07-governance-of-generated-summaries-and-derived-content.md
-│   │   ├── 08-operating-model-for-enterprise-knowledge-platforms.md
-│   │   ├── Projects/
-│   │   │   ├── 01-enterprise-knowledge-governance-operating-model.md
-│   │   │   ├── 02-knowledge-source-risk-and-retention-register.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Enterprise-Knowledge-Governance-and-Operations.md
-│   ├── 07-Enterprise-RAG-Operations-Capstone/
-│   │   ├── Projects/
-│   │   │   ├── 01-permission-aware-enterprise-knowledge-platform.md
-│   │   │   ├── 02-source-change-deletion-and-recovery-drill.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── capstone-requirements.md
-│   │   ├── connector-and-ingestion-rubric.md
-│   │   ├── evidence-and-completion-gate.md
-│   │   ├── governance-and-deletion-rubric.md
-│   │   ├── permissions-and-tenant-isolation-rubric.md
-│   │   ├── provenance-and-freshness-rubric.md
-│   │   └── retrieval-quality-and-observability-rubric.md
-│   └── README.md
-├── 17-Real_Time_Multimodal_and_Voice_Agent_Applications/
-│   ├── 00-Real_Time_Multimodal_Agent_Overview/
-│   │   ├── 01-group-17-scope-and-boundaries-with-g2-g3-and-g4.md
-│   │   ├── 02-prerequisite-map-to-audio-vision-and-agent-foundations.md
-│   │   ├── 03-real-time-agent-application-lifecycle.md
-│   │   ├── 04-latency-quality-and-safety-evaluation-standards.md
-│   │   ├── 05-completion-gate.md
-│   │   ├── Projects/
-│   │   │   ├── 01-real-time-agent-lab-bootstrap.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   └── learning-plan.md
-│   ├── 01-Voice-Agent-Conversation-Architecture/
-│   │   ├── 01-voice-agent-application-architecture.md
-│   │   ├── 02-speech-to-text-and-text-to-speech-pipeline-design.md
-│   │   ├── 03-streaming-audio-and-incremental-transcription.md
-│   │   ├── 04-voice-activity-detection-and-endpointing.md
-│   │   ├── 05-turn-taking-and-conversation-state.md
-│   │   ├── 06-interruption-barge-in-and-cancellation.md
-│   │   ├── 07-tool-calls-during-live-conversations.md
-│   │   ├── 08-fallbacks-human-transfer-and-call-completion.md
-│   │   ├── Projects/
-│   │   │   ├── 01-streaming-voice-agent-with-tool-use.md
-│   │   │   ├── 02-voice-agent-conversation-state-machine.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Voice-Agent-Conversation-Architecture.md
-│   ├── 02-Real-Time-Multimodal-Context-and-State-Management/
-│   │   ├── 01-audio-text-image-and-video-context-models.md
-│   │   ├── 02-time-alignment-and-timestamp-preservation.md
-│   │   ├── 03-cross-modal-reference-resolution.md
-│   │   ├── 04-session-state-and-context-window-management.md
-│   │   ├── 05-streaming-context-updates-and-partial-results.md
-│   │   ├── 06-context-compaction-and-recovery-during-live-sessions.md
-│   │   ├── 07-multimodal-memory-and-consent-boundaries.md
-│   │   ├── Projects/
-│   │   │   ├── 01-multimodal-session-context-manager.md
-│   │   │   ├── 02-cross-modal-reference-resolution-lab.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Real-Time-Multimodal-Context-and-State-Management.md
-│   ├── 03-Voice-and-Multimodal-Agent-Evaluation/
-│   │   ├── 01-speech-recognition-quality-and-domain-robustness.md
-│   │   ├── 02-response-latency-and-end-of-turn-metrics.md
-│   │   ├── 03-turn-taking-and-interruption-success-metrics.md
-│   │   ├── 04-conversation-completion-and-human-transfer-quality.md
-│   │   ├── 05-tool-execution-correctness-during-live-sessions.md
-│   │   ├── 06-noise-accent-and-channel-robustness.md
-│   │   ├── 07-multimodal-grounding-and-cross-modal-consistency.md
-│   │   ├── 08-human-evaluation-and-conversation-review.md
-│   │   ├── 09-live-regression-and-simulation-harnesses.md
-│   │   ├── Projects/
-│   │   │   ├── 01-voice-agent-quality-and-latency-benchmark.md
-│   │   │   ├── 02-interruption-and-recovery-evaluation-suite.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Voice-and-Multimodal-Agent-Evaluation.md
-│   ├── 04-Real-Time-Privacy-Safety-and-User-Control/
-│   │   ├── 01-live-audio-video-consent-and-transparency.md
-│   │   ├── 02-recording-transcription-and-retention-controls.md
-│   │   ├── 03-sensitive-content-and-private-context-protection.md
-│   │   ├── 04-live-tool-permission-and-action-confirmation.md
-│   │   ├── 05-safety-escalation-and-human-takeover.md
-│   │   ├── 06-deepfake-spoofing-and-voice-impersonation-risks.md
-│   │   ├── 07-real-time-session-auditability.md
-│   │   ├── Projects/
-│   │   │   ├── 01-live-session-consent-and-data-retention-audit.md
-│   │   │   ├── 02-voice-agent-safety-and-human-escalation-tests.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Real-Time-Privacy-Safety-and-User-Control.md
-│   ├── 05-Real-Time-Multimodal-Agent-Capstone/
-│   │   ├── Projects/
-│   │   │   ├── 01-enterprise-voice-agent-with-secure-tool-execution.md
-│   │   │   ├── 02-live-multimodal-assistant-with-human-handoff.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── capstone-requirements.md
-│   │   ├── completion-gate.md
-│   │   ├── conversation-and-state-rubric.md
-│   │   ├── evaluation-and-evidence-rubric.md
-│   │   ├── privacy-and-safety-rubric.md
-│   │   ├── streaming-and-latency-rubric.md
-│   │   └── tool-execution-and-reliability-rubric.md
-│   └── README.md
-├── Machine_Learning_Specialization.md
-└── Roadmap_ML.md
+├── Category 1 — Core Machine Learning Specializations/
+│   ├── 01-Classical_Applied_ML/
+│   │   ├── 00-Classical_Applied_ML_Overview/
+│   │   │   ├── 01-g1-scope-and-how-it-differs-from-stages-5a-5d.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-dataset-and-tooling-register.md
+│   │   │   ├── 04-evaluation-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g1-environment-and-benchmark-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Multi-Output-Multi-Label-and-Non-Standard-Targets/
+│   │   │   ├── 01-multi-output-regression.md
+│   │   │   ├── 02-multi-label-decomposition.md
+│   │   │   ├── 03-multi-label-metrics.md
+│   │   │   ├── 04-label-dependence-analysis.md
+│   │   │   ├── 05-ordinal-classification.md
+│   │   │   ├── 06-ordinal-evaluation.md
+│   │   │   ├── 07-hierarchical-classification.md
+│   │   │   ├── 08-extreme-classification.md
+│   │   │   ├── 09-compositional-targets.md
+│   │   │   ├── 10-target-formulation-guide.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-multi-label-benchmark-on-emotions-and-yeast.md
+│   │   │   │   ├── 02-ordinal-vs-nominal-modeling-of-wine-quality.md
+│   │   │   │   ├── 03-hierarchical-text-classifier-on-20-newsgroups.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 01_Classical and Applied ML.md
+│   │   ├── 02-Censored-Noisy-and-Partially-Observed-Labels/
+│   │   │   ├── 01-censoring-and-truncation.md
+│   │   │   ├── 02-cox-proportional-hazards-in-practice.md
+│   │   │   ├── 03-accelerated-failure-time-models.md
+│   │   │   ├── 04-survival-forests-and-boosted-survival-models.md
+│   │   │   ├── 05-survival-evaluation.md
+│   │   │   ├── 06-competing-risks-and-recurrent-events.md
+│   │   │   ├── 07-positive-unlabeled-learning.md
+│   │   │   ├── 08-learning-with-noisy-labels.md
+│   │   │   ├── 09-selection-bias-in-labels.md
+│   │   │   ├── 10-label-quality-audit-protocol.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-survival-models-on-whas500-and-rossi.md
+│   │   │   │   ├── 02-pu-learning-from-hidden-positives.md
+│   │   │   │   ├── 03-label-noise-injection-and-recovery-with-cleanlab.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-Advanced-Gradient-Boosting-Engineering/
+│   │   │   ├── 01-histogram-splits.md
+│   │   │   ├── 02-newton-boosting.md
+│   │   │   ├── 03-custom-objectives-and-metrics.md
+│   │   │   ├── 04-non-gaussian-objectives.md
+│   │   │   ├── 05-catboost-internals.md
+│   │   │   ├── 06-lightgbm-options.md
+│   │   │   ├── 07-regularization-playbook.md
+│   │   │   ├── 08-early-stopping-and-seed-variance.md
+│   │   │   ├── 09-gpu-boosting.md
+│   │   │   ├── 10-tree-ensemble-compilation.md
+│   │   │   ├── 11-model-size-reduction.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-gradient-boosting-from-scratch.md
+│   │   │   │   ├── 02-asymmetric-business-loss-with-custom-objectives.md
+│   │   │   │   ├── 03-tree-inference-compilation-benchmark.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-Advanced-Feature-Engineering-and-Tabular-Representation/
+│   │   │   ├── 01-deep-feature-synthesis.md
+│   │   │   ├── 02-multi-table-feature-engineering.md
+│   │   │   ├── 03-interaction-discovery.md
+│   │   │   ├── 04-entity-embeddings.md
+│   │   │   ├── 05-numerical-embeddings.md
+│   │   │   ├── 06-out-of-fold-feature-frameworks.md
+│   │   │   ├── 07-advanced-feature-selection.md
+│   │   │   ├── 08-text-plus-tabular-models.md
+│   │   │   ├── 09-feature-ablation-by-group.md
+│   │   │   ├── 10-feature-gain-accounting.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-multi-table-credit-features-with-home-credit.md
+│   │   │   │   ├── 02-feature-selection-method-shootout.md
+│   │   │   │   ├── 03-text-plus-tabular-price-model.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-Ensembling-Stacking-and-Model-Combination-at-Depth/
+│   │   │   ├── 01-why-ensembles-work.md
+│   │   │   ├── 02-oof-prediction-protocol.md
+│   │   │   ├── 03-multi-level-stacking.md
+│   │   │   ├── 04-greedy-ensemble-selection.md
+│   │   │   ├── 05-averaging-schemes.md
+│   │   │   ├── 06-diversity-sources.md
+│   │   │   ├── 07-ensembles-under-group-and-time-aware-validation.md
+│   │   │   ├── 08-ensemble-calibration.md
+│   │   │   ├── 09-cost-of-ensembles.md
+│   │   │   ├── 10-ensemble-distillation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-multi-level-stacking-pipeline.md
+│   │   │   │   ├── 02-ensemble-distillation-study.md
+│   │   │   │   ├── 03-leaky-stacking-reproduction-and-fix.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-Interpretable-and-Glass-Box-Models/
+│   │   │   ├── 01-glass-box-rationale.md
+│   │   │   ├── 02-generalized-additive-models.md
+│   │   │   ├── 03-explainable-boosting-machines.md
+│   │   │   ├── 04-optimal-binning.md
+│   │   │   ├── 05-logistic-scorecards.md
+│   │   │   ├── 06-rule-based-models.md
+│   │   │   ├── 07-sparse-integer-risk-scores.md
+│   │   │   ├── 08-monotonic-and-constrained-models-as-glass-box-compromises.md
+│   │   │   ├── 09-adverse-action-reason-codes.md
+│   │   │   ├── 10-the-rashomon-effect.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-credit-scorecard-with-reason-codes.md
+│   │   │   │   ├── 02-ebm-vs-gbdt-vs-gam-benchmark.md
+│   │   │   │   ├── 03-sparse-integer-risk-score-for-heart-disease.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-Deep-Learning-and-Foundation-Models-for-Tabular-Data/
+│   │   │   ├── 01-evidence-review.md
+│   │   │   ├── 02-strong-mlp-baselines.md
+│   │   │   ├── 03-numerical-feature-embeddings.md
+│   │   │   ├── 04-attention-based-tabular-models.md
+│   │   │   ├── 05-tabnet-and-node.md
+│   │   │   ├── 06-tabm.md
+│   │   │   ├── 07-retrieval-based-tabular-models.md
+│   │   │   ├── 08-self-supervised-pretraining-for-tabular-data.md
+│   │   │   ├── 09-in-context-tabular-foundation-models.md
+│   │   │   ├── 10-decision-guide.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-tabular-benchmark-harness.md
+│   │   │   │   ├── 02-small-data-learning-curves.md
+│   │   │   │   ├── 03-self-supervised-pretraining-with-few-labels.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-Scaling-Tabular-ML-Beyond-a-Single-Machine-Core/
+│   │   │   ├── 01-how-much-data-do-you-need.md
+│   │   │   ├── 02-external-memory-boosting.md
+│   │   │   ├── 03-distributed-boosting.md
+│   │   │   ├── 04-dask-ml-and-joblib.md
+│   │   │   ├── 05-gpu-data-science.md
+│   │   │   ├── 06-distributed-hyperparameter-search.md
+│   │   │   ├── 07-cost-performance-benchmarking.md
+│   │   │   ├── 08-scaling-pitfalls.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-train-on-data-larger-than-memory.md
+│   │   │   │   ├── 02-cpu-vs-gpu-cost-report.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-Applied-ML-Problem-Discovery-and-Scoping/
+│   │   │   ├── 01-decision-mapping.md
+│   │   │   ├── 02-opportunity-assessment.md
+│   │   │   ├── 03-ml-canvas-and-stakeholder-interview-protocol.md
+│   │   │   ├── 04-success-metric-trees.md
+│   │   │   ├── 05-label-and-outcome-design.md
+│   │   │   ├── 06-estimating-value-before-building.md
+│   │   │   ├── 07-build-vs-buy-vs-rules-vs-analytics.md
+│   │   │   ├── 08-data-audit-for-applied-projects.md
+│   │   │   ├── 09-scoping-documents-milestones-and-uncertainty-aware-estimation.md
+│   │   │   ├── 10-ethics-and-harm-screening-at-scoping-time.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-three-case-scoping-packets.md
+│   │   │   │   ├── 02-roi-model-with-sensitivity-analysis.md
+│   │   │   │   ├── 03-churn-label-definition-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-Decision-Focused-Evaluation-and-Pilots/
+│   │   │   ├── 01-lift-gain-ks-gini-and-decile-analysis.md
+│   │   │   ├── 02-profit-curves.md
+│   │   │   ├── 03-offline-to-business-translation.md
+│   │   │   ├── 04-pilot-design.md
+│   │   │   ├── 05-silent-launch-and-phased-business-evaluation.md
+│   │   │   ├── 06-human-in-the-loop-analysis.md
+│   │   │   ├── 07-decision-environment-drift.md
+│   │   │   ├── 08-executive-reporting.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-campaign-targeting-simulator.md
+│   │   │   │   ├── 02-pilot-power-analysis-and-readout.md
+│   │   │   │   ├── 03-executive-model-readout.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-Applied-Customer-and-Marketing-ML/
+│   │   │   ├── 01-behavioral-segmentation.md
+│   │   │   ├── 02-churn-modeling-in-practice.md
+│   │   │   ├── 03-customer-lifetime-value.md
+│   │   │   ├── 04-ml-based-lifetime-value.md
+│   │   │   ├── 05-propensity-and-lead-scoring.md
+│   │   │   ├── 06-next-best-action.md
+│   │   │   ├── 07-marketing-mix-modeling.md
+│   │   │   ├── 08-price-and-promotion-elasticity.md
+│   │   │   ├── 09-customer-data-pitfalls.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-customer-lifetime-value-on-cdnow-and-online-retail-ii.md
+│   │   │   │   ├── 02-churn-and-survival-on-telco.md
+│   │   │   │   ├── 03-marketing-mix-model-with-known-ground-truth.md
+│   │   │   │   ├── 04-price-elasticity-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Applied-Operations-ML-and-Entity-Resolution/
+│   │   │   ├── 01-predictive-triage.md
+│   │   │   ├── 02-operational-risk-prediction.md
+│   │   │   ├── 03-entity-resolution-fundamentals.md
+│   │   │   ├── 04-probabilistic-record-linkage-with-splink.md
+│   │   │   ├── 05-learned-matching.md
+│   │   │   ├── 06-deduplication-and-master-data.md
+│   │   │   ├── 07-messy-enterprise-extracts.md
+│   │   │   ├── 08-matching-evaluation.md
+│   │   │   ├── 09-operating-applied-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-splink-deduplication-on-historical-and-febrl-data.md
+│   │   │   │   ├── 02-complaint-triage-priority-queue.md
+│   │   │   │   ├── 03-messy-erp-extract-cleaning-project.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-Applied-ML-Delivery-Communication-and-Stakeholder-Practice/
+│   │   │   ├── 01-ml-design-documents-and-decision-memos.md
+│   │   │   ├── 02-rapid-prototypes.md
+│   │   │   ├── 03-data-storytelling.md
+│   │   │   ├── 04-ownership-and-handoff.md
+│   │   │   ├── 05-value-tracking.md
+│   │   │   ├── 06-hidden-technical-debt-in-ml-systems.md
+│   │   │   ├── 07-managing-expectations.md
+│   │   │   ├── 08-case-study-writing.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-design-document-and-decision-memo.md
+│   │   │   │   ├── 02-stakeholder-prototype-with-feedback-loop.md
+│   │   │   │   ├── 03-post-launch-review-simulation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-AutoML-Foundations-and-Search-Spaces/
+│   │   │   ├── 01-the-automl-problem.md
+│   │   │   ├── 02-search-space-design.md
+│   │   │   ├── 03-search-strategies.md
+│   │   │   ├── 04-bandit-based-budget-allocation.md
+│   │   │   ├── 05-meta-learning-and-warm-starting.md
+│   │   │   ├── 06-post-hoc-ensembling-and-stacking-inside-automl.md
+│   │   │   ├── 07-budget-semantics.md
+│   │   │   ├── 08-automl-benchmarking.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-hpo-algorithms-from-scratch.md
+│   │   │   │   ├── 02-meta-learning-warm-start-study.md
+│   │   │   │   ├── 03-search-space-design-critique.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-AutoML-Frameworks-and-HPO-Systems/
+│   │   │   ├── 01-optuna.md
+│   │   │   ├── 02-ray-tune.md
+│   │   │   ├── 03-smac3-hyperopt-and-keras-tuner-compared.md
+│   │   │   ├── 04-autogluon-tabular.md
+│   │   │   ├── 05-flaml-h2o-automl-and-auto-sklearn.md
+│   │   │   ├── 06-cloud-automl-services.md
+│   │   │   ├── 07-customizing-automl.md
+│   │   │   ├── 08-experiment-tracking.md
+│   │   │   ├── 09-automl-failure-modes.md
+│   │   │   ├── 10-automl-governance.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-five-framework-comparison-under-equal-budget.md
+│   │   │   │   ├── 02-distributed-multi-objective-optuna-study.md
+│   │   │   │   ├── 03-automl-audit-with-injected-leakage.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 16-Build-Your-Own-AutoML-System/
+│   │   │   ├── 01-automl-system-design.md
+│   │   │   ├── 02-data-profiling.md
+│   │   │   ├── 03-preprocessing-generation.md
+│   │   │   ├── 04-model-zoo-and-scheduler.md
+│   │   │   ├── 05-experiment-store.md
+│   │   │   ├── 06-ensembling-and-final-model-selection.md
+│   │   │   ├── 07-automatic-reports.md
+│   │   │   ├── 08-serving-and-cli.md
+│   │   │   ├── 09-testing-and-benchmarking.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-automl-mvp.md
+│   │   │   │   ├── 02-automl-benchmark-against-frameworks.md
+│   │   │   │   ├── 03-refusal-and-safety-tests.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 17-Neural-Architecture-Search/
+│   │   │   ├── 01-nas-formulation.md
+│   │   │   ├── 02-search-spaces.md
+│   │   │   ├── 03-nas-benchmarks.md
+│   │   │   ├── 04-reinforcement-learning-and-evolutionary-nas.md
+│   │   │   ├── 05-one-shot-nas.md
+│   │   │   ├── 06-differentiable-nas.md
+│   │   │   ├── 07-cheap-performance-estimation.md
+│   │   │   ├── 08-hardware-aware-and-multi-objective-nas.md
+│   │   │   ├── 09-nas-tooling.md
+│   │   │   ├── 10-honest-nas-evaluation.md
+│   │   │   ├── 11-when-not-to-use-nas.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-nas-bench-201-search-strategy-comparison.md
+│   │   │   │   ├── 02-darts-instability-reproduction.md
+│   │   │   │   ├── 03-hardware-aware-search-under-latency-budget.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 18-G1-Capstones/
+│   │   │   ├── 01-tabular-model-benchmark-and-decision-report.md
+│   │   │   ├── 02-end-to-end-applied-business-case.md
+│   │   │   ├── 03-glass-box-scoring-system-with-monitoring.md
+│   │   │   ├── 04-automl-and-nas-engineering-study.md
+│   │   │   ├── 05-g1-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── 02-Deep_Learning_Modality/
+│   │   ├── 00-Deep_Learning_Modality-Overview/
+│   │   │   ├── 01-g2-scope-and-boundaries-with-stage-5c-and-other-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-dataset-and-tooling-register.md
+│   │   │   ├── 04-evaluation-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g2-gpu-environment-and-evaluation-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Deep-Learning-Engineering-Craft/
+│   │   │   ├── 01-custom-autograd-functions.md
+│   │   │   ├── 02-hooks-and-model-surgery.md
+│   │   │   ├── 03-training-frameworks.md
+│   │   │   ├── 04-configuration-management.md
+│   │   │   ├── 05-compiling-and-profiling.md
+│   │   │   ├── 06-efficient-data-pipelines.md
+│   │   │   ├── 07-reproducibility-on-gpus.md
+│   │   │   ├── 08-checkpointing-for-long-runs.md
+│   │   │   ├── 09-debugging-silent-failures.md
+│   │   │   ├── 10-experiment-logging.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-custom-autograd-op-and-gradient-check.md
+│   │   │   │   ├── 02-lightning-and-hydra-training-template.md
+│   │   │   │   ├── 03-training-performance-audit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-Architecture-Design-and-Optimization-Beyond-the-Basics/
+│   │   │   ├── 01-architecture-design-principles.md
+│   │   │   ├── 02-modernized-convolutional-networks.md
+│   │   │   ├── 03-normalization-and-activation-choices.md
+│   │   │   ├── 04-regularization-recipes.md
+│   │   │   ├── 05-optimizer-variants.md
+│   │   │   ├── 06-learning-rate-science.md
+│   │   │   ├── 07-loss-design.md
+│   │   │   ├── 08-long-tailed-and-imbalanced-deep-learning.md
+│   │   │   ├── 09-training-recipes.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-recipe-ablation-from-baseline-to-modern.md
+│   │   │   │   ├── 02-long-tailed-classification-study.md
+│   │   │   │   ├── 03-multi-task-loss-weighting-experiment.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02_Deep Learning by Modality.md
+│   │   ├── 03-Representation-Learning-and-Self-Supervision/
+│   │   │   ├── 01-why-self-supervision-works.md
+│   │   │   ├── 02-contrastive-methods.md
+│   │   │   ├── 03-non-contrastive-methods.md
+│   │   │   ├── 04-distillation-based-and-masked-methods.md
+│   │   │   ├── 05-joint-embedding-predictive-architectures.md
+│   │   │   ├── 06-metric-learning.md
+│   │   │   ├── 07-evaluating-representations.md
+│   │   │   ├── 08-self-supervision-beyond-images.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-simclr-vs-mae-small-scale-study.md
+│   │   │   │   ├── 02-face-or-product-retrieval-with-metric-learning.md
+│   │   │   │   ├── 03-self-supervised-features-for-small-labeled-data.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-Transfer-Domain-Adaptation-and-Continual-Learning/
+│   │   │   ├── 01-kinds-of-shift.md
+│   │   │   ├── 02-unsupervised-domain-adaptation.md
+│   │   │   ├── 03-test-time-adaptation.md
+│   │   │   ├── 04-few-shot-learning.md
+│   │   │   ├── 05-meta-learning.md
+│   │   │   ├── 06-continual-learning.md
+│   │   │   ├── 07-evaluation-under-shift.md
+│   │   │   ├── 08-choosing-an-adaptation-strategy.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-domain-shift-benchmark-digits-and-corruptions.md
+│   │   │   │   ├── 02-few-shot-fine-grained-classification.md
+│   │   │   │   ├── 03-continual-learning-replay-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-Interpreting-Probing-and-Stress-Testing-Deep-Models/
+│   │   │   ├── 01-saliency-methods.md
+│   │   │   ├── 02-sanity-checks-for-attribution.md
+│   │   │   ├── 03-attention-analysis.md
+│   │   │   ├── 04-probing-classifiers.md
+│   │   │   ├── 05-concept-based-explanations.md
+│   │   │   ├── 06-spurious-correlations.md
+│   │   │   ├── 07-robustness-testing.md
+│   │   │   ├── 08-out-of-distribution-detection.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-attribution-sanity-check-study.md
+│   │   │   │   ├── 02-shortcut-learning-detection.md
+│   │   │   │   ├── 03-ood-detection-benchmark.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-NLP-Encoder-Models-and-Text-Understanding/
+│   │   │   ├── 01-encoder-pretraining-objectives.md
+│   │   │   ├── 02-the-encoder-family.md
+│   │   │   ├── 03-fine-tuning-for-text-classification.md
+│   │   │   ├── 04-long-documents.md
+│   │   │   ├── 05-continued-pretraining.md
+│   │   │   ├── 06-few-label-text-classification.md
+│   │   │   ├── 07-multi-label-and-hierarchical-text-classification-with-encoders.md
+│   │   │   ├── 08-calibration-and-error-analysis-of-text-classifiers.md
+│   │   │   ├── 09-comparing-encoder-fine-tuning-with-classical-tf-idf-baselines-from-stage-5a-and-with-prompting.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-encoder-finetuning-benchmark.md
+│   │   │   │   ├── 02-domain-adaptive-pretraining-study.md
+│   │   │   │   ├── 03-few-label-text-classification-with-setfit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-Sequence-Labeling-and-Information-Extraction/
+│   │   │   ├── 01-sequence-labeling.md
+│   │   │   ├── 02-named-entity-recognition-with-encoders.md
+│   │   │   ├── 03-evaluation-of-extraction.md
+│   │   │   ├── 04-span-based-models-and-nested-entities.md
+│   │   │   ├── 05-relation-extraction-and-event-extraction.md
+│   │   │   ├── 06-entity-linking-and-normalization-to-knowledge-bases.md
+│   │   │   ├── 07-zero-shot-and-generalist-extraction-models-such-as-gliner.md
+│   │   │   ├── 08-annotation-workflows.md
+│   │   │   ├── 09-weak-supervision-for-text.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ner-from-scratch-to-production-quality.md
+│   │   │   │   ├── 02-annotate-and-model-a-custom-extraction-task.md
+│   │   │   │   ├── 03-weak-supervision-labeling-function-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-Semantic-Matching-Question-Answering-and-Inference/
+│   │   │   ├── 01-sentence-pair-modeling.md
+│   │   │   ├── 02-training-sentence-embeddings.md
+│   │   │   ├── 03-semantic-textual-similarity-and-paraphrase-detection.md
+│   │   │   ├── 04-natural-language-inference.md
+│   │   │   ├── 05-extractive-question-answering.md
+│   │   │   ├── 06-duplicate-and-near-duplicate-detection-at-scale.md
+│   │   │   ├── 07-zero-shot-classification-via-entailment.md
+│   │   │   ├── 08-evaluating-semantic-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-sentence-embedding-finetuning-study.md
+│   │   │   │   ├── 02-extractive-qa-on-squad-2.md
+│   │   │   │   ├── 03-duplicate-detection-pipeline.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-Sequence-to-Sequence-NLP-Translation-and-Summarization/
+│   │   │   ├── 01-encoder-decoder-models.md
+│   │   │   ├── 02-fine-tuning-seq2seq-models.md
+│   │   │   ├── 03-machine-translation-fundamentals.md
+│   │   │   ├── 04-abstractive-and-extractive-summarization-compared.md
+│   │   │   ├── 05-constrained-and-controlled-generation.md
+│   │   │   ├── 06-automatic-metrics.md
+│   │   │   ├── 07-faithfulness-and-hallucination-in-summaries.md
+│   │   │   ├── 08-human-evaluation-design.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-fine-tune-a-summarizer-and-audit-faithfulness.md
+│   │   │   │   ├── 02-domain-adapted-translation-system.md
+│   │   │   │   ├── 03-metric-vs-human-judgement-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-Multilingual-and-Indic-Language-NLP/
+│   │   │   ├── 01-indian-language-landscape.md
+│   │   │   ├── 02-tokenization-for-indic-scripts.md
+│   │   │   ├── 03-normalization-and-transliteration.md
+│   │   │   ├── 04-code-mixed-text-such-as-hinglish.md
+│   │   │   ├── 05-multilingual-encoders.md
+│   │   │   ├── 06-cross-lingual-transfer.md
+│   │   │   ├── 07-indic-translation.md
+│   │   │   ├── 08-evaluating-across-languages.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-multilingual-classification-and-transfer-study.md
+│   │   │   │   ├── 02-tokenizer-fragmentation-audit.md
+│   │   │   │   ├── 03-hinglish-sentiment-system.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-Applied-NLP-Systems/
+│   │   │   ├── 01-text-classification-at-scale.md
+│   │   │   ├── 02-sentiment-and-aspect-based-analysis.md
+│   │   │   ├── 03-content-moderation.md
+│   │   │   ├── 04-pii-detection-and-redaction.md
+│   │   │   ├── 05-topic-discovery.md
+│   │   │   ├── 06-document-processing-pipelines.md
+│   │   │   ├── 07-human-review-workflows-and-active-learning-for-text.md
+│   │   │   ├── 08-nlp-error-monitoring-in-production.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-pii-redaction-pipeline.md
+│   │   │   │   ├── 02-toxicity-moderation-with-bias-audit.md
+│   │   │   │   ├── 03-topic-discovery-and-evaluation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Modern-Vision-Backbones-and-Training-Recipes/
+│   │   │   ├── 01-backbone-landscape.md
+│   │   │   ├── 02-data-efficient-transformers.md
+│   │   │   ├── 03-using-timm.md
+│   │   │   ├── 04-augmentation-policies.md
+│   │   │   ├── 05-resolution-and-aspect-ratio.md
+│   │   │   ├── 06-fine-grained-recognition.md
+│   │   │   ├── 07-ensembling-and-calibration-for-image-classifiers.md
+│   │   │   ├── 08-choosing-a-backbone.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-backbone-selection-benchmark.md
+│   │   │   │   ├── 02-augmentation-policy-study.md
+│   │   │   │   ├── 03-fine-grained-recognition-project.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-Advanced-Detection-Segmentation-and-Tracking/
+│   │   │   ├── 01-real-time-detectors.md
+│   │   │   ├── 02-transformer-detectors.md
+│   │   │   ├── 03-instance-and-panoptic-segmentation.md
+│   │   │   ├── 04-promptable-segmentation.md
+│   │   │   ├── 05-open-vocabulary-detection.md
+│   │   │   ├── 06-multi-object-tracking.md
+│   │   │   ├── 07-pose-estimation-and-keypoints.md
+│   │   │   ├── 08-detection-error-analysis.md
+│   │   │   ├── 09-small-object-and-crowded-scene-detection.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-detector-comparison-on-custom-data.md
+│   │   │   │   ├── 02-sam-assisted-labeling-pipeline.md
+│   │   │   │   ├── 03-multi-object-tracking-system.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-Video-and-Temporal-Visual-Understanding/
+│   │   │   ├── 01-video-data-fundamentals.md
+│   │   │   ├── 02-two-stream-and-3d-convolution-models.md
+│   │   │   ├── 03-video-transformers.md
+│   │   │   ├── 04-optical-flow-and-motion-cues.md
+│   │   │   ├── 05-temporal-action-localization.md
+│   │   │   ├── 06-efficient-video-inference.md
+│   │   │   ├── 07-video-self-supervision-and-pretraining.md
+│   │   │   ├── 08-evaluating-video-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-action-recognition-benchmark.md
+│   │   │   │   ├── 02-frame-sampling-efficiency-study.md
+│   │   │   │   ├── 03-scene-bias-diagnostic.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-OCR-Document-and-Visual-Text-Understanding/
+│   │   │   ├── 01-text-detection.md
+│   │   │   ├── 02-text-recognition.md
+│   │   │   ├── 03-transformer-ocr.md
+│   │   │   ├── 04-layout-analysis.md
+│   │   │   ├── 05-table-detection-and-structure-recognition.md
+│   │   │   ├── 06-handwriting-recognition.md
+│   │   │   ├── 07-indic-script-ocr.md
+│   │   │   ├── 08-ocr-evaluation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-receipt-and-invoice-extraction.md
+│   │   │   │   ├── 02-crnn-ctc-recognizer-from-scratch.md
+│   │   │   │   ├── 03-table-extraction-pipeline.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 16-Vision-Data-Pipelines-and-Annotation-Engineering/
+│   │   │   ├── 01-annotation-formats.md
+│   │   │   ├── 02-annotation-tooling-and-guidelines-for-boxes-masks-and-keypoints.md
+│   │   │   ├── 03-label-quality-in-vision.md
+│   │   │   ├── 04-augmentation-libraries.md
+│   │   │   ├── 05-fast-data-loading.md
+│   │   │   ├── 06-image-quality-issues.md
+│   │   │   ├── 07-privacy-in-vision-data.md
+│   │   │   ├── 08-dataset-versioning-and-splits-for-images.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-annotation-format-converter-and-validator.md
+│   │   │   │   ├── 02-near-duplicate-leakage-audit.md
+│   │   │   │   ├── 03-dataloader-throughput-optimization.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 17-Audio-Signal-Foundations-and-Representations/
+│   │   │   ├── 01-digital-audio.md
+│   │   │   ├── 02-spectrograms.md
+│   │   │   ├── 03-mel-scales-and-features.md
+│   │   │   ├── 04-audio-tooling.md
+│   │   │   ├── 05-audio-augmentation.md
+│   │   │   ├── 06-learned-audio-representations.md
+│   │   │   ├── 07-audio-datasets-and-licensing.md
+│   │   │   ├── 08-common-audio-bugs.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-feature-extraction-from-first-principles.md
+│   │   │   │   ├── 02-augmentation-ablation-for-audio-classification.md
+│   │   │   │   ├── 03-audio-bug-hunt.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 18-Audio-Classification-Enhancement-and-Source-Separation/
+│   │   │   ├── 01-audio-classification-with-cnns-on-spectrograms.md
+│   │   │   ├── 02-audio-transformers-and-pretrained-audio-models.md
+│   │   │   ├── 03-sound-event-detection.md
+│   │   │   ├── 04-keyword-spotting.md
+│   │   │   ├── 05-speech-enhancement-and-denoising.md
+│   │   │   ├── 06-source-separation.md
+│   │   │   ├── 07-music-information-retrieval-basics.md
+│   │   │   ├── 08-audio-quality-evaluation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-urban-sound-event-detection.md
+│   │   │   │   ├── 02-keyword-spotting-system.md
+│   │   │   │   ├── 03-speech-enhancement-evaluation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 19-Automatic-Speech-Recognition/
+│   │   │   ├── 01-asr-problem-and-history.md
+│   │   │   ├── 02-ctc.md
+│   │   │   ├── 03-rnn-transducer-and-attention-encoder-decoder-models.md
+│   │   │   ├── 04-self-supervised-speech-models.md
+│   │   │   ├── 05-whisper.md
+│   │   │   ├── 06-language-model-fusion-and-decoding-with-beam-search.md
+│   │   │   ├── 07-streaming-asr.md
+│   │   │   ├── 08-speaker-diarization-and-punctuation-restoration.md
+│   │   │   ├── 09-evaluating-asr.md
+│   │   │   ├── 10-indic-asr.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-finetune-wav2vec2-and-whisper.md
+│   │   │   │   ├── 02-streaming-asr-latency-study.md
+│   │   │   │   ├── 03-accent-and-noise-robustness-audit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 20-Text-to-Speech-Voice-and-Speaker-Systems/
+│   │   │   ├── 01-tts-pipeline.md
+│   │   │   ├── 02-acoustic-models.md
+│   │   │   ├── 03-neural-vocoders.md
+│   │   │   ├── 04-end-to-end-tts.md
+│   │   │   ├── 05-multi-speaker-and-expressive-speech.md
+│   │   │   ├── 06-speaker-verification.md
+│   │   │   ├── 07-voice-conversion-and-its-risks.md
+│   │   │   ├── 08-evaluating-tts.md
+│   │   │   ├── 09-synthetic-speech-detection-and-consent-policy.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-single-speaker-tts-system.md
+│   │   │   │   ├── 02-speaker-verification-system.md
+│   │   │   │   ├── 03-synthetic-speech-detector-and-consent-policy.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 21-Multimodal-Alignment-and-Fusion/
+│   │   │   ├── 01-fusion-strategies.md
+│   │   │   ├── 02-contrastive-alignment.md
+│   │   │   ├── 03-extending-alignment.md
+│   │   │   ├── 04-missing-and-noisy-modalities.md
+│   │   │   ├── 05-modality-imbalance.md
+│   │   │   ├── 06-multimodal-pretraining-objectives.md
+│   │   │   ├── 07-tabular-and-sensor-fusion-with-images-or-text.md
+│   │   │   ├── 08-evaluating-fusion.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-small-clip-from-scratch.md
+│   │   │   │   ├── 02-missing-modality-robustness-study.md
+│   │   │   │   ├── 03-image-plus-tabular-fusion.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 22-Vision-Language-Tasks-and-Models/
+│   │   │   ├── 01-image-captioning.md
+│   │   │   ├── 02-visual-question-answering.md
+│   │   │   ├── 03-visual-grounding-and-referring-expressions.md
+│   │   │   ├── 04-image-text-retrieval.md
+│   │   │   ├── 05-vision-language-model-architectures.md
+│   │   │   ├── 06-adapting-a-vision-language-model-to-a-task-with-a-small-trainable-adapter.md
+│   │   │   ├── 07-hallucination-in-vision-language-models.md
+│   │   │   ├── 08-document-and-chart-question-answering.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-vqa-with-bias-analysis.md
+│   │   │   │   ├── 02-domain-specific-captioning.md
+│   │   │   │   ├── 03-vlm-hallucination-probe.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 23-Audio-Video-and-Cross-Modal-Systems/
+│   │   │   ├── 01-audio-captioning-and-audio-text-retrieval.md
+│   │   │   ├── 02-video-text-retrieval-and-video-captioning.md
+│   │   │   ├── 03-video-question-answering.md
+│   │   │   ├── 04-audio-visual-speech-recognition-and-active-speaker-detection.md
+│   │   │   ├── 05-speech-translation.md
+│   │   │   ├── 06-multimodal-emotion-and-sentiment-analysis.md
+│   │   │   ├── 07-time-alignment-across-modalities.md
+│   │   │   ├── 08-cost-of-multimodal-inference.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-audio-text-retrieval-system.md
+│   │   │   │   ├── 02-cascaded-vs-end-to-end-speech-translation.md
+│   │   │   │   ├── 03-video-text-retrieval-prototype.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 24-Multimodal-Evaluation-Robustness-and-Responsible-Use/
+│   │   │   ├── 01-multimodal-benchmark-landscape-and-contamination-risks.md
+│   │   │   ├── 02-modality-bias-and-shortcut-detection.md
+│   │   │   ├── 03-robustness.md
+│   │   │   ├── 04-bias-and-fairness-across-demographic-groups-in-vision-and-speech-models.md
+│   │   │   ├── 05-privacy-and-consent-for-faces-voices-and-documents.md
+│   │   │   ├── 06-deepfake-and-synthetic-media-risks-and-detection-limits.md
+│   │   │   ├── 07-evaluation-reporting.md
+│   │   │   ├── 08-deployment-checklist-for-multimodal-products.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-modality-ablation-and-bias-audit.md
+│   │   │   │   ├── 02-benchmark-contamination-check.md
+│   │   │   │   ├── 03-multimodal-failure-catalog.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 25-G2-Capstones/
+│   │   │   ├── 01-modality-specialist-project-nlp.md
+│   │   │   ├── 02-modality-specialist-project-vision.md
+│   │   │   ├── 03-modality-specialist-project-speech.md
+│   │   │   ├── 04-multimodal-system-project.md
+│   │   │   ├── 05-g2-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── 03-Generative_and_Foundation_Models/
+│   │   ├── 00-Generative_and_Foundation_Models-Overview/
+│   │   │   ├── 01-g3-scope-and-boundaries-with-stage-5c-and-other-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-dataset-and-tooling-register.md
+│   │   │   ├── 04-evaluation-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g3-environment-and-api-budget-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Transformer-Architecture-Engineering/
+│   │   │   ├── 01-reading-a-model-config.md
+│   │   │   ├── 02-context-extension.md
+│   │   │   ├── 03-attention-head-sharing.md
+│   │   │   ├── 04-block-design-choices.md
+│   │   │   ├── 05-attention-patterns.md
+│   │   │   ├── 06-mixture-of-experts-engineering.md
+│   │   │   ├── 07-hybrid-and-state-space-architectures.md
+│   │   │   ├── 08-small-scale-architecture-experiments.md
+│   │   │   ├── 09-reimplementing-a-published-architecture.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-llama-style-model-from-config.md
+│   │   │   │   ├── 02-long-context-extension-experiment.md
+│   │   │   │   ├── 03-moe-layer-and-routing-diagnostics.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-Multimodal-Transformer-Architecture-Design/
+│   │   │   ├── 01-modality-tokenization.md
+│   │   │   ├── 02-connector-designs.md
+│   │   │   ├── 03-early-fusion-vs-late-fusion-vs-cross-attention-in-a-single-backbone.md
+│   │   │   ├── 04-any-to-any-and-unified-token-models.md
+│   │   │   ├── 05-training-stages-for-multimodal-models.md
+│   │   │   ├── 06-resolution-and-token-count.md
+│   │   │   ├── 07-reading-multimodal-model-papers-and-reproducing-the-connector-ablations-at-small-scale.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-connector-ablation-at-small-scale.md
+│   │   │   │   ├── 02-token-budget-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-Pretraining-Data-Tokenizers-and-Small-Scale-Training-Recipes/
+│   │   │   ├── 01-pretraining-data-sources-and-licensing.md
+│   │   │   ├── 02-text-extraction-and-cleaning-pipelines-for-web-scale-data.md
+│   │   │   ├── 03-deduplication.md
+│   │   │   ├── 04-quality-filtering.md
+│   │   │   ├── 05-data-mixtures-and-curriculum.md
+│   │   │   ├── 06-training-a-tokenizer.md
+│   │   │   ├── 07-training-stability-recipes.md
+│   │   │   ├── 08-fitting-your-own-scaling-laws-at-small-scale-and-extrapolating-with-error-bars.md
+│   │   │   ├── 09-continued-pretraining.md
+│   │   │   ├── 10-contamination.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-dedup-and-quality-filter-pipeline.md
+│   │   │   │   ├── 02-train-a-small-model-and-fit-scaling-laws.md
+│   │   │   │   ├── 03-indic-tokenizer-training.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03_Generative and Foundation Models.md
+│   │   ├── 04-Fine-Tuning-and-Parameter-Efficient-Adaptation/
+│   │   │   ├── 01-choosing-between-prompting-retrieval-fine-tuning-and-continued-pretraining.md
+│   │   │   ├── 02-full-fine-tuning-vs-parameter-efficient-methods.md
+│   │   │   ├── 03-lora-qlora-and-dora-in-practice.md
+│   │   │   ├── 04-other-adapters.md
+│   │   │   ├── 05-tooling.md
+│   │   │   ├── 06-instruction-data.md
+│   │   │   ├── 07-data-quality-for-tuning.md
+│   │   │   ├── 08-forgetting-and-regression.md
+│   │   │   ├── 09-merging-and-combining-models.md
+│   │   │   ├── 10-serving-many-adapters.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-lora-vs-full-finetune-study.md
+│   │   │   │   ├── 02-chat-template-and-loss-masking-bug-hunt.md
+│   │   │   │   ├── 03-model-merging-experiment.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-Preference-Optimization-and-Reasoning-Post-Training-in-Practice/
+│   │   │   ├── 01-preference-data.md
+│   │   │   ├── 02-training-with-trl.md
+│   │   │   ├── 03-reward-model-training.md
+│   │   │   ├── 04-reinforcement-learning-with-verifiable-rewards.md
+│   │   │   ├── 05-reward-hacking.md
+│   │   │   ├── 06-rejection-sampling-and-best-of-n-distillation.md
+│   │   │   ├── 07-synthetic-training-data-from-stronger-models.md
+│   │   │   ├── 08-safety-tuning.md
+│   │   │   ├── 09-cost-and-compute-planning-for-post-training-runs.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-dpo-run-with-before-after-evaluation.md
+│   │   │   │   ├── 02-grpo-on-verifiable-math-tasks.md
+│   │   │   │   ├── 03-reward-model-evaluation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-Transformer-Interpretability-and-Debugging/
+│   │   │   ├── 01-the-residual-stream-view.md
+│   │   │   ├── 02-logit-lens-and-tuned-lens.md
+│   │   │   ├── 03-attention-head-analysis.md
+│   │   │   ├── 04-activation-patching-and-causal-tracing.md
+│   │   │   ├── 05-sparse-autoencoders-for-features.md
+│   │   │   ├── 06-tooling.md
+│   │   │   ├── 07-debugging-numerical-and-implementation-mismatches-between-frameworks-and-precisions.md
+│   │   │   ├── 08-limits-of-interpretability-claims.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-induction-head-investigation.md
+│   │   │   │   ├── 02-activation-patching-on-a-factual-recall-task.md
+│   │   │   │   ├── 03-precision-and-framework-mismatch-debug.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-Prompting-Context-and-Structured-Output-Engineering/
+│   │   │   ├── 01-llm-api-fundamentals.md
+│   │   │   ├── 02-prompt-design.md
+│   │   │   ├── 03-prompt-testing-and-versioning.md
+│   │   │   ├── 04-context-window-management.md
+│   │   │   ├── 05-prompt-caching-and-cost-aware-prompt-layout.md
+│   │   │   ├── 06-structured-outputs.md
+│   │   │   ├── 07-constrained-decoding.md
+│   │   │   ├── 08-function-and-tool-calling-in-a-single-request.md
+│   │   │   ├── 09-reliability-engineering.md
+│   │   │   ├── 10-choosing-a-model.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-prompt-regression-test-suite.md
+│   │   │   │   ├── 02-schema-validated-extraction-service.md
+│   │   │   │   ├── 03-model-selection-cost-quality-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-Retrieval-Augmented-Generation-Engineering/
+│   │   │   ├── 01-rag-architecture-and-when-it-beats-fine-tuning-or-long-context.md
+│   │   │   ├── 02-document-ingestion.md
+│   │   │   ├── 03-chunking-strategies.md
+│   │   │   ├── 04-embedding-model-selection.md
+│   │   │   ├── 05-vector-stores.md
+│   │   │   ├── 06-hybrid-retrieval.md
+│   │   │   ├── 07-reranking-with-cross-encoders-from-g2-and-query-rewriting.md
+│   │   │   ├── 08-grounded-generation.md
+│   │   │   ├── 09-index-maintenance.md
+│   │   │   ├── 10-beyond-flat-chunks.md
+│   │   │   ├── 11-rag-evaluation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-rag-over-a-real-document-set.md
+│   │   │   │   ├── 02-chunking-and-embedding-ablation.md
+│   │   │   │   ├── 03-rag-failure-taxonomy.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-LLM-Evaluation-for-Applications/
+│   │   │   ├── 01-building-evaluation-sets.md
+│   │   │   ├── 02-metrics-by-task-type.md
+│   │   │   ├── 03-llm-as-judge.md
+│   │   │   ├── 04-calibrating-a-judge-against-human-labels-and-reporting-agreement.md
+│   │   │   ├── 05-pairwise-comparison-and-rating-systems-for-model-and-prompt-comparison.md
+│   │   │   ├── 06-human-evaluation.md
+│   │   │   ├── 07-evaluation-harnesses.md
+│   │   │   ├── 08-evaluation-in-ci.md
+│   │   │   ├── 09-online-evaluation.md
+│   │   │   ├── 10-statistical-rigor-for-llm-evals.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-judge-calibration-against-human-labels.md
+│   │   │   │   ├── 02-eval-gated-release-pipeline.md
+│   │   │   │   ├── 03-llm-eval-variance-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-LLM-Application-Security-and-Guardrails/
+│   │   │   ├── 01-threat-model-for-llm-applications.md
+│   │   │   ├── 02-prompt-injection.md
+│   │   │   ├── 03-jailbreaks-and-policy-bypass.md
+│   │   │   ├── 04-information-disclosure.md
+│   │   │   ├── 05-output-handling.md
+│   │   │   ├── 06-input-and-output-guardrails.md
+│   │   │   ├── 07-pii-handling.md
+│   │   │   ├── 08-least-privilege-for-tool-calls-and-per-request-permission-design.md
+│   │   │   ├── 09-red-teaming-for-applications.md
+│   │   │   ├── 10-the-owasp-top-10-for-llm-applications-as-a-review-checklist.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-indirect-injection-lab.md
+│   │   │   │   ├── 02-guardrail-layer-evaluation.md
+│   │   │   │   ├── 03-owasp-llm-top-10-review.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-LLM-Production-Integration-Cost-and-Reliability/
+│   │   │   ├── 01-llm-gateway-pattern.md
+│   │   │   ├── 02-cost-accounting.md
+│   │   │   ├── 03-caching.md
+│   │   │   ├── 04-model-routing-and-cascades.md
+│   │   │   ├── 05-latency-engineering.md
+│   │   │   ├── 06-tracing-and-observability.md
+│   │   │   ├── 07-versioning-and-rollout-of-prompts-and-models.md
+│   │   │   ├── 08-asynchronous-and-batch-pipelines.md
+│   │   │   ├── 09-privacy-data-residency-and-vendor-terms.md
+│   │   │   ├── 10-failure-handling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-gateway-with-routing-and-fallback.md
+│   │   │   │   ├── 02-semantic-cache-risk-study.md
+│   │   │   │   ├── 03-llm-observability-dashboard.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Open-Weight-Models-in-Practice/
+│   │   │   ├── 01-open-weight-landscape.md
+│   │   │   ├── 02-indic-focused-and-multilingual-open-models.md
+│   │   │   ├── 03-gpu-memory-arithmetic.md
+│   │   │   ├── 04-running-models-with-hugging-face-transformers-and-pipelines.md
+│   │   │   ├── 05-local-runtimes.md
+│   │   │   ├── 06-serving-with-vllm.md
+│   │   │   ├── 07-api-vs-self-hosting.md
+│   │   │   ├── 08-model-cards-safety-evaluations-and-license-compliance-checks.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-api-vs-self-hosted-cost-model.md
+│   │   │   │   ├── 02-open-model-bakeoff-on-your-task.md
+│   │   │   │   ├── 03-local-llm-memory-planner.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-LLM-Applications-in-Code-SQL-Extraction-and-Multilingual-Settings/
+│   │   │   ├── 01-code-generation.md
+│   │   │   ├── 02-code-benchmarks-and-their-limits.md
+│   │   │   ├── 03-text-to-sql.md
+│   │   │   ├── 04-information-extraction-at-scale.md
+│   │   │   ├── 05-long-document-pipelines.md
+│   │   │   ├── 06-llms-vs-fine-tuned-encoders.md
+│   │   │   ├── 07-multilingual-and-indic-use.md
+│   │   │   ├── 08-human-in-the-loop-designs.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-text-to-sql-with-execution-evaluation.md
+│   │   │   │   ├── 02-llm-vs-encoder-classification-comparison.md
+│   │   │   │   ├── 03-indic-language-llm-quality-audit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-Generative-Modeling-Implementations-and-Evaluation/
+│   │   │   ├── 01-generative-model-families-compared.md
+│   │   │   ├── 02-implementing-a-vae.md
+│   │   │   ├── 03-implementing-a-gan.md
+│   │   │   ├── 04-normalizing-flows-and-autoregressive-image-models.md
+│   │   │   ├── 05-evaluation-metrics.md
+│   │   │   ├── 06-text-conditioned-evaluation.md
+│   │   │   ├── 07-memorization-and-privacy-in-generative-models.md
+│   │   │   ├── 08-choosing-a-family-for-a-product-requirement.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-vae-and-gan-on-a-small-image-set.md
+│   │   │   │   ├── 02-fid-reliability-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-Diffusion-and-Flow-Model-Engineering/
+│   │   │   ├── 01-implementing-ddpm-and-ddim.md
+│   │   │   ├── 02-noise-schedules-and-loss-weighting.md
+│   │   │   ├── 03-fast-samplers.md
+│   │   │   ├── 04-latent-diffusion.md
+│   │   │   ├── 05-denoiser-architectures.md
+│   │   │   ├── 06-conditioning.md
+│   │   │   ├── 07-flow-matching-and-rectified-flow.md
+│   │   │   ├── 08-distillation-for-few-step-generation.md
+│   │   │   ├── 09-using-the-diffusers-library-and-reproducing-published-pipelines.md
+│   │   │   ├── 10-training-on-small-datasets.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ddpm-from-scratch-on-mnist-and-cifar.md
+│   │   │   │   ├── 02-flow-matching-vs-ddpm.md
+│   │   │   │   ├── 03-classifier-free-guidance-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 16-Controllable-Image-Generation-and-Editing/
+│   │   │   ├── 01-prompting-image-models.md
+│   │   │   ├── 02-personalization.md
+│   │   │   ├── 03-spatial-control.md
+│   │   │   ├── 04-image-prompt-adapters.md
+│   │   │   ├── 05-editing.md
+│   │   │   ├── 06-instruction-based-editing-models.md
+│   │   │   ├── 07-super-resolution-and-restoration-pipelines.md
+│   │   │   ├── 08-workflow-tooling.md
+│   │   │   ├── 09-evaluating-controllability.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-personalization-comparison.md
+│   │   │   │   ├── 02-controlnet-product-image-pipeline.md
+│   │   │   │   ├── 03-inpainting-quality-audit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 17-Video-and-3D-Generation/
+│   │   │   ├── 01-video-diffusion.md
+│   │   │   ├── 02-image-to-video-and-text-to-video-pipelines-and-their-conditioning.md
+│   │   │   ├── 03-temporal-consistency.md
+│   │   │   ├── 04-video-generation-evaluation.md
+│   │   │   ├── 05-compute-and-cost-of-video-generation.md
+│   │   │   ├── 06-neural-radiance-fields-and-3d-gaussian-splatting-for-scene-reconstruction.md
+│   │   │   ├── 07-text-to-3d-and-image-to-3d-approaches-and-datasets-such-as-objaverse.md
+│   │   │   ├── 08-practical-limits-and-failure-catalogs.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-image-to-video-pipeline-and-consistency-audit.md
+│   │   │   │   ├── 02-gaussian-splatting-reconstruction.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 18-Music-and-General-Audio-Generation/
+│   │   │   ├── 01-neural-audio-codecs.md
+│   │   │   ├── 02-autoregressive-audio-generation-over-codec-tokens.md
+│   │   │   ├── 03-text-to-music-and-text-to-audio-models-such-as-musicgen.md
+│   │   │   ├── 04-diffusion-based-audio-generation.md
+│   │   │   ├── 05-conditioning.md
+│   │   │   ├── 06-evaluating-generated-audio.md
+│   │   │   ├── 07-rights-licensing-and-artist-consent-for-music-data.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-codec-reconstruction-and-token-study.md
+│   │   │   │   ├── 02-text-to-audio-generation-evaluation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 19-Generative-Content-Provenance-Safety-and-Governance/
+│   │   │   ├── 01-misuse-landscape.md
+│   │   │   ├── 02-content-safety-filtering-for-generated-images-audio-and-text.md
+│   │   │   ├── 03-provenance-and-watermarking.md
+│   │   │   ├── 04-detection-limits.md
+│   │   │   ├── 05-copyright-and-training-data-questions.md
+│   │   │   ├── 06-disclosure-and-consent-policy-for-synthetic-media.md
+│   │   │   ├── 07-india-specific-considerations.md
+│   │   │   ├── 08-incident-response-for-generative-products.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-provenance-and-watermark-robustness-test.md
+│   │   │   │   ├── 02-safety-filter-evaluation-for-image-generation.md
+│   │   │   │   ├── 03-generative-product-governance-pack.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 20-G3-Capstones/
+│   │   │   ├── 01-train-and-adapt-a-small-foundation-model.md
+│   │   │   ├── 02-production-rag-and-llm-application.md
+│   │   │   ├── 03-controllable-generative-image-product.md
+│   │   │   ├── 04-transformer-research-reproduction.md
+│   │   │   ├── 05-g3-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── 04-Agents_and_Sequential_Decisions/
+│   │   ├── 00-Agents_and_Sequential_Decisions-Overview/
+│   │   │   ├── 01-g4-scope-and-boundaries-with-stage-5b-and-other-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-dataset-and-tooling-register.md
+│   │   │   ├── 04-evaluation-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g4-environment-simulator-and-budget-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-RL-Engineering-Foundations-and-Experiment-Protocol/
+│   │   │   ├── 01-environment-interface.md
+│   │   │   ├── 02-writing-a-custom-environment.md
+│   │   │   ├── 03-vectorized-environments-and-seeding.md
+│   │   │   ├── 04-library-landscape.md
+│   │   │   ├── 05-why-rl-results-are-unreliable.md
+│   │   │   ├── 06-reporting-protocol.md
+│   │   │   ├── 07-debugging-rl.md
+│   │   │   ├── 08-logging-and-monitoring-a-run.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-custom-environment-with-validation-suite.md
+│   │   │   │   ├── 02-seed-variance-and-reporting-study.md
+│   │   │   │   ├── 03-rl-debugging-playbook-on-broken-agents.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-Deep-Value-Based-Reinforcement-Learning/
+│   │   │   ├── 01-dqn.md
+│   │   │   ├── 02-double-dqn-and-the-overestimation-problem.md
+│   │   │   ├── 03-dueling-networks-and-prioritized-experience-replay.md
+│   │   │   ├── 04-multi-step-returns-and-noisy-networks.md
+│   │   │   ├── 05-distributional-rl.md
+│   │   │   ├── 06-rainbow.md
+│   │   │   ├── 07-atari-preprocessing-frame-stacking-and-evaluation-conventions.md
+│   │   │   ├── 08-hyperparameters-that-matter.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-dqn-from-scratch-on-cartpole-and-atari.md
+│   │   │   │   ├── 02-rainbow-component-ablation.md
+│   │   │   │   ├── 03-overestimation-bias-measurement.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-Deep-Policy-Gradient-and-Actor-Critic-Methods/
+│   │   │   ├── 01-a2c-and-generalized-advantage-estimation-in-code.md
+│   │   │   ├── 02-ppo-implementation-details.md
+│   │   │   ├── 03-trpo-and-natural-policy-gradients.md
+│   │   │   ├── 04-continuous-control.md
+│   │   │   ├── 05-td3.md
+│   │   │   ├── 06-soft-actor-critic.md
+│   │   │   ├── 07-action-space-design.md
+│   │   │   ├── 08-sensitivity-and-tuning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ppo-from-scratch-with-implementation-detail-ablation.md
+│   │   │   │   ├── 02-continuous-control-comparison.md
+│   │   │   │   ├── 03-action-masking-for-structured-decisions.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-Exploration-Imitation-and-Goal-Conditioned-Learning/
+│   │   │   ├── 01-exploration-strategies.md
+│   │   │   ├── 02-reward-shaping.md
+│   │   │   ├── 03-sparse-reward-learning.md
+│   │   │   ├── 04-goal-conditioned-rl-and-hindsight-experience-replay.md
+│   │   │   ├── 05-behavior-cloning.md
+│   │   │   ├── 06-dagger.md
+│   │   │   ├── 07-inverse-rl-and-gail.md
+│   │   │   ├── 08-combining-demonstrations-with-rl.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-sparse-reward-exploration-comparison.md
+│   │   │   │   ├── 02-her-on-robotic-reaching-tasks.md
+│   │   │   │   ├── 03-behavior-cloning-vs-dagger.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04_Agents and Sequential Decisions.md
+│   │   ├── 05-Model-Based-Reinforcement-Learning-and-Planning/
+│   │   │   ├── 01-why-model-based-rl.md
+│   │   │   ├── 02-dyna-style-methods.md
+│   │   │   ├── 03-monte-carlo-tree-search.md
+│   │   │   ├── 04-alphazero.md
+│   │   │   ├── 05-muzero.md
+│   │   │   ├── 06-latent-world-models.md
+│   │   │   ├── 07-model-predictive-control-with-learned-dynamics.md
+│   │   │   ├── 08-planning-under-model-uncertainty.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-mcts-agent-for-a-board-game.md
+│   │   │   │   ├── 02-alphazero-lite-on-a-small-game.md
+│   │   │   │   ├── 03-learned-dynamics-model-error-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-Offline-Safe-and-Constrained-Reinforcement-Learning/
+│   │   │   ├── 01-offline-rl-problem.md
+│   │   │   ├── 02-conservative-methods.md
+│   │   │   ├── 03-sequence-modeling-approaches.md
+│   │   │   ├── 04-offline-datasets-and-benchmarks.md
+│   │   │   ├── 05-off-policy-evaluation-for-sequential-decisions.md
+│   │   │   ├── 06-constrained-mdps.md
+│   │   │   ├── 07-safe-exploration.md
+│   │   │   ├── 08-from-simulation-to-deployment.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-offline-rl-benchmark.md
+│   │   │   │   ├── 02-sequential-off-policy-evaluation-study.md
+│   │   │   │   ├── 03-constrained-rl-with-cost-limit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-Multi-Agent-Reinforcement-Learning-and-Games/
+│   │   │   ├── 01-multi-agent-settings.md
+│   │   │   ├── 02-game-theory-essentials-for-learners.md
+│   │   │   ├── 03-independent-learning-and-its-failure-modes.md
+│   │   │   ├── 04-centralized-training-with-decentralized-execution.md
+│   │   │   ├── 05-self-play-and-population-based-training.md
+│   │   │   ├── 06-communication-and-coordination.md
+│   │   │   ├── 07-environments-and-tooling.md
+│   │   │   ├── 08-evaluating-multi-agent-systems.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-cooperative-marl-comparison.md
+│   │   │   │   ├── 02-poker-exploitability-measurement.md
+│   │   │   │   ├── 03-self-play-cross-play-evaluation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-Scaling-RL-Systems-and-Simulators/
+│   │   │   ├── 01-where-rl-time-goes.md
+│   │   │   ├── 02-distributed-actor-learner-architectures.md
+│   │   │   ├── 03-off-policy-correction.md
+│   │   │   ├── 04-accelerated-simulation.md
+│   │   │   ├── 05-gpu-physics-simulation.md
+│   │   │   ├── 06-throughput-engineering.md
+│   │   │   ├── 07-cost-accounting.md
+│   │   │   ├── 08-checkpointing-and-fault-tolerance-for-long-rl-runs.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-rl-throughput-optimization.md
+│   │   │   │   ├── 02-jax-environment-vs-cpu-simulator.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-Applied-RL-Problem-Selection-and-Deployment/
+│   │   │   ├── 01-rl-vs-supervised-learning-vs-bandits-vs-optimization.md
+│   │   │   ├── 02-formulating-a-business-problem-as-an-mdp.md
+│   │   │   ├── 03-simulators-for-business-problems.md
+│   │   │   ├── 04-reward-specification-risks.md
+│   │   │   ├── 05-application-areas.md
+│   │   │   ├── 06-safe-deployment.md
+│   │   │   ├── 07-monitoring-rl-policies-in-production.md
+│   │   │   ├── 08-case-studies-of-successes-and-failures.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-inventory-control-rl-vs-baselines.md
+│   │   │   │   ├── 02-reward-hacking-case-study.md
+│   │   │   │   ├── 03-rl-decision-memo.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-Agent-Foundations-Workflows-and-the-Agent-Loop/
+│   │   │   ├── 01-workflows-vs-agents.md
+│   │   │   ├── 02-the-agent-loop.md
+│   │   │   ├── 03-building-a-minimal-agent-from-raw-api-calls-without-a-framework.md
+│   │   │   ├── 04-stop-conditions-and-budgets.md
+│   │   │   ├── 05-reflexion-and-self-correction-loops.md
+│   │   │   ├── 06-autonomy-levels-and-human-oversight.md
+│   │   │   ├── 07-complexity-cost-and-latency-trade-offs-of-agentic-designs.md
+│   │   │   ├── 08-choosing-a-model-for-agent-work.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-agent-from-scratch-without-a-framework.md
+│   │   │   │   ├── 02-workflow-vs-agent-comparison.md
+│   │   │   │   ├── 03-runaway-agent-containment-tests.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-Tool-Design-and-the-Model-Context-Protocol/
+│   │   │   ├── 01-tool-interface-design.md
+│   │   │   ├── 02-tool-results-and-errors.md
+│   │   │   ├── 03-idempotency-and-side-effects.md
+│   │   │   ├── 04-model-context-protocol-architecture.md
+│   │   │   ├── 05-building-an-mcp-server.md
+│   │   │   ├── 06-authentication-and-authorization-for-mcp-servers.md
+│   │   │   ├── 07-code-execution-browser-and-computer-use-tools.md
+│   │   │   ├── 08-tool-selection-at-scale.md
+│   │   │   ├── 09-testing-tools.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-mcp-server-for-an-internal-data-source.md
+│   │   │   │   ├── 02-tool-description-ablation.md
+│   │   │   │   ├── 03-many-tools-selection-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Agent-Memory-and-Context-Engineering/
+│   │   │   ├── 01-context-as-the-working-memory.md
+│   │   │   ├── 02-compaction-and-summarization-for-long-running-tasks-and-their-information-loss.md
+│   │   │   ├── 03-scratchpads-notes-and-files-as-external-memory.md
+│   │   │   ├── 04-long-term-memory.md
+│   │   │   ├── 05-memory-read-and-write-policies.md
+│   │   │   ├── 06-forgetting-staleness-and-privacy-in-memory-stores.md
+│   │   │   ├── 07-subagents-for-context-isolation.md
+│   │   │   ├── 08-evaluating-memory.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-long-horizon-task-with-compaction.md
+│   │   │   │   ├── 02-long-term-memory-store-with-evaluation.md
+│   │   │   │   ├── 03-subagent-context-isolation-experiment.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-Planning-Verification-and-Reasoning-in-Agents/
+│   │   │   ├── 01-task-decomposition.md
+│   │   │   ├── 02-search-over-plans.md
+│   │   │   ├── 03-verification.md
+│   │   │   ├── 04-self-critique-and-reflection.md
+│   │   │   ├── 05-reasoning-models-inside-agents.md
+│   │   │   ├── 06-replanning-and-recovery.md
+│   │   │   ├── 07-specifying-goals.md
+│   │   │   ├── 08-cost-aware-planning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-verified-code-fixing-agent.md
+│   │   │   │   ├── 02-plan-and-execute-vs-interleaved.md
+│   │   │   │   ├── 03-clarifying-question-policy-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-Multi-Agent-Orchestration-and-Frameworks/
+│   │   │   ├── 01-orchestration-patterns.md
+│   │   │   ├── 02-when-multiple-agents-help-and-when-a-single-agent-is-better.md
+│   │   │   ├── 03-debate-and-critic-patterns.md
+│   │   │   ├── 04-frameworks-compared.md
+│   │   │   ├── 05-agent-communication-standards.md
+│   │   │   ├── 06-shared-state-message-passing-and-conflict-resolution.md
+│   │   │   ├── 07-cost-multiplication-and-coordination-failures-in-multi-agent-systems.md
+│   │   │   ├── 08-framework-risk.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-same-system-three-ways.md
+│   │   │   │   ├── 02-handoff-and-state-bug-hunt.md
+│   │   │   │   ├── 03-framework-maintenance-and-portability-audit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-Agent-Reliability-Durable-Execution-and-Human-Oversight/
+│   │   │   ├── 01-why-agents-fail-in-production.md
+│   │   │   ├── 02-durable-execution.md
+│   │   │   ├── 03-retries-timeouts-and-idempotency-keys-across-tool-calls.md
+│   │   │   ├── 04-human-in-the-loop-design.md
+│   │   │   ├── 05-budgets-and-circuit-breakers-for-agent-runs.md
+│   │   │   ├── 06-tracing-agent-runs.md
+│   │   │   ├── 07-replay-and-debugging.md
+│   │   │   ├── 08-versioning-agents.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-durable-agent-with-crash-recovery.md
+│   │   │   │   ├── 02-approval-gate-design-and-evaluation.md
+│   │   │   │   ├── 03-trajectory-replay-debugger.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 16-Agent-Evaluation/
+│   │   │   ├── 01-what-to-measure.md
+│   │   │   ├── 02-outcome-based-checks.md
+│   │   │   ├── 03-trajectory-evaluation.md
+│   │   │   ├── 04-reliability-metrics.md
+│   │   │   ├── 05-simulated-users-and-environments-for-conversational-agents.md
+│   │   │   ├── 06-public-agent-benchmarks.md
+│   │   │   ├── 07-building-a-custom-agent-test-suite-and-regression-gate.md
+│   │   │   ├── 08-cost-and-efficiency-evaluation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-agent-benchmark-reproduction.md
+│   │   │   │   ├── 02-custom-agent-test-suite-with-ci-gate.md
+│   │   │   │   ├── 03-trajectory-judge-calibration.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 17-Agent-Security-Sandboxing-and-Governance/
+│   │   │   ├── 01-excessive-agency.md
+│   │   │   ├── 02-indirect-prompt-injection-through-tools-web-pages-and-documents.md
+│   │   │   ├── 03-the-lethal-trifecta.md
+│   │   │   ├── 04-sandboxing.md
+│   │   │   ├── 05-least-privilege-tool-permissions-scoped-credentials-and-secrets-handling.md
+│   │   │   ├── 06-audit-logs-kill-switches-and-incident-response-for-agents.md
+│   │   │   ├── 07-computer-use-and-browser-agent-risks.md
+│   │   │   ├── 08-red-teaming-agents.md
+│   │   │   ├── 09-governance.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-agent-sandbox-escape-tests.md
+│   │   │   │   ├── 02-lethal-trifecta-audit.md
+│   │   │   │   ├── 03-agent-red-team-suite.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 18-Agent-Applications-and-Design-Patterns/
+│   │   │   ├── 01-coding-agents.md
+│   │   │   ├── 02-research-agents.md
+│   │   │   ├── 03-data-analysis-agents.md
+│   │   │   ├── 04-customer-support-and-back-office-agents.md
+│   │   │   ├── 05-browser-and-computer-use-agents.md
+│   │   │   ├── 06-enterprise-integration.md
+│   │   │   ├── 07-agent-unit-economics.md
+│   │   │   ├── 08-pattern-library-and-anti-patterns-from-real-deployments.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-data-analysis-agent-with-validation.md
+│   │   │   │   ├── 02-support-agent-with-policy-checks.md
+│   │   │   │   ├── 03-agent-unit-economics-model.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 19-Training-Agents-with-Reinforcement-Learning/
+│   │   │   ├── 01-from-single-turn-to-multi-turn-rl.md
+│   │   │   ├── 02-building-training-environments-for-agents.md
+│   │   │   ├── 03-reward-design-for-agents.md
+│   │   │   ├── 04-collecting-and-filtering-agent-trajectories.md
+│   │   │   ├── 05-rejection-sampling-and-iterative-improvement-of-agent-policies.md
+│   │   │   ├── 06-reinforcement-learning-with-verifiable-rewards-in-agentic-environments.md
+│   │   │   ├── 07-evaluating-trained-agents.md
+│   │   │   ├── 08-cost-compute-and-when-prompting-and-scaffolding-beat-training.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-trajectory-sft-and-rejection-sampling-for-a-tool-agent.md
+│   │   │   │   ├── 02-multi-turn-rl-with-verifiable-reward.md
+│   │   │   │   ├── 03-train-vs-prompt-decision-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 20-G4-Capstones/
+│   │   │   ├── 01-deep-rl-research-grade-study.md
+│   │   │   ├── 02-rl-system-for-a-business-decision.md
+│   │   │   ├── 03-production-grade-agent-system.md
+│   │   │   ├── 04-trained-tool-using-agent.md
+│   │   │   ├── 05-g4-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── 05-Time_and_Anomaly_Modeling/
+│   │   ├── 00-Time_and_Anomaly_Modeling-Overview/
+│   │   │   ├── 01-g5-scope-and-boundaries-with-stage-5b-and-other-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-dataset-and-tooling-register.md
+│   │   │   ├── 04-evaluation-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g5-time-series-environment-and-benchmark-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Forecast-Data-Layout-Covariates-and-Evaluation-Suites/
+│   │   │   ├── 01-timestamps-at-scale.md
+│   │   │   ├── 02-panel-layouts.md
+│   │   │   ├── 03-covariates.md
+│   │   │   ├── 04-leakage-patterns-specific-to-forecasting.md
+│   │   │   ├── 05-scaled-and-relative-metrics.md
+│   │   │   ├── 06-probabilistic-metrics.md
+│   │   │   ├── 07-evaluation-across-many-series.md
+│   │   │   ├── 08-forecast-value-added.md
+│   │   │   ├── 09-comparing-forecasting-methods-statistically.md
+│   │   │   ├── 10-benchmark-datasets.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-forecast-data-contract-and-leakage-tests.md
+│   │   │   │   ├── 02-metric-suite-and-metric-failure-demonstration.md
+│   │   │   │   ├── 03-benchmark-protocol-with-statistical-comparison.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-Classical-Statistical-Forecasting-in-Depth/
+│   │   │   ├── 01-stationarity-testing-and-the-box-jenkins-workflow.md
+│   │   │   ├── 02-residual-diagnostics.md
+│   │   │   ├── 03-stl-and-mstl-decomposition-for-multiple-seasonalities.md
+│   │   │   ├── 04-ets-in-state-space-form.md
+│   │   │   ├── 05-regression-with-arima-errors.md
+│   │   │   ├── 06-automatic-model-selection-at-scale-with-statsforecast.md
+│   │   │   ├── 07-the-theta-method-and-tbats.md
+│   │   │   ├── 08-vector-autoregression-and-cointegration-for-related-series.md
+│   │   │   ├── 09-volatility-models.md
+│   │   │   ├── 10-ensembles-of-statistical-models-and-why-simple-combinations-are-hard-to-beat.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-box-jenkins-by-hand-vs-auto-selection.md
+│   │   │   │   ├── 02-multi-seasonality-forecasting.md
+│   │   │   │   ├── 03-garch-volatility-forecast-evaluation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-State-Space-Models-and-Kalman-Filtering/
+│   │   │   ├── 01-state-space-formulation.md
+│   │   │   ├── 02-local-level-and-local-linear-trend-models.md
+│   │   │   ├── 03-the-kalman-filter-from-scratch.md
+│   │   │   ├── 04-smoothing.md
+│   │   │   ├── 05-parameter-estimation.md
+│   │   │   ├── 06-missing-observations-and-irregular-spacing-handled-by-the-filter.md
+│   │   │   ├── 07-structural-time-series.md
+│   │   │   ├── 08-time-varying-regression-coefficients-and-dynamic-linear-models.md
+│   │   │   ├── 09-nonlinear-and-non-gaussian-filtering.md
+│   │   │   ├── 10-regime-switching-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-kalman-filter-from-scratch.md
+│   │   │   │   ├── 02-structural-model-with-missing-data.md
+│   │   │   │   ├── 03-regime-switching-detection-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-Machine-Learning-Forecasting-at-Scale/
+│   │   │   ├── 01-feature-design-for-global-models.md
+│   │   │   ├── 02-multi-horizon-strategies.md
+│   │   │   ├── 03-tooling.md
+│   │   │   ├── 04-hierarchical-reconciliation-methods.md
+│   │   │   ├── 05-cold-start.md
+│   │   │   ├── 06-intermittent-and-lumpy-demand.md
+│   │   │   ├── 07-promotions-price-and-cannibalization-effects.md
+│   │   │   ├── 08-censored-demand.md
+│   │   │   ├── 09-training-on-millions-of-series.md
+│   │   │   ├── 10-error-analysis-for-forecasts.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-m5-style-global-forecasting-pipeline.md
+│   │   │   │   ├── 02-hierarchical-reconciliation-study.md
+│   │   │   │   ├── 03-intermittent-demand-benchmark.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-Deep-Learning-Forecasting-Architectures/
+│   │   │   ├── 01-deep-forecasting-landscape-and-the-case-for-strong-statistical-baselines.md
+│   │   │   ├── 02-probabilistic-autoregressive-models.md
+│   │   │   ├── 03-residual-stack-models.md
+│   │   │   ├── 04-attention-based-models.md
+│   │   │   ├── 05-patch-and-channel-designs.md
+│   │   │   ├── 06-linear-baselines-that-challenge-transformers.md
+│   │   │   ├── 07-training-protocol.md
+│   │   │   ├── 08-tooling.md
+│   │   │   ├── 09-honest-benchmarking.md
+│   │   │   ├── 10-when-deep-models-win.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-deep-vs-statistical-vs-gbdt-benchmark.md
+│   │   │   │   ├── 02-temporal-fusion-transformer-with-covariates.md
+│   │   │   │   ├── 03-long-horizon-benchmark-audit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05_Time and Anomaly Modeling.md
+│   │   ├── 06-Time-Series-Foundation-Models/
+│   │   │   ├── 01-what-time-series-foundation-models-are.md
+│   │   │   ├── 02-the-main-families.md
+│   │   │   ├── 03-zero-shot-evaluation-protocol.md
+│   │   │   ├── 04-fine-tuning-and-adapting-pretrained-forecasters.md
+│   │   │   ├── 05-covariates-and-multivariate-series-in-foundation-models.md
+│   │   │   ├── 06-benchmarks.md
+│   │   │   ├── 07-cost-latency-and-licence-considerations-for-production-use.md
+│   │   │   ├── 08-decision-guide.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-zero-shot-foundation-model-bakeoff.md
+│   │   │   │   ├── 02-fine-tuning-vs-zero-shot-study.md
+│   │   │   │   ├── 03-licence-and-cost-review.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-Probabilistic-Forecasting-and-Decision-Making/
+│   │   │   ├── 01-distributional-forecasts.md
+│   │   │   ├── 02-calibration-of-forecast-intervals-over-time.md
+│   │   │   ├── 03-conformal-prediction-for-time-series.md
+│   │   │   ├── 04-quantile-crossing-post-processing-and-monotone-quantile-fixes.md
+│   │   │   ├── 05-scenario-generation-and-path-forecasts.md
+│   │   │   ├── 06-probabilistic-hierarchical-forecasts-and-reconciliation.md
+│   │   │   ├── 07-decisions-under-forecast-uncertainty.md
+│   │   │   ├── 08-evaluating-decisions.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-adaptive-conformal-intervals-under-drift.md
+│   │   │   │   ├── 02-newsvendor-with-probabilistic-forecasts.md
+│   │   │   │   ├── 03-scenario-generation-for-capacity-planning.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-Demand-and-Planning-Applications/
+│   │   │   ├── 01-retail-and-supply-chain-demand-forecasting-end-to-end.md
+│   │   │   ├── 02-calendar-effects-for-india.md
+│   │   │   ├── 03-new-product-forecasting.md
+│   │   │   ├── 04-from-forecast-to-replenishment.md
+│   │   │   ├── 05-energy-load-and-renewable-generation-forecasting.md
+│   │   │   ├── 06-capacity-planning-for-compute-and-web-workloads.md
+│   │   │   ├── 07-workforce-and-staffing-forecasts.md
+│   │   │   ├── 08-forecasting-processes.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-indian-festival-calendar-feature-set.md
+│   │   │   │   ├── 02-forecast-to-replenishment-simulation.md
+│   │   │   │   ├── 03-energy-load-forecasting-system.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-Time-Series-Classification-Clustering-and-Representation/
+│   │   │   ├── 01-time-series-classification-tasks-and-benchmark-archives.md
+│   │   │   ├── 02-distance-based-methods.md
+│   │   │   ├── 03-interval-and-shapelet-methods.md
+│   │   │   ├── 04-convolutional-kernel-methods.md
+│   │   │   ├── 05-feature-based-methods.md
+│   │   │   ├── 06-deep-classifiers.md
+│   │   │   ├── 07-clustering-and-similarity-search.md
+│   │   │   ├── 08-motifs-and-discords-with-the-matrix-profile.md
+│   │   │   ├── 09-representation-learning-for-time-series.md
+│   │   │   ├── 10-human-activity-and-wearable-sensor-recognition.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-tsc-benchmark-on-ucr-subset.md
+│   │   │   │   ├── 02-human-activity-recognition-pipeline.md
+│   │   │   │   ├── 03-motif-discovery-and-similarity-search.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-Changepoints-Regimes-and-Streaming-Models/
+│   │   │   ├── 01-changepoint-problem.md
+│   │   │   ├── 02-cusum-and-page-hinkley-tests.md
+│   │   │   ├── 03-offline-segmentation.md
+│   │   │   ├── 04-bayesian-online-changepoint-detection.md
+│   │   │   ├── 05-concept-drift-detectors-for-streams.md
+│   │   │   ├── 06-online-learning-for-streams-with-the-river-library.md
+│   │   │   ├── 07-streaming-forecasting.md
+│   │   │   ├── 08-evaluating-changepoint-detection.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-changepoint-benchmark.md
+│   │   │   │   ├── 02-online-learning-under-drift.md
+│   │   │   │   ├── 03-cusum-alarm-design.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-Time-Series-Anomaly-Problem-Design-and-Evaluation/
+│   │   │   ├── 01-anomaly-types-in-sequences.md
+│   │   │   ├── 02-problem-framing.md
+│   │   │   ├── 03-why-labels-are-scarce-and-noisy-and-how-to-label-time-series-anomalies.md
+│   │   │   ├── 04-range-based-precision-and-recall.md
+│   │   │   ├── 05-the-point-adjustment-trap.md
+│   │   │   ├── 06-threshold-free-and-robust-metrics.md
+│   │   │   ├── 07-benchmark-flaws.md
+│   │   │   ├── 08-benchmark-archives-and-tools.md
+│   │   │   ├── 09-synthetic-anomaly-injection.md
+│   │   │   ├── 10-cost-based-alerting.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-point-adjust-metric-audit.md
+│   │   │   │   ├── 02-benchmark-triviality-analysis.md
+│   │   │   │   ├── 03-anomaly-labeling-protocol-and-agreement.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Statistical-and-Forecast-Based-Anomaly-Detection/
+│   │   │   ├── 01-residual-based-detection.md
+│   │   │   ├── 02-robust-seasonal-methods.md
+│   │   │   ├── 03-statistical-process-control.md
+│   │   │   ├── 04-matrix-profile-discords-for-subsequence-anomalies.md
+│   │   │   ├── 05-spectral-residual-and-frequency-domain-detectors.md
+│   │   │   ├── 06-multivariate-methods.md
+│   │   │   ├── 07-dynamic-thresholds-from-extreme-value-theory.md
+│   │   │   ├── 08-seasonality-and-trend-handling-so-periodic-behavior-is-not-flagged.md
+│   │   │   ├── 09-business-kpi-anomaly-detection.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-residual-vs-discord-vs-spc-comparison.md
+│   │   │   │   ├── 02-kpi-anomaly-detector-with-holiday-effects.md
+│   │   │   │   ├── 03-evt-threshold-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-Deep-and-Self-Supervised-Anomaly-Detection/
+│   │   │   ├── 01-reconstruction-based-sequence-models.md
+│   │   │   ├── 02-forecasting-based-deep-detection.md
+│   │   │   ├── 03-adversarial-and-adversarially-trained-detectors.md
+│   │   │   ├── 04-transformer-detectors-and-the-anomaly-transformer.md
+│   │   │   ├── 05-deep-one-class-methods.md
+│   │   │   ├── 06-contrastive-and-self-supervised-detectors.md
+│   │   │   ├── 07-training-on-contaminated-data.md
+│   │   │   ├── 08-foundation-model-based-detection.md
+│   │   │   ├── 09-choosing-deep-vs-simple.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-deep-vs-simple-detector-benchmark.md
+│   │   │   │   ├── 02-contamination-robustness-study.md
+│   │   │   │   ├── 03-foundation-model-anomaly-scoring.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-Anomaly-Detection-for-Images-Logs-and-Event-Sequences/
+│   │   │   ├── 01-industrial-visual-anomaly-detection.md
+│   │   │   ├── 02-feature-memory-methods.md
+│   │   │   ├── 03-reconstruction-and-student-teacher-approaches-for-images.md
+│   │   │   ├── 04-tooling-and-benchmarks.md
+│   │   │   ├── 05-evaluating-visual-anomaly-detection.md
+│   │   │   ├── 06-log-parsing.md
+│   │   │   ├── 07-sequence-based-log-anomaly-detection.md
+│   │   │   ├── 08-event-sequence-and-process-anomalies.md
+│   │   │   ├── 09-anomaly-detection-in-text-streams-and-metadata.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-visual-defect-detection-on-mvtec-ad.md
+│   │   │   │   ├── 02-log-anomaly-detection-pipeline.md
+│   │   │   │   ├── 03-normal-data-requirements-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-Operating-Forecasting-and-Anomaly-Systems/
+│   │   │   ├── 01-forecast-pipelines.md
+│   │   │   ├── 02-forecast-versioning-archiving-and-reconciliation-outputs.md
+│   │   │   ├── 03-monitoring-forecasts.md
+│   │   │   ├── 04-retraining-cadence-for-forecasters-and-handling-structural-breaks.md
+│   │   │   ├── 05-scaling-to-millions-of-series.md
+│   │   │   ├── 06-alert-design.md
+│   │   │   ├── 07-root-cause-help-for-anomalies.md
+│   │   │   ├── 08-feedback-loops.md
+│   │   │   ├── 09-real-time-scoring.md
+│   │   │   ├── 10-runbooks-ownership-and-measuring-business-value-of-alerts.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-backfill-safe-forecast-pipeline.md
+│   │   │   │   ├── 02-alert-quality-and-rca-system.md
+│   │   │   │   ├── 03-forecast-monitoring-dashboard-with-retrain-triggers.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 16-G5-Capstones/
+│   │   │   ├── 01-forecasting-system-for-a-planning-problem.md
+│   │   │   ├── 02-foundation-model-and-global-model-benchmark.md
+│   │   │   ├── 03-anomaly-detection-platform.md
+│   │   │   ├── 04-streaming-changepoint-and-forecast-monitor.md
+│   │   │   ├── 05-g5-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── 06-Personalization_Search_and_Matching/
+│   │   ├── 00-Personalization_Search_and_Matching-Overview/
+│   │   │   ├── 01-g6-scope-and-boundaries-with-stage-5b-and-other-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-dataset-and-tooling-register.md
+│   │   │   ├── 04-evaluation-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g6-ranking-evaluation-and-simulator-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Lexical-Retrieval-and-Relevance-Engineering/
+│   │   │   ├── 01-the-bm25-family.md
+│   │   │   ├── 02-analyzers-in-depth.md
+│   │   │   ├── 03-language-specific-analysis.md
+│   │   │   ├── 04-field-design-and-boosting.md
+│   │   │   ├── 05-query-construction-for-relevance.md
+│   │   │   ├── 06-test-collections.md
+│   │   │   ├── 07-search-metrics-for-judged-data.md
+│   │   │   ├── 08-relevance-tuning-workflow.md
+│   │   │   ├── 09-tooling-for-experiments.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-bm25-and-analyzer-tuning-on-a-test-collection.md
+│   │   │   │   ├── 02-judgment-list-construction-and-agreement.md
+│   │   │   │   ├── 03-indic-search-analyzer-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-Query-Understanding-and-Search-Experience/
+│   │   │   ├── 01-query-log-analysis.md
+│   │   │   ├── 02-spelling-correction.md
+│   │   │   ├── 03-autocomplete-and-query-suggestion.md
+│   │   │   ├── 04-query-classification-and-intent-detection.md
+│   │   │   ├── 05-entity-and-attribute-recognition-in-queries-using-methods-from-g2.md
+│   │   │   ├── 06-query-rewriting-and-expansion.md
+│   │   │   ├── 07-mixed-script-and-transliterated-queries-such-as-hinglish.md
+│   │   │   ├── 08-zero-result-queries-facets-and-filters-and-recovery-strategies.md
+│   │   │   ├── 09-evaluating-query-understanding.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-spell-correction-and-autocomplete-system.md
+│   │   │   │   ├── 02-query-intent-classifier-for-product-search.md
+│   │   │   │   ├── 03-hinglish-query-normalization.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-Dense-Sparse-and-Hybrid-Retrieval-Models/
+│   │   │   ├── 01-dense-retriever-training.md
+│   │   │   ├── 02-negative-mining-and-false-negatives.md
+│   │   │   ├── 03-late-interaction-retrieval.md
+│   │   │   ├── 04-learned-sparse-retrieval.md
+│   │   │   ├── 05-knowledge-distillation-from-cross-encoders-into-retrievers.md
+│   │   │   ├── 06-domain-adaptation-with-synthetic-queries.md
+│   │   │   ├── 07-multilingual-and-indic-retrieval.md
+│   │   │   ├── 08-hybrid-fusion.md
+│   │   │   ├── 09-retrieval-benchmarks.md
+│   │   │   ├── 10-choosing-a-retrieval-stack.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-train-a-dense-retriever-with-hard-negatives.md
+│   │   │   │   ├── 02-retrieval-architecture-bakeoff.md
+│   │   │   │   ├── 03-domain-adaptation-with-synthetic-queries.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-Approximate-Nearest-Neighbor-Systems-at-Scale/
+│   │   │   ├── 01-recall-latency-and-cost.md
+│   │   │   ├── 02-inverted-file-indexes.md
+│   │   │   ├── 03-product-quantization-and-optimized-variants.md
+│   │   │   ├── 04-scalar-and-binary-quantization-and-matryoshka-style-dimension-truncation.md
+│   │   │   ├── 05-disk-based-search.md
+│   │   │   ├── 06-anisotropic-quantization-and-scann-style-methods.md
+│   │   │   ├── 07-filtered-search.md
+│   │   │   ├── 08-sharding-replication-and-index-updates.md
+│   │   │   ├── 09-gpu-search-with-faiss-and-cuvs.md
+│   │   │   ├── 10-benchmarks-and-tooling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ann-index-benchmark-on-your-embeddings.md
+│   │   │   │   ├── 02-filtered-search-failure-study.md
+│   │   │   │   ├── 03-embedding-compression-quality-trade-off.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-Learning-to-Rank-and-Reranking-Systems/
+│   │   │   ├── 01-learning-to-rank-datasets-and-features.md
+│   │   │   ├── 02-lambdamart-with-lightgbm-and-xgboost.md
+│   │   │   ├── 03-neural-listwise-ranking.md
+│   │   │   ├── 04-cross-encoder-rerankers.md
+│   │   │   ├── 05-llm-rerankers.md
+│   │   │   ├── 06-cascade-ranking.md
+│   │   │   ├── 07-multi-objective-ranking.md
+│   │   │   ├── 08-ranking-feature-engineering-and-leakage-in-click-derived-features.md
+│   │   │   ├── 09-evaluating-rankers.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-lambdamart-ltr-on-mslr-or-istella.md
+│   │   │   │   ├── 02-three-stage-search-cascade.md
+│   │   │   │   ├── 03-llm-reranker-cost-quality-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-Click-Data-Counterfactual-Ranking-and-Search-Evaluation/
+│   │   │   ├── 01-what-clicks-mean.md
+│   │   │   ├── 02-click-models.md
+│   │   │   ├── 03-position-bias-estimation.md
+│   │   │   ├── 04-unbiased-learning-to-rank.md
+│   │   │   ├── 05-counterfactual-evaluation-of-rankings.md
+│   │   │   ├── 06-interleaving.md
+│   │   │   ├── 07-online-metrics.md
+│   │   │   ├── 08-llm-based-relevance-judgments.md
+│   │   │   ├── 09-offline-online-gap.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-click-model-and-position-bias-estimation.md
+│   │   │   │   ├── 02-unbiased-ltr-vs-naive-click-training.md
+│   │   │   │   ├── 03-interleaving-vs-ab-sensitivity.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06_Personalization Search and Matching.md
+│   │   ├── 07-Search-Product-Architecture-and-Generated-Answers/
+│   │   │   ├── 01-end-to-end-search-architecture.md
+│   │   │   ├── 02-vertical-and-federated-search.md
+│   │   │   ├── 03-product-search-specifics.md
+│   │   │   ├── 04-enterprise-search.md
+│   │   │   ├── 05-answer-engines.md
+│   │   │   ├── 06-attribution-and-citation-quality-for-generated-answers.md
+│   │   │   ├── 07-evaluating-answer-search-systems.md
+│   │   │   ├── 08-search-cost-model.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-product-search-with-attributes-and-substitutes.md
+│   │   │   │   ├── 02-answer-or-results-decision-policy.md
+│   │   │   │   ├── 03-search-cost-model.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-Industrial-Recommender-Architecture-and-Training-Data/
+│   │   │   ├── 01-multi-stage-architecture.md
+│   │   │   ├── 02-impression-logging.md
+│   │   │   ├── 03-label-definition.md
+│   │   │   ├── 04-negative-sampling-and-unobserved-is-not-negative.md
+│   │   │   ├── 05-time-based-data-construction.md
+│   │   │   ├── 06-id-embeddings-and-the-hashing-trick.md
+│   │   │   ├── 07-feedback-loops-in-training-data.md
+│   │   │   ├── 08-experiment-and-data-flywheel-design.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-recommender-training-data-pipeline.md
+│   │   │   │   ├── 02-negative-sampling-effect-study.md
+│   │   │   │   ├── 03-exposure-bias-demonstration.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-Retrieval-and-Candidate-Generation-for-Recommendations/
+│   │   │   ├── 01-two-tower-training.md
+│   │   │   ├── 02-mixed-and-hard-negative-strategies-and-their-bias.md
+│   │   │   ├── 03-multi-interest-models.md
+│   │   │   ├── 04-item-to-item-retrieval.md
+│   │   │   ├── 05-session-and-sequence-based-candidate-generation.md
+│   │   │   ├── 06-content-based-retrieval-for-new-items-using-the-models-from-g2-and-g3.md
+│   │   │   ├── 07-merging-candidate-sources.md
+│   │   │   ├── 08-serving-retrieval-with-ann-indexes-from-module-04.md
+│   │   │   ├── 09-evaluating-retrieval.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-two-tower-with-logq-correction.md
+│   │   │   │   ├── 02-multi-source-candidate-merging.md
+│   │   │   │   ├── 03-cold-start-item-retrieval-with-content-embeddings.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-CTR-Prediction-and-Multi-Objective-Ranking-Models/
+│   │   │   ├── 01-feature-interactions.md
+│   │   │   ├── 02-wide-and-deep-deepfm-and-dcn-v2.md
+│   │   │   ├── 03-dlrm-style-architectures.md
+│   │   │   ├── 04-user-behavior-sequence-models.md
+│   │   │   ├── 05-multi-task-learning.md
+│   │   │   ├── 06-conversion-modeling-with-sample-selection-bias.md
+│   │   │   ├── 07-calibration-for-ctr-models.md
+│   │   │   ├── 08-combining-objectives.md
+│   │   │   ├── 09-training-with-very-large-embedding-tables.md
+│   │   │   ├── 10-delayed-conversion-feedback-and-label-correction.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ctr-model-zoo-on-criteo-or-avazu.md
+│   │   │   │   ├── 02-multi-task-click-and-conversion-model.md
+│   │   │   │   ├── 03-calibration-and-blending-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-Sequential-Session-Based-and-Generative-Recommendation/
+│   │   │   ├── 01-session-based-baselines.md
+│   │   │   ├── 02-recurrent-and-convolutional-sequence-models.md
+│   │   │   ├── 03-transformer-sequence-models.md
+│   │   │   ├── 04-long-user-histories.md
+│   │   │   ├── 05-generative-recommenders.md
+│   │   │   ├── 06-semantic-ids-and-generative-retrieval.md
+│   │   │   ├── 07-llm-based-sequential-recommendation.md
+│   │   │   ├── 08-evaluation-traps.md
+│   │   │   ├── 09-scaling-behavior.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-sequential-model-comparison-with-honest-baselines.md
+│   │   │   │   ├── 02-sampled-vs-full-metrics-demonstration.md
+│   │   │   │   ├── 03-semantic-id-generative-retrieval-prototype.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Recommender-Evaluation-Rigor-and-Reproducibility/
+│   │   │   ├── 01-why-recommender-progress-is-hard-to-verify.md
+│   │   │   ├── 02-dataset-selection.md
+│   │   │   ├── 03-splitting-protocols.md
+│   │   │   ├── 04-beyond-accuracy-metrics.md
+│   │   │   ├── 05-statistical-testing-for-recommender-comparisons-and-multiple-comparison-problems.md
+│   │   │   ├── 06-counterfactual-evaluation-for-slates.md
+│   │   │   ├── 07-simulators-for-recommender-research-and-their-validity-limits.md
+│   │   │   ├── 08-frameworks-and-tooling.md
+│   │   │   ├── 09-user-studies-and-satisfaction-surveys-alongside-logs.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-baseline-strength-audit.md
+│   │   │   │   ├── 02-slate-off-policy-evaluation-study.md
+│   │   │   │   ├── 03-beyond-accuracy-evaluation-suite.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-Fairness-Diversity-and-Marketplace-Effects/
+│   │   │   ├── 01-whose-interests-count.md
+│   │   │   ├── 02-exposure-fairness.md
+│   │   │   ├── 03-user-side-fairness.md
+│   │   │   ├── 04-popularity-bias-and-its-mitigation.md
+│   │   │   ├── 05-diversity-re-ranking.md
+│   │   │   ├── 06-filter-bubbles-and-feedback-loops.md
+│   │   │   ├── 07-two-sided-marketplace-dynamics.md
+│   │   │   ├── 08-long-term-effects.md
+│   │   │   ├── 09-transparency-and-user-control.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-exposure-fairness-reranker.md
+│   │   │   │   ├── 02-feedback-loop-simulation.md
+│   │   │   │   ├── 03-diversity-reranking-comparison.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-User-Modeling-and-Personalization-Algorithms/
+│   │   │   ├── 01-user-representation-learning.md
+│   │   │   ├── 02-context-aware-personalization.md
+│   │   │   ├── 03-preference-elicitation-and-onboarding.md
+│   │   │   ├── 04-cross-domain-and-transfer-learning-for-personalization.md
+│   │   │   ├── 05-privacy-preserving-personalization.md
+│   │   │   ├── 06-llm-based-personalization.md
+│   │   │   ├── 07-conversational-recommendation.md
+│   │   │   ├── 08-explainable-recommendation.md
+│   │   │   ├── 09-long-term-value-and-satisfaction-as-objectives.md
+│   │   │   ├── 10-research-method.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-onboarding-preference-elicitation-study.md
+│   │   │   │   ├── 02-llm-recommender-evaluation.md
+│   │   │   │   ├── 03-research-reproduction-and-extension.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-Bandits-Counterfactual-Learning-and-RL-for-Personalization/
+│   │   │   ├── 01-contextual-bandits-in-production.md
+│   │   │   ├── 02-slate-and-ranking-bandits.md
+│   │   │   ├── 03-off-policy-learning.md
+│   │   │   ├── 04-learning-from-logged-bandit-feedback-with-propensity-logging-requirements.md
+│   │   │   ├── 05-delayed-and-long-term-rewards-in-personalization.md
+│   │   │   ├── 06-reinforcement-learning-for-recommendation.md
+│   │   │   ├── 07-simulators-and-sim-to-real-gaps-for-recommendation-research.md
+│   │   │   ├── 08-safe-exploration.md
+│   │   │   ├── 09-open-bandit-pipeline-and-experiment-tooling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-contextual-bandit-with-logged-data.md
+│   │   │   │   ├── 02-exploration-budget-study.md
+│   │   │   │   ├── 03-safe-exploration-guardrails.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 16-Matching-Markets-and-Assignment-Foundations/
+│   │   │   ├── 01-matching-problem-types.md
+│   │   │   ├── 02-assignment-problem.md
+│   │   │   ├── 03-stable-matching.md
+│   │   │   ├── 04-capacity-and-fairness-constraints-in-matching.md
+│   │   │   ├── 05-online-and-batched-matching.md
+│   │   │   ├── 06-reciprocal-recommendation.md
+│   │   │   ├── 07-learning-preferences-for-matching.md
+│   │   │   ├── 08-congestion-and-market-thickness.md
+│   │   │   ├── 09-solving-with-or-tools-and-scipy-and-knowing-when-to-hand-over-to-g8-methods.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-dispatch-matching-simulator.md
+│   │   │   │   ├── 02-stable-matching-and-incentives.md
+│   │   │   │   ├── 03-capacity-constrained-assignment.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 17-Job-Candidate-and-Resource-Matching-Systems/
+│   │   │   ├── 01-document-understanding-for-matching.md
+│   │   │   ├── 02-skills-and-taxonomy-normalization.md
+│   │   │   ├── 03-two-sided-scoring.md
+│   │   │   ├── 04-candidate-job-retrieval-and-ranking-pipelines.md
+│   │   │   ├── 05-hiring-specific-fairness-and-legal-considerations.md
+│   │   │   ├── 06-explanations-and-recourse-for-candidates-and-recruiters.md
+│   │   │   ├── 07-request-to-resource-matching.md
+│   │   │   ├── 08-spam-gaming-and-abuse-in-marketplaces.md
+│   │   │   ├── 09-evaluating-matching.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-resume-job-matching-pipeline.md
+│   │   │   │   ├── 02-adverse-impact-audit.md
+│   │   │   │   ├── 03-support-routing-system.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 18-Auctions-Ads-Ranking-and-Budget-Pacing/
+│   │   │   ├── 01-ad-ranking.md
+│   │   │   ├── 02-auction-basics.md
+│   │   │   ├── 03-bid-shading-and-bidding-strategies-in-first-price-settings.md
+│   │   │   ├── 04-budget-pacing-and-delivery-smoothing.md
+│   │   │   ├── 05-calibration-requirements-for-auction-models.md
+│   │   │   ├── 06-bidding-and-allocation-as-constrained-optimization.md
+│   │   │   ├── 07-experimentation-in-ads.md
+│   │   │   ├── 08-brand-safety-policy-and-quality-filters.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-auction-simulator-and-bidding-strategies.md
+│   │   │   │   ├── 02-budget-pacing-controller.md
+│   │   │   │   ├── 03-calibration-impact-on-auction-revenue.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 19-Decision-Systems-Policies-Constraints-and-Human-Review/
+│   │   │   ├── 01-from-score-to-action.md
+│   │   │   ├── 02-policy-layers.md
+│   │   │   ├── 03-predict-then-optimize-in-practice-and-when-decision-focused-learning-is-worth-it.md
+│   │   │   ├── 04-queues-and-capacity.md
+│   │   │   ├── 05-decision-logging-for-later-counterfactual-learning.md
+│   │   │   ├── 06-simulating-policies-before-launch.md
+│   │   │   ├── 07-explaining-and-contesting-decisions.md
+│   │   │   ├── 08-long-term-effects-and-strategic-behavior-of-the-people-being-decided-about.md
+│   │   │   ├── 09-decision-system-failures.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-score-to-decision-policy-with-constraints.md
+│   │   │   │   ├── 02-decision-logging-for-counterfactual-learning.md
+│   │   │   │   ├── 03-strategic-behavior-simulation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 20-Operating-Personalization-Search-and-Matching-Systems/
+│   │   │   ├── 01-latency-budgets-and-caching-for-ranked-results.md
+│   │   │   ├── 02-feature-freshness-and-real-time-user-features.md
+│   │   │   ├── 03-embedding-and-index-versioning.md
+│   │   │   ├── 04-experimentation-platform-requirements.md
+│   │   │   ├── 05-north-star-and-guardrail-metric-design.md
+│   │   │   ├── 06-monitoring-ranking-systems.md
+│   │   │   ├── 07-privacy-consent-and-data-retention-for-behavioral-data-under-the-dpdp-act.md
+│   │   │   ├── 08-incident-handling-for-bad-rankings-and-recommendation-failures.md
+│   │   │   ├── 09-cost-management-for-large-scale-retrieval-and-ranking.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-embedding-and-index-version-rollout.md
+│   │   │   │   ├── 02-ranking-system-monitoring-with-injected-regressions.md
+│   │   │   │   ├── 03-guardrail-metric-design-workshop.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 21-G6-Capstones/
+│   │   │   ├── 01-search-system-from-lexical-to-learned-ranking.md
+│   │   │   ├── 02-recommender-system-with-rigorous-evaluation.md
+│   │   │   ├── 03-matching-and-decision-platform.md
+│   │   │   ├── 04-personalization-research-project.md
+│   │   │   ├── 05-g6-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── 07-Statistical_Reasoning/
+│   │   ├── 00-Statistical_Reasoning-Overview/
+│   │   │   ├── 01-g7-scope-and-boundaries-with-stage-4-5b-and-other-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-dataset-and-tooling-register.md
+│   │   │   ├── 04-evaluation-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g7-probabilistic-and-causal-simulation-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Applied-Statistical-Inference-for-ML-Practitioners/
+│   │   │   ├── 01-multiple-testing.md
+│   │   │   ├── 02-multiplicity-in-ml-work.md
+│   │   │   ├── 03-permutation-and-randomization-tests.md
+│   │   │   ├── 04-nonparametric-tests.md
+│   │   │   ├── 05-robust-and-clustered-standard-errors.md
+│   │   │   ├── 06-multilevel-data-and-mixed-effects-models-in-the-frequentist-framework.md
+│   │   │   ├── 07-model-diagnostics-and-misspecification.md
+│   │   │   ├── 08-researcher-degrees-of-freedom.md
+│   │   │   ├── 09-meta-analysis.md
+│   │   │   ├── 10-frequentist-or-bayesian-reporting.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-multiple-testing-simulation-and-correction.md
+│   │   │   │   ├── 02-clustered-data-analysis.md
+│   │   │   │   ├── 03-p-hacking-demonstration-and-preregistered-analysis.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-Bayesian-Workflow-and-Probabilistic-Programming/
+│   │   │   ├── 01-probabilistic-programming-languages.md
+│   │   │   ├── 02-specifying-models.md
+│   │   │   ├── 03-prior-predictive-checks.md
+│   │   │   ├── 04-mcmc-diagnostics.md
+│   │   │   ├── 05-posterior-predictive-checks.md
+│   │   │   ├── 06-model-comparison.md
+│   │   │   ├── 07-prior-sensitivity-analysis-and-robustness-of-conclusions.md
+│   │   │   ├── 08-reparameterization-for-geometry.md
+│   │   │   ├── 09-the-bayesian-workflow-as-an-iterative-process-and-documenting-it.md
+│   │   │   ├── 10-tooling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-full-bayesian-workflow-on-a-real-dataset.md
+│   │   │   │   ├── 02-prior-sensitivity-study.md
+│   │   │   │   ├── 03-ppl-comparison.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-Hierarchical-and-Multilevel-Bayesian-Models/
+│   │   │   ├── 01-partial-pooling.md
+│   │   │   ├── 02-varying-intercepts-and-slopes-with-correlated-random-effects.md
+│   │   │   ├── 03-hierarchical-bayesian-a-b-testing-and-many-experiment-shrinkage.md
+│   │   │   ├── 04-small-area-estimation-and-multilevel-regression-with-poststratification.md
+│   │   │   ├── 05-bayesian-generalized-linear-models.md
+│   │   │   ├── 06-measurement-error-and-missing-data-models.md
+│   │   │   ├── 07-rating-and-comparison-models.md
+│   │   │   ├── 08-bayesian-survival-and-censored-data-models.md
+│   │   │   ├── 09-checking-hierarchical-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-partial-pooling-for-many-small-groups.md
+│   │   │   │   ├── 02-hierarchical-ab-testing-across-experiments.md
+│   │   │   │   ├── 03-mrp-survey-estimation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-Advanced-Inference-Algorithms-and-Simulation-Based-Inference/
+│   │   │   ├── 01-hamiltonian-monte-carlo-and-nuts.md
+│   │   │   ├── 02-posterior-geometry-pathologies.md
+│   │   │   ├── 03-stochastic-variational-inference-and-automatic-differentiation-vi-with-numpyro-and-pyro.md
+│   │   │   ├── 04-richer-variational-families.md
+│   │   │   ├── 05-laplace-approximations-and-when-they-are-enough.md
+│   │   │   ├── 06-sequential-monte-carlo-and-particle-methods.md
+│   │   │   ├── 07-approximate-bayesian-computation-for-simulator-models.md
+│   │   │   ├── 08-neural-simulation-based-inference.md
+│   │   │   ├── 09-validating-inference.md
+│   │   │   ├── 10-scaling-bayesian-inference.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-nuts-vs-vi-vs-laplace-accuracy-study.md
+│   │   │   │   ├── 02-simulation-based-inference-for-a-simulator.md
+│   │   │   │   ├── 03-funnel-and-reparameterization-lab.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-Gaussian-Processes-and-Bayesian-Optimization-in-Practice/
+│   │   │   ├── 01-kernel-design.md
+│   │   │   ├── 02-hyperparameter-learning-and-the-marginal-likelihood.md
+│   │   │   ├── 03-scalable-gaussian-processes.md
+│   │   │   ├── 04-non-gaussian-likelihoods-and-classification-with-gps.md
+│   │   │   ├── 05-multi-output-and-multi-fidelity-gps.md
+│   │   │   ├── 06-deep-kernel-learning-and-when-it-overfits.md
+│   │   │   ├── 07-bayesian-optimization-in-practice.md
+│   │   │   ├── 08-multi-objective-and-high-dimensional-bayesian-optimization.md
+│   │   │   ├── 09-where-gps-fail.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-gp-kernel-design-on-real-series.md
+│   │   │   │   ├── 02-scalable-gp-vs-gbdt-with-uncertainty.md
+│   │   │   │   ├── 03-bayesian-optimization-for-an-expensive-simulator.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-Neural-Network-and-LLM-Uncertainty/
+│   │   │   ├── 01-aleatoric-and-epistemic-uncertainty-in-deep-regression.md
+│   │   │   ├── 02-monte-carlo-dropout-and-its-limits.md
+│   │   │   ├── 03-deep-ensembles.md
+│   │   │   ├── 04-weight-space-approximations.md
+│   │   │   ├── 05-last-layer-bayesian-methods-and-evidential-approaches-with-their-critiques.md
+│   │   │   ├── 06-selective-prediction.md
+│   │   │   ├── 07-uncertainty-under-dataset-shift.md
+│   │   │   ├── 08-language-model-confidence.md
+│   │   │   ├── 09-semantic-entropy-and-hallucination-detection.md
+│   │   │   ├── 10-calibration-and-abstention-for-llm-systems.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-deep-uncertainty-method-comparison.md
+│   │   │   │   ├── 02-llm-confidence-calibration-study.md
+│   │   │   │   ├── 03-selective-prediction-system.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-Conformal-Prediction-and-Distribution-Free-Guarantees/
+│   │   │   ├── 01-coverage-guarantees-revisited.md
+│   │   │   ├── 02-beyond-split-conformal.md
+│   │   │   ├── 03-classification-sets.md
+│   │   │   ├── 04-class-conditional-and-group-conditional-coverage.md
+│   │   │   ├── 05-weighted-conformal-prediction-under-covariate-shift.md
+│   │   │   ├── 06-conformal-risk-control-for-general-losses.md
+│   │   │   ├── 07-conformal-methods-for-structured-outputs-and-language-models.md
+│   │   │   ├── 08-local-and-adaptive-nonconformity-scores.md
+│   │   │   ├── 09-limits-of-distribution-free-inference.md
+│   │   │   ├── 10-tooling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-conformal-classification-with-group-coverage.md
+│   │   │   │   ├── 02-weighted-conformal-under-shift.md
+│   │   │   │   ├── 03-conformal-risk-control-for-a-business-loss.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07_Statistical Reasoning.md
+│   │   ├── 08-Uncertainty-Evaluation-and-Decision-Making/
+│   │   │   ├── 01-proper-scoring-rules.md
+│   │   │   ├── 02-calibration-metrics-and-their-flaws.md
+│   │   │   ├── 03-sharpness-versus-calibration.md
+│   │   │   ├── 04-coverage-and-width-trade-offs-for-intervals-and-sets.md
+│   │   │   ├── 05-benchmarking-uncertainty-methods-fairly.md
+│   │   │   ├── 06-bayesian-decision-theory.md
+│   │   │   ├── 07-value-of-information.md
+│   │   │   ├── 08-risk-sensitive-decisions.md
+│   │   │   ├── 09-communicating-uncertainty.md
+│   │   │   ├── 10-monitoring-uncertainty-in-production.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-scoring-rule-and-ece-pitfalls-demonstration.md
+│   │   │   │   ├── 02-value-of-information-analysis.md
+│   │   │   │   ├── 03-uncertainty-communication-experiment.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-Latent-Variable-Models-and-Bayesian-Nonparametrics/
+│   │   │   ├── 01-topic-models.md
+│   │   │   ├── 02-poisson-factorization-and-probabilistic-matrix-factorization.md
+│   │   │   ├── 03-dirichlet-process-mixtures-and-the-chinese-restaurant-process.md
+│   │   │   ├── 04-hierarchical-dirichlet-processes-and-choosing-the-number-of-components.md
+│   │   │   ├── 05-bayesian-mixture-models-in-practice-with-scikit-learn-and-pymc.md
+│   │   │   ├── 06-copulas.md
+│   │   │   ├── 07-evaluating-latent-variable-models.md
+│   │   │   ├── 08-identifiability-and-label-switching.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-topic-model-comparison-and-stability.md
+│   │   │   │   ├── 02-dirichlet-process-clustering.md
+│   │   │   │   ├── 03-copula-dependence-modeling.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-Causal-Foundations-Structural-Models-and-Identification/
+│   │   │   ├── 01-structural-causal-models.md
+│   │   │   ├── 02-d-separation-and-conditional-independence-implications.md
+│   │   │   ├── 03-the-do-operator-and-identification.md
+│   │   │   ├── 04-the-do-calculus.md
+│   │   │   ├── 05-mediation.md
+│   │   │   ├── 06-counterfactuals.md
+│   │   │   ├── 07-collider-selection-and-measurement-error-traps-in-practice.md
+│   │   │   ├── 08-target-trial-emulation.md
+│   │   │   ├── 09-invariance-and-distribution-shift.md
+│   │   │   ├── 10-dowhy-workflow.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-identification-exercises-with-dags.md
+│   │   │   │   ├── 02-collider-and-selection-bias-simulation.md
+│   │   │   │   ├── 03-target-trial-emulation-protocol.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-Observational-Estimation-Doubly-Robust-and-Double-ML/
+│   │   │   ├── 01-overlap-and-positivity.md
+│   │   │   ├── 02-balance-diagnostics-and-balancing-methods.md
+│   │   │   ├── 03-augmented-inverse-probability-weighting-and-doubly-robust-estimation.md
+│   │   │   ├── 04-targeted-maximum-likelihood-estimation.md
+│   │   │   ├── 05-double-machine-learning.md
+│   │   │   ├── 06-confidence-intervals-for-ml-based-causal-estimators.md
+│   │   │   ├── 07-bad-controls-and-variable-selection-for-adjustment.md
+│   │   │   ├── 08-negative-controls-and-falsification-tests.md
+│   │   │   ├── 09-sensitivity-analysis-for-unmeasured-confounding.md
+│   │   │   ├── 10-benchmarking-against-randomized-results.md
+│   │   │   ├── 11-tooling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-doubly-robust-vs-naive-vs-ipw-benchmark.md
+│   │   │   │   ├── 02-sensitivity-analysis-report.md
+│   │   │   │   ├── 03-negative-control-falsification-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Heterogeneous-Effects-and-Policy-Learning/
+│   │   │   ├── 01-meta-learners.md
+│   │   │   ├── 02-causal-forests-and-generalized-random-forests.md
+│   │   │   ├── 03-neural-cate-models.md
+│   │   │   ├── 04-honest-estimation-and-confidence-intervals-for-individual-effects.md
+│   │   │   ├── 05-evaluating-cate-models.md
+│   │   │   ├── 06-calibration-of-effect-estimates-and-detecting-spurious-heterogeneity.md
+│   │   │   ├── 07-policy-learning.md
+│   │   │   ├── 08-budget-constrained-and-fairness-constrained-targeting.md
+│   │   │   ├── 09-transportability.md
+│   │   │   ├── 10-interpreting-heterogeneity.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-cate-estimator-benchmark.md
+│   │   │   │   ├── 02-budget-constrained-treatment-policy.md
+│   │   │   │   ├── 03-spurious-heterogeneity-test.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-Quasi-Experiments-and-Panel-Methods/
+│   │   │   ├── 01-two-way-fixed-effects-and-why-staggered-adoption-breaks-it.md
+│   │   │   ├── 02-modern-difference-in-differences-estimators.md
+│   │   │   ├── 03-event-studies.md
+│   │   │   ├── 04-sensitivity-to-parallel-trends-violations.md
+│   │   │   ├── 05-synthetic-control-extensions.md
+│   │   │   ├── 06-regression-discontinuity-in-practice.md
+│   │   │   ├── 07-instrumental-variables-with-machine-learning.md
+│   │   │   ├── 08-interrupted-time-series-and-bayesian-structural-time-series-approaches.md
+│   │   │   ├── 09-placebo-tests-falsification-and-inference-with-few-treated-units.md
+│   │   │   ├── 10-tooling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-staggered-did-failure-and-fix.md
+│   │   │   │   ├── 02-rdd-with-robustness.md
+│   │   │   │   ├── 03-synthetic-control-for-a-policy-or-launch.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-Experimentation-at-Scale-and-Online-Controlled-Experiments/
+│   │   │   ├── 01-randomization-units-and-sample-ratio-mismatch-checks.md
+│   │   │   ├── 02-ratio-metrics-and-the-delta-method.md
+│   │   │   ├── 03-variance-reduction-beyond-cuped.md
+│   │   │   ├── 04-many-metrics-and-many-experiments.md
+│   │   │   ├── 05-interference-and-network-effects.md
+│   │   │   ├── 06-switchback-and-geo-experiments-for-marketplaces-and-operations.md
+│   │   │   ├── 07-two-sided-marketplace-experimentation.md
+│   │   │   ├── 08-long-term-effects.md
+│   │   │   ├── 09-novelty-and-primacy-effects-and-experiment-duration.md
+│   │   │   ├── 10-bayesian-experimentation-and-decision-rules.md
+│   │   │   ├── 11-experiment-platform-architecture-and-organizational-pitfalls.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-experiment-analysis-pipeline-with-srm-checks.md
+│   │   │   │   ├── 02-interference-and-switchback-simulation.md
+│   │   │   │   ├── 03-surrogate-index-long-term-effect-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-Causal-Discovery-and-Causal-Reasoning-with-Unstructured-Data/
+│   │   │   ├── 01-causal-discovery.md
+│   │   │   ├── 02-score-based-and-functional-methods.md
+│   │   │   ├── 03-what-discovery-can-and-cannot-identify.md
+│   │   │   ├── 04-discovery-for-time-series.md
+│   │   │   ├── 05-graph-based-root-cause-analysis-for-systems-and-incidents.md
+│   │   │   ├── 06-text-and-images-in-causal-analysis.md
+│   │   │   ├── 07-adjusting-with-learned-representations.md
+│   │   │   ├── 08-language-models-and-causal-reasoning.md
+│   │   │   ├── 09-tooling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-causal-discovery-benchmark-on-synthetic-and-real-graphs.md
+│   │   │   │   ├── 02-root-cause-analysis-on-a-service-graph.md
+│   │   │   │   ├── 03-text-confounding-adjustment-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 16-Applied-Causal-ML-Projects-and-Communication/
+│   │   │   ├── 01-scoping-causal-questions-with-stakeholders.md
+│   │   │   ├── 02-triangulation.md
+│   │   │   ├── 03-marketing-incrementality.md
+│   │   │   ├── 04-pricing-and-promotion-effects.md
+│   │   │   ├── 05-intervention-policies-for-retention-and-growth.md
+│   │   │   ├── 06-causal-inference-in-health-and-public-policy.md
+│   │   │   ├── 07-writing-causal-analyses.md
+│   │   │   ├── 08-pre-analysis-plans-replication-and-review.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-incrementality-measurement-with-geo-lift.md
+│   │   │   │   ├── 02-pricing-effect-estimation-with-confounding.md
+│   │   │   │   ├── 03-causal-analysis-review-and-replication.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 17-G7-Capstones/
+│   │   │   ├── 01-bayesian-modeling-project-with-full-workflow.md
+│   │   │   ├── 02-uncertainty-quantification-system-for-deployed-models.md
+│   │   │   ├── 03-causal-effect-estimation-and-policy-study.md
+│   │   │   ├── 04-experimentation-platform-and-analysis-toolkit.md
+│   │   │   ├── 05-g7-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── 08-Graphs_and_Optimization/
+│   │   ├── 00-Graphs_and_Optimization-Overview/
+│   │   │   ├── 01-g8-scope-and-boundaries-with-stage-3-5b-and-other-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-dataset-and-tooling-register.md
+│   │   │   ├── 04-evaluation-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g8-graph-and-solver-environment-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Graph-Data-Engineering-and-Graph-Stores/
+│   │   │   ├── 01-deciding-what-is-a-node-and-what-is-an-edge.md
+│   │   │   ├── 02-building-graphs-from-tabular-event-and-document-data.md
+│   │   │   ├── 03-property-graphs-vs-rdf-triples.md
+│   │   │   ├── 04-graph-stores-in-ml-pipelines.md
+│   │   │   ├── 05-graph-processing-engines.md
+│   │   │   ├── 06-heterogeneous-and-multi-relational-schemas.md
+│   │   │   ├── 07-temporal-graph-construction.md
+│   │   │   ├── 08-leakage-in-graph-learning.md
+│   │   │   ├── 09-graph-data-quality.md
+│   │   │   ├── 10-graph-store-selection-and-maintenance-risk.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-transaction-graph-builder-with-quality-checks.md
+│   │   │   │   ├── 02-graph-split-leakage-demonstration.md
+│   │   │   │   ├── 03-graph-engine-scale-benchmark.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-Graph-Analytics-and-Network-Science/
+│   │   │   ├── 01-centrality-measures.md
+│   │   │   ├── 02-pagerank-and-personalized-pagerank.md
+│   │   │   ├── 03-community-detection.md
+│   │   │   ├── 04-label-propagation-and-spectral-clustering-on-graphs.md
+│   │   │   ├── 05-structural-features.md
+│   │   │   ├── 06-graph-similarity-and-kernels.md
+│   │   │   ├── 07-random-graph-models.md
+│   │   │   ├── 08-diffusion-and-influence-on-networks.md
+│   │   │   ├── 09-evaluating-communities-and-centralities-without-ground-truth.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-community-detection-comparison-with-ground-truth.md
+│   │   │   │   ├── 02-graph-features-for-gbdt.md
+│   │   │   │   ├── 03-influence-and-cascade-simulation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-Graph-Neural-Network-Architectures/
+│   │   │   ├── 01-the-message-passing-framework.md
+│   │   │   ├── 02-graph-convolutional-networks.md
+│   │   │   ├── 03-graphsage.md
+│   │   │   ├── 04-graph-attention-networks.md
+│   │   │   ├── 05-graph-isomorphism-networks-and-expressive-power-bounded-by-the-weisfeiler-lehman-test.md
+│   │   │   ├── 06-over-smoothing-and-over-squashing.md
+│   │   │   ├── 07-positional-and-structural-encodings.md
+│   │   │   ├── 08-graph-transformers.md
+│   │   │   ├── 09-heterophily.md
+│   │   │   ├── 10-implementation-with-pytorch-geometric-and-dgl-and-library-maintenance-checks.md
+│   │   │   ├── 11-benchmarking-pitfalls.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-gnn-from-scratch-then-library.md
+│   │   │   │   ├── 02-gnn-benchmark-with-strong-baselines.md
+│   │   │   │   ├── 03-over-smoothing-and-depth-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-Scalable-and-Temporal-Graph-Learning/
+│   │   │   ├── 01-why-full-batch-gnn-training-fails-at-scale.md
+│   │   │   ├── 02-sampling-based-training.md
+│   │   │   ├── 03-precomputation-methods.md
+│   │   │   ├── 04-graph-partitioning-and-distributed-gnn-training.md
+│   │   │   ├── 05-gpu-graph-processing-and-memory-management.md
+│   │   │   ├── 06-temporal-graphs.md
+│   │   │   ├── 07-dynamic-link-prediction-evaluation.md
+│   │   │   ├── 08-streaming-graph-updates-and-online-embedding-refresh.md
+│   │   │   ├── 09-serving-gnn-predictions.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-sampling-vs-full-batch-on-ogbn.md
+│   │   │   │   ├── 02-temporal-link-prediction-with-honest-evaluation.md
+│   │   │   │   ├── 03-gnn-inference-service.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-Knowledge-Graphs-Link-Prediction-and-Heterogeneous-Graphs/
+│   │   │   ├── 01-knowledge-graph-embeddings.md
+│   │   │   ├── 02-knowledge-graph-completion-evaluation.md
+│   │   │   ├── 03-relational-gnns.md
+│   │   │   ├── 04-heterogeneous-graph-networks.md
+│   │   │   ├── 05-constructing-knowledge-graphs-from-text-using-extraction-models-from-g2-and-language-models.md
+│   │   │   ├── 06-entity-alignment-and-merging-graphs-from-several-sources.md
+│   │   │   ├── 07-ontologies-and-querying.md
+│   │   │   ├── 08-graph-based-retrieval-augmented-generation.md
+│   │   │   ├── 09-rules-reasoning-and-combining-symbolic-and-neural-methods.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-kg-completion-benchmark.md
+│   │   │   │   ├── 02-kg-from-documents-pipeline.md
+│   │   │   │   ├── 03-graph-rag-vs-plain-rag.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-Graph-Applications-Fraud-Rings-Anomalies-and-Recommenders/
+│   │   │   ├── 01-fraud-ring-and-collusion-detection.md
+│   │   │   ├── 02-graph-anomaly-detection.md
+│   │   │   ├── 03-camouflage-and-adversarial-behavior-in-graph-fraud.md
+│   │   │   ├── 04-social-network-analysis.md
+│   │   │   ├── 05-graph-recommenders.md
+│   │   │   ├── 06-spatio-temporal-graph-forecasting.md
+│   │   │   ├── 07-molecular-and-scientific-graphs.md
+│   │   │   ├── 08-supply-chain-and-infrastructure-networks.md
+│   │   │   ├── 09-choosing-between-a-graph-model-and-a-feature-engineered-tabular-model.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-graph-fraud-detection-benchmark.md
+│   │   │   │   ├── 02-graph-recommender-vs-simple-baselines.md
+│   │   │   │   ├── 03-molecular-property-prediction.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-Graph-Self-Supervision-Explanation-and-Graph-Foundation-Models/
+│   │   │   ├── 01-graph-self-supervision.md
+│   │   │   ├── 02-masked-graph-autoencoders.md
+│   │   │   ├── 03-pretraining-on-molecules-and-transfer-across-graphs.md
+│   │   │   ├── 04-text-attributed-graphs.md
+│   │   │   ├── 05-graph-foundation-models.md
+│   │   │   ├── 06-explaining-gnn-predictions.md
+│   │   │   ├── 07-robustness.md
+│   │   │   ├── 08-fairness-and-privacy-in-graph-learning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-graph-self-supervised-pretraining-study.md
+│   │   │   │   ├── 02-lm-plus-gnn-on-text-attributed-graphs.md
+│   │   │   │   ├── 03-gnn-explanation-reliability-test.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-Optimization-Modeling-Linear-and-Integer-Programming/
+│   │   │   ├── 01-modeling-language.md
+│   │   │   ├── 02-linear-programming.md
+│   │   │   ├── 03-duality-in-practice.md
+│   │   │   ├── 04-mixed-integer-modeling.md
+│   │   │   ├── 05-classic-formulations-as-integer-programs.md
+│   │   │   ├── 06-network-flow-formulations.md
+│   │   │   ├── 07-piecewise-linear-and-nonconvex-modeling-tricks.md
+│   │   │   ├── 08-branch-and-bound-and-cutting-planes.md
+│   │   │   ├── 09-solver-tooling.md
+│   │   │   ├── 10-debugging-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-formulation-workbook-ten-classic-problems.md
+│   │   │   │   ├── 02-model-debugging-clinic.md
+│   │   │   │   ├── 03-sensitivity-analysis-for-a-business-plan.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08_Graphs and Optimization.md
+│   │   ├── 09-Convex-and-Nonlinear-Optimization-in-Practice/
+│   │   │   ├── 01-disciplined-convex-programming-with-cvxpy.md
+│   │   │   ├── 02-quadratic-programming.md
+│   │   │   ├── 03-second-order-cone-and-semidefinite-programming-in-practice.md
+│   │   │   ├── 04-solver-choice-and-settings.md
+│   │   │   ├── 05-nonlinear-programming-with-ipopt-through-pyomo-or-casadi.md
+│   │   │   ├── 06-derivative-free-and-black-box-optimization.md
+│   │   │   ├── 07-constraint-handling-and-reformulation.md
+│   │   │   ├── 08-differentiable-optimization-layers.md
+│   │   │   ├── 09-numerical-issues.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-portfolio-and-allocation-with-cvxpy.md
+│   │   │   │   ├── 02-solver-comparison-on-convex-problems.md
+│   │   │   │   ├── 03-black-box-optimization-comparison.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-Combinatorial-Optimization-Routing-and-Scheduling/
+│   │   │   ├── 01-routing-problems.md
+│   │   │   ├── 02-routing-with-or-tools-and-pyvrp.md
+│   │   │   ├── 03-local-search.md
+│   │   │   ├── 04-metaheuristics.md
+│   │   │   ├── 05-constraint-programming-with-cp-sat.md
+│   │   │   ├── 06-job-shop-and-workforce-scheduling.md
+│   │   │   ├── 07-bin-packing-and-cutting-stock.md
+│   │   │   ├── 08-benchmark-instance-libraries.md
+│   │   │   ├── 09-exact-vs-heuristic.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-vrp-solver-comparison-on-benchmark-instances.md
+│   │   │   │   ├── 02-shift-scheduling-with-cp-sat.md
+│   │   │   │   ├── 03-metaheuristic-vs-exact-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-Optimization-Under-Uncertainty/
+│   │   │   ├── 01-stochastic-programming.md
+│   │   │   ├── 02-sample-average-approximation-and-the-number-of-scenarios-needed.md
+│   │   │   ├── 03-robust-optimization.md
+│   │   │   ├── 04-chance-constraints-and-their-approximations.md
+│   │   │   ├── 05-distributionally-robust-optimization-introduction.md
+│   │   │   ├── 06-multi-period-planning-and-rolling-horizon-re-optimization.md
+│   │   │   ├── 07-inventory-models-under-demand-uncertainty-using-forecasts-from-g5.md
+│   │   │   ├── 08-simulation-optimization.md
+│   │   │   ├── 09-evaluating-plans-under-uncertainty.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-two-stage-stochastic-vs-deterministic-planning.md
+│   │   │   │   ├── 02-scenario-count-study.md
+│   │   │   │   ├── 03-rolling-horizon-replanning-simulation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Predict-then-Optimize-and-Learning-to-Optimize/
+│   │   │   ├── 01-predict-then-optimize-pipelines-and-how-prediction-error-becomes-decision-regret.md
+│   │   │   ├── 02-decision-focused-learning.md
+│   │   │   ├── 03-implicit-differentiation-through-optimization-problems.md
+│   │   │   ├── 04-regret-as-the-evaluation-metric-and-comparison-with-prediction-accuracy.md
+│   │   │   ├── 05-surrogate-models-for-expensive-simulations.md
+│   │   │   ├── 06-neural-combinatorial-optimization.md
+│   │   │   ├── 07-machine-learning-inside-solvers.md
+│   │   │   ├── 08-graph-neural-networks-for-combinatorial-problems-using-the-models-from-modules-03-to-05.md
+│   │   │   ├── 09-fair-comparison-with-strong-solvers.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-two-stage-vs-decision-focused-learning.md
+│   │   │   │   ├── 02-learned-heuristic-vs-solver-benchmark.md
+│   │   │   │   ├── 03-warm-start-and-solver-acceleration.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-Operations-Applications-Logistics-Supply-Chain-and-Resource-Allocation/
+│   │   │   ├── 01-supply-chain-network-design-and-facility-location.md
+│   │   │   ├── 02-inventory-routing-and-replenishment-planning.md
+│   │   │   ├── 03-last-mile-delivery.md
+│   │   │   ├── 04-pricing-and-revenue-management-under-capacity-constraints.md
+│   │   │   ├── 05-assortment-and-promotion-planning-with-constraints.md
+│   │   │   ├── 06-workforce-and-fleet-scheduling.md
+│   │   │   ├── 07-energy-dispatch-and-unit-commitment.md
+│   │   │   ├── 08-cloud-and-cluster-resource-allocation.md
+│   │   │   ├── 09-case-study-method.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-last-mile-routing-with-real-constraints.md
+│   │   │   │   ├── 02-network-design-case-study.md
+│   │   │   │   ├── 03-dynamic-pricing-under-capacity.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-Optimization-Systems-Engineering-and-Deployment/
+│   │   │   ├── 01-optimization-pipelines.md
+│   │   │   ├── 02-solver-performance.md
+│   │   │   ├── 03-anytime-behavior-and-fallback-solutions-when-time-runs-out.md
+│   │   │   ├── 04-decomposition.md
+│   │   │   ├── 05-testing-optimization-code.md
+│   │   │   ├── 06-explaining-solutions.md
+│   │   │   ├── 07-deployment-patterns.md
+│   │   │   ├── 08-human-override-and-planner-workflows.md
+│   │   │   ├── 09-monitoring.md
+│   │   │   ├── 10-licensing-and-cost.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-optimization-service-with-fallbacks.md
+│   │   │   │   ├── 02-optimization-regression-test-suite.md
+│   │   │   │   ├── 03-licensing-and-solver-selection-review.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-G8-Capstones/
+│   │   │   ├── 01-graph-learning-system-for-a-real-network.md
+│   │   │   ├── 02-knowledge-graph-and-graph-rag-application.md
+│   │   │   ├── 03-operations-optimization-platform.md
+│   │   │   ├── 04-predict-and-optimize-decision-system.md
+│   │   │   ├── 05-g8-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── 09-Industry_Domain_ML/
+│   │   ├── 00-Industry_Domain_ML-Overview/
+│   │   │   ├── 01-g9-scope-and-boundaries-with-earlier-stages-and-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-dataset-and-tooling-register.md
+│   │   │   ├── 04-evaluation-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g9-domain-data-register-and-validation-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Fraud-and-Financial-Crime-Detection-Systems/
+│   │   │   ├── 01-fraud-taxonomy.md
+│   │   │   ├── 02-label-delay-and-label-bias.md
+│   │   │   ├── 03-adversarial-adaptation.md
+│   │   │   ├── 04-behavioral-and-device-features.md
+│   │   │   ├── 05-rules-plus-models.md
+│   │   │   ├── 06-real-time-decision-constraints.md
+│   │   │   ├── 07-case-management.md
+│   │   │   ├── 08-anti-money-laundering.md
+│   │   │   ├── 09-sanctions-and-watchlist-screening.md
+│   │   │   ├── 10-payment-rail-specifics-for-india.md
+│   │   │   ├── 11-evaluating-under-delay.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-delayed-label-fraud-model-with-maturation-windows.md
+│   │   │   │   ├── 02-aml-transaction-monitoring-triage.md
+│   │   │   │   ├── 03-name-matching-for-sanctions-screening.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-Credit-Risk-and-Lending-ML/
+│   │   │   ├── 01-credit-risk-components.md
+│   │   │   ├── 02-expected-credit-loss-and-provisioning-concepts-under-ifrs-9-and-similar-standards.md
+│   │   │   ├── 03-application-vs-behavioral-scoring-and-the-lending-lifecycle.md
+│   │   │   ├── 04-thin-file-and-alternative-data-borrowers.md
+│   │   │   ├── 05-loss-given-default-and-exposure-modeling-with-censored-and-long-horizon-outcomes.md
+│   │   │   ├── 06-vintage-and-cohort-analysis.md
+│   │   │   ├── 07-backtesting-and-monitoring-credit-models.md
+│   │   │   ├── 08-stress-testing-and-macro-scenarios-for-portfolios.md
+│   │   │   ├── 09-collections-and-early-warning-models.md
+│   │   │   ├── 10-fair-lending-and-explainability-obligations-with-india-s-digital-lending-rules-to-be-checked-in-primary-sources.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-pd-model-with-vintage-and-calibration-analysis.md
+│   │   │   │   ├── 02-loss-given-default-and-ecl-estimation.md
+│   │   │   │   ├── 03-credit-model-stress-test.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-Model-Risk-Management-and-Regulated-Model-Governance/
+│   │   │   ├── 01-model-risk.md
+│   │   │   ├── 02-model-lifecycle-governance.md
+│   │   │   ├── 03-independent-validation.md
+│   │   │   ├── 04-ongoing-monitoring.md
+│   │   │   ├── 05-documentation-standards.md
+│   │   │   ├── 06-challenger-models-and-benchmarking-as-validation-tools.md
+│   │   │   ├── 07-ai-specific-governance-frameworks.md
+│   │   │   ├── 08-explainability-and-adverse-decision-communication-in-regulated-settings.md
+│   │   │   ├── 09-third-party-and-vendor-model-risk.md
+│   │   │   ├── 10-incident-reporting-and-audit-trails.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-model-validation-report-for-your-own-credit-model.md
+│   │   │   │   ├── 02-model-inventory-and-tiering-system.md
+│   │   │   │   ├── 03-governance-gap-analysis-against-free-ai.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-Financial-Time-Series-and-Market-Data-ML/
+│   │   │   ├── 01-market-data-structure.md
+│   │   │   ├── 02-information-driven-bars-and-sampling.md
+│   │   │   ├── 03-labeling.md
+│   │   │   ├── 04-stationarity-with-memory.md
+│   │   │   ├── 05-backtest-overfitting.md
+│   │   │   ├── 06-purged-and-embargoed-cross-validation-for-overlapping-labels.md
+│   │   │   ├── 07-transaction-costs-slippage-and-capacity.md
+│   │   │   ├── 08-factor-models-and-portfolio-construction-with-shrinkage-covariance-estimates.md
+│   │   │   ├── 09-risk-measures.md
+│   │   │   ├── 10-market-regimes-and-non-stationarity.md
+│   │   │   ├── 11-indian-market-context.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-backtest-overfitting-demonstration.md
+│   │   │   │   ├── 02-triple-barrier-labeling-and-purged-cv-pipeline.md
+│   │   │   │   ├── 03-factor-model-and-risk-report.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-Insurance-Pricing-and-Quantitative-Risk-Models/
+│   │   │   ├── 01-insurance-data-and-exposure.md
+│   │   │   ├── 02-frequency-severity-and-pure-premium-modeling-with-glms-and-gradient-boosting.md
+│   │   │   ├── 03-claims-development-and-reserving.md
+│   │   │   ├── 04-telematics-and-usage-based-pricing-features.md
+│   │   │   ├── 05-pricing-governance.md
+│   │   │   ├── 06-claims-triage-and-fraud-signals-in-insurance.md
+│   │   │   ├── 07-catastrophe-and-tail-risk.md
+│   │   │   ├── 08-portfolio-risk-aggregation-and-dependence-with-copulas-from-g7.md
+│   │   │   ├── 09-evaluating-pricing-models.md
+│   │   │   ├── 10-insurance-regulation-in-india.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-frequency-severity-pricing-model.md
+│   │   │   │   ├── 02-loss-reserving-with-triangles.md
+│   │   │   │   ├── 03-tail-risk-with-evt.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-Geospatial-Data-Foundations/
+│   │   │   ├── 01-coordinate-reference-systems-and-projections.md
+│   │   │   ├── 02-vector-data.md
+│   │   │   ├── 03-spatial-joins-indexes-and-the-r-tree.md
+│   │   │   ├── 04-discrete-global-grids.md
+│   │   │   ├── 05-postgis-basics.md
+│   │   │   ├── 06-raster-data.md
+│   │   │   ├── 07-catalogs-and-access.md
+│   │   │   ├── 08-geocoding-and-address-handling.md
+│   │   │   ├── 09-gps-traces.md
+│   │   │   ├── 10-spatial-data-quality.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-projection-and-area-error-audit.md
+│   │   │   │   ├── 02-h3-aggregation-and-spatial-join-pipeline.md
+│   │   │   │   ├── 03-address-geocoding-quality-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-Spatial-Statistics-and-Spatial-Machine-Learning/
+│   │   │   ├── 01-spatial-autocorrelation.md
+│   │   │   ├── 02-why-random-cross-validation-fails-on-spatial-data-and-spatial-block-validation.md
+│   │   │   ├── 03-geographically-weighted-regression-and-spatial-lag-and-error-models.md
+│   │   │   ├── 04-kriging-and-geostatistics-as-spatial-gaussian-processes.md
+│   │   │   ├── 05-hotspot-analysis-and-kernel-density-estimation.md
+│   │   │   ├── 06-spatial-feature-engineering.md
+│   │   │   ├── 07-location-intelligence.md
+│   │   │   ├── 08-mobility-data.md
+│   │   │   ├── 09-evaluating-spatial-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-spatial-cv-vs-random-cv-leakage-study.md
+│   │   │   │   ├── 02-site-selection-model.md
+│   │   │   │   ├── 03-kriging-vs-ml-interpolation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-Remote-Sensing-and-Earth-Observation-ML/
+│   │   │   ├── 01-satellite-sensors-and-products.md
+│   │   │   ├── 02-preprocessing.md
+│   │   │   ├── 03-spectral-indices.md
+│   │   │   ├── 04-scene-classification-and-land-cover-segmentation-with-torchgeo.md
+│   │   │   ├── 05-change-detection-and-image-time-series.md
+│   │   │   ├── 06-synthetic-aperture-radar.md
+│   │   │   ├── 07-geospatial-foundation-models.md
+│   │   │   ├── 08-labels-for-earth-observation.md
+│   │   │   ├── 09-domain-shift-across-regions-seasons-and-sensors.md
+│   │   │   ├── 10-applications-with-indian-relevance.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-crop-type-mapping-from-time-series-imagery.md
+│   │   │   │   ├── 02-flood-mapping-with-sar.md
+│   │   │   │   ├── 03-geospatial-foundation-model-evaluation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-Clinical-Data-and-Healthcare-ML-Foundations/
+│   │   │   ├── 01-healthcare-data-landscape.md
+│   │   │   ├── 02-medical-coding-systems.md
+│   │   │   ├── 03-interoperability.md
+│   │   │   ├── 04-india-s-digital-health-context.md
+│   │   │   ├── 05-de-identification-and-privacy.md
+│   │   │   ├── 06-defining-cohorts-and-labels.md
+│   │   │   ├── 07-irregular-and-informative-measurement.md
+│   │   │   ├── 08-healthcare-specific-leakage.md
+│   │   │   ├── 09-access-and-ethics.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-omop-style-cohort-and-label-pipeline.md
+│   │   │   │   ├── 02-coding-system-mapping-exercise.md
+│   │   │   │   ├── 03-deidentification-risk-assessment.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09_Industry Domain ML.md
+│   │   ├── 10-Clinical-Prediction-and-Decision-Support-Models/
+│   │   │   ├── 01-clinical-prediction-targets.md
+│   │   │   ├── 02-reporting-and-bias-standards.md
+│   │   │   ├── 03-time-aware-design.md
+│   │   │   ├── 04-decision-curve-analysis.md
+│   │   │   ├── 05-external-and-temporal-validation.md
+│   │   │   ├── 06-calibration-drift-and-updating-models.md
+│   │   │   ├── 07-subgroup-performance-and-equity-checks-across-patient-groups.md
+│   │   │   ├── 08-alerting-and-workflow.md
+│   │   │   ├── 09-case-study.md
+│   │   │   ├── 10-uncertainty-and-abstention-for-clinical-use-using-methods-from-g7.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-sepsis-early-warning-with-clinical-validation.md
+│   │   │   │   ├── 02-tripod-ai-and-probast-self-audit.md
+│   │   │   │   ├── 03-calibration-drift-and-model-updating-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-Medical-Imaging-and-Biosignal-ML/
+│   │   │   ├── 01-medical-image-formats-and-handling.md
+│   │   │   ├── 02-modalities.md
+│   │   │   ├── 03-annotation-in-medicine.md
+│   │   │   ├── 04-3d-and-volumetric-segmentation.md
+│   │   │   ├── 05-whole-slide-pathology.md
+│   │   │   ├── 06-medical-foundation-models.md
+│   │   │   ├── 07-biosignals.md
+│   │   │   ├── 08-shortcut-learning-in-medical-imaging.md
+│   │   │   ├── 09-evaluation.md
+│   │   │   ├── 10-explainability-limits-and-failure-analysis-for-medical-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-chest-xray-classification-with-shortcut-audit.md
+│   │   │   │   ├── 02-volumetric-segmentation-with-nnu-net.md
+│   │   │   │   ├── 03-ecg-classification-with-patient-level-evaluation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Biomedical-and-Life-Science-ML/
+│   │   │   ├── 01-biology-for-ml-engineers.md
+│   │   │   ├── 02-protein-ml.md
+│   │   │   ├── 03-drug-discovery-pipeline.md
+│   │   │   ├── 04-realistic-evaluation-in-drug-discovery.md
+│   │   │   ├── 05-generative-chemistry.md
+│   │   │   ├── 06-omics-data.md
+│   │   │   ├── 07-biomedical-text-mining.md
+│   │   │   ├── 08-clinical-trial-ml.md
+│   │   │   ├── 09-biostatistics-essentials.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-admet-prediction-with-honest-splits.md
+│   │   │   │   ├── 02-batch-effect-detection-in-omics.md
+│   │   │   │   ├── 03-biomedical-literature-mining-pipeline.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-Healthcare-Regulation-Safety-and-Deployment/
+│   │   │   ├── 01-software-as-a-medical-device.md
+│   │   │   ├── 02-india-s-medical-device-rules-and-software-guidance-to-be-checked-in-primary-sources.md
+│   │   │   ├── 03-united-states-and-european-frameworks.md
+│   │   │   ├── 04-icmr-ethical-guidance-for-ai-in-health-and-ethics-committee-review.md
+│   │   │   ├── 05-evidence-generation.md
+│   │   │   ├── 06-reporting-guidelines.md
+│   │   │   ├── 07-safety-engineering.md
+│   │   │   ├── 08-post-market-monitoring-and-updates.md
+│   │   │   ├── 09-equity.md
+│   │   │   ├── 10-privacy-security-and-consent-in-clinical-deployment.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-regulatory-classification-and-evidence-plan.md
+│   │   │   │   ├── 02-hazard-analysis-for-a-clinical-model.md
+│   │   │   │   ├── 03-silent-trial-protocol-and-monitoring-plan.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-Scientific-ML-Surrogates-and-Physics-Informed-Learning/
+│   │   │   ├── 01-when-ml-helps-in-science.md
+│   │   │   ├── 02-scientific-data-formats.md
+│   │   │   ├── 03-surrogate-modeling-of-expensive-simulators-with-sampling-design-and-uncertainty-from-g7.md
+│   │   │   ├── 04-physics-informed-neural-networks.md
+│   │   │   ├── 05-neural-operators.md
+│   │   │   ├── 06-evaluating-scientific-surrogates.md
+│   │   │   ├── 07-equation-discovery.md
+│   │   │   ├── 08-differentiable-simulation-with-jax.md
+│   │   │   ├── 09-weather-and-climate-ml.md
+│   │   │   ├── 10-data-assimilation-and-its-link-to-the-kalman-filtering-of-g5.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-pinn-vs-numerical-solver-benchmark.md
+│   │   │   │   ├── 02-neural-operator-extrapolation-study.md
+│   │   │   │   ├── 03-equation-discovery-from-noisy-data.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-Molecular-Materials-and-Simulation-ML/
+│   │   │   ├── 01-representing-atoms-and-materials.md
+│   │   │   ├── 02-symmetry-and-equivariance.md
+│   │   │   ├── 03-machine-learned-interatomic-potentials.md
+│   │   │   ├── 04-molecular-dynamics-essentials-for-ml-users.md
+│   │   │   ├── 05-materials-property-prediction.md
+│   │   │   ├── 06-datasets-and-leakage-in-atomistic-ml.md
+│   │   │   ├── 07-active-learning-and-bayesian-optimization-loops-for-discovery-using-g7.md
+│   │   │   ├── 08-generative-models-for-molecules-and-materials-and-their-validation.md
+│   │   │   ├── 09-reproducibility-and-baselines-in-scientific-ml.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-equivariant-model-vs-descriptor-baseline.md
+│   │   │   │   ├── 02-materials-property-benchmark.md
+│   │   │   │   ├── 03-active-learning-for-discovery.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 16-Industrial-Sensor-Data-and-Condition-Monitoring/
+│   │   │   ├── 01-industrial-data-sources.md
+│   │   │   ├── 02-vibration-analysis.md
+│   │   │   ├── 03-temperature-current-pressure-and-acoustic-signals-as-condition-indicators.md
+│   │   │   ├── 04-sensor-data-quality.md
+│   │   │   ├── 05-operating-condition-normalization.md
+│   │   │   ├── 06-failure-labels-from-maintenance-logs-and-work-orders.md
+│   │   │   ├── 07-health-indicators.md
+│   │   │   ├── 08-digital-twins.md
+│   │   │   ├── 09-data-collection-design-for-new-monitoring-programs.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-bearing-vibration-feature-engineering.md
+│   │   │   │   ├── 02-sensor-data-quality-pipeline.md
+│   │   │   │   ├── 03-maintenance-log-label-extraction.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 17-Failure-Prediction-Remaining-Useful-Life-and-Maintenance-Optimization/
+│   │   │   ├── 01-problem-forms.md
+│   │   │   ├── 02-degradation-models.md
+│   │   │   ├── 03-deep-learning-for-remaining-useful-life-and-the-pitfalls-of-common-benchmark-protocols.md
+│   │   │   ├── 04-failure-mode-classification-and-root-cause.md
+│   │   │   ├── 05-alarm-design-and-management.md
+│   │   │   ├── 06-maintenance-policies.md
+│   │   │   ├── 07-spare-parts-planning-with-intermittent-demand-methods-from-g5.md
+│   │   │   ├── 08-rare-failures.md
+│   │   │   ├── 09-business-value.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-rul-on-c-mapss-with-honest-protocol.md
+│   │   │   │   ├── 02-condition-based-maintenance-cost-simulation.md
+│   │   │   │   ├── 03-hard-drive-failure-prediction.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 18-Manufacturing-Process-Quality-and-Optimization-ML/
+│   │   │   ├── 01-process-data-structure.md
+│   │   │   ├── 02-soft-sensors-and-virtual-metrology.md
+│   │   │   ├── 03-yield-and-defect-prediction-under-high-dimensionality-and-few-failures.md
+│   │   │   ├── 04-design-of-experiments-and-response-surface-methods-combined-with-bayesian-optimization.md
+│   │   │   ├── 05-recipe-and-setpoint-optimization-with-constraints.md
+│   │   │   ├── 06-wafer-map-and-defect-pattern-classification.md
+│   │   │   ├── 07-root-cause-analysis-in-processes-using-causal-tools-from-g7.md
+│   │   │   ├── 08-energy-and-resource-efficiency-optimization.md
+│   │   │   ├── 09-deploying-models-on-the-shop-floor.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-semiconductor-yield-prediction-on-secom.md
+│   │   │   │   ├── 02-process-fault-detection-on-tennessee-eastman.md
+│   │   │   │   ├── 03-wafer-map-defect-classification.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 19-Domain-Project-Delivery-and-Cross-Domain-Practice/
+│   │   │   ├── 01-working-with-domain-experts.md
+│   │   │   ├── 02-validation-ladder.md
+│   │   │   ├── 03-domain-specific-metrics.md
+│   │   │   ├── 04-data-access-contracts-and-sharing-under-confidentiality.md
+│   │   │   ├── 05-learning-from-small-noisy-and-proprietary-datasets.md
+│   │   │   ├── 06-safety-cases-and-failure-mode-analysis-for-ml-systems-in-regulated-domains.md
+│   │   │   ├── 07-documentation-for-audits-across-finance-healthcare-and-industry.md
+│   │   │   ├── 08-change-management.md
+│   │   │   ├── 09-choosing-a-first-domain.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-expert-elicitation-and-labeling-protocol.md
+│   │   │   │   ├── 02-validation-ladder-plan.md
+│   │   │   │   ├── 03-domain-choice-memo.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 20-G9-Capstones/
+│   │   │   ├── 01-financial-risk-decision-platform.md
+│   │   │   ├── 02-clinical-ai-study-with-external-validation.md
+│   │   │   ├── 03-geospatial-earth-observation-system.md
+│   │   │   ├── 04-industrial-condition-monitoring-and-maintenance-system.md
+│   │   │   ├── 05-scientific-ml-reproduction-study.md
+│   │   │   ├── 06-g9-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   └── 14-ML_Research/
+│       ├── 00-ML_Research-Overview/
+│       │   ├── 01-g14-scope-and-boundaries-with-stage-5c-and-other-groups.md
+│       │   ├── 02-prerequisite-map-from-the-roadmap.md
+│       │   ├── 03-research-tooling-and-source-register.md
+│       │   ├── 04-research-reporting-and-integrity-standards.md
+│       │   ├── 05-completion-gate.md
+│       │   ├── Projects/
+│       │   │   ├── 01-g14-research-notebook-and-reproducibility-bootstrap.md
+│       │   │   └── README.md
+│       │   ├── README.md
+│       │   └── learning-plan.md
+│       ├── 01-Research-Foundations-Problem-Selection-and-Literature-Strategy/
+│       │   ├── 01-what-ml-research-is.md
+│       │   ├── 02-choosing-problems.md
+│       │   ├── 03-turning-an-interest-into-a-research-question-and-a-falsifiable-hypothesis.md
+│       │   ├── 04-literature-search.md
+│       │   ├── 05-systematic-literature-review.md
+│       │   ├── 06-tracking-the-state-of-the-art-honestly.md
+│       │   ├── 07-reading-critically-for-weaknesses.md
+│       │   ├── 08-reference-and-note-management.md
+│       │   ├── 09-writing-a-research-proposal.md
+│       │   ├── 10-negative-and-null-results.md
+│       │   ├── Projects/
+│       │   │   ├── 01-systematic-review-of-a-narrow-topic.md
+│       │   │   ├── 02-claim-tracking-and-state-of-the-art-audit.md
+│       │   │   ├── 03-research-proposal-with-risk-analysis.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 02-Experimental-Methodology-and-Research-Engineering/
+│       │   ├── 01-from-hypothesis-to-experiment.md
+│       │   ├── 02-baselines.md
+│       │   ├── 03-ablation-design.md
+│       │   ├── 04-research-debugging.md
+│       │   ├── 05-proxy-tasks-and-small-scale-experiments.md
+│       │   ├── 06-sweeps-and-compute-budgeting.md
+│       │   ├── 07-research-code-structure.md
+│       │   ├── 08-research-logbooks.md
+│       │   ├── 09-analyzing-results.md
+│       │   ├── 10-scaling-up-checks.md
+│       │   ├── Projects/
+│       │   │   ├── 01-ablation-and-baseline-fairness-study.md
+│       │   │   ├── 02-silent-bug-catalog-for-research-code.md
+│       │   │   ├── 03-small-scale-transfer-experiment.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 03-Learning-Theory-for-ML-Researchers/
+│       │   ├── 01-the-learning-problem-formalized.md
+│       │   ├── 02-pac-learning-and-sample-complexity.md
+│       │   ├── 03-capacity-measures.md
+│       │   ├── 04-uniform-convergence-and-margin-bounds.md
+│       │   ├── 05-pac-bayes-bounds-and-their-use-for-neural-networks.md
+│       │   ├── 06-algorithmic-stability-and-generalization.md
+│       │   ├── 07-why-classical-bounds-fail-for-deep-networks.md
+│       │   ├── 08-implicit-bias-of-gradient-descent.md
+│       │   ├── 09-neural-tangent-kernel-and-lazy-training.md
+│       │   ├── 10-no-free-lunch-results-and-inductive-bias.md
+│       │   ├── Projects/
+│       │   │   ├── 01-generalization-bound-numerical-study.md
+│       │   │   ├── 02-double-descent-reproduction.md
+│       │   │   ├── 03-implicit-bias-experiment.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 04-Optimization-and-Training-Dynamics-Research/
+│       │   ├── 01-stochastic-gradient-noise-and-its-link-to-generalization.md
+│       │   ├── 02-loss-landscapes-and-sharpness.md
+│       │   ├── 03-edge-of-stability-and-large-learning-rate-dynamics.md
+│       │   ├── 04-convergence-analysis-of-adaptive-methods-and-known-counterexamples.md
+│       │   ├── 05-second-order-and-preconditioned-methods-for-deep-networks.md
+│       │   ├── 06-large-batch-training-and-the-critical-batch-size.md
+│       │   ├── 07-grokking-and-phase-transitions-in-training.md
+│       │   ├── 08-feature-learning-versus-lazy-regimes-and-hyperparameter-transfer-across-width.md
+│       │   ├── 09-benchmarking-optimizers.md
+│       │   ├── 10-designing-and-testing-a-new-optimizer.md
+│       │   ├── Projects/
+│       │   │   ├── 01-optimizer-benchmark-with-fair-tuning.md
+│       │   │   ├── 02-edge-of-stability-and-sharpness-lab.md
+│       │   │   ├── 03-grokking-reproduction-and-ablation.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 05-Algorithm-Design-and-Developing-New-Methods/
+│       │   ├── 01-where-methods-come-from.md
+│       │   ├── 02-toy-problems-and-synthetic-tasks-that-isolate-a-phenomenon.md
+│       │   ├── 03-designing-objectives-and-architectures.md
+│       │   ├── 04-case-studies-of-method-evolution.md
+│       │   ├── 05-complexity-and-efficiency-analysis-of-a-new-method.md
+│       │   ├── 06-implementing-a-new-method-in-a-framework.md
+│       │   ├── 07-sensitivity-and-robustness-analysis.md
+│       │   ├── 08-failure-analysis-of-your-own-method.md
+│       │   ├── 09-honest-claims.md
+│       │   ├── 10-from-idea-to-library.md
+│       │   ├── Projects/
+│       │   │   ├── 01-new-method-on-a-toy-problem-then-real-data.md
+│       │   │   ├── 02-method-evolution-case-study.md
+│       │   │   ├── 03-library-grade-implementation.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 06-Proofs-Derivations-and-Mathematical-Writing/
+│       │   ├── 01-reading-a-theorem.md
+│       │   ├── 02-proof-techniques-used-in-ml.md
+│       │   ├── 03-typical-proof-structure-in-learning-and-optimization-papers.md
+│       │   ├── 04-checking-derivations-numerically-with-automatic-differentiation-and-simulation.md
+│       │   ├── 05-common-errors-in-proofs-and-derivations-and-how-to-catch-them.md
+│       │   ├── 06-writing-precise-statements.md
+│       │   ├── 07-toy-theory.md
+│       │   ├── 08-the-interplay-of-theory-and-experiments.md
+│       │   ├── 09-formal-checking-tools.md
+│       │   ├── Projects/
+│       │   │   ├── 01-derive-and-verify-five-results.md
+│       │   │   ├── 02-find-the-flaw-exercises.md
+│       │   │   ├── 03-mini-theory-paper.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 07-Research-Areas-Survey-Method-and-Open-Problems/
+│       │   ├── 01-how-to-map-a-research-area.md
+│       │   ├── 02-area-map.md
+│       │   ├── 03-area-map-2.md
+│       │   ├── 04-area-map-3.md
+│       │   ├── 05-area-map-4.md
+│       │   ├── 06-area-map-5.md
+│       │   ├── 07-area-map-6.md
+│       │   ├── 08-area-map-7.md
+│       │   ├── 09-identifying-tractable-open-problems-for-small-teams-and-limited-compute.md
+│       │   ├── 10-choosing-an-area.md
+│       │   ├── Projects/
+│       │   │   ├── 01-area-map-with-open-problem-list.md
+│       │   │   ├── 02-tractability-and-compute-feasibility-analysis.md
+│       │   │   ├── 03-expert-interview-and-reading-group.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 08-Compute-Constrained-Research/
+│       │   ├── 01-questions-that-can-be-answered-at-small-scale-and-questions-that-cannot.md
+│       │   ├── 02-using-public-checkpoints-datasets-and-benchmarks-as-shared-infrastructure.md
+│       │   ├── 03-compute-efficient-experiment-design.md
+│       │   ├── 04-scaling-law-style-extrapolation.md
+│       │   ├── 05-distillation-and-proxy-models-for-studying-large-model-behavior.md
+│       │   ├── 06-accessing-compute.md
+│       │   ├── 07-reproducing-large-scale-results-at-reduced-scale-and-reporting-what-was-changed.md
+│       │   ├── 08-theory-and-analysis-as-low-compute-contributions.md
+│       │   ├── 09-planning-a-research-agenda-around-a-fixed-budget.md
+│       │   ├── Projects/
+│       │   │   ├── 01-small-scale-study-of-a-large-model-phenomenon.md
+│       │   │   ├── 02-scaling-extrapolation-validity-test.md
+│       │   │   ├── 03-research-compute-plan.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 09-Academic-Writing-Peer-Review-and-Publishing/
+│       │   ├── 01-paper-structure.md
+│       │   ├── 02-claims-versus-evidence.md
+│       │   ├── 03-figures-and-tables-that-communicate.md
+│       │   ├── 04-writing-clearly.md
+│       │   ├── 05-reproducibility-and-ethics-checklists-and-statements.md
+│       │   ├── 06-venues-and-tracks.md
+│       │   ├── 07-the-peer-review-process.md
+│       │   ├── 08-writing-a-good-review.md
+│       │   ├── 09-responding-to-reviews-and-handling-rejection.md
+│       │   ├── 10-preprints-code-and-artifact-release.md
+│       │   ├── Projects/
+│       │   │   ├── 01-workshop-style-paper-from-your-own-results.md
+│       │   │   ├── 02-three-peer-reviews.md
+│       │   │   ├── 03-rebuttal-simulation.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 10-Research-Integrity-Ethics-and-Responsible-Release/
+│       │   ├── 01-research-integrity.md
+│       │   ├── 02-reproducibility-problems-in-published-ml-work-and-how-they-arose.md
+│       │   ├── 03-data-and-licensing-ethics-in-research.md
+│       │   ├── 04-dual-use-research.md
+│       │   ├── 05-open-and-staged-release-of-models-code-and-data.md
+│       │   ├── 06-environmental-cost-of-research-and-reporting-it.md
+│       │   ├── 07-authorship-credit-and-collaboration-norms.md
+│       │   ├── 08-conflicts-of-interest-and-industry-academia-relationships.md
+│       │   ├── 09-societal-impact-statements.md
+│       │   ├── Projects/
+│       │   │   ├── 01-reproducibility-audit-of-published-papers.md
+│       │   │   ├── 02-release-decision-memo.md
+│       │   │   ├── 03-research-ethics-case-analyses.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 11-Research-Careers-Collaboration-and-Ecosystem/
+│       │   ├── 01-research-roles.md
+│       │   ├── 02-graduate-study.md
+│       │   ├── 03-research-internships-residencies-and-fellowships.md
+│       │   ├── 04-industry-and-academic-research-groups-in-india.md
+│       │   ├── 05-collaboration-and-mentorship.md
+│       │   ├── 06-open-source-research-software.md
+│       │   ├── 07-building-a-research-profile.md
+│       │   ├── 08-time-management-and-sustainability-in-research-work.md
+│       │   ├── 09-evaluating-opportunities.md
+│       │   ├── Projects/
+│       │   │   ├── 01-research-portfolio-and-profile.md
+│       │   │   ├── 02-opportunity-mapping-and-outreach-plan.md
+│       │   │   ├── 03-open-source-research-contribution.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 12-G14-Capstones/
+│       │   ├── 01-reproduce-and-extend-a-paper.md
+│       │   ├── 02-original-research-project.md
+│       │   ├── 03-theory-and-optimization-study.md
+│       │   ├── 04-peer-review-and-research-integrity-simulation.md
+│       │   ├── 05-g14-readiness-assessment.md
+│       │   └── README.md
+│       ├── 14_ML Research.md
+│       └── README.md
+├── Category 2 — ML Systems Engineering Specializations/
+│   ├── 10-Efficient_and_Scalable_Systems/
+│   │   ├── 00-Efficient_and_Scalable_Systems-Overview/
+│   │   │   ├── 01-g10-scope-and-boundaries-with-stage-5c-5d-and-other-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-hardware-dataset-and-tooling-register.md
+│   │   │   ├── 04-benchmarking-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g10-hardware-and-benchmark-harness-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Hardware-Performance-Modeling-for-ML/
+│   │   │   ├── 01-the-roofline-model.md
+│   │   │   ├── 02-gpu-architecture-for-ml.md
+│   │   │   ├── 03-cpu-performance.md
+│   │   │   ├── 04-accelerator-families.md
+│   │   │   ├── 05-interconnects.md
+│   │   │   ├── 06-numeric-formats.md
+│   │   │   ├── 07-back-of-envelope-estimation.md
+│   │   │   ├── 08-benchmarking-method.md
+│   │   │   ├── 09-measuring-power-and-energy-per-inference.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-roofline-measurement-and-prediction.md
+│   │   │   │   ├── 02-model-latency-estimator.md
+│   │   │   │   ├── 03-benchmarking-methodology-audit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-GPU-Kernels-and-ML-Compiler-Stacks/
+│   │   │   ├── 01-cuda-programming-model-for-ml-engineers.md
+│   │   │   ├── 02-kernel-optimization-patterns.md
+│   │   │   ├── 03-writing-kernels-in-triton.md
+│   │   │   ├── 04-operator-fusion.md
+│   │   │   ├── 05-implementing-a-flashattention-style-tiled-attention-kernel-and-verifying-it-against-a-reference.md
+│   │   │   ├── 06-how-torch-compile-works.md
+│   │   │   ├── 07-xla-and-jax-compilation.md
+│   │   │   ├── 08-compiler-infrastructure-overview.md
+│   │   │   ├── 09-kernel-level-profiling.md
+│   │   │   ├── 10-correctness-testing-for-custom-kernels.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-triton-fused-kernels-with-benchmarks.md
+│   │   │   │   ├── 02-tiled-attention-kernel.md
+│   │   │   │   ├── 03-graph-break-and-compile-debugging-clinic.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-Quantization-Pruning-and-Distillation-in-Depth/
+│   │   │   ├── 01-post-training-quantization-vs-quantization-aware-training.md
+│   │   │   ├── 02-calibration-for-int8.md
+│   │   │   ├── 03-weight-only-quantization-for-language-models.md
+│   │   │   ├── 04-activation-quantization-and-outliers.md
+│   │   │   ├── 05-low-precision-floating-point.md
+│   │   │   ├── 06-practical-formats.md
+│   │   │   ├── 07-kv-cache-quantization-and-long-context-degradation.md
+│   │   │   ├── 08-evaluating-compressed-models.md
+│   │   │   ├── 09-pruning.md
+│   │   │   ├── 10-knowledge-distillation.md
+│   │   │   ├── 11-other-compression.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-llm-quantization-quality-and-speed-matrix.md
+│   │   │   │   ├── 02-distillation-vs-training-small-from-scratch.md
+│   │   │   │   ├── 03-structured-sparsity-on-tensor-cores.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-LLM-Inference-Engines-and-Serving-Optimization/
+│   │   │   ├── 01-prefill-and-decode.md
+│   │   │   ├── 02-kv-cache-memory-management.md
+│   │   │   ├── 03-continuous-batching-and-chunked-prefill.md
+│   │   │   ├── 04-prefix-caching-and-prompt-reuse.md
+│   │   │   ├── 05-speculative-decoding-in-practice.md
+│   │   │   ├── 06-tensor-parallel-inference-and-disaggregating-prefill-from-decode.md
+│   │   │   ├── 07-long-context-serving.md
+│   │   │   ├── 08-multi-adapter-serving.md
+│   │   │   ├── 09-engines-compared.md
+│   │   │   ├── 10-serving-metrics.md
+│   │   │   ├── 11-capacity-planning-and-autoscaling-for-llm-replicas.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-llm-serving-benchmark-under-slo.md
+│   │   │   │   ├── 02-kv-cache-memory-budget-study.md
+│   │   │   │   ├── 03-speculative-decoding-gain-analysis.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-Edge-and-On-Device-ML-Foundations/
+│   │   │   ├── 01-edge-constraints.md
+│   │   │   ├── 02-device-classes.md
+│   │   │   ├── 03-runtimes.md
+│   │   │   ├── 04-accelerators-on-devices.md
+│   │   │   ├── 05-conversion-pipelines.md
+│   │   │   ├── 06-efficient-architectures-for-the-edge.md
+│   │   │   ├── 07-on-device-benchmarking.md
+│   │   │   ├── 08-packaging-and-updating-models-inside-applications.md
+│   │   │   ├── 09-privacy-and-security-benefits-and-risks-of-on-device-inference.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-convert-and-benchmark-across-runtimes.md
+│   │   │   │   ├── 02-thermal-throttling-study.md
+│   │   │   │   ├── 03-operator-gap-debugging.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-TinyML-and-Microcontroller-Machine-Learning/
+│   │   │   ├── 01-microcontroller-constraints.md
+│   │   │   ├── 02-sensor-pipelines.md
+│   │   │   ├── 03-tensorflow-lite-for-microcontrollers-and-cmsis-nn.md
+│   │   │   ├── 04-integer-only-quantization-and-binary-or-very-low-bit-networks.md
+│   │   │   ├── 05-keyword-spotting-and-sensor-anomaly-detection-on-microcontrollers-using-models-from-g2-and-g5.md
+│   │   │   ├── 06-power-management.md
+│   │   │   ├── 07-firmware-integration.md
+│   │   │   ├── 08-hardware-in-the-loop-testing-and-field-validation.md
+│   │   │   ├── 09-benchmarks-and-platforms.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-keyword-spotting-on-a-microcontroller.md
+│   │   │   │   ├── 02-sensor-anomaly-detector-on-device.md
+│   │   │   │   ├── 03-memory-budget-planning-tool.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-On-Device-Language-Vision-and-Speech-Models/
+│   │   │   ├── 01-small-language-models-for-devices.md
+│   │   │   ├── 02-running-language-models-locally.md
+│   │   │   ├── 03-in-browser-inference-with-webgpu-and-webassembly.md
+│   │   │   ├── 04-on-device-speech-recognition.md
+│   │   │   ├── 05-real-time-vision-on-mobile.md
+│   │   │   ├── 06-edge-cloud-split-inference.md
+│   │   │   ├── 07-on-device-personalization-and-adaptation-with-brief-links-to-federated-learning-in-g12.md
+│   │   │   ├── 08-battery-and-thermal-cost-of-generative-workloads.md
+│   │   │   ├── 09-evaluating-the-user-experience.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-on-device-assistant-feasibility-study.md
+│   │   │   │   ├── 02-edge-cloud-offloading-policy.md
+│   │   │   │   ├── 03-real-time-camera-pipeline.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-Edge-Fleet-Operations-and-Deployment/
+│   │   │   ├── 01-over-the-air-model-updates.md
+│   │   │   ├── 02-device-heterogeneity.md
+│   │   │   ├── 03-telemetry-under-bandwidth-limits.md
+│   │   │   ├── 04-monitoring-without-labels-at-the-edge.md
+│   │   │   ├── 05-secure-delivery.md
+│   │   │   ├── 06-offline-first-design-and-edge-cloud-synchronization.md
+│   │   │   ├── 07-collecting-edge-data-for-retraining-safely.md
+│   │   │   ├── 08-edge-orchestration-with-lightweight-kubernetes-distributions-and-gateways.md
+│   │   │   ├── 09-regulated-and-safety-relevant-edge-systems.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ota-model-update-with-rollback.md
+│   │   │   │   ├── 02-edge-drift-monitoring-under-bandwidth-limits.md
+│   │   │   │   ├── 03-signed-model-delivery.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-Distributed-Training-Fundamentals-and-Communication/
+│   │   │   ├── 01-data-parallelism-in-detail.md
+│   │   │   ├── 02-collective-communication.md
+│   │   │   ├── 03-topology-awareness.md
+│   │   │   ├── 04-launching-and-orchestration.md
+│   │   │   ├── 05-scaling-efficiency.md
+│   │   │   ├── 06-debugging-distributed-jobs.md
+│   │   │   ├── 07-fault-tolerance.md
+│   │   │   ├── 08-sharded-and-asynchronous-checkpointing-at-scale.md
+│   │   │   ├── 09-reproducibility-and-numerical-differences-across-parallel-configurations.md
+│   │   │   ├── 10-measuring-efficiency.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ddp-scaling-study.md
+│   │   │   │   ├── 02-distributed-hang-debugging-clinic.md
+│   │   │   │   ├── 03-elastic-and-resumable-training.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-Model-Parallelism-Tensor-Pipeline-Sequence-and-Expert/
+│   │   │   ├── 01-why-data-parallelism-is-not-enough.md
+│   │   │   ├── 02-optimizer-state-sharding.md
+│   │   │   ├── 03-tensor-parallelism.md
+│   │   │   ├── 04-pipeline-parallelism.md
+│   │   │   ├── 05-sequence-and-context-parallelism.md
+│   │   │   ├── 06-expert-parallelism-for-mixture-of-experts-models.md
+│   │   │   ├── 07-combining-strategies.md
+│   │   │   ├── 08-frameworks.md
+│   │   │   ├── 09-activation-recomputation-and-offloading-trade-offs.md
+│   │   │   ├── 10-testing-parallel-correctness.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-tensor-and-pipeline-parallel-from-scratch.md
+│   │   │   │   ├── 02-parallelism-configuration-planner.md
+│   │   │   │   ├── 03-fsdp2-vs-zero-comparison.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10_Efficient and Scalable Systems.md
+│   │   ├── 11-Large-Scale-Data-Loading-and-Training-Pipelines/
+│   │   │   ├── 01-why-data-loading-limits-training.md
+│   │   │   ├── 02-sharded-storage-formats.md
+│   │   │   ├── 03-streaming-datasets.md
+│   │   │   ├── 04-object-storage-throughput-and-local-caching-tiers.md
+│   │   │   ├── 05-shuffling-at-scale-and-its-effect-on-convergence.md
+│   │   │   ├── 06-tokenization-and-preprocessing-pipelines-at-scale.md
+│   │   │   ├── 07-ray-data-and-distributed-preprocessing.md
+│   │   │   ├── 08-data-pipeline-testing.md
+│   │   │   ├── 09-cost-of-data-movement.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-streaming-dataset-pipeline-with-resume.md
+│   │   │   │   ├── 02-input-pipeline-bottleneck-study.md
+│   │   │   │   ├── 03-shuffle-quality-vs-throughput.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Distributed-Frameworks-and-Cluster-Scheduling/
+│   │   │   ├── 01-ray-for-training-tuning-and-serving.md
+│   │   │   ├── 02-parameter-server-and-all-reduce-architectures-compared.md
+│   │   │   ├── 03-cluster-schedulers.md
+│   │   │   ├── 04-gang-scheduling-priorities-and-preemption-for-training-jobs.md
+│   │   │   ├── 05-multi-tenancy.md
+│   │   │   ├── 06-hyperparameter-search-at-cluster-scale.md
+│   │   │   ├── 07-spot-and-preemptible-capacity.md
+│   │   │   ├── 08-running-distributed-jobs-on-kubernetes-with-operators-for-training-jobs.md
+│   │   │   ├── 09-choosing-a-framework.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ray-vs-kubernetes-jobs-comparison.md
+│   │   │   │   ├── 02-gpu-job-queue-with-fair-share.md
+│   │   │   │   ├── 03-preemptible-training-cost-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-GPU-Cluster-Operations-and-AI-Compute-Economics/
+│   │   │   ├── 01-gpu-cluster-architecture.md
+│   │   │   ├── 02-gpu-partitioning-and-sharing.md
+│   │   │   ├── 03-gpu-health-and-monitoring.md
+│   │   │   ├── 04-failure-handling.md
+│   │   │   ├── 05-capacity-planning.md
+│   │   │   ├── 06-cost-of-a-training-run-and-cost-per-token-served.md
+│   │   │   ├── 07-energy-and-carbon-accounting-for-ml-workloads.md
+│   │   │   ├── 08-accessing-compute-in-india.md
+│   │   │   ├── 09-procurement-and-total-cost-of-ownership-modeling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-gpu-utilization-and-waste-audit.md
+│   │   │   │   ├── 02-training-run-cost-and-carbon-model.md
+│   │   │   │   ├── 03-buy-vs-rent-vs-credits-decision-memo.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-Efficiency-Measurement-Benchmarking-and-Capacity-Planning/
+│   │   │   ├── 01-efficiency-metrics.md
+│   │   │   ├── 02-accuracy-efficiency-pareto-analysis-and-how-to-report-it.md
+│   │   │   ├── 03-public-benchmarks.md
+│   │   │   ├── 04-fair-comparison-pitfalls.md
+│   │   │   ├── 05-load-modeling-and-queueing-basics-for-inference-capacity.md
+│   │   │   ├── 06-forecasting-compute-demand-and-budgeting.md
+│   │   │   ├── 07-efficiency-regression-testing-in-ci.md
+│   │   │   ├── 08-writing-performance-reports-and-decision-records.md
+│   │   │   ├── 09-responsible-reporting.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-efficiency-regression-test-in-ci.md
+│   │   │   │   ├── 02-queueing-model-vs-load-test.md
+│   │   │   │   ├── 03-pareto-report-for-a-deployment-decision.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-G10-Capstones/
+│   │   │   ├── 01-inference-optimization-study-for-a-production-model.md
+│   │   │   ├── 02-edge-deployment-of-a-model-to-real-hardware.md
+│   │   │   ├── 03-multi-gpu-training-system.md
+│   │   │   ├── 04-accuracy-efficiency-pareto-research-project.md
+│   │   │   ├── 05-g10-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── 11-MLOps_and_Reliability/
+│   │   ├── 00-MLOps_and_Reliability-Overview/
+│   │   │   ├── 01-g11-scope-and-boundaries-with-stage-5d-2e-and-other-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-tooling-and-maintenance-register.md
+│   │   │   ├── 04-evaluation-and-reporting-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g11-platform-sandbox-and-fault-injection-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-ML-Platform-Product-Design-and-Operating-Model/
+│   │   │   ├── 01-platform-as-a-product.md
+│   │   │   ├── 02-personas-and-journeys.md
+│   │   │   ├── 03-maturity-models.md
+│   │   │   ├── 04-golden-paths-and-escape-hatches.md
+│   │   │   ├── 05-platform-scope-decisions.md
+│   │   │   ├── 06-build-buy-or-assemble.md
+│   │   │   ├── 07-platform-interfaces.md
+│   │   │   ├── 08-multi-tenancy-design.md
+│   │   │   ├── 09-platform-metrics.md
+│   │   │   ├── 10-organization-design.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-platform-user-research-and-journey-maps.md
+│   │   │   │   ├── 02-build-buy-assemble-decision-record.md
+│   │   │   │   ├── 03-golden-path-template-and-adoption-experiment.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-Workflow-and-Pipeline-Platforms-Beyond-Airflow/
+│   │   │   ├── 01-what-ml-pipelines-need-that-data-pipelines-do-not.md
+│   │   │   ├── 02-kubernetes-native-pipeline-systems.md
+│   │   │   ├── 03-python-first-ml-systems.md
+│   │   │   ├── 04-artifact-passing-and-content-addressed-caching.md
+│   │   │   ├── 05-dynamic-and-conditional-pipelines.md
+│   │   │   ├── 06-pipeline-portability.md
+│   │   │   ├── 07-scaling-pipelines.md
+│   │   │   ├── 08-testing-pipelines.md
+│   │   │   ├── 09-choosing-and-migrating-between-orchestrators-including-maintenance-and-ownership-checks.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-same-pipeline-on-three-orchestrators.md
+│   │   │   │   ├── 02-pipeline-caching-correctness-tests.md
+│   │   │   │   ├── 03-orchestrator-migration-plan.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-Feature-Platform-Engineering/
+│   │   │   ├── 01-feature-platform-architecture.md
+│   │   │   ├── 02-online-store-design.md
+│   │   │   ├── 03-materialization-and-backfill-at-scale.md
+│   │   │   ├── 04-consistency-between-offline-and-online-values.md
+│   │   │   ├── 05-streaming-features.md
+│   │   │   ├── 06-feature-discovery-ownership-and-deprecation.md
+│   │   │   ├── 07-feature-versioning-and-compatibility-between-models-and-feature-definitions.md
+│   │   │   ├── 08-feature-platform-reliability.md
+│   │   │   ├── 09-cost-model.md
+│   │   │   ├── 10-tool-landscape.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-feature-platform-with-skew-detection.md
+│   │   │   │   ├── 02-streaming-feature-pipeline-with-freshness-slo.md
+│   │   │   │   ├── 03-feature-deprecation-and-impact-analysis.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-Metadata-Registry-and-Dataset-Platforms/
+│   │   │   ├── 01-metadata-architecture.md
+│   │   │   ├── 02-operating-a-multi-team-tracking-and-registry-service.md
+│   │   │   ├── 03-model-registry-governance-at-organization-scale.md
+│   │   │   ├── 04-dataset-registry-and-versioning.md
+│   │   │   ├── 05-end-to-end-lineage-across-data-features-models-and-predictions-with-openlineage.md
+│   │   │   ├── 06-evaluation-results-as-first-class-records.md
+│   │   │   ├── 07-labeling-operations.md
+│   │   │   ├── 08-search-and-reuse.md
+│   │   │   ├── 09-migrating-or-federating-metadata-stores-without-losing-history.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-end-to-end-lineage-from-prediction-to-raw-data.md
+│   │   │   │   ├── 02-multi-team-registry-with-access-control-and-retention.md
+│   │   │   │   ├── 03-dataset-versioning-comparison.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-Training-Environment-and-Compute-Platform/
+│   │   │   ├── 01-developer-environments.md
+│   │   │   ├── 02-base-image-strategy.md
+│   │   │   ├── 03-job-submission-abstractions.md
+│   │   │   ├── 04-reproducibility-as-a-platform-guarantee.md
+│   │   │   ├── 05-quotas-priorities-and-fair-sharing-from-the-user-s-point-of-view.md
+│   │   │   ├── 06-cost-visibility-and-attribution.md
+│   │   │   ├── 07-data-access-from-training-jobs.md
+│   │   │   ├── 08-environment-promotion.md
+│   │   │   ├── 09-platform-support-model.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-job-submission-cli-with-cost-attribution.md
+│   │   │   │   ├── 02-rebuild-and-reproduce-test-service.md
+│   │   │   │   ├── 03-base-image-lifecycle-automation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-Model-Serving-and-Inference-Platform-Engineering/
+│   │   │   ├── 01-serving-platform-requirements.md
+│   │   │   ├── 02-multi-model-serving.md
+│   │   │   ├── 03-model-gateway.md
+│   │   │   ├── 04-autoscaling-beyond-cpu.md
+│   │   │   ├── 05-model-specific-canary-analysis.md
+│   │   │   ├── 06-request-and-response-logging-for-ml.md
+│   │   │   ├── 07-batch-inference-platform.md
+│   │   │   ├── 08-serving-platform-failure-modes.md
+│   │   │   ├── 09-cost-allocation-and-capacity-planning-for-shared-serving.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-multi-model-serving-platform-prototype.md
+│   │   │   │   ├── 02-automated-canary-analysis.md
+│   │   │   │   ├── 03-batch-inference-contract-and-backfill-tool.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-ML-Supply-Chain-Security-Policy-as-Code-and-Compliance-Automation/
+│   │   │   ├── 01-ml-supply-chain.md
+│   │   │   ├── 02-unsafe-model-formats-and-deserialization-risks.md
+│   │   │   ├── 03-model-and-artifact-signing.md
+│   │   │   ├── 04-extending-the-sbom-of-earlier-stages-to-ai-and-ml-bills-of-materials.md
+│   │   │   ├── 05-applying-license-scanning-to-models-and-datasets-which-have-different-license-types-from-code.md
+│   │   │   ├── 06-policy-as-code-for-ml.md
+│   │   │   ├── 07-secrets-and-identity-for-training-and-serving-workloads.md
+│   │   │   ├── 08-compliance-automation.md
+│   │   │   ├── 09-access-control-and-audit-logging-across-data-features-and-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-signed-model-promotion-pipeline.md
+│   │   │   │   ├── 02-ml-bom-generator-and-license-audit.md
+│   │   │   │   ├── 03-policy-as-code-promotion-gates.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-LLMOps-and-Agent-Platform-Operations/
+│   │   │   ├── 01-what-changes-for-the-platform.md
+│   │   │   ├── 02-prompt-and-configuration-registry.md
+│   │   │   ├── 03-evaluation-as-a-platform-service.md
+│   │   │   ├── 04-fine-tuning-as-a-platform-service.md
+│   │   │   ├── 05-vector-index-operations.md
+│   │   │   ├── 06-shared-llm-gateway-and-policy-enforcement-for-many-teams.md
+│   │   │   ├── 07-spend-governance.md
+│   │   │   ├── 08-agent-platform-services.md
+│   │   │   ├── 09-platform-risk-for-generative-workloads.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-prompt-and-eval-registry-with-release-gates.md
+│   │   │   │   ├── 02-llm-spend-governance-dashboard.md
+│   │   │   │   ├── 03-agent-tool-registry-and-sandbox-service.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-Infrastructure-as-Code-and-GitOps-for-ML-Platforms/
+│   │   │   ├── 01-ml-infrastructure-modules.md
+│   │   │   ├── 02-environment-promotion-for-ml-systems.md
+│   │   │   ├── 03-ephemeral-environments.md
+│   │   │   ├── 04-gitops-for-model-and-configuration-releases.md
+│   │   │   ├── 05-testing-infrastructure-code-and-platform-upgrades.md
+│   │   │   ├── 06-upgrade-management.md
+│   │   │   ├── 07-platform-backup-restore-and-disaster-recovery-for-metadata-and-registries.md
+│   │   │   ├── 08-multi-cloud-and-exit-planning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ml-platform-infrastructure-modules-with-tests.md
+│   │   │   │   ├── 02-platform-upgrade-rehearsal.md
+│   │   │   │   ├── 03-metadata-store-disaster-recovery-drill.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-ML-Observability-Architecture-and-Telemetry-Design/
+│   │   │   ├── 01-observability-questions-for-ml.md
+│   │   │   ├── 02-prediction-logging-schema.md
+│   │   │   ├── 03-joining-outcomes-to-predictions.md
+│   │   │   ├── 04-logging-at-scale.md
+│   │   │   ├── 05-profiles-and-sketches.md
+│   │   │   ├── 06-monitoring-stack-choices.md
+│   │   │   ├── 07-standard-telemetry-formats.md
+│   │   │   ├── 08-dashboards-that-answer-questions.md
+│   │   │   ├── 09-observability-as-code.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-prediction-log-and-outcome-join-pipeline.md
+│   │   │   │   ├── 02-distribution-sketch-monitoring.md
+│   │   │   │   ├── 03-monitors-as-code-with-tests.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-Drift-Detection-Performance-Estimation-and-Slice-Monitoring/
+│   │   │   ├── 01-multivariate-drift-detection.md
+│   │   │   ├── 02-embedding-and-representation-drift-for-text-image-and-other-unstructured-inputs.md
+│   │   │   ├── 03-estimating-model-performance-without-labels.md
+│   │   │   ├── 04-detecting-concept-drift-from-delayed-or-partial-labels.md
+│   │   │   ├── 05-slice-discovery-and-slice-monitoring.md
+│   │   │   ├── 06-attribution-drift.md
+│   │   │   ├── 07-alert-statistics.md
+│   │   │   ├── 08-choosing-detection-windows-and-reference-data.md
+│   │   │   ├── 09-evaluating-monitors.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-drift-detector-benchmark-with-injected-shifts.md
+│   │   │   │   ├── 02-label-free-performance-estimation-study.md
+│   │   │   │   ├── 03-slice-monitoring-with-false-alarm-control.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11_MLOps and Reliability.md
+│   │   ├── 12-Alerting-SLOs-and-Reliability-Engineering-for-ML/
+│   │   │   ├── 01-quality-slos.md
+│   │   │   ├── 02-multi-window-multi-burn-rate-alerting-applied-to-ml-signals.md
+│   │   │   ├── 03-model-and-feature-staleness-objectives.md
+│   │   │   ├── 04-dependency-mapping.md
+│   │   │   ├── 05-degradation-ladders.md
+│   │   │   ├── 06-load-shedding-backpressure-and-retry-storm-control-for-inference-services.md
+│   │   │   ├── 07-reliability-reviews.md
+│   │   │   ├── 08-the-cost-of-unreliability.md
+│   │   │   ├── 09-reliability-roadmaps-and-error-budget-policy.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-quality-slo-design-and-burn-rate-alerts.md
+│   │   │   │   ├── 02-degradation-ladder-implementation.md
+│   │   │   │   ├── 03-model-launch-readiness-review.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 13-Chaos-Engineering-and-Resilience-Testing-for-ML-Systems/
+│   │   │   ├── 01-ml-failure-taxonomy.md
+│   │   │   ├── 02-failure-mode-and-effects-analysis-for-ml-systems.md
+│   │   │   ├── 03-fault-injection-for-data.md
+│   │   │   ├── 04-fault-injection-for-infrastructure.md
+│   │   │   ├── 05-silent-failures.md
+│   │   │   ├── 06-game-days.md
+│   │   │   ├── 07-testing-monitors-and-runbooks-by-injecting-known-faults.md
+│   │   │   ├── 08-safety-limits-for-experiments.md
+│   │   │   ├── 09-resilience-scorecards-and-tracking-improvement-over-time.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ml-chaos-experiment-suite.md
+│   │   │   │   ├── 02-silent-failure-hunt.md
+│   │   │   │   ├── 03-game-day-runbook-and-retrospective.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-Incident-Management-and-Root-Cause-Analysis-for-ML/
+│   │   │   ├── 01-ml-incident-types-and-severity.md
+│   │   │   ├── 02-triage-playbooks.md
+│   │   │   ├── 03-diagnosis-workflow.md
+│   │   │   ├── 04-lineage-based-impact-analysis.md
+│   │   │   ├── 05-mitigation-options.md
+│   │   │   ├── 06-communication-during-incidents.md
+│   │   │   ├── 07-blameless-postmortems-for-ml.md
+│   │   │   ├── 08-learning-from-incidents.md
+│   │   │   ├── 09-incident-databases-and-trend-analysis.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ml-incident-simulator-and-triage-playbook.md
+│   │   │   │   ├── 02-lineage-based-blast-radius-tool.md
+│   │   │   │   ├── 03-postmortem-library-and-trend-analysis.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-LLM-and-Agent-Observability-and-Online-Evaluation/
+│   │   │   ├── 01-what-to-observe-in-llm-systems.md
+│   │   │   ├── 02-tracing-conventions-for-generative-systems-and-span-design.md
+│   │   │   ├── 03-online-quality-monitoring.md
+│   │   │   ├── 04-calibrating-and-auditing-judges-in-production.md
+│   │   │   ├── 05-hallucination-refusal-and-safety-event-rates-as-monitored-metrics.md
+│   │   │   ├── 06-cost-and-latency-anomaly-detection.md
+│   │   │   ├── 07-privacy-safe-logging-of-prompts-and-outputs.md
+│   │   │   ├── 08-closing-the-loop.md
+│   │   │   ├── 09-alerting-on-quality-with-noisy-metrics.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-production-quality-monitor-with-judge-audit.md
+│   │   │   │   ├── 02-failure-to-eval-case-pipeline.md
+│   │   │   │   ├── 03-privacy-safe-llm-logging.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 16-Reliability-of-Learning-Loops-and-Safe-Retraining/
+│   │   │   ├── 01-feedback-loop-failures.md
+│   │   │   ├── 02-poisoned-and-low-quality-feedback-data.md
+│   │   │   ├── 03-retraining-guardrails.md
+│   │   │   ├── 04-evaluation-drift.md
+│   │   │   ├── 05-safe-exploration-data-collection-to-break-feedback-loops.md
+│   │   │   ├── 06-rollback-of-learned-systems.md
+│   │   │   ├── 07-monitoring-the-loop.md
+│   │   │   ├── 08-human-oversight-of-automatic-retraining.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-feedback-loop-degradation-simulation.md
+│   │   │   │   ├── 02-poisoned-feedback-detection.md
+│   │   │   │   ├── 03-safe-retraining-pipeline-with-staged-promotion.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 17-MLOps-Operating-Practices-Teams-Costs-and-Maturity/
+│   │   │   ├── 01-ownership-and-on-call-for-models.md
+│   │   │   ├── 02-delivery-metrics-for-ml-teams.md
+│   │   │   ├── 03-cost-governance-for-ml.md
+│   │   │   ├── 04-technical-debt-in-ml-systems.md
+│   │   │   ├── 05-migration-from-ad-hoc-to-platform-based-workflows.md
+│   │   │   ├── 06-vendor-selection-and-contract-risks-for-ml-tools.md
+│   │   │   ├── 07-documentation-onboarding-and-knowledge-transfer.md
+│   │   │   ├── 08-metrics-that-matter.md
+│   │   │   ├── 09-career-paths-and-skills-for-mlops-and-ml-reliability-engineers.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-mlops-maturity-assessment-and-roadmap.md
+│   │   │   │   ├── 02-ml-delivery-metrics-dashboard.md
+│   │   │   │   ├── 03-technical-debt-register-and-prioritization.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 18-G11-Capstones/
+│   │   │   ├── 01-internal-ml-platform-mvp.md
+│   │   │   ├── 02-ml-observability-and-reliability-program.md
+│   │   │   ├── 03-llmops-platform-extension.md
+│   │   │   ├── 04-mlops-operating-model-and-roadmap.md
+│   │   │   ├── 05-g11-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   ├── 12-Trustworthy_ML/
+│   │   ├── 00-Trustworthy_ML-Overview/
+│   │   │   ├── 01-g12-scope-and-boundaries-with-stages-2d-5b-5d-and-other-groups.md
+│   │   │   ├── 02-prerequisite-map-from-the-roadmap.md
+│   │   │   ├── 03-ethics-and-safe-handling-rules.md
+│   │   │   ├── 04-tooling-and-legal-source-register.md
+│   │   │   ├── 05-evaluation-and-reporting-standards.md
+│   │   │   ├── 06-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-g12-trust-evaluation-and-isolated-attack-lab-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Responsible-AI-Foundations-Harms-and-Risk-Assessment/
+│   │   │   ├── 01-harm-taxonomies.md
+│   │   │   ├── 02-sociotechnical-framing.md
+│   │   │   ├── 03-stakeholder-mapping-and-participatory-methods.md
+│   │   │   ├── 04-impact-assessments.md
+│   │   │   ├── 05-risk-frameworks.md
+│   │   │   ├── 06-risk-registers.md
+│   │   │   ├── 07-red-lines-and-go-or-no-go-criteria.md
+│   │   │   ├── 08-documentation-beyond-the-model-and-dataset-cards-of-stage-5d.md
+│   │   │   ├── 09-roles-and-review-bodies.md
+│   │   │   ├── 10-india-context.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-harm-and-stakeholder-analysis-for-three-systems.md
+│   │   │   │   ├── 02-algorithmic-impact-assessment-document.md
+│   │   │   │   ├── 03-system-card-for-an-end-to-end-system.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 02-Fairness-Measurement-and-Mitigation/
+│   │   │   ├── 01-fairness-definitions.md
+│   │   │   ├── 02-impossibility-results.md
+│   │   │   ├── 03-defining-groups.md
+│   │   │   ├── 04-india-specific-fairness-questions.md
+│   │   │   ├── 05-measurement-uncertainty.md
+│   │   │   ├── 06-pre-processing-mitigation.md
+│   │   │   ├── 07-in-processing-mitigation.md
+│   │   │   ├── 08-post-processing-mitigation.md
+│   │   │   ├── 09-fairness-under-distribution-shift-and-over-time.md
+│   │   │   ├── 10-fairness-for-language-and-generative-models.md
+│   │   │   ├── 11-documenting-fairness-decisions.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-fairness-audit-with-uncertainty.md
+│   │   │   │   ├── 02-mitigation-comparison-and-trade-off-curves.md
+│   │   │   │   ├── 03-proxy-and-missing-attribute-analysis.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 03-Explanation-Quality-Faithfulness-and-Accountability/
+│   │   │   ├── 01-what-an-explanation-is-for.md
+│   │   │   ├── 02-evaluating-explanations.md
+│   │   │   ├── 03-explanation-disagreement.md
+│   │   │   ├── 04-explanations-for-decision-subjects.md
+│   │   │   ├── 05-explanation-user-studies.md
+│   │   │   ├── 06-explanation-misuse.md
+│   │   │   ├── 07-language-model-explanations.md
+│   │   │   ├── 08-legal-and-regulatory-expectations-for-explanations-to-be-read-from-primary-sources.md
+│   │   │   ├── 09-when-to-avoid-post-hoc-explanation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-explanation-faithfulness-benchmark.md
+│   │   │   │   ├── 02-explanation-comprehension-study.md
+│   │   │   │   ├── 03-fairwashing-demonstration.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 04-AI-Safety-Evaluation-and-Red-Teaming-of-Models/
+│   │   │   ├── 01-model-behavior-risks.md
+│   │   │   ├── 02-red-teaming-methodology.md
+│   │   │   ├── 03-safety-benchmarks.md
+│   │   │   ├── 04-refusal-calibration.md
+│   │   │   ├── 05-jailbreak-robustness-evaluation.md
+│   │   │   ├── 06-evaluating-dangerous-capability-risks-at-the-policy-level.md
+│   │   │   ├── 07-safety-cases-and-frontier-safety-frameworks-published-by-ai-developers-read-from-primary-sources.md
+│   │   │   ├── 08-monitoring-and-incident-reporting-for-deployed-models.md
+│   │   │   ├── 09-responsible-disclosure-and-handling-sensitive-findings.md
+│   │   │   ├── 10-alignment-evaluation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-structured-red-team-exercise.md
+│   │   │   │   ├── 02-refusal-calibration-evaluation.md
+│   │   │   │   ├── 03-safety-case-for-a-deployment.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 05-AI-Governance-Regulation-and-Assurance/
+│   │   │   ├── 01-regulatory-landscape.md
+│   │   │   ├── 02-data-protection-law-for-ml.md
+│   │   │   ├── 03-standards-and-assurance.md
+│   │   │   ├── 04-algorithmic-audits.md
+│   │   │   ├── 05-documentation-and-traceability-required-for-high-risk-systems.md
+│   │   │   ├── 06-post-market-monitoring-and-incident-reporting-duties.md
+│   │   │   ├── 07-procurement-and-vendor-assurance-for-third-party-models.md
+│   │   │   ├── 08-liability-and-accountability.md
+│   │   │   ├── 09-producing-compliance-evidence-from-the-ml-platform-using-the-policy-as-code-of-g11.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-regulatory-mapping-for-a-product.md
+│   │   │   │   ├── 02-algorithmic-audit-of-a-public-model.md
+│   │   │   │   ├── 03-compliance-evidence-automation.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 06-Adversarial-Examples-and-Robustness-Evaluation/
+│   │   │   ├── 01-threat-models.md
+│   │   │   ├── 02-gradient-based-evasion-attacks.md
+│   │   │   ├── 03-black-box-attacks.md
+│   │   │   ├── 04-physical-world-and-patch-attacks-and-their-limits.md
+│   │   │   ├── 05-adversarial-training-and-its-costs.md
+│   │   │   ├── 06-certified-robustness.md
+│   │   │   ├── 07-evaluating-defenses-correctly.md
+│   │   │   ├── 08-robustness-benchmarks-and-standardized-evaluation-with-autoattack-style-suites.md
+│   │   │   ├── 09-adversarial-examples-beyond-images.md
+│   │   │   ├── 10-robustness-accuracy-trade-offs-and-when-robustness-is-worth-its-cost.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-pgd-attack-and-adversarial-training-study.md
+│   │   │   │   ├── 02-broken-defense-reproduction.md
+│   │   │   │   ├── 03-certified-robustness-with-randomized-smoothing.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 07-Data-Poisoning-Backdoors-and-Training-Time-Attacks/
+│   │   │   ├── 01-poisoning-goals.md
+│   │   │   ├── 02-backdoors-and-trojans.md
+│   │   │   ├── 03-clean-label-and-data-supply-attacks-on-web-scale-and-crowdsourced-data.md
+│   │   │   ├── 04-poisoning-language-models.md
+│   │   │   ├── 05-detection.md
+│   │   │   ├── 06-defenses.md
+│   │   │   ├── 07-evaluating-defenses-against-adaptive-attackers.md
+│   │   │   ├── 08-pretrained-model-risks.md
+│   │   │   ├── 09-differential-privacy-and-certified-defenses-as-limits-on-poisoning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-backdoor-injection-and-detection-lab.md
+│   │   │   │   ├── 02-poisoning-rate-vs-damage-study.md
+│   │   │   │   ├── 03-third-party-model-behavior-audit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 08-Privacy-Attacks-Model-Extraction-and-Inference-Threats/
+│   │   │   ├── 01-what-models-leak.md
+│   │   │   ├── 02-membership-inference.md
+│   │   │   ├── 03-attribute-inference-and-model-inversion.md
+│   │   │   ├── 04-training-data-extraction-from-language-models-and-measuring-memorization.md
+│   │   │   ├── 05-model-extraction-and-stealing-through-query-access.md
+│   │   │   ├── 06-defenses.md
+│   │   │   ├── 07-model-watermarking-and-fingerprinting-for-ownership-claims.md
+│   │   │   ├── 08-attacks-on-embeddings-and-retrieval-systems.md
+│   │   │   ├── 09-privacy-auditing.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-membership-inference-audit.md
+│   │   │   │   ├── 02-language-model-memorization-measurement.md
+│   │   │   │   ├── 03-model-extraction-and-query-monitoring.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 09-ML-Security-Engineering-Threat-Modeling-and-Red-Team-Operations/
+│   │   │   ├── 01-threat-modeling-for-ml-systems.md
+│   │   │   ├── 02-knowledge-bases.md
+│   │   │   ├── 03-secure-ml-development-lifecycle.md
+│   │   │   ├── 04-security-testing-tools.md
+│   │   │   ├── 05-detecting-attacks-in-production.md
+│   │   │   ├── 06-incident-response-for-ml-attacks-and-coordination-with-security-teams.md
+│   │   │   ├── 07-purple-teaming.md
+│   │   │   ├── 08-vulnerability-disclosure-and-bug-bounty-practice-for-ml-systems.md
+│   │   │   ├── 09-security-metrics-and-reporting-to-leadership.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ml-system-threat-model-and-attack-tree.md
+│   │   │   │   ├── 02-purple-team-exercise-on-your-own-system.md
+│   │   │   │   ├── 03-ml-security-testing-in-ci.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 10-Differential-Privacy-Foundations-and-Practice/
+│   │   │   ├── 01-the-definition.md
+│   │   │   ├── 02-basic-mechanisms.md
+│   │   │   ├── 03-sensitivity-and-clipping.md
+│   │   │   ├── 04-composition-and-privacy-accounting.md
+│   │   │   ├── 05-dp-sgd.md
+│   │   │   ├── 06-utility-under-privacy.md
+│   │   │   ├── 07-differentially-private-statistics-and-tabular-models.md
+│   │   │   ├── 08-local-central-and-shuffle-models-and-real-deployments.md
+│   │   │   ├── 09-pitfalls.md
+│   │   │   ├── 10-empirical-privacy-auditing-of-dp-implementations.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-dp-sgd-utility-privacy-frontier.md
+│   │   │   │   ├── 02-dp-mechanisms-from-scratch-with-tests.md
+│   │   │   │   ├── 03-dp-implementation-audit.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 11-Federated-Learning-Systems/
+│   │   │   ├── 01-cross-device-and-cross-silo-settings-and-when-each-applies.md
+│   │   │   ├── 02-federated-averaging-and-the-effect-of-non-identical-client-data.md
+│   │   │   ├── 03-client-drift-remedies.md
+│   │   │   ├── 04-communication-efficiency.md
+│   │   │   ├── 05-personalization.md
+│   │   │   ├── 06-secure-aggregation.md
+│   │   │   ├── 07-federated-learning-with-differential-privacy.md
+│   │   │   ├── 08-system-heterogeneity.md
+│   │   │   ├── 09-attacks-on-federated-systems.md
+│   │   │   ├── 10-frameworks.md
+│   │   │   ├── 11-evaluation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-federated-learning-benchmark-with-non-iid-data.md
+│   │   │   │   ├── 02-cross-silo-healthcare-style-simulation.md
+│   │   │   │   ├── 03-gradient-inversion-risk-study.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12-Cryptographic-and-Hardware-Privacy-Techniques/
+│   │   │   ├── 01-threat-models-for-private-computation.md
+│   │   │   ├── 02-secret-sharing-and-secure-multi-party-computation-basics.md
+│   │   │   ├── 03-homomorphic-encryption.md
+│   │   │   ├── 04-private-set-intersection-and-private-data-joins.md
+│   │   │   ├── 05-trusted-execution-environments-and-confidential-computing-for-cpus-and-gpus.md
+│   │   │   ├── 06-zero-knowledge-proofs-for-ml.md
+│   │   │   ├── 07-private-inference-and-encrypted-retrieval.md
+│   │   │   ├── 08-data-clean-rooms-and-privacy-preserving-analytics-products.md
+│   │   │   ├── 09-decision-framework.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-encrypted-inference-feasibility-study.md
+│   │   │   │   ├── 02-private-set-intersection-for-record-matching.md
+│   │   │   │   ├── 03-privacy-technique-decision-memo.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 12_Trustworthy ML.md
+│   │   ├── 13-Privacy-Engineering-and-Privacy-Risk-Management-for-ML/
+│   │   │   ├── 01-privacy-by-design-for-ml-systems.md
+│   │   │   ├── 02-privacy-risk-assessment-for-models.md
+│   │   │   ├── 03-anonymization-limits.md
+│   │   │   ├── 04-machine-unlearning.md
+│   │   │   ├── 05-deletion-requests-and-trained-models.md
+│   │   │   ├── 06-synthetic-data-and-privacy-claims.md
+│   │   │   ├── 07-privacy-budgets-as-governance.md
+│   │   │   ├── 08-privacy-breach-response-for-ml-systems-and-notification-duties-to-be-confirmed-from-primary-sources.md
+│   │   │   ├── 09-privacy-in-on-device-and-edge-ml-with-links-to-g10.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-reidentification-risk-study.md
+│   │   │   │   ├── 02-machine-unlearning-evaluation.md
+│   │   │   │   ├── 03-synthetic-data-privacy-test.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 14-Trustworthy-ML-Practice-Integration-and-Assurance-Cases/
+│   │   │   ├── 01-assurance-cases.md
+│   │   │   ├── 02-tensions-between-goals.md
+│   │   │   ├── 03-trustworthiness-requirements-in-the-project-lifecycle.md
+│   │   │   ├── 04-release-gates-for-trust-properties-and-exception-processes.md
+│   │   │   ├── 05-review-boards-and-independent-challenge.md
+│   │   │   ├── 06-incident-learning.md
+│   │   │   ├── 07-case-studies.md
+│   │   │   ├── 08-communicating-limits-and-risks-to-users-and-the-public.md
+│   │   │   ├── 09-building-a-culture-that-surfaces-concerns.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-assurance-case-for-a-high-stakes-model.md
+│   │   │   │   ├── 02-trade-off-analysis-across-trust-goals.md
+│   │   │   │   ├── 03-trust-failure-case-study-library.md
+│   │   │   │   └── README.md
+│   │   │   └── README.md
+│   │   ├── 15-G12-Capstones/
+│   │   │   ├── 01-responsible-ai-review-of-a-high-stakes-system.md
+│   │   │   ├── 02-model-safety-and-red-team-report.md
+│   │   │   ├── 03-adversarial-robustness-and-security-evaluation.md
+│   │   │   ├── 04-privacy-preserving-training-system.md
+│   │   │   ├── 05-g12-readiness-assessment.md
+│   │   │   └── README.md
+│   │   └── README.md
+│   └── 13-Data_and_Evaluation/
+│       ├── 00-Data_and_Evaluation-Overview/
+│       │   ├── 01-g13-scope-and-boundaries-with-stages-2c-5a-5b-and-other-groups.md
+│       │   ├── 02-prerequisite-map-from-the-roadmap.md
+│       │   ├── 03-dataset-and-tooling-register.md
+│       │   ├── 04-evaluation-and-reporting-standards.md
+│       │   ├── 05-completion-gate.md
+│       │   ├── Projects/
+│       │   │   ├── 01-g13-data-versioning-and-evaluation-harness-bootstrap.md
+│       │   │   └── README.md
+│       │   ├── README.md
+│       │   └── learning-plan.md
+│       ├── 01-Data-Centric-AI-Workflow-and-Dataset-Diagnostics/
+│       │   ├── 01-the-data-centric-iteration-loop.md
+│       │   ├── 02-training-dynamics-diagnostics.md
+│       │   ├── 03-embedding-space-diagnostics.md
+│       │   ├── 04-coverage-analysis.md
+│       │   ├── 05-data-requirement-specification.md
+│       │   ├── 06-estimating-how-much-more-data-will-help.md
+│       │   ├── 07-label-taxonomy-design-and-evolution.md
+│       │   ├── 08-data-debt.md
+│       │   ├── 09-measuring-the-effect-of-a-data-fix.md
+│       │   ├── Projects/
+│       │   │   ├── 01-dataset-cartography-and-label-issue-discovery.md
+│       │   │   ├── 02-coverage-gap-analysis-and-targeted-collection.md
+│       │   │   ├── 03-data-requirements-document.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 02-Data-Valuation-Attribution-Selection-and-Mixtures/
+│       │   ├── 01-data-attribution.md
+│       │   ├── 02-data-valuation.md
+│       │   ├── 03-data-pruning-and-coreset-selection.md
+│       │   ├── 04-curriculum-and-ordering.md
+│       │   ├── 05-active-learning-at-scale.md
+│       │   ├── 06-data-mixture-optimization.md
+│       │   ├── 07-selecting-high-quality-instruction-and-fine-tuning-data-for-language-models.md
+│       │   ├── 08-dataset-distillation-and-compression-overview.md
+│       │   ├── 09-evaluating-data-selection-methods.md
+│       │   ├── Projects/
+│       │   │   ├── 01-data-valuation-and-pruning-study.md
+│       │   │   ├── 02-batch-active-learning-benchmark.md
+│       │   │   ├── 03-instruction-data-selection-experiment.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 03-Labeling-Operations-Annotation-Quality-and-Human-Feedback/
+│       │   ├── 01-labeling-as-a-system.md
+│       │   ├── 02-quality-control.md
+│       │   ├── 03-aggregation-models.md
+│       │   ├── 04-agreement-statistics.md
+│       │   ├── 05-disagreement-as-signal.md
+│       │   ├── 06-annotation-budget-allocation.md
+│       │   ├── 07-llm-assisted-labeling.md
+│       │   ├── 08-collecting-preference-and-feedback-data-for-language-models.md
+│       │   ├── 09-ethics-and-labor.md
+│       │   ├── 10-privacy-and-security-in-labeling-pipelines.md
+│       │   ├── Projects/
+│       │   │   ├── 01-annotator-aggregation-comparison.md
+│       │   │   ├── 02-llm-assisted-labeling-audit.md
+│       │   │   ├── 03-labeling-operations-playbook.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 04-Synthetic-Data-Generation-Methods-and-Augmentation/
+│       │   ├── 01-why-generate-data.md
+│       │   ├── 02-tabular-synthesis.md
+│       │   ├── 03-simulation-based-data.md
+│       │   ├── 04-image-synthesis-for-training.md
+│       │   ├── 05-text-synthesis.md
+│       │   ├── 06-conditional-generation-for-rare-classes-and-edge-cases.md
+│       │   ├── 07-augmentation-versus-synthesis.md
+│       │   ├── 08-time-series-and-graph-synthesis-with-pointers-to-g5-and-g8.md
+│       │   ├── 09-sim-to-real-gaps.md
+│       │   ├── Projects/
+│       │   │   ├── 01-tabular-synthesis-method-comparison.md
+│       │   │   ├── 02-rare-class-synthesis-vs-resampling.md
+│       │   │   ├── 03-sim-to-real-gap-study.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 05-Synthetic-Data-Evaluation-Fidelity-Utility-and-Privacy/
+│       │   ├── 01-three-axes-of-quality.md
+│       │   ├── 02-fidelity-metrics.md
+│       │   ├── 03-utility-metrics.md
+│       │   ├── 04-privacy-metrics.md
+│       │   ├── 05-differentially-private-synthetic-data.md
+│       │   ├── 06-validity-and-constraints.md
+│       │   ├── 07-bias-amplification-and-fairness-effects-of-synthesis.md
+│       │   ├── 08-model-collapse.md
+│       │   ├── 09-disclosure-documentation-and-legal-status-of-synthetic-data.md
+│       │   ├── Projects/
+│       │   │   ├── 01-synthetic-data-quality-report-card.md
+│       │   │   ├── 02-dp-synthetic-data-utility-privacy-frontier.md
+│       │   │   ├── 03-recursive-training-collapse-experiment.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 06-Synthetic-Data-Pipelines-for-Language-Models-and-Agents/
+│       │   ├── 01-pipeline-design.md
+│       │   ├── 02-verification-as-the-quality-gate.md
+│       │   ├── 03-diversity-measurement-and-control-in-generated-data.md
+│       │   ├── 04-judge-based-filtering-and-its-biases.md
+│       │   ├── 05-decontamination.md
+│       │   ├── 06-synthetic-evaluation-sets.md
+│       │   ├── 07-synthetic-tasks-and-environments-for-agents-with-automatic-verifiers.md
+│       │   ├── 08-terms-of-use-licensing-and-provenance-of-generated-data.md
+│       │   ├── 09-cost-and-scaling-of-generation-pipelines.md
+│       │   ├── Projects/
+│       │   │   ├── 01-verified-synthetic-math-and-code-data-pipeline.md
+│       │   │   ├── 02-diversity-and-quality-of-instruction-data.md
+│       │   │   ├── 03-synthetic-eval-set-validity-study.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 07-Evaluation-Design-Validity-and-Test-Set-Engineering/
+│       │   ├── 01-evaluation-as-measurement.md
+│       │   ├── 02-from-goals-to-capabilities.md
+│       │   ├── 03-metric-design-and-goodhart-effects.md
+│       │   ├── 04-test-set-design.md
+│       │   ├── 05-test-set-reuse-and-adaptive-overfitting.md
+│       │   ├── 06-temporal-and-distributional-validity.md
+│       │   ├── 07-power-analysis-for-evaluation.md
+│       │   ├── 08-evaluation-plans.md
+│       │   ├── 09-linking-evaluation-to-decisions.md
+│       │   ├── Projects/
+│       │   │   ├── 01-construct-validity-audit-of-a-metric.md
+│       │   │   ├── 02-test-set-reuse-simulation.md
+│       │   │   ├── 03-evaluation-plan-and-power-analysis.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 08-Benchmark-Construction-Maintenance-and-Contamination/
+│       │   ├── 01-benchmark-purpose-and-scope.md
+│       │   ├── 02-data-sourcing-annotation-and-quality-assurance-for-benchmark-items.md
+│       │   ├── 03-splits-and-secrecy.md
+│       │   ├── 04-difficulty-calibration-and-the-lifecycle-of-a-benchmark.md
+│       │   ├── 05-contamination.md
+│       │   ├── 06-dynamic-and-time-based-benchmarks-as-contamination-defenses.md
+│       │   ├── 07-leaderboard-design-and-gaming.md
+│       │   ├── 08-shortcuts-and-artifacts-in-benchmark-data.md
+│       │   ├── 09-benchmark-documentation-versioning-licensing-and-maintenance.md
+│       │   ├── Projects/
+│       │   │   ├── 01-benchmark-shortcut-and-artifact-audit.md
+│       │   │   ├── 02-contamination-detection-study.md
+│       │   │   ├── 03-build-a-small-benchmark-end-to-end.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 09-Statistical-Methods-for-Model-Comparison/
+│       │   ├── 01-paired-comparison-tests.md
+│       │   ├── 02-dependent-test-items.md
+│       │   ├── 03-multiple-comparisons-across-many-models-metrics-and-benchmarks.md
+│       │   ├── 04-uncertainty-in-rankings.md
+│       │   ├── 05-pairwise-preference-models.md
+│       │   ├── 06-item-response-theory-for-evaluation.md
+│       │   ├── 07-accounting-for-hyperparameter-budgets-and-seeds-when-reporting.md
+│       │   ├── 08-equivalence-testing-and-minimum-detectable-differences.md
+│       │   ├── 09-aggregating-across-tasks.md
+│       │   ├── 10-meta-analysis-of-evaluation-results-across-studies.md
+│       │   ├── Projects/
+│       │   │   ├── 01-comparison-test-calibration-by-simulation.md
+│       │   │   ├── 02-ranking-uncertainty-with-bradley-terry.md
+│       │   │   ├── 03-irt-shortened-benchmark.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 10-Human-Evaluation-LLM-Judges-and-Meta-Evaluation/
+│       │   ├── 01-human-evaluation-design.md
+│       │   ├── 02-rater-recruitment-training-and-reliability.md
+│       │   ├── 03-converting-judgments-into-scores.md
+│       │   ├── 04-crowdsourced-arena-evaluation.md
+│       │   ├── 05-expert-versus-crowd-raters-and-when-each-is-needed.md
+│       │   ├── 06-cultural-and-language-effects-on-judgments-including-indic-language-raters.md
+│       │   ├── 07-judge-models.md
+│       │   ├── 08-meta-evaluation.md
+│       │   ├── 09-ethics-of-human-evaluation.md
+│       │   ├── Projects/
+│       │   │   ├── 01-human-eval-study-with-reliability-analysis.md
+│       │   │   ├── 02-judge-bias-quantification.md
+│       │   │   ├── 03-meta-evaluation-of-judges.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 11-Evaluating-Foundation-Models/
+│       │   ├── 01-capability-taxonomies-and-the-main-evaluation-families-for-language-models.md
+│       │   ├── 02-evaluation-ecosystems.md
+│       │   ├── 03-sensitivity-to-prompt-format-few-shot-examples-and-decoding-settings.md
+│       │   ├── 04-reproducibility.md
+│       │   ├── 05-capability-elicitation.md
+│       │   ├── 06-evaluating-reasoning-long-context-and-tool-use-with-verifiable-and-unverifiable-tasks.md
+│       │   ├── 07-robustness-and-distribution-shift-evaluation.md
+│       │   ├── 08-multilingual-and-indic-language-evaluation.md
+│       │   ├── 09-multimodal-evaluation.md
+│       │   ├── Projects/
+│       │   │   ├── 01-prompt-and-format-sensitivity-study.md
+│       │   │   ├── 02-reproducing-published-evaluation-numbers.md
+│       │   │   ├── 03-indic-language-evaluation-suite.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 12-Behavioral-Testing-and-Stress-Evaluation/
+│       │   ├── 01-behavioral-testing-frameworks.md
+│       │   ├── 02-metamorphic-testing.md
+│       │   ├── 03-challenge-sets-and-adversarially-collected-data.md
+│       │   ├── 04-template-and-automated-test-generation-with-validation-of-the-generated-cases.md
+│       │   ├── 05-slice-based-and-disaggregated-evaluation-reports.md
+│       │   ├── 06-stress-tests-for-rare-events-and-the-long-tail.md
+│       │   ├── 07-simulation-based-scenario-evaluation-for-safety-relevant-systems.md
+│       │   ├── 08-turning-incidents-into-permanent-regression-tests.md
+│       │   ├── 09-coverage-criteria-for-test-suites.md
+│       │   ├── Projects/
+│       │   │   ├── 01-checklist-style-suite-for-a-task.md
+│       │   │   ├── 02-metamorphic-relations-catalog.md
+│       │   │   ├── 03-incident-to-regression-test-pipeline.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 13-Evaluation-Harness-Engineering-and-Platforms/
+│       │   ├── 01-harness-architecture.md
+│       │   ├── 02-determinism-and-reproducibility.md
+│       │   ├── 03-parallelism-retries-and-rate-limits-for-model-based-evaluation.md
+│       │   ├── 04-cost-control.md
+│       │   ├── 05-sandboxed-execution-for-code-and-tool-using-evaluations.md
+│       │   ├── 06-evaluation-registries-versioning-and-provenance-of-results.md
+│       │   ├── 07-analysis-and-dashboards.md
+│       │   ├── 08-open-harnesses-and-frameworks-including-inspect-and-lm-evaluation-harness-with-maintenance-and-licence-checks.md
+│       │   ├── 09-protecting-private-evaluation-data-and-preventing-leakage-through-the-harness.md
+│       │   ├── Projects/
+│       │   │   ├── 01-evaluation-harness-from-scratch.md
+│       │   │   ├── 02-adaptive-evaluation-cost-reduction.md
+│       │   │   ├── 03-harness-leakage-and-integrity-tests.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 13_Data and Evaluation.md
+│       ├── 14-Evaluation-Practice-Reporting-and-Ecosystem/
+│       │   ├── 01-writing-evaluation-reports.md
+│       │   ├── 02-pre-registered-and-replicated-evaluations.md
+│       │   ├── 03-independent-and-third-party-evaluation.md
+│       │   ├── 04-evaluation-in-procurement-and-regulation.md
+│       │   ├── 05-organizing-an-evaluation-function.md
+│       │   ├── 06-ethics-of-evaluation-research.md
+│       │   ├── 07-indian-ecosystem.md
+│       │   ├── 08-evaluation-research-frontiers-and-open-problems.md
+│       │   ├── 09-portfolio-and-career.md
+│       │   ├── Projects/
+│       │   │   ├── 01-independent-evaluation-report.md
+│       │   │   ├── 02-replication-of-an-evaluation-paper.md
+│       │   │   ├── 03-indic-benchmark-gap-analysis.md
+│       │   │   └── README.md
+│       │   └── README.md
+│       ├── 15-G13-Capstones/
+│       │   ├── 01-data-centric-improvement-campaign.md
+│       │   ├── 02-synthetic-data-program-with-quality-gates.md
+│       │   ├── 03-benchmark-and-evaluation-suite-for-a-task.md
+│       │   ├── 04-foundation-model-evaluation-study.md
+│       │   ├── 05-g13-readiness-assessment.md
+│       │   └── README.md
+│       └── README.md
+├── Category 3 — Applied AI Engineering Specializations/
+│   ├── 15-Agentic_AI_Security_and_Trust_Engineering/
+│   │   ├── 00-Agentic_AI_Security_Overview/
+│   │   │   ├── 01-group-15-scope-and-boundaries-with-g4-g11-and-g12.md
+│   │   │   ├── 02-prerequisite-map-to-agent-tools-memory-and-llm-security.md
+│   │   │   ├── 03-agentic-threat-taxonomy-and-source-register.md
+│   │   │   ├── 04-security-test-and-evidence-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-agentic-security-lab-and-threat-model-bootstrap.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Agentic-Threat-Modeling-and-Attack-Analysis/
+│   │   │   ├── 01-agentic-system-assets-and-trust-boundaries.md
+│   │   │   ├── 02-agent-identity-tool-memory-and-message-attack-surfaces.md
+│   │   │   ├── 03-agentic-attack-trees-and-abuse-cases.md
+│   │   │   ├── 04-goal-hijack-and-objective-manipulation.md
+│   │   │   ├── 05-tool-misuse-and-capability-abuse.md
+│   │   │   ├── 06-identity-privilege-and-delegation-abuse.md
+│   │   │   ├── 07-agent-supply-chain-and-dependency-threats.md
+│   │   │   ├── 08-unexpected-code-execution-and-exfiltration-paths.md
+│   │   │   ├── 09-memory-context-and-retrieval-poisoning.md
+│   │   │   ├── 10-inter-agent-message-spoofing-and-trust-abuse.md
+│   │   │   ├── 11-cascading-failures-and-agent-amplification.md
+│   │   │   ├── 12-human-agent-trust-and-social-engineering.md
+│   │   │   ├── 13-rogue-agent-behavior-and-loss-of-control.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-agentic-system-threat-model-and-attack-tree.md
+│   │   │   │   ├── 02-agentic-attack-surface-inventory.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Agentic-Threat-Modeling-and-Attack-Analysis.md
+│   │   ├── 02-Agent-Identity-Delegation-and-Trust-Models/
+│   │   │   ├── 01-human-agent-tool-and-service-principal-relationships.md
+│   │   │   ├── 02-identity-propagation-across-agent-handoffs.md
+│   │   │   ├── 03-delegated-authority-and-permission-bounds.md
+│   │   │   ├── 04-confused-deputy-and-privilege-escalation-scenarios.md
+│   │   │   ├── 05-cross-agent-trust-and-trust-downgrade.md
+│   │   │   ├── 06-authorization-context-and-purpose-binding.md
+│   │   │   ├── 07-credential-expiry-revocation-and-session-termination.md
+│   │   │   ├── 08-testing-authorization-at-the-time-of-action.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-agent-delegation-abuse-simulation.md
+│   │   │   │   ├── 02-agent-identity-and-trust-policy-test-suite.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Agent-Identity-Delegation-and-Trust-Models.md
+│   │   ├── 03-Secure-Inter-Agent-Communication-Patterns/
+│   │   │   ├── 01-agent-message-threat-model.md
+│   │   │   ├── 02-authenticated-agent-discovery-and-registration.md
+│   │   │   ├── 03-message-integrity-signatures-and-provenance.md
+│   │   │   ├── 04-replay-protection-nonces-and-message-expiry.md
+│   │   │   ├── 05-schema-validation-and-contract-versioning.md
+│   │   │   ├── 06-agent-to-agent-authorization-and-policy-checks.md
+│   │   │   ├── 07-secure-broker-and-transport-integration.md
+│   │   │   ├── 08-trace-correlation-and-forensic-message-history.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-signed-agent-message-and-replay-defense-lab.md
+│   │   │   │   ├── 02-inter-agent-trust-boundary-test-harness.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Secure-Inter-Agent-Communication-Patterns.md
+│   │   ├── 04-Memory-and-Context-Poisoning-Defense/
+│   │   │   ├── 01-memory-trust-levels-and-source-provenance.md
+│   │   │   ├── 02-persistent-memory-poisoning-attacks.md
+│   │   │   ├── 03-retrieved-content-and-indirect-injection-chains.md
+│   │   │   ├── 04-memory-write-authorization-and-validation.md
+│   │   │   ├── 05-context-separation-and-untrusted-content-labeling.md
+│   │   │   ├── 06-memory-expiry-quarantine-and-revocation.md
+│   │   │   ├── 07-poisoning-detection-and-anomaly-analysis.md
+│   │   │   ├── 08-memory-integrity-backup-and-safe-restoration.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-memory-poisoning-detection-and-recovery-lab.md
+│   │   │   │   ├── 02-untrusted-context-provenance-enforcement.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Memory-and-Context-Poisoning-Defense.md
+│   │   ├── 05-Agentic-Supply-Chain-and-Tool-Trust/
+│   │   │   ├── 01-agent-tool-and-mcp-server-provenance.md
+│   │   │   ├── 02-tool-registry-approval-and-publisher-identity.md
+│   │   │   ├── 03-dependency-model-and-artifact-integrity.md
+│   │   │   ├── 04-tool-permission-manifests-and-capability-declarations.md
+│   │   │   ├── 05-third-party-agent-and-plugin-assurance.md
+│   │   │   ├── 06-malicious-tool-update-and-compromise-scenarios.md
+│   │   │   ├── 07-quarantine-revocation-and-emergency-disablement.md
+│   │   │   ├── 08-agent-and-tool-supply-chain-evidence.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-agent-tool-supply-chain-assessment.md
+│   │   │   │   ├── 02-untrusted-mcp-server-quarantine-exercise.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Agentic-Supply-Chain-and-Tool-Trust.md
+│   │   ├── 06-Agentic-Red-Teaming-and-Adversarial-Simulation/
+│   │   │   ├── 01-agentic-red-team-scope-and-rules-of-engagement.md
+│   │   │   ├── 02-goal-hijack-and-tool-abuse-test-cases.md
+│   │   │   ├── 03-delegation-and-privilege-abuse-test-cases.md
+│   │   │   ├── 04-memory-poisoning-and-context-manipulation-tests.md
+│   │   │   ├── 05-inter-agent-spoofing-and-replay-tests.md
+│   │   │   ├── 06-agent-cascade-and-runaway-execution-tests.md
+│   │   │   ├── 07-human-approval-bypass-and-trust-exploitation-tests.md
+│   │   │   ├── 08-security-regression-suite-and-ci-integration.md
+│   │   │   ├── 09-purple-team-remediation-and-retest.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-agentic-purple-team-exercise.md
+│   │   │   │   ├── 02-cascading-agent-failure-chaos-exercise.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Agentic-Red-Teaming-and-Adversarial-Simulation.md
+│   │   ├── 07-Agentic-Security-Operations-and-Incident-Response/
+│   │   │   ├── 01-agentic-security-telemetry-and-detection-signals.md
+│   │   │   ├── 02-agent-behavior-baselines-and-anomaly-detection.md
+│   │   │   ├── 03-agent-disablement-and-credential-revocation-playbooks.md
+│   │   │   ├── 04-tool-quarantine-and-network-isolation-procedures.md
+│   │   │   ├── 05-forensic-preservation-of-agent-runs-and-messages.md
+│   │   │   ├── 06-incident-severity-escalation-and-human-ownership.md
+│   │   │   ├── 07-recovery-validation-and-post-incident-learning.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-agent-compromise-containment-and-recovery-drill.md
+│   │   │   │   ├── 02-agentic-security-incident-postmortem.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Agentic-Security-Operations-and-Incident-Response.md
+│   │   ├── 08-Agentic-Security-Integrated-Capstone/
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-secure-multi-agent-system-with-delegated-authority.md
+│   │   │   │   ├── 02-agentic-attack-simulation-and-containment-platform.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── capstone-requirements.md
+│   │   │   ├── evidence-and-completion-gate.md
+│   │   │   ├── identity-and-authorization-rubric.md
+│   │   │   ├── inter-agent-communication-rubric.md
+│   │   │   ├── red-team-and-incident-response-rubric.md
+│   │   │   ├── runtime-defense-and-containment-rubric.md
+│   │   │   └── threat-model-and-attack-tree-rubric.md
+│   │   └── README.md
+│   ├── 16-Enterprise_RAG_and_Knowledge_Operations/
+│   │   ├── 00-Enterprise_RAG_Operations_Overview/
+│   │   │   ├── 01-group-16-scope-and-boundaries-with-g3-g4-and-g13.md
+│   │   │   ├── 02-prerequisite-map-to-existing-rag-and-data-architecture-lessons.md
+│   │   │   ├── 03-enterprise-knowledge-lifecycle-and-operating-model.md
+│   │   │   ├── 04-evaluation-and-governance-standards.md
+│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-enterprise-knowledge-source-and-risk-inventory.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   └── learning-plan.md
+│   │   ├── 01-Enterprise-Knowledge-Source-Connectors/
+│   │   │   ├── 01-enterprise-knowledge-source-inventory-and-contracts.md
+│   │   │   ├── 02-connector-architecture-and-source-adapters.md
+│   │   │   ├── 03-oauth-service-accounts-and-source-authorization.md
+│   │   │   ├── 04-pagination-rate-limits-and-provider-quotas.md
+│   │   │   ├── 05-incremental-sync-change-detection-and-checkpoints.md
+│   │   │   ├── 06-webhooks-polling-and-event-driven-ingestion.md
+│   │   │   ├── 07-source-schema-mapping-and-normalization.md
+│   │   │   ├── 08-connector-versioning-health-and-maintenance.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-multi-source-enterprise-connector-framework.md
+│   │   │   │   ├── 02-incremental-sync-and-webhook-ingestion.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Enterprise-Knowledge-Source-Connectors.md
+│   │   ├── 02-Document-Versioning-Provenance-and-Lineage/
+│   │   │   ├── 01-document-identities-and-stable-source-references.md
+│   │   │   ├── 02-document-versioning-and-change-history.md
+│   │   │   ├── 03-source-provenance-and-trust-labels.md
+│   │   │   ├── 04-lineage-from-source-to-chunk-to-vector-to-answer.md
+│   │   │   ├── 05-citation-integrity-and-source-location-preservation.md
+│   │   │   ├── 06-duplicate-content-and-conflicting-source-resolution.md
+│   │   │   ├── 07-reproducible-index-builds-and-artifact-manifests.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-source-to-answer-provenance-trace.md
+│   │   │   │   ├── 02-document-version-and-lineage-audit.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Document-Versioning-Provenance-and-Lineage.md
+│   │   ├── 03-Permission-Synchronization-and-Access-Control/
+│   │   │   ├── 01-source-acl-and-principal-models.md
+│   │   │   ├── 02-user-group-role-and-attribute-mapping.md
+│   │   │   ├── 03-permission-ingestion-and-index-synchronization.md
+│   │   │   ├── 04-query-time-authorization-and-policy-enforcement.md
+│   │   │   ├── 05-permission-change-propagation-and-revocation.md
+│   │   │   ├── 06-tenant-and-security-domain-index-isolation.md
+│   │   │   ├── 07-row-document-chunk-and-field-level-access-control.md
+│   │   │   ├── 08-negative-testing-for-cross-user-and-cross-tenant-leakage.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-permission-aware-enterprise-retrieval-system.md
+│   │   │   │   ├── 02-permission-revocation-and-stale-index-security-test.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Permission-Synchronization-and-Access-Control.md
+│   │   ├── 04-Freshness-Deletion-Retention-and-Knowledge-Lifecycle/
+│   │   │   ├── 01-freshness-slos-and-source-to-index-lag.md
+│   │   │   ├── 02-stale-document-and-stale-permission-detection.md
+│   │   │   ├── 03-source-deletion-and-tombstone-propagation.md
+│   │   │   ├── 04-index-vector-cache-and-derived-data-deletion.md
+│   │   │   ├── 05-retention-legal-hold-and-expiry-policies.md
+│   │   │   ├── 06-reindexing-backfills-and-safe-index-migration.md
+│   │   │   ├── 07-rollback-and-recovery-of-knowledge-indexes.md
+│   │   │   ├── 08-knowledge-owner-review-and-deprecation-workflows.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-knowledge-freshness-slo-and-staleness-dashboard.md
+│   │   │   │   ├── 02-end-to-end-document-deletion-and-verification.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Freshness-Deletion-Retention-and-Knowledge-Lifecycle.md
+│   │   ├── 05-Enterprise-Retrieval-Quality-and-Observability/
+│   │   │   ├── 01-retrieval-quality-by-source-domain-and-permission.md
+│   │   │   ├── 02-freshness-coverage-and-source-health-metrics.md
+│   │   │   ├── 03-retrieval-failure-taxonomy-and-diagnosis.md
+│   │   │   ├── 04-conflicting-outdated-and-low-confidence-evidence.md
+│   │   │   ├── 05-structured-unstructured-and-hybrid-knowledge-retrieval.md
+│   │   │   ├── 06-query-routing-and-domain-specific-retrieval.md
+│   │   │   ├── 07-answer-provenance-and-evidence-completeness.md
+│   │   │   ├── 08-rag-quality-slos-and-operational-alerts.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-retrieval-quality-segmented-by-user-role.md
+│   │   │   │   ├── 02-rag-observability-and-failure-investigation.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Enterprise-Retrieval-Quality-and-Observability.md
+│   │   ├── 06-Enterprise-Knowledge-Governance-and-Operations/
+│   │   │   ├── 01-knowledge-domain-ownership-and-stewardship.md
+│   │   │   ├── 02-source-onboarding-review-and-approval.md
+│   │   │   ├── 03-data-classification-and-sensitive-content-handling.md
+│   │   │   ├── 04-source-trust-ranking-and-conflict-resolution-policy.md
+│   │   │   ├── 05-audit-logs-and-access-review-evidence.md
+│   │   │   ├── 06-knowledge-incident-response-and-breach-investigation.md
+│   │   │   ├── 07-governance-of-generated-summaries-and-derived-content.md
+│   │   │   ├── 08-operating-model-for-enterprise-knowledge-platforms.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-enterprise-knowledge-governance-operating-model.md
+│   │   │   │   ├── 02-knowledge-source-risk-and-retention-register.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Enterprise-Knowledge-Governance-and-Operations.md
+│   │   ├── 07-Enterprise-RAG-Operations-Capstone/
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-permission-aware-enterprise-knowledge-platform.md
+│   │   │   │   ├── 02-source-change-deletion-and-recovery-drill.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── capstone-requirements.md
+│   │   │   ├── connector-and-ingestion-rubric.md
+│   │   │   ├── evidence-and-completion-gate.md
+│   │   │   ├── governance-and-deletion-rubric.md
+│   │   │   ├── permissions-and-tenant-isolation-rubric.md
+│   │   │   ├── provenance-and-freshness-rubric.md
+│   │   │   └── retrieval-quality-and-observability-rubric.md
+│   │   └── README.md
+│   └── 17-Real_Time_Multimodal_and_Voice_Agent_Applications/
+│       ├── 00-Real_Time_Multimodal_Agent_Overview/
+│       │   ├── 01-group-17-scope-and-boundaries-with-g2-g3-and-g4.md
+│       │   ├── 02-prerequisite-map-to-audio-vision-and-agent-foundations.md
+│       │   ├── 03-real-time-agent-application-lifecycle.md
+│       │   ├── 04-latency-quality-and-safety-evaluation-standards.md
+│       │   ├── 05-completion-gate.md
+│       │   ├── Projects/
+│       │   │   ├── 01-real-time-agent-lab-bootstrap.md
+│       │   │   └── README.md
+│       │   ├── README.md
+│       │   └── learning-plan.md
+│       ├── 01-Voice-Agent-Conversation-Architecture/
+│       │   ├── 01-voice-agent-application-architecture.md
+│       │   ├── 02-speech-to-text-and-text-to-speech-pipeline-design.md
+│       │   ├── 03-streaming-audio-and-incremental-transcription.md
+│       │   ├── 04-voice-activity-detection-and-endpointing.md
+│       │   ├── 05-turn-taking-and-conversation-state.md
+│       │   ├── 06-interruption-barge-in-and-cancellation.md
+│       │   ├── 07-tool-calls-during-live-conversations.md
+│       │   ├── 08-fallbacks-human-transfer-and-call-completion.md
+│       │   ├── Projects/
+│       │   │   ├── 01-streaming-voice-agent-with-tool-use.md
+│       │   │   ├── 02-voice-agent-conversation-state-machine.md
+│       │   │   └── README.md
+│       │   ├── README.md
+│       │   ├── practice-questions.md
+│       │   └── roadmap-Voice-Agent-Conversation-Architecture.md
+│       ├── 02-Real-Time-Multimodal-Context-and-State-Management/
+│       │   ├── 01-audio-text-image-and-video-context-models.md
+│       │   ├── 02-time-alignment-and-timestamp-preservation.md
+│       │   ├── 03-cross-modal-reference-resolution.md
+│       │   ├── 04-session-state-and-context-window-management.md
+│       │   ├── 05-streaming-context-updates-and-partial-results.md
+│       │   ├── 06-context-compaction-and-recovery-during-live-sessions.md
+│       │   ├── 07-multimodal-memory-and-consent-boundaries.md
+│       │   ├── Projects/
+│       │   │   ├── 01-multimodal-session-context-manager.md
+│       │   │   ├── 02-cross-modal-reference-resolution-lab.md
+│       │   │   └── README.md
+│       │   ├── README.md
+│       │   ├── practice-questions.md
+│       │   └── roadmap-Real-Time-Multimodal-Context-and-State-Management.md
+│       ├── 03-Voice-and-Multimodal-Agent-Evaluation/
+│       │   ├── 01-speech-recognition-quality-and-domain-robustness.md
+│       │   ├── 02-response-latency-and-end-of-turn-metrics.md
+│       │   ├── 03-turn-taking-and-interruption-success-metrics.md
+│       │   ├── 04-conversation-completion-and-human-transfer-quality.md
+│       │   ├── 05-tool-execution-correctness-during-live-sessions.md
+│       │   ├── 06-noise-accent-and-channel-robustness.md
+│       │   ├── 07-multimodal-grounding-and-cross-modal-consistency.md
+│       │   ├── 08-human-evaluation-and-conversation-review.md
+│       │   ├── 09-live-regression-and-simulation-harnesses.md
+│       │   ├── Projects/
+│       │   │   ├── 01-voice-agent-quality-and-latency-benchmark.md
+│       │   │   ├── 02-interruption-and-recovery-evaluation-suite.md
+│       │   │   └── README.md
+│       │   ├── README.md
+│       │   ├── practice-questions.md
+│       │   └── roadmap-Voice-and-Multimodal-Agent-Evaluation.md
+│       ├── 04-Real-Time-Privacy-Safety-and-User-Control/
+│       │   ├── 01-live-audio-video-consent-and-transparency.md
+│       │   ├── 02-recording-transcription-and-retention-controls.md
+│       │   ├── 03-sensitive-content-and-private-context-protection.md
+│       │   ├── 04-live-tool-permission-and-action-confirmation.md
+│       │   ├── 05-safety-escalation-and-human-takeover.md
+│       │   ├── 06-deepfake-spoofing-and-voice-impersonation-risks.md
+│       │   ├── 07-real-time-session-auditability.md
+│       │   ├── Projects/
+│       │   │   ├── 01-live-session-consent-and-data-retention-audit.md
+│       │   │   ├── 02-voice-agent-safety-and-human-escalation-tests.md
+│       │   │   └── README.md
+│       │   ├── README.md
+│       │   ├── practice-questions.md
+│       │   └── roadmap-Real-Time-Privacy-Safety-and-User-Control.md
+│       ├── 05-Real-Time-Multimodal-Agent-Capstone/
+│       │   ├── Projects/
+│       │   │   ├── 01-enterprise-voice-agent-with-secure-tool-execution.md
+│       │   │   ├── 02-live-multimodal-assistant-with-human-handoff.md
+│       │   │   └── README.md
+│       │   ├── README.md
+│       │   ├── capstone-requirements.md
+│       │   ├── completion-gate.md
+│       │   ├── conversation-and-state-rubric.md
+│       │   ├── evaluation-and-evidence-rubric.md
+│       │   ├── privacy-and-safety-rubric.md
+│       │   ├── streaming-and-latency-rubric.md
+│       │   └── tool-execution-and-reliability-rubric.md
+│       └── README.md
+└── Machine_Learning_Specialization.md
 ```
