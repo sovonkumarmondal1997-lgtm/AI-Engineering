@@ -2,8 +2,8 @@
 
 ```text
 04-DevOps/
-├── 01-Stage-2E.1-DevOps-Engineering-Foundations/
-│   ├── Category 1 — DevOps Foundations and Software Delivery Engineering/
+├── 01-DevOps-Engineering-Foundations/
+│   ├── C01-DevOps Foundations and Software Delivery Engineering/
 │   │   ├── 00-Stage-Overview-and-Completion-Gates/
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-production-readiness-baseline.md
@@ -74,7 +74,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 2 — Infrastructure, Cloud and Configuration Automation/
+│   ├── C02-Infrastructure, Cloud and Configuration Automation/
 │   │   ├── 03-Linux-Automation-and-Configuration-Fundamentals/
 │   │   │   ├── 01-bash-and-python-operational-scripts-idempotency.md
 │   │   │   ├── 02-systemd-services-timers-logs-and-exit-status.md
@@ -122,7 +122,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 3 — Container Engineering and Workload Orchestration/
+│   ├── C03-Container Engineering and Workload Orchestration/
 │   │   ├── 05-Container-Fundamentals-and-Local-Development/
 │   │   │   ├── 01-oci-images-containers-namespaces-cgroups-and-runtime.md
 │   │   │   ├── 02-dockerfile-build-context-dockerignore-and-basic-builds.md
@@ -178,8 +178,8 @@
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
 │   └── README.md
-├── 02-Stage-2E.2-Enterprise-DevOps-SRE-and-Platform-Engineering/
-│   ├── Category 1 — Enterprise Cloud Infrastructure and Fleet Engineering/
+├── 02-Enterprise-DevOps-SRE-and-Platform-Engineering/
+│   ├── C01-Enterprise Cloud Infrastructure and Fleet Engineering/
 │   │   ├── 00-Stage-Overview-and-Completion-Gates/
 │   │   │   ├── README.md
 │   │   │   ├── core-elective-and-revisit-depth-matrix.md
@@ -247,7 +247,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 2 — Production Kubernetes and Cloud-Native Engineering/
+│   ├── C02-Production Kubernetes and Cloud-Native Engineering/
 │   │   ├── 03-Production-Kubernetes-Operations/
 │   │   │   ├── 01-production-cluster-architecture-and-control-plane.md
 │   │   │   ├── 02-namespaces-resource-quotas-and-limit-ranges.md
@@ -314,7 +314,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 3 — GitOps and Continuous Delivery Engineering/
+│   ├── C03-GitOps and Continuous Delivery Engineering/
 │   │   ├── 06-Helm-Kustomize-and-Kubernetes-Packaging/
 │   │   │   ├── 01-kubernetes-manifest-management-and-the-templating-problem.md
 │   │   │   ├── 02-helm-charts-values-and-templates.md
@@ -359,7 +359,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 4 — DevSecOps, Identity and Software Supply Chain Security/
+│   ├── C04-DevSecOps, Identity and Software Supply Chain Security/
 │   │   ├── 07-Secrets-and-Identity-Management/
 │   │   │   ├── 01-secrets-threat-model-and-lifecycle.md
 │   │   │   ├── 02-hashicorp-vault-architecture-and-auth-methods.md
@@ -405,7 +405,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 5 — Site Reliability, Observability and Resilience Engineering/
+│   ├── C05-Site Reliability, Observability and Resilience Engineering/
 │   │   ├── 09-Site-Reliability-Engineering-and-Incident-Management/
 │   │   │   ├── 01-service-level-indicators-objectives-and-error-budgets.md
 │   │   │   ├── 02-reliability-targets-for-batch-streaming-and-inference.md
@@ -477,7 +477,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 6 — Platform Engineering, FinOps and Enterprise Architecture/
+│   ├── C06-Platform Engineering, FinOps and Enterprise Architecture/
 │   │   ├── 13-Platform-Capacity-Compute-Economics-and-FinOps/
 │   │   │   ├── 01-platform-capacity-forecasting-and-headroom.md
 │   │   │   ├── 02-workload-priorities-quotas-and-resource-contention.md
@@ -555,8 +555,8 @@
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
 │   └── README.md
-├── 03-Stage-2E.3-DevOps-for-ML-MLOps-AI-and-Agentic-AI/
-│   ├── Category 1 — AI Infrastructure, GPU and Training Platform Engineering/
+├── 03-DevOps-for-ML-MLOps-AI-and-Agentic-AI/
+│   ├── C01-AI Infrastructure, GPU and Training Platform Engineering/
 │   │   ├── 00-Stage-Overview-and-Completion-Gates/
 │   │   │   ├── README.md
 │   │   │   ├── core-elective-and-revisit-depth-matrix.md
@@ -613,7 +613,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 2 — MLOps, Model Delivery and Inference Operations/
+│   ├── C02-MLOps, Model Delivery and Inference Operations/
 │   │   ├── 04-MLOps-Delivery-Infrastructure-and-Model-Release/
 │   │   │   ├── 01-ci-vs-cd-vs-continuous-training-trigger-boundaries.md
 │   │   │   ├── 02-reproducible-training-environments-and-pipeline-artifacts.md
@@ -648,7 +648,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 3 — RAG, Knowledge Platform and Agentic Runtime Operations/
+│   ├── C03-RAG, Knowledge Platform and Agentic Runtime Operations/
 │   │   ├── 06-RAG-and-Knowledge-Platform-Operations/
 │   │   │   ├── 01-document-ingestion-worker-and-vector-index-runtime-dependencies.md
 │   │   │   ├── 02-vector-store-persistence-backup-restore-and-capacity.md
@@ -681,7 +681,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 4 — AI DevSecOps, LLMOps, AgentOps and Reliability Engineering/
+│   ├── C04-AI DevSecOps, LLMOps, AgentOps and Reliability Engineering/
 │   │   ├── 08-AI-Platform-Security-and-DevSecOps/
 │   │   │   ├── 01-model-and-dataset-artifact-provenance-sbom-and-ml-bom-awareness.md
 │   │   │   ├── 02-model-file-unsafe-deserialization-and-scan-verification.md
@@ -716,7 +716,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── guided-lab-and-independent-failure-drill.md
 │   │       └── practice-questions.md
-│   ├── Category 5 — AI FinOps, Governed AIOps and Integrated Production Operations/
+│   ├── C05-AI FinOps, Governed AIOps and Integrated Production Operations/
 │   │   ├── 10-AI-Infrastructure-FinOps-and-Capacity-Engineering/
 │   │   │   ├── 01-cost-per-training-run-model-endpoint-token-and-successful-task.md
 │   │   │   ├── 02-gpu-hours-utilization-idle-time-and-reserved-vs-spot.md
