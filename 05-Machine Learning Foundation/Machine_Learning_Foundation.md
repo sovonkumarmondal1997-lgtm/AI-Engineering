@@ -4,7 +4,7 @@
 05-Machine Learning Foundation/
 ├── 01-Machine_Learning_Mathematics/
 │   ├── 01-Basic Mathematics Prerequisite/
-│   │   ├── Category 1 — Prerequisite Orientation and Readiness/
+│   │   ├── C01-Prerequisite Orientation and Readiness/
 │   │   │   └── 00-Prerequisite-Overview/
 │   │   │       ├── PROMPT-Prerequisite-Overview.md
 │   │   │       ├── Projects/
@@ -19,7 +19,7 @@
 │   │   │       ├── readiness-checklist-and-self-assessment.md
 │   │   │       ├── source-and-chapter-register.md
 │   │   │       └── stage-exit-assessment-and-remediation.md
-│   │   ├── Category 2 — Arithmetic and Mathematical Literacy/
+│   │   ├── C02-Arithmetic and Mathematical Literacy/
 │   │   │   ├── 01-Number-Systems-and-Arithmetic-Essentials/
 │   │   │   │   ├── 01-number-types-and-the-number-line.md
 │   │   │   │   ├── 02-whole-number-and-integer-arithmetic-four-operations-and-division-by-zero.md
@@ -83,7 +83,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 3 — Algebra, Functions and Mathematical Modeling/
+│   │   ├── C03-Algebra, Functions and Mathematical Modeling/
 │   │   │   ├── 04-Exponents-Roots-and-Growth/
 │   │   │   │   ├── 01-powers-bases-exponents-squares-and-cubes.md
 │   │   │   │   ├── 02-exponent-laws.md
@@ -198,7 +198,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 4 — Geometry, Trigonometry and Vector Foundations/
+│   │   ├── C04-Geometry, Trigonometry and Vector Foundations/
 │   │   │   ├── 09-Geometry-and-Trigonometry/
 │   │   │   │   ├── 01-points-lines-angles-parallel-and-perpendicular.md
 │   │   │   │   ├── 02-triangles-and-the-pythagorean-theorem.md
@@ -234,7 +234,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 5 — Sequences, Series and Discrete Mathematics/
+│   │   ├── C05-Sequences, Series and Discrete Mathematics/
 │   │   │   ├── 11-Sequences-Series-and-Summation/
 │   │   │   │   ├── 01-sequences-terms-indices-and-explicit-formulas.md
 │   │   │   │   ├── 02-arithmetic-sequences.md
@@ -272,7 +272,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 6 — Statistics and Probability Foundations/
+│   │   ├── C06-Statistics and Probability Foundations/
 │   │   │   ├── 13-Data-Collection-Sampling-and-Statistical-Reasoning/
 │   │   │   │   ├── 01-observations-variables-measurement-scales-and-units.md
 │   │   │   │   ├── 02-populations-samples-parameters-and-statistics.md
@@ -331,7 +331,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 7 — Pre-Calculus and Calculus Readiness/
+│   │   ├── C07-Pre-Calculus and Calculus Readiness/
 │   │   │   └── 16-Limits-and-Rates-of-Change-Bridge/
 │   │   │       ├── 01-average-rate-of-change-and-secant-lines.md
 │   │   │       ├── 02-instantaneous-rate-of-change-and-tangent-slope-intuition.md
@@ -349,7 +349,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 8 — Optional Mathematical Extensions/
+│   │   ├── C08-Optional Mathematical Extensions/
 │   │   │   └── 17-Complex-Numbers-Optional/
 │   │   │       ├── 01-imaginary-unit-and-complex-arithmetic.md
 │   │   │       ├── 02-complex-plane-modulus-and-conjugate.md
@@ -366,7 +366,7 @@
 │   │   │       └── practice-questions.md
 │   │   └── README.md
 │   ├── 02-Mathematics for Machine Learning/
-│   │   ├── Category 1 — Mathematical Orientation and Learning Readiness/
+│   │   ├── C01-Mathematical Orientation and Learning Readiness/
 │   │   │   └── 00-Stage-4-Overview/
 │   │   │       ├── PROMPT-Overview.md
 │   │   │       ├── Projects/
@@ -380,7 +380,7 @@
 │   │   │       ├── ordered-prerequisites-and-dependency-map.md
 │   │   │       ├── source-and-chapter-register.md
 │   │   │       └── stage-exit-assessment-and-remediation.md
-│   │   ├── Category 2 — Numerical Computing and Mathematical Verification/
+│   │   ├── C02-Numerical Computing and Mathematical Verification/
 │   │   │   └── 01-Numerical-Computing-and-Mathematical-Verification/
 │   │   │       ├── 01-arrays-shapes-axes-dtypes-and-indexing-for-math.md
 │   │   │       ├── 02-elementwise-operations-reductions-and-shape-assertions.md
@@ -400,7 +400,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 3 — Linear Algebra and Analytic Geometry/
+│   │   ├── C03-Linear Algebra and Analytic Geometry/
 │   │   │   ├── 02-Vectors-Dot-Product-and-Norms/
 │   │   │   │   ├── 01-vectors-in-n-dimensions-and-numpy-arrays.md
 │   │   │   │   ├── 02-dot-product-and-its-geometric-meaning.md
@@ -498,7 +498,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 4 — Differential, Integral and Multivariable Calculus/
+│   │   ├── C04-Differential, Integral and Multivariable Calculus/
 │   │   │   ├── 07-Derivatives-and-Single-Variable-Optimization/
 │   │   │   │   ├── 01-the-derivative-from-limits-slope-of-a-curve.md
 │   │   │   │   ├── 02-continuity-differentiability-and-one-sided-derivatives.md
@@ -560,7 +560,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 5 — Probability Theory and Statistical Distributions/
+│   │   ├── C05-Probability Theory and Statistical Distributions/
 │   │   │   ├── 10-Probability-Fundamentals/
 │   │   │   │   ├── 01-sample-spaces-events-and-probability-axioms.md
 │   │   │   │   ├── 02-conditional-probability-and-the-multiplication-rule.md
@@ -642,7 +642,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 6 — Statistical Inference, Estimation and Decision Theory/
+│   │   ├── C06-Statistical Inference, Estimation and Decision Theory/
 │   │   │   ├── 14-Inferential-Statistics-for-Experiments-and-Evals/
 │   │   │   │   ├── 01-confidence-intervals.md
 │   │   │   │   ├── 02-bootstrap-resampling.md
@@ -687,7 +687,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 7 — Information Theory for Machine Learning/
+│   │   ├── C07-Information Theory for Machine Learning/
 │   │   │   └── 16-Information-Theory-for-ML/
 │   │   │       ├── 01-information-and-surprise.md
 │   │   │       ├── 02-entropy.md
@@ -707,7 +707,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 8 — Mathematical Optimization/
+│   │   ├── C08-Mathematical Optimization/
 │   │   │   └── 17-Optimization-Fundamentals/
 │   │   │       ├── 01-loss-functions-mse-mae-and-huber.md
 │   │   │       ├── 02-objective-vs-loss-regularization-and-empirical-risk.md
@@ -728,7 +728,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 9 — Applied Mathematics for Machine Learning Algorithms/
+│   │   ├── C09-Applied Mathematics for Machine Learning Algorithms/
 │   │   │   ├── 18-Linear-Models-Mathematics/
 │   │   │   │   ├── 01-linear-regression-design-matrix-and-residuals.md
 │   │   │   │   ├── 02-the-normal-equation-and-closed-form-solution.md
@@ -770,7 +770,7 @@
 │   │   │       └── practice-questions.md
 │   │   └── README.md
 │   ├── 03-Advanced Mathematics for Machine Learning & Deep Learning/
-│   │   ├── Category 1 — Advanced Mathematical Orientation and Research Readiness/
+│   │   ├── C01-Advanced Mathematical Orientation and Research Readiness/
 │   │   │   └── 00-Stage-4C-Overview/
 │   │   │       ├── PROMPT-Overview.md
 │   │   │       ├── Projects/
@@ -784,7 +784,7 @@
 │   │   │       ├── ordered-prerequisites-and-dependency-map.md
 │   │   │       ├── source-and-chapter-register.md
 │   │   │       └── stage-exit-assessment-and-remediation.md
-│   │   ├── Category 2 — Advanced Linear Algebra and Matrix Calculus/
+│   │   ├── C02-Advanced Linear Algebra and Matrix Calculus/
 │   │   │   ├── 01-Advanced-Linear-Algebra/
 │   │   │   │   ├── 01-svd-derivation-pseudoinverse-and-the-eckart-young-theorem.md
 │   │   │   │   ├── 02-advanced-conditioning-stable-factorizations-and-randomized-svd-intuition.md
@@ -823,7 +823,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 3 — Advanced Mathematical Optimization and Training Theory/
+│   │   ├── C03-Advanced Mathematical Optimization and Training Theory/
 │   │   │   └── 03-Optimization-Theory-and-Training-Algorithms/
 │   │   │       ├── 01-convex-sets-and-convex-functions.md
 │   │   │       ├── 02-strong-convexity-lipschitz-gradients-and-smoothness.md
@@ -852,7 +852,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 4 — Advanced Probability, Statistical Inference and Information Theory/
+│   │   ├── C04-Advanced Probability, Statistical Inference and Information Theory/
 │   │   │   ├── 04-Advanced-Probability/
 │   │   │   │   ├── 01-conditional-expectation-tower-property-and-jensen-inequality.md
 │   │   │   │   ├── 02-concentration-inequalities-markov-chebyshev-and-hoeffding.md
@@ -909,7 +909,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 5 — Mathematics of Deep Learning and Neural Network Architectures/
+│   │   ├── C05-Mathematics of Deep Learning and Neural Network Architectures/
 │   │   │   ├── 07-Mathematics-of-Deep-Learning-Training/
 │   │   │   │   ├── 01-affine-layers-composition-and-universal-approximation-intuition.md
 │   │   │   │   ├── 02-vector-jacobian-and-jacobian-vector-products.md
@@ -980,7 +980,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 6 — Mathematics of Generative and Probabilistic Models/
+│   │   ├── C06-Mathematics of Generative and Probabilistic Models/
 │   │   │   └── 10-Mathematics-of-Generative-and-Latent-Variable-Models/
 │   │   │       ├── 01-latent-variable-models-and-marginal-likelihood.md
 │   │   │       ├── 02-autoregressive-factorization-and-sequence-likelihood.md
@@ -1002,7 +1002,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 7 — Sequential Decision Theory and Reinforcement Learning Mathematics/
+│   │   ├── C07-Sequential Decision Theory and Reinforcement Learning Mathematics/
 │   │   │   └── 11-Sequential-Decisions-and-Reinforcement-Learning-Mathematics/
 │   │   │       ├── 01-markov-decision-processes-states-actions-rewards-and-transitions.md
 │   │   │       ├── 02-discounted-return-state-action-values-and-bellman-equations.md
@@ -1020,7 +1020,7 @@
 │   │   │       ├── module-mastery-check-and-remediation.md
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       └── practice-questions.md
-│   │   ├── Category 8 — Statistical Learning Theory and Advanced Mathematical Research/
+│   │   ├── C08-Statistical Learning Theory and Advanced Mathematical Research/
 │   │   │   └── 12-Statistical-Learning-Theory-and-Research-Depth/
 │   │   │       ├── 01-hypothesis-classes-empirical-risk-and-uniform-convergence-intuition.md
 │   │   │       ├── 02-generalization-bounds-hoeffding-union-bound-and-pac-intuition.md
@@ -1044,9 +1044,9 @@
 │   ├── learning-progress-and-mastery-tracker.md
 │   ├── lesson-template-and-mathematical-notation-standard.md
 │   └── three-stage-dependency-and-downstream-handoff-map.md
-├── 02-ML_&_DL_&_MLOps/
+├── 02-Machine & Deep Leaning with MLOps/
 │   ├── 01-Machine Learning Foundation/
-│   │   ├── Category 1 — Machine Learning Orientation and Learning Readiness/
+│   │   ├── C01-Machine Learning Orientation and Learning Readiness/
 │   │   │   └── 00-Stage-Overview/
 │   │   │       ├── PROMPT-Overview.md
 │   │   │       ├── Projects/
@@ -1062,7 +1062,7 @@
 │   │   │       ├── source-and-tool-version-register.md
 │   │   │       ├── stage-exit-assessment-and-remediation.md
 │   │   │       └── tools-and-environment-setup.md
-│   │   ├── Category 2 — Machine Learning Fundamentals, Tooling and Experimentation/
+│   │   ├── C02-Machine Learning Fundamentals, Tooling and Experimentation/
 │   │   │   ├── 01-Machine-Learning-Fundamentals-and-Problem-Framing/
 │   │   │   │   ├── 01-define-target-population-observation-unit-and-prediction-time.md
 │   │   │   │   ├── 02-rules-vs-machine-learning-and-ai-ml-dl.md
@@ -1122,7 +1122,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 3 — ML Data Preparation and Feature Engineering/
+│   │   ├── C03-ML Data Preparation and Feature Engineering/
 │   │   │   ├── 04-Dataset-Splitting-Leakage-and-Baseline-Protocol/
 │   │   │   │   ├── 01-prediction-time-and-label-availability-contract.md
 │   │   │   │   ├── 02-random-stratified-group-and-temporal-holdout.md
@@ -1194,7 +1194,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 4 — Model Evaluation, Validation and Generalization/
+│   │   ├── C04-Model Evaluation, Validation and Generalization/
 │   │   │   ├── 07-Model-Evaluation-and-Metrics/
 │   │   │   │   ├── 01-loss-vs-metric-vs-business-utility.md
 │   │   │   │   ├── 02-test-set-lock-and-metric-contract.md
@@ -1244,7 +1244,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 5 — Supervised Machine Learning Algorithms/
+│   │   ├── C05-Supervised Machine Learning Algorithms/
 │   │   │   ├── 09-Regression-Algorithms/
 │   │   │   │   ├── 01-regression-baselines.md
 │   │   │   │   ├── 02-linear-regression-and-assumptions.md
@@ -1331,7 +1331,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 6 — Unsupervised Machine Learning and Dimensionality Reduction/
+│   │   ├── C06-Unsupervised Machine Learning and Dimensionality Reduction/
 │   │   │   ├── 12-Unsupervised-Learning-and-Clustering/
 │   │   │   │   ├── 01-what-unsupervised-learning-can-establish.md
 │   │   │   │   ├── 02-k-means-initialization-and-cluster-count.md
@@ -1373,7 +1373,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 7 — Applied Machine Learning and Classical NLP/
+│   │   ├── C07-Applied Machine Learning and Classical NLP/
 │   │   │   └── 14-Classical-NLP-and-Text-Classification/
 │   │   │       ├── 01-text-normalization-and-cleaning.md
 │   │   │       ├── 02-tokenization-vocabulary-and-n-grams.md
@@ -1397,7 +1397,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 8 — Model Improvement and Integrated Engineering Capstone/
+│   │   ├── C08-Model Improvement and Integrated Engineering Capstone/
 │   │   │   ├── 15-Error-Analysis-Debugging-and-Model-Improvement/
 │   │   │   │   ├── 01-confusion-matrix-driven-error-analysis.md
 │   │   │   │   ├── 02-false-positive-and-false-negative-inspection.md
@@ -1439,7 +1439,7 @@
 │   │   │       └── source-and-section-register.md
 │   │   └── README.md
 │   ├── 02-Advanced Machine Learning/
-│   │   ├── Category 1 — Advanced ML Orientation and Learning Readiness/
+│   │   ├── C01-Advanced ML Orientation and Learning Readiness/
 │   │   │   └── 00-Stage-Overview/
 │   │   │       ├── PROMPT-Overview.md
 │   │   │       ├── Projects/
@@ -1454,7 +1454,7 @@
 │   │   │       ├── sandbox-budget-data-rights-and-cleanup-policy.md
 │   │   │       ├── source-and-tool-version-register.md
 │   │   │       └── stage-exit-assessment-and-remediation.md
-│   │   ├── Category 2 — Advanced Model Validation and Optimization/
+│   │   ├── C02-Advanced Model Validation and Optimization/
 │   │   │   └── 01-Advanced-Validation-and-Model-Selection/
 │   │   │       ├── 01-nested-validation-and-selection-bias.md
 │   │   │       ├── 02-distribution-aware-validation-and-adversarial-validation.md
@@ -1477,7 +1477,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 3 — Advanced Supervised Machine Learning/
+│   │   ├── C03-Advanced Supervised Machine Learning/
 │   │   │   ├── 02-Advanced-Kernel-Methods-and-Nonlinear-Models/
 │   │   │   │   ├── 01-kernel-ridge-regression.md
 │   │   │   │   ├── 02-kernel-trick-and-kernel-parameter-selection.md
@@ -1513,7 +1513,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 4 — Probabilistic Machine Learning, Model Reliability and Decision Optimization/
+│   │   ├── C04-Probabilistic Machine Learning, Model Reliability and Decision Optimization/
 │   │   │   ├── 04-Probability-Calibration-and-Reliability/
 │   │   │   │   ├── 01-calibration-vs-discrimination.md
 │   │   │   │   ├── 02-reliability-diagrams-and-brier-score.md
@@ -1580,7 +1580,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 5 — Representation Learning, Anomaly Detection and Model Explainability/
+│   │   ├── C05-Representation Learning, Anomaly Detection and Model Explainability/
 │   │   │   ├── 07-Dimensionality-Reduction-and-Representation/
 │   │   │   │   ├── 01-pca-in-practice-and-explained-variance.md
 │   │   │   │   ├── 02-random-projection-and-ica-overview.md
@@ -1653,7 +1653,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 6 — Specialized Predictive Modeling and Ranking Systems/
+│   │   ├── C06-Specialized Predictive Modeling and Ranking Systems/
 │   │   │   ├── 10-Time-Series-Analysis-and-Forecasting/
 │   │   │   │   ├── 01-trend-seasonality-and-residuals.md
 │   │   │   │   ├── 02-naive-and-seasonal-naive-baselines.md
@@ -1713,7 +1713,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 7 — Advanced Learning Paradigms and Adaptive Machine Learning/
+│   │   ├── C07-Advanced Learning Paradigms and Adaptive Machine Learning/
 │   │   │   ├── 12-Semi-Supervised-Active-and-Weak-Supervision/
 │   │   │   │   ├── 01-labeled-vs-unlabeled-data.md
 │   │   │   │   ├── 02-pseudo-labeling-and-self-training.md
@@ -1751,7 +1751,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 8 — Graph Machine Learning/
+│   │   ├── C08-Graph Machine Learning/
 │   │   │   └── 14-Graph-Machine-Learning/
 │   │   │       ├── 01-graph-data-and-graph-features.md
 │   │   │       ├── 02-node-embeddings-deepwalk-and-node2vec.md
@@ -1772,7 +1772,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 9 — Sequential Decision-Making, Causal Inference and Experimentation/
+│   │   ├── C09-Sequential Decision-Making, Causal Inference and Experimentation/
 │   │   │   ├── 15-Reinforcement-Learning-Foundations/
 │   │   │   │   ├── 01-mdps-and-bellman-equations.md
 │   │   │   │   ├── 02-value-and-policy-iteration.md
@@ -1825,7 +1825,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 10 — Specialist ML Electives and Integrated Engineering Capstones/
+│   │   ├── C10-Specialist ML Electives and Integrated Engineering Capstones/
 │   │   │   ├── 17-Specialist-ML-Electives/
 │   │   │   │   ├── 01-survival-analysis-concepts.md
 │   │   │   │   ├── 02-hidden-markov-models-and-kalman-filters-introduction.md
@@ -1868,7 +1868,7 @@
 │   │   │       └── source-and-section-register.md
 │   │   └── README.md
 │   ├── 03-Deep Learning & Transformers/
-│   │   ├── Category 1 — Deep Learning Orientation and Learning Readiness/
+│   │   ├── C01-Deep Learning Orientation and Learning Readiness/
 │   │   │   └── 00-Stage-Overview/
 │   │   │       ├── PROMPT-Overview.md
 │   │   │       ├── Projects/
@@ -1882,7 +1882,7 @@
 │   │   │       ├── sandbox-budget-data-rights-and-cleanup-policy.md
 │   │   │       ├── source-and-tool-version-register.md
 │   │   │       └── stage-exit-assessment-and-remediation.md
-│   │   ├── Category 2 — Neural Network Foundations, Frameworks and Training Engineering/
+│   │   ├── C02-Neural Network Foundations, Frameworks and Training Engineering/
 │   │   │   ├── 01-Neural-Networks-and-Backpropagation/
 │   │   │   │   ├── 01-the-neuron-and-perceptron.md
 │   │   │   │   ├── 02-layers-and-activations.md
@@ -1970,7 +1970,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 3 — Computer Vision, Sequence Modeling and Tabular Deep Learning/
+│   │   ├── C03-Computer Vision, Sequence Modeling and Tabular Deep Learning/
 │   │   │   ├── 05-Computer-Vision-Essentials/
 │   │   │   │   ├── 01-convolutions-in-practice-and-feature-maps.md
 │   │   │   │   ├── 02-cnn-architectures-and-residual-connections.md
@@ -2017,7 +2017,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 4 — Neural NLP, Representation Learning and Transformer Architectures/
+│   │   ├── C04-Neural NLP, Representation Learning and Transformer Architectures/
 │   │   │   ├── 07-Tokenization/
 │   │   │   │   ├── 01-why-tokenization-matters.md
 │   │   │   │   ├── 02-characters-words-and-subwords.md
@@ -2102,7 +2102,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 5 — Language Model Inference, Decoding and Model Evaluation/
+│   │   ├── C05-Language Model Inference, Decoding and Model Evaluation/
 │   │   │   ├── 11-Decoding-and-Sampling/
 │   │   │   │   ├── 01-greedy-and-sampling-based-decoding.md
 │   │   │   │   ├── 02-temperature.md
@@ -2142,7 +2142,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 6 — Language Model Development, Pretraining and Computational Scaling/
+│   │   ├── C06-Language Model Development, Pretraining and Computational Scaling/
 │   │   │   ├── 13-Build-a-GPT-From-Scratch/
 │   │   │   │   ├── 01-document-level-train-validation-split-and-contamination-check.md
 │   │   │   │   ├── 02-bigram-language-model.md
@@ -2189,7 +2189,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 7 — Deep Reinforcement Learning/
+│   │   ├── C07-Deep Reinforcement Learning/
 │   │   │   └── 15-Deep-Reinforcement-Learning/
 │   │   │       ├── 01-dqn-replay-buffer-target-network-and-double-dqn.md
 │   │   │       ├── 02-policy-gradients-and-reinforce-with-neural-policy.md
@@ -2207,7 +2207,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 8 — Foundation Model Post-Training, Alignment and Reasoning/
+│   │   ├── C08-Foundation Model Post-Training, Alignment and Reasoning/
 │   │   │   ├── 16-Post-Training-SFT-RLHF-DPO-and-Constitutional-AI/
 │   │   │   │   ├── 01-instruction-formatting-and-loss-masking.md
 │   │   │   │   ├── 02-from-base-model-to-assistant.md
@@ -2253,7 +2253,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 9 — Deep Generative Modeling and Multimodal AI/
+│   │   ├── C09-Deep Generative Modeling and Multimodal AI/
 │   │   │   ├── 18-Deep-Generative-Models-and-Latent-Representations/
 │   │   │   │   ├── 01-variational-autoencoder-elbo-and-reparameterization.md
 │   │   │   │   ├── 02-gan-generator-discriminator-and-mode-collapse.md
@@ -2296,7 +2296,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 10 — Graph Neural Networks and Deep Graph Learning/
+│   │   ├── C10-Graph Neural Networks and Deep Graph Learning/
 │   │   │   └── 20-Graph-Neural-Networks-and-Deep-Graph-Learning/
 │   │   │       ├── 01-message-passing-and-neighborhood-aggregation.md
 │   │   │       ├── 02-gcn-graphsage-and-gat.md
@@ -2314,7 +2314,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 11 — AI Research, Reproducibility and Integrated Engineering Capstone/
+│   │   ├── C11-AI Research, Reproducibility and Integrated Engineering Capstone/
 │   │   │   ├── 21-Reading-and-Reproducing-ML-Papers/
 │   │   │   │   ├── 01-how-to-read-a-paper.md
 │   │   │   │   ├── 02-the-essential-paper-list.md
@@ -2351,8 +2351,8 @@
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
 │   │   └── README.md
-│   ├── 04-MLOps/
-│   │   ├── Category 1 — MLOps Orientation and Learning Readiness/
+│   ├── 04-Machine Learning Operations/
+│   │   ├── C01-MLOps Orientation and Learning Readiness/
 │   │   │   └── 00-Stage-Overview/
 │   │   │       ├── PROMPT-Overview.md
 │   │   │       ├── Projects/
@@ -2368,7 +2368,7 @@
 │   │   │       ├── sandbox-budget-data-rights-and-cleanup-policy.md
 │   │   │       ├── source-and-tool-version-register.md
 │   │   │       └── stage-exit-assessment-and-remediation.md
-│   │   ├── Category 2 — Production ML Foundations and Software Engineering/
+│   │   ├── C02-Production ML Foundations and Software Engineering/
 │   │   │   ├── 01-Production-ML-Lifecycle-and-System-Design/
 │   │   │   │   ├── 01-notebook-to-production.md
 │   │   │   │   ├── 02-ml-system-requirements-and-batch-vs-online-decision.md
@@ -2412,7 +2412,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 3 — ML Data Pipelines, Model Management and Training Engineering/
+│   │   ├── C03-ML Data Pipelines, Model Management and Training Engineering/
 │   │   │   ├── 03-Data-and-Feature-Pipeline-Engineering/
 │   │   │   │   ├── 01-data-contracts-and-schema-validation.md
 │   │   │   │   ├── 02-data-quality-gates-and-failure-policies.md
@@ -2478,7 +2478,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 4 — ML Infrastructure, Containerization and Workflow Orchestration/
+│   │   ├── C04-ML Infrastructure, Containerization and Workflow Orchestration/
 │   │   │   ├── 06-Containers-for-ML/
 │   │   │   │   ├── 01-docker-images-for-ml-gpu-and-cuda.md
 │   │   │   │   ├── 02-dependency-and-layer-caching-for-ml-images.md
@@ -2519,7 +2519,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 5 — Model Validation and Production Quality Assurance/
+│   │   ├── C05-Model Validation and Production Quality Assurance/
 │   │   │   └── 08-Model-Validation-and-Production-Quality-Gates/
 │   │   │       ├── 01-offline-candidate-vs-champion-and-threshold-contract.md
 │   │   │       ├── 02-dataset-schema-statistics-and-slice-gates.md
@@ -2537,7 +2537,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 6 — Model Serving, Inference Optimization and Scalability/
+│   │   ├── C06-Model Serving, Inference Optimization and Scalability/
 │   │   │   ├── 09-Model-Serving-and-Inference-APIs/
 │   │   │   │   ├── 01-torchserve-legacy-status-and-maintained-serving-framework-selection.md
 │   │   │   │   ├── 02-batch-scoring-jobs.md
@@ -2630,7 +2630,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 7 — ML Observability, Reliability, Security and Governance/
+│   │   ├── C07-ML Observability, Reliability, Security and Governance/
 │   │   │   ├── 13-Data-Model-and-Service-Monitoring/
 │   │   │   │   ├── 01-logs-metrics-and-traces-for-ml-services.md
 │   │   │   │   ├── 02-data-quality-and-schema-drift-monitoring.md
@@ -2681,7 +2681,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 8 — ML Release Automation and Cloud Deployment/
+│   │   ├── C08-ML Release Automation and Cloud Deployment/
 │   │   │   ├── 15-CI-CD-and-Release-Automation-for-ML/
 │   │   │   │   ├── 01-ci-cd-ct-trigger-and-artifact-promotion-matrix.md
 │   │   │   │   ├── 02-ci-cd-for-machine-learning-what-is-different.md
@@ -2724,7 +2724,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 9 — Continuous Training, Production Architecture and Model Lifecycle Management/
+│   │   ├── C09-Continuous Training, Production Architecture and Model Lifecycle Management/
 │   │   │   ├── 17-Retraining-Continuous-Training-and-Feedback-Loops/
 │   │   │   │   ├── 01-retraining-triggers-and-policy.md
 │   │   │   │   ├── 02-scheduled-vs-event-driven-retraining.md
@@ -2786,7 +2786,7 @@
 │   │   │       ├── module-prerequisites-and-learning-objectives.md
 │   │   │       ├── practice-questions.md
 │   │   │       └── source-and-section-register.md
-│   │   ├── Category 10 — Integrated Production MLOps Projects and Capstone/
+│   │   ├── C10-Integrated Production MLOps Projects and Capstone/
 │   │   │   └── 20-Stage-5D-Production-Projects-and-Capstone/
 │   │   │       ├── 01-reproducible-training-and-registry-pipeline.md
 │   │   │       ├── 02-containerized-online-and-batch-serving.md
@@ -2829,7 +2829,7 @@
 │       │   ├── release-rollback-and-incident-runbook-template.md
 │       │   ├── requirements-risk-control-test-traceability-template.md
 │       │   └── threat-model-and-residual-risk-template.md
-│       ├── Category 1 — AI Engineering Orientation and Architecture Readiness/
+│       ├── C01-AI Engineering Orientation and Architecture Readiness/
 │       │   └── 00-Stage-6-Overview/
 │       │       ├── 01-stage-6-scope-and-boundaries.md
 │       │       ├── 02-prerequisite-map-to-stages-2d-2e-5a-5d-and-ml-specialization.md
@@ -2848,7 +2848,7 @@
 │       │       │   └── stage-bootstrap-acceptance-criteria.md
 │       │       ├── README.md
 │       │       └── learning-plan.md
-│       ├── Category 2 — AI Product Engineering, Use-Case Discovery and Business Value/
+│       ├── C02-AI Product Engineering, Use-Case Discovery and Business Value/
 │       │   ├── 01-AI-Use-Case-Discovery-and-Problem-Suitability/
 │       │   │   ├── 01-business-problem-framing-and-outcome-definition.md
 │       │   │   ├── 02-stakeholder-interviews-and-user-workflow-discovery.md
@@ -2920,7 +2920,7 @@
 │       │       ├── module-prerequisites-and-learning-objectives.md
 │       │       ├── practice-questions.md
 │       │       └── roadmap-AI-Product-Metrics-and-Business-Outcome-Measurement.md
-│       ├── Category 3 — Enterprise AI Solution Architecture, Security and Governance/
+│       ├── C03-Enterprise AI Solution Architecture, Security and Governance/
 │       │   ├── 04-Enterprise-AI-Solution-Architecture-Foundations/
 │       │   │   ├── 01-enterprise-ai-solution-architect-role-and-accountabilities.md
 │       │   │   ├── 02-business-capability-and-process-mapping-for-ai.md
@@ -2973,7 +2973,7 @@
 │       │       ├── module-prerequisites-and-learning-objectives.md
 │       │       ├── practice-questions.md
 │       │       └── roadmap-AI-Solution-Security-Privacy-and-Governance-Architecture.md
-│       ├── Category 4 — AI Evaluation Engineering and Technology Selection/
+│       ├── C04-AI Evaluation Engineering and Technology Selection/
 │       │   ├── 06-AI-Evaluation-Driven-Engineering-and-Release-Criteria/
 │       │   │   ├── 01-deterministic-tests-vs-probabilistic-ai-evaluation.md
 │       │   │   ├── 02-task-specific-eval-dataset-golden-cases-and-holdout-splits.md
@@ -3017,7 +3017,7 @@
 │       │       ├── module-prerequisites-and-learning-objectives.md
 │       │       ├── practice-questions.md
 │       │       └── roadmap-Build-Buy-Integrate-and-Vendor-Selection.md
-│       ├── Category 5 — AI Application Engineering and Enterprise Integration/
+│       ├── C05-AI Application Engineering and Enterprise Integration/
 │       │   ├── 08-AI-Application-Engineering-and-Model-API-Contracts/
 │       │   │   ├── 01-ai-application-runtime-request-lifecycle-and-provider-adapter.md
 │       │   │   ├── 02-predictive-model-vs-llm-api-contract-and-model-versioning.md
@@ -3057,7 +3057,7 @@
 │       │       ├── module-prerequisites-and-learning-objectives.md
 │       │       ├── practice-questions.md
 │       │       └── roadmap-Enterprise-Data-and-Integration-Contracts-for-AI.md
-│       ├── Category 6 — RAG, Agentic AI and AI Platform Architecture/
+│       ├── C06-RAG, Agentic AI and AI Platform Architecture/
 │       │   ├── 10-Retrieval-Augmented-Generation-Application-Architecture/
 │       │   │   ├── 01-when-to-use-rag-vs-long-context-vs-fine-tuning-vs-search.md
 │       │   │   ├── 02-document-ingestion-chunking-metadata-and-index-lifecycle.md
@@ -3116,7 +3116,7 @@
 │       │       ├── module-prerequisites-and-learning-objectives.md
 │       │       ├── practice-questions.md
 │       │       └── roadmap-AI-Reference-Patterns-and-Platform-Composition.md
-│       ├── Category 7 — AI Solution Economics, Capacity and Reliability Architecture/
+│       ├── C07-AI Solution Economics, Capacity and Reliability Architecture/
 │       │   ├── 13-AI-Solution-TCO-Capacity-and-Commercial-Architecture/
 │       │   │   ├── 01-ai-solution-total-cost-of-ownership.md
 │       │   │   ├── 02-request-volume-token-and-inference-cost-forecasting.md
@@ -3168,7 +3168,7 @@
 │       │       ├── module-prerequisites-and-learning-objectives.md
 │       │       ├── practice-questions.md
 │       │       └── roadmap-AI-Solution-SLO-Continuity-and-Exit-Architecture.md
-│       ├── Category 8 — AI Solution Delivery, Lifecycle Management and Architecture Assurance/
+│       ├── C08-AI Solution Delivery, Lifecycle Management and Architecture Assurance/
 │       │   ├── 15-AI-Solution-Delivery-Release-and-Lifecycle-Integration/
 │       │   │   ├── 01-poc-vs-pilot-vs-production-exit-criteria-and-evidence.md
 │       │   │   ├── 02-delivery-slices-risk-spikes-and-integration-dependency-plan.md
@@ -3212,7 +3212,7 @@
 │       │       ├── module-prerequisites-and-learning-objectives.md
 │       │       ├── practice-questions.md
 │       │       └── roadmap-AI-Architecture-Reviews-and-Assurance.md
-│       ├── Category 9 — Integrated AI Product and Solution Architecture Capstone/
+│       ├── C09-Integrated AI Product and Solution Architecture Capstone/
 │       │   └── 17-AI-Product-and-Solution-Architecture-Capstone/
 │       │       ├── Projects/
 │       │       │   ├── 01-enterprise-ai-solution-architecture-capstone.md
