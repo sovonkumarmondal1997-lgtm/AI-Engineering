@@ -51,7 +51,7 @@
 │   ├── slo-and-error-budget-template.md
 │   ├── test-plan-template.md
 │   └── threat-model-template.md
-├── Category 1 — Portfolio Foundations, Repository and Release Engineering/
+├── C01-Portfolio Foundations, Repository and Release Engineering/
 │   ├── 00-Shipped_Projects_Portfolio-Overview/
 │   │   ├── 01-scope-and-relationship-to-the-curriculum-trees.md
 │   │   ├── 02-definition-of-shipped-and-quality-bar.md
@@ -157,7 +157,7 @@
 │       ├── README.md
 │       ├── completion-gate.md
 │       └── practice-questions.md
-├── Category 2 — Backend, Distributed Systems and Data Platforms/
+├── C02-Backend, Distributed Systems and Data Platforms/
 │   ├── 05-Project-Production-REST-API-Service/
 │   │   ├── .env.example
 │   │   ├── .github/
@@ -474,7 +474,7 @@
 │       │   ├── test_transform.py
 │       │   └── test_unit.py
 │       └── uv.lock
-├── Category 3 — Applied ML, Forecasting and Anomaly Engineering/
+├── C03-Applied ML, Forecasting and Anomaly Engineering/
 │   ├── 08-Project-Tabular-ML-System-with-Calibration-Explainability-and-Monitoring/
 │   │   ├── .env.example
 │   │   ├── .github/
@@ -791,7 +791,7 @@
 │       │   ├── test_thresholds.py
 │       │   └── test_unit.py
 │       └── uv.lock
-├── Category 4 — Search, Recommendation and Experimentation/
+├── C04-Search, Recommendation and Experimentation/
 │   ├── 10-Project-Search-and-Ranking-System-Lexical-Dense-and-Reranker/
 │   │   ├── .env.example
 │   │   ├── .github/
@@ -1104,7 +1104,7 @@
 │       │   ├── test_srm_and_estimand_validity.py
 │       │   └── test_unit.py
 │       └── uv.lock
-├── Category 5 — Document, Speech and Multimodal AI/
+├── C05-Document, Speech and Multimodal AI/
 │   ├── 13-Project-Document-AI-and-OCR-Extraction-Pipeline/
 │   │   ├── .env.example
 │   │   ├── .github/
@@ -1317,7 +1317,7 @@
 │       │   ├── test_unit.py
 │       │   └── test_voice_interrupt_and_consent.py
 │       └── uv.lock
-├── Category 6 — RAG, Knowledge Systems and Enterprise Retrieval/
+├── C06-RAG, Knowledge Systems and Enterprise Retrieval/
 │   ├── 16-Project-Enterprise-RAG-Assistant-with-Permissions-and-Evaluation/
 │   │   ├── .env.example
 │   │   ├── .github/
@@ -1642,7 +1642,7 @@
 │       │   ├── test_tenant_isolation.py
 │       │   └── test_unit.py
 │       └── uv.lock
-├── Category 7 — Language Model Training, Serving and ML Platforms/
+├── C07-Language Model Training, Serving and ML Platforms/
 │   ├── 17-Project-LLM-Fine-Tuning-and-Evaluation-Pipeline/
 │   │   ├── .env.example
 │   │   ├── .github/
@@ -2313,7 +2313,7 @@
 │       │   ├── test_unit.py
 │       │   └── test_workloads.py
 │       └── uv.lock
-├── Category 8 — Agentic Systems, AI Security and Governed Operations/
+├── C08-Agentic Systems, AI Security and Governed Operations/
 │   ├── 19-Project-Agentic-Workflow-System-with-Durable-Execution-and-Human-Approval/
 │   │   ├── .env.example
 │   │   ├── .github/
@@ -2767,7 +2767,7 @@
 │       │   ├── test_tenant_isolation.py
 │       │   └── test_unit.py
 │       └── uv.lock
-├── Category 9 — AI Gateway, FinOps, Cloud and Platform Operations/
+├── C09-AI Gateway, FinOps, Cloud and Platform Operations/
 │   ├── 20-Project-LLM-Gateway-with-Routing-Caching-and-Cost-Metering/
 │   │   ├── .env.example
 │   │   ├── .github/
@@ -3325,7 +3325,7 @@
 │       │   ├── test_unit.py
 │       │   └── test_usage_ingest.py
 │       └── uv.lock
-├── Category 10 — Customer Solutions and Full Stack AI Products/
+├── C10-Customer Solutions and Full Stack AI Products/
 │   ├── 27-Project-Customer-Solution-Package-POC-ROI-Model-and-Demo/
 │   │   ├── .env.example
 │   │   ├── .github/
@@ -3683,7 +3683,7 @@
 │       │   ├── test_tenants.py
 │       │   └── test_unit.py
 │       └── uv.lock
-├── Category 11 — Portfolio Publishing and Integrated Capstones/
+├── C11-Portfolio Publishing and Integrated Capstones/
 │   ├── 29-Portfolio-Publishing-Storytelling-and-Interview-Use/
 │   │   ├── 01-publishing-a-portfolio-site-and-github-profile.md
 │   │   ├── 02-turning-each-project-into-star-and-system-design-stories.md

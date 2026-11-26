@@ -42,7 +42,7 @@
 │   ├── tenant-authorization-negative-test-matrix.md
 │   ├── test-plan-template.md
 │   └── threat-model-template.md
-├── Category 1 — Orientation and Web Engineering Foundations/
+├── C01-Orientation and Web Engineering Foundations/
 │   ├── 00-Full_Stack_AI_Engineering_Orientation/
 │   │   ├── 01-what-full-stack-ai-engineering-means.md
 │   │   ├── 02-full-stack-ai-product-lifecycle.md
@@ -155,7 +155,7 @@
 │       ├── practice-questions.md
 │       ├── roadmap-03-typescript-and-type-safe-application-contracts.md
 │       └── source-and-version-register.md
-├── Category 2 — Frontend Engineering and AI User Experience/
+├── C02-Frontend Engineering and AI User Experience/
 │   ├── 04-React-Application-Engineering/
 │   │   ├── 01-react-mental-model-and-component-tree.md
 │   │   ├── 02-jsx-components-props-and-composition.md
@@ -220,7 +220,7 @@
 │       ├── practice-questions.md
 │       ├── roadmap-05-frontend-architecture-and-ai-user-experience.md
 │       └── source-and-version-register.md
-├── Category 3 — Application Integration and Persistence Engineering/
+├── C03-Application Integration and Persistence Engineering/
 │   ├── 06-Backend-Application-Integration-and-BFF/
 │   │   ├── 01-frontend-backend-boundaries-and-trust-boundaries.md
 │   │   ├── 02-api-consumption-and-client-layer-design.md
@@ -285,7 +285,7 @@
 │       ├── practice-questions.md
 │       ├── roadmap-07-application-data-and-persistence.md
 │       └── source-and-version-register.md
-├── Category 4 — AI Application Engineering and Specialized Experiences/
+├── C04-AI Application Engineering and Specialized Experiences/
 │   ├── 08-AI-Model-and-LLM-Application-Integration/
 │   │   ├── 01-model-api-integration-and-provider-abstraction.md
 │   │   ├── 02-prompt-templates-and-versioned-configuration.md
@@ -417,7 +417,7 @@
 │       ├── practice-questions.md
 │       ├── roadmap-11-real-time-and-multimodal-ai-interfaces.md
 │       └── source-and-version-register.md
-├── Category 5 — Cross-Cutting Security and Quality Engineering/
+├── C05-Cross-Cutting Security and Quality Engineering/
 │   ├── 12-Identity-Authorization-and-Application-Security/
 │   │   ├── 01-application-threat-model-and-trust-boundaries.md
 │   │   ├── 02-authentication-sessions-and-identity-federation.md
@@ -487,7 +487,7 @@
 │       ├── practice-questions.md
 │       ├── roadmap-13-testing-evaluation-and-quality-engineering.md
 │       └── source-and-version-register.md
-├── Category 6 — Deployment, Production Operations and Architecture/
+├── C06-Deployment, Production Operations and Architecture/
 │   ├── 14-Deployment-Cloud-and-Production-Operations/
 │   │   ├── 01-application-environments-and-configuration-management.md
 │   │   ├── 02-frontend-build-artifacts-and-static-hosting.md
@@ -554,7 +554,7 @@
 │       ├── practice-questions.md
 │       ├── roadmap-15-ai-product-architecture-and-technical-decision-making.md
 │       └── source-and-version-register.md
-├── Category 7 — Multi-Tenant AI SaaS Product Engineering/
+├── C07-Multi-Tenant AI SaaS Product Engineering/
 │   └── 17-Multi-Tenant-AI-SaaS-Product-Lifecycle-and-Commerce-Integration/
 │       ├── 01-organization-onboarding-invitations-membership-and-role-lifecycle.md
 │       ├── 02-workspace-switch-and-tenant-context-cache-invalidation.md
@@ -577,7 +577,7 @@
 │       ├── practice-questions.md
 │       ├── roadmap-17-multi-tenant-ai-saas-product-lifecycle-and-commerce-integration.md
 │       └── source-and-version-register.md
-├── Category 8 — Integrated Full Stack AI Engineering Capstone/
+├── C08-Integrated Full Stack AI Engineering Capstone/
 │   └── 16-End-to-End-Full-Stack-AI-Capstones/
 │       ├── 01-capstone-selection-and-scope-definition.md
 │       ├── 02-capstone-requirements-and-acceptance-criteria.md

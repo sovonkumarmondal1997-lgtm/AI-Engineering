@@ -35,7 +35,7 @@
 │   ├── scenario-oracle-holdout-and-release-veto-template.md
 │   ├── scenario-replay-and-shadow-evaluation-template.md
 │   └── service-acceptance-benefits-and-retirement-template.md
-├── Category 1 — Orientation, Reuse and Evidence Governance/
+├── C01-Orientation, Reuse and Evidence Governance/
 │   └── 00-Orientation-and-Reuse-Map/
 │       ├── 01-scope-prerequisites-and-skip-rules.md
 │       ├── 02-sandbox-budget-data-rights-and-tooling.md
@@ -53,7 +53,7 @@
 │       ├── guided-lab-and-independent-failure-test.md
 │       ├── module-mastery-check-and-remediation.md
 │       └── module-prerequisites-and-learning-objectives.md
-├── Category 2 — Business Process Engineering and Bounded Autonomy/
+├── C02-Business Process Engineering and Bounded Autonomy/
 │   └── 01-Business-Process-Redesign-and-Autonomy-Boundaries/
 │       ├── 01-as-is-to-be-bpmn-and-swimlanes-applied-to-agent-workflows.md
 │       ├── 02-deterministic-rpa-llm-agent-and-human-step-selection.md
@@ -74,7 +74,7 @@
 │       ├── guided-lab-and-independent-failure-test.md
 │       ├── module-mastery-check-and-remediation.md
 │       └── module-prerequisites-and-learning-objectives.md
-├── Category 3 — Enterprise Workflow Integration and Automation Lifecycle/
+├── C03-Enterprise Workflow Integration and Automation Lifecycle/
 │   └── 02-Enterprise-Integration-and-Low-Code-Automation/
 │       ├── 01-ipaas-rpa-and-native-crm-itsm-agent-platforms.md
 │       ├── 02-n8n-zapier-make-and-power-automate-selection-matrix.md
@@ -102,7 +102,7 @@
 │       ├── guided-lab-and-independent-failure-test.md
 │       ├── module-mastery-check-and-remediation.md
 │       └── module-prerequisites-and-learning-objectives.md
-├── Category 4 — Human Task Orchestration and Operational Adoption/
+├── C04-Human Task Orchestration and Operational Adoption/
 │   └── 03-Human-Task-Routing-and-Operational-Adoption/
 │       ├── 01-event-to-agent-to-human-routing-and-ownership.md
 │       ├── 02-priority-queues-sla-deadlines-escalation-and-reassignment.md
@@ -126,7 +126,7 @@
 │       ├── guided-lab-and-independent-failure-test.md
 │       ├── module-mastery-check-and-remediation.md
 │       └── module-prerequisites-and-learning-objectives.md
-├── Category 5 — Workflow Evaluation, Reliability and Business Outcomes/
+├── C05-Workflow Evaluation, Reliability and Business Outcomes/
 │   └── 04-Agent-Operational-Simulation-and-Business-Outcome-Validation/
 │       ├── 01-simulated-users-mock-systems-and-trajectory-fixtures.md
 │       ├── 02-privacy-safe-trace-replay-and-regression-comparison.md
@@ -154,7 +154,7 @@
 │       ├── guided-lab-and-independent-failure-test.md
 │       ├── module-mastery-check-and-remediation.md
 │       └── module-prerequisites-and-learning-objectives.md
-├── Category 6 — Industry Applications and Integrated Capstone/
+├── C06-Industry Applications and Integrated Capstone/
 │   └── 05-Industry-Workflow-Case-Studies-and-Integrated-Capstone/
 │       ├── 01-customer-support-and-service-desk-workflow.md
 │       ├── 02-finance-procurement-and-document-review-workflow.md

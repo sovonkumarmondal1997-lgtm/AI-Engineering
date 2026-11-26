@@ -53,7 +53,7 @@
 │   ├── security-rfp-evidence-matrix-template.md
 │   ├── service-exit-and-data-return-deletion-template.md
 │   └── statement-of-work-and-change-request-template.md
-├── Category 1 — Orientation, Engagement Lifecycle and Customer Discovery/
+├── C01-Orientation, Engagement Lifecycle and Customer Discovery/
 │   ├── 00-Solution_Engineering_and_Customer_Delivery-Overview/
 │   │   ├── 01-scope-and-boundaries-with-the-cloud-ai-and-backend-trees.md
 │   │   ├── 02-prerequisite-map-from-the-roadmap.md
@@ -203,7 +203,7 @@
 │       ├── module-prerequisites-and-learning-objectives.md
 │       ├── practice-questions.md
 │       └── source-and-section-register.md
-├── Category 2 — Solution Architecture, AI Risk and Industry Solutioning/
+├── C02-Solution Architecture, AI Risk and Industry Solutioning/
 │   ├── 05-Solution-Design-and-Architecture-Proposals/
 │   │   ├── 01-from-requirements-to-solution-shape.md
 │   │   ├── 02-reference-architectures-and-reusable-building-blocks.md
@@ -298,7 +298,7 @@
 │       ├── module-prerequisites-and-learning-objectives.md
 │       ├── practice-questions.md
 │       └── source-and-section-register.md
-├── Category 3 — Technical Communication, Demo Engineering and Enablement/
+├── C03-Technical Communication, Demo Engineering and Enablement/
 │   ├── 06-Technical-Storytelling-Presentations-and-Executive-Briefings/
 │   │   ├── 01-structuring-a-narrative-problem-solution-and-proof.md
 │   │   ├── 02-adapting-to-technical-executive-and-mixed-audiences.md
@@ -445,7 +445,7 @@
 │       ├── module-prerequisites-and-learning-objectives.md
 │       ├── practice-questions.md
 │       └── source-and-section-register.md
-├── Category 4 — Proof-of-Concept Engineering and Customer Acceptance/
+├── C04-Proof-of-Concept Engineering and Customer Acceptance/
 │   ├── 09-Proof-of-Concept-Design-and-Scoping/
 │   │   ├── 01-poc-pilot-and-production-what-each-is-for.md
 │   │   ├── 02-defining-hypotheses-and-measurable-success-criteria.md
@@ -540,7 +540,7 @@
 │       ├── module-prerequisites-and-learning-objectives.md
 │       ├── practice-questions.md
 │       └── source-and-section-register.md
-├── Category 5 — Commercial Architecture, Value Modeling and Procurement/
+├── C05-Commercial Architecture, Value Modeling and Procurement/
 │   ├── 12-ROI-TCO-and-Business-Case-Modeling/
 │   │   ├── 01-value-drivers-revenue-cost-risk-and-productivity.md
 │   │   ├── 02-baselining-the-current-state-cost-and-effort.md
@@ -664,7 +664,7 @@
 │       ├── module-prerequisites-and-learning-objectives.md
 │       ├── practice-questions.md
 │       └── source-and-section-register.md
-├── Category 6 — Forward-Deployed Engineering and Enterprise Delivery/
+├── C06-Forward-Deployed Engineering and Enterprise Delivery/
 │   ├── 20-Delivery-Handoff-Customer-Success-and-Expansion/
 │   │   ├── 01-handing-off-from-pre-sales-to-delivery.md
 │   │   ├── 02-implementation-partners-and-professional-services-collaboration.md
@@ -758,7 +758,7 @@
 │       ├── module-prerequisites-and-learning-objectives.md
 │       ├── practice-questions.md
 │       └── source-and-section-register.md
-├── Category 7 — Field Operations, Collaboration and Career Development/
+├── C07-Field Operations, Collaboration and Career Development/
 │   ├── 21-Collaboration-with-Sales-Product-Engineering-and-Partners/
 │   │   ├── 01-working-with-account-teams-and-sales-leadership.md
 │   │   ├── 02-escalating-to-product-and-engineering-effectively.md
@@ -871,7 +871,7 @@
 │       ├── module-prerequisites-and-learning-objectives.md
 │       ├── practice-questions.md
 │       └── source-and-section-register.md
-├── Category 8 — Startup Solution Engineering and Commercial Validation/
+├── C08-Startup Solution Engineering and Commercial Validation/
 │   └── 28-Startup-Solution-Engineering-Design-Partners-and-Commercial-Validation/
 │       ├── 01-ideal-customer-profile-and-problem-hypothesis.md
 │       ├── 02-customer-interviews-without-leading-questions.md
@@ -903,7 +903,7 @@
 │       ├── module-prerequisites-and-learning-objectives.md
 │       ├── practice-questions.md
 │       └── source-and-section-register.md
-├── Category 9 — Integrated Solution Engineering Capstones/
+├── C09-Integrated Solution Engineering Capstones/
 │   └── 25-Solution-Engineering-Capstones/
 │       ├── 01-full-pre-sales-engagement-discovery-to-proposal.md
 │       ├── 02-poc-delivery-and-readout-for-a-realistic-use-case.md

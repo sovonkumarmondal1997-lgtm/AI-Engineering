@@ -34,7 +34,7 @@
 │   ├── service-feature-region-api-sdk-lifecycle-evidence-template.md
 │   ├── slo-incident-and-disaster-recovery-runbook-template.md
 │   └── tco-and-cost-per-successful-task-template.md
-├── Category 1 — Cloud AI Orientation and Service Taxonomy/
+├── C01-Cloud AI Orientation and Service Taxonomy/
 │   ├── 00-Cloud_AI_Services_for_Enterprise-Overview/
 │   │   ├── 01-scope-and-boundaries-with-stage-2b-2e-and-the-ml-groups.md
 │   │   ├── 02-prerequisite-map-from-the-roadmap.md
@@ -88,7 +88,7 @@
 │       ├── module-prerequisites-and-artifact-reuse-map.md
 │       ├── module-source-and-service-version-register.md
 │       └── practice-questions.md
-├── Category 2 — Enterprise Cloud Foundations, Identity and Networking/
+├── C02-Enterprise Cloud Foundations, Identity and Networking/
 │   ├── 02-Cloud-Foundations-for-AI-Workloads/
 │   │   ├── 01-accounts-projects-and-subscriptions-as-isolation-boundaries.md
 │   │   ├── 02-organization-hierarchy-policies-and-guardrails.md
@@ -174,7 +174,7 @@
 │       ├── module-prerequisites-and-artifact-reuse-map.md
 │       ├── module-source-and-service-version-register.md
 │       └── practice-questions.md
-├── Category 3 — AWS Managed AI and ML Engineering/
+├── C03-AWS Managed AI and ML Engineering/
 │   ├── 05-Amazon-Bedrock-Foundations/
 │   │   ├── 01-what-bedrock-is-and-what-it-is-not.md
 │   │   ├── 02-model-catalog-access-requests-and-regional-availability.md
@@ -267,7 +267,7 @@
 │       ├── module-prerequisites-and-artifact-reuse-map.md
 │       ├── module-source-and-service-version-register.md
 │       └── practice-questions.md
-├── Category 4 — Google Cloud Managed AI and ML Engineering/
+├── C04-Google Cloud Managed AI and ML Engineering/
 │   ├── 08-Google-Gemini-Enterprise-Agent-Platform-and-Model-Foundations/
 │   │   ├── 01-vertex-ai-platform-structure-and-gemini-api-surfaces.md
 │   │   ├── 02-model-garden-first-party-third-party-and-open-models.md
@@ -358,7 +358,7 @@
 │       ├── module-prerequisites-and-artifact-reuse-map.md
 │       ├── module-source-and-service-version-register.md
 │       └── practice-questions.md
-├── Category 5 — Microsoft Cloud Managed AI and ML Engineering/
+├── C05-Microsoft Cloud Managed AI and ML Engineering/
 │   ├── 11-Azure-OpenAI-and-Microsoft-Foundry-Foundations/
 │   │   ├── 01-azure-openai-service-resources-deployments-and-endpoints.md
 │   │   ├── 02-ai-foundry-projects-hubs-and-the-model-catalog.md
@@ -448,7 +448,7 @@
 │       ├── module-prerequisites-and-artifact-reuse-map.md
 │       ├── module-source-and-service-version-register.md
 │       └── practice-questions.md
-├── Category 6 — Model and Managed AI Workload Architecture/
+├── C06-Model and Managed AI Workload Architecture/
 │   ├── 14-Third-Party-and-Open-Models-on-Cloud-Platforms/
 │   │   ├── 01-how-third-party-models-are-offered-through-cloud-marketplaces.md
 │   │   ├── 02-anthropic-meta-mistral-cohere-and-openai-models-by-cloud.md
@@ -561,7 +561,7 @@
 │       ├── module-prerequisites-and-artifact-reuse-map.md
 │       ├── module-source-and-service-version-register.md
 │       └── practice-questions.md
-├── Category 7 — Capacity Engineering and Cloud AI FinOps/
+├── C07-Capacity Engineering and Cloud AI FinOps/
 │   ├── 16-Quotas-Throughput-Capacity-and-Performance-Engineering/
 │   │   ├── 01-tokens-per-minute-requests-per-minute-and-how-quotas-work.md
 │   │   ├── 02-on-demand-provisioned-and-reserved-capacity-models.md
@@ -624,7 +624,7 @@
 │       ├── module-prerequisites-and-artifact-reuse-map.md
 │       ├── module-source-and-service-version-register.md
 │       └── practice-questions.md
-├── Category 8 — Responsible AI, Data Security and Compliance/
+├── C08-Responsible AI, Data Security and Compliance/
 │   ├── 18-Responsible-AI-Content-Safety-and-Guardrails-on-Cloud/
 │   │   ├── 01-built-in-safety-filters-across-the-three-clouds.md
 │   │   ├── 02-guardrail-services-and-their-policy-models.md
@@ -684,7 +684,7 @@
 │       ├── module-prerequisites-and-artifact-reuse-map.md
 │       ├── module-source-and-service-version-register.md
 │       └── practice-questions.md
-├── Category 9 — Portability, LLMOps, Reliability and Cloud Platform Integration/
+├── C09-Portability, LLMOps, Reliability and Cloud Platform Integration/
 │   ├── 21-Multi-Cloud-Portability-and-AI-Gateway-Strategy/
 │   │   ├── 01-why-and-when-multi-cloud-ai-makes-sense.md
 │   │   ├── 02-api-differences-and-the-cost-of-abstraction.md
@@ -792,7 +792,7 @@
 │       ├── module-prerequisites-and-artifact-reuse-map.md
 │       ├── module-source-and-service-version-register.md
 │       └── practice-questions.md
-├── Category 10 — Enterprise Adoption, Cloud Solution Delivery and Career Development/
+├── C10-Enterprise Adoption, Cloud Solution Delivery and Career Development/
 │   ├── 24-Enterprise-Adoption-Migration-and-Vendor-Selection/
 │   │   ├── 01-enterprise-ai-adoption-stages-and-typical-failures.md
 │   │   ├── 02-selecting-a-primary-cloud-ai-platform.md
@@ -873,7 +873,7 @@
 │       ├── module-prerequisites-and-artifact-reuse-map.md
 │       ├── module-source-and-service-version-register.md
 │       └── practice-questions.md
-├── Category 11 — Integrated Cloud AI Engineering Capstones/
+├── C11-Integrated Cloud AI Engineering Capstones/
 │   └── 27-Cloud-AI-Services-Capstones/
 │       ├── 01-enterprise-rag-platform-on-one-primary-cloud.md
 │       ├── 02-same-application-on-bedrock-vertex-and-azure-with-comparison-report.md

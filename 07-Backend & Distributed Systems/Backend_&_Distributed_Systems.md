@@ -20,7 +20,7 @@
 │   ├── release-rollback-restore-and-incident-evidence-template.md
 │   ├── tenant-cost-ledger-and-reconciliation-template.md
 │   └── threat-model-and-authorization-negative-test-template.md
-├── Category 1 — Core Backend Engineering/
+├── C01-Core Backend Engineering/
 │   ├── 00-Backend_and_Distributed_Systems-Overview/
 │   │   ├── 01-scope-and-boundaries-with-stage-2-2e-3-and-the-ml-groups.md
 │   │   ├── 02-prerequisite-map-from-the-roadmap.md
@@ -190,7 +190,7 @@
 │       ├── module-mastery-check-and-remediation.md
 │       ├── module-prerequisites-and-learning-objectives.md
 │       └── source-version-and-upstream-reuse-register.md
-├── Category 2 — Storage, Persistence and Retrieval Engineering/
+├── C02-Storage, Persistence and Retrieval Engineering/
 │   ├── 06-Databases-for-Backend-Engineers/
 │   │   ├── 01-relational-model-and-schema-design.md
 │   │   ├── 02-indexes-btrees-and-query-plans.md
@@ -336,7 +336,7 @@
 │       ├── module-mastery-check-and-remediation.md
 │       ├── module-prerequisites-and-learning-objectives.md
 │       └── source-version-and-upstream-reuse-register.md
-├── Category 3 — Asynchronous Processing and Event-Driven Systems/
+├── C03-Asynchronous Processing and Event-Driven Systems/
 │   ├── 12-Queues-Messaging-and-Event-Streaming/
 │   │   ├── 01-queues-vs-topics-vs-streams.md
 │   │   ├── 02-rabbitmq-sqs-and-pubsub-models.md
@@ -411,7 +411,7 @@
 │       ├── module-mastery-check-and-remediation.md
 │       ├── module-prerequisites-and-learning-objectives.md
 │       └── source-version-and-upstream-reuse-register.md
-├── Category 4 — Distributed Systems Engineering/
+├── C04-Distributed Systems Engineering/
 │   ├── 15-Distributed-Systems-Fundamentals/
 │   │   ├── 01-why-distributed-systems-are-hard.md
 │   │   ├── 02-failure-models-and-network-partitions.md
@@ -503,7 +503,7 @@
 │       ├── module-mastery-check-and-remediation.md
 │       ├── module-prerequisites-and-learning-objectives.md
 │       └── source-version-and-upstream-reuse-register.md
-├── Category 5 — Microservices and Distributed Application Architecture/
+├── C05-Microservices and Distributed Application Architecture/
 │   ├── 18-Microservices-Architecture-and-Service-Decomposition/
 │   │   ├── 01-monolith-modular-monolith-and-microservices.md
 │   │   ├── 02-domain-driven-design-and-bounded-contexts.md
@@ -578,7 +578,7 @@
 │       ├── module-mastery-check-and-remediation.md
 │       ├── module-prerequisites-and-learning-objectives.md
 │       └── source-version-and-upstream-reuse-register.md
-├── Category 6 — Scalability, Reliability and Production Operations/
+├── C06-Scalability, Reliability and Production Operations/
 │   ├── 21-Scalability-Load-Balancing-and-Capacity-Planning/
 │   │   ├── 01-scaling-vertically-and-horizontally.md
 │   │   ├── 02-stateless-services-and-session-handling.md
@@ -654,7 +654,7 @@
 │       ├── module-mastery-check-and-remediation.md
 │       ├── module-prerequisites-and-learning-objectives.md
 │       └── source-version-and-upstream-reuse-register.md
-├── Category 7 — AI, LLM and Agentic Backend Engineering/
+├── C07-AI, LLM and Agentic Backend Engineering/
 │   ├── 25-Backend-Architecture-for-AI-and-LLM-Applications/
 │   │   ├── 01-how-ai-workloads-change-backend-design.md
 │   │   ├── 02-streaming-responses-sse-and-websockets-for-llms.md
@@ -898,7 +898,7 @@
 │       ├── module-mastery-check-and-remediation.md
 │       ├── module-prerequisites-and-learning-objectives.md
 │       └── source-version-and-upstream-reuse-register.md
-├── Category 8 — AI and Agentic Security Engineering/
+├── C08-AI and Agentic Security Engineering/
 │   ├── 29-AI-Safety-Guardrails-and-Quality-Monitoring-Systems/
 │   │   ├── 01-threat-model-for-ai-and-agent-systems.md
 │   │   ├── 02-prompt-injection-and-data-exfiltration-defenses.md
@@ -1020,7 +1020,7 @@
 │       ├── practice-questions.md
 │       ├── roadmap-Agent-Runtime-Security-and-Containment.md
 │       └── source-version-and-upstream-reuse-register.md
-├── Category 9 — System Design, Interview Preparation and Integrated Capstones/
+├── C09-System Design, Interview Preparation and Integrated Capstones/
 │   ├── 30-System-Design-Method-Estimation-and-Communication/
 │   │   ├── 01-interview-formats-at-big-tech-and-ai-labs.md
 │   │   ├── 02-requirements-clarification-and-scoping.md

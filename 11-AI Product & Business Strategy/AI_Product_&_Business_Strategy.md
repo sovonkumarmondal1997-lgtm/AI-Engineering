@@ -55,7 +55,7 @@
 │   ├── tam-sam-som-bottom-up-model-template.md
 │   ├── technical-due-diligence-and-data-room-index-template.md
 │   └── technology-valuation-and-sensitivity-template.md
-├── Category 1 — Orientation and Evidence Governance/
+├── C01-Orientation and Evidence Governance/
 │   └── 00-AI_Product_and_Business_Strategy-Overview/
 │       ├── 01-scope-and-boundaries-with-the-engineering-cloud-and-solution-trees.md
 │       ├── 02-prerequisite-map-from-the-roadmap.md
@@ -78,7 +78,7 @@
 │       ├── learning-plan.md
 │       ├── practice-questions.md
 │       └── prerequisites-and-artifact-reuse-map.md
-├── Category 2 — AI Market Intelligence, Strategy and Opportunity Portfolio/
+├── C02-AI Market Intelligence, Strategy and Opportunity Portfolio/
 │   ├── 01-AI-Business-Landscape-and-Value-Chain/
 │   │   ├── 01-layers-of-the-ai-economy-chips-cloud-models-platforms-and-applications.md
 │   │   ├── 02-who-the-main-players-are-and-how-they-make-money.md
@@ -237,7 +237,7 @@
 │       ├── learning-plan.md
 │       ├── practice-questions.md
 │       └── prerequisites-and-artifact-reuse-map.md
-├── Category 3 — AI Product Discovery, Experience, Evaluation and Delivery/
+├── C03-AI Product Discovery, Experience, Evaluation and Delivery/
 │   ├── 04-AI-Product-Management-Foundations/
 │   │   ├── 01-what-an-ai-product-manager-does.md
 │   │   ├── 02-how-ai-products-differ-from-deterministic-software.md
@@ -402,7 +402,7 @@
 │       ├── learning-plan.md
 │       ├── practice-questions.md
 │       └── prerequisites-and-artifact-reuse-map.md
-├── Category 4 — AI Product Patterns, Platforms, Model Sourcing and Data Strategy/
+├── C04-AI Product Patterns, Platforms, Model Sourcing and Data Strategy/
 │   ├── 10-Building-Generative-and-Agentic-AI-Products/
 │   │   ├── 01-product-patterns-copilots-assistants-agents-and-automation.md
 │   │   ├── 02-ai-features-vs-ai-native-products.md
@@ -511,7 +511,7 @@
 │       ├── learning-plan.md
 │       ├── practice-questions.md
 │       └── prerequisites-and-artifact-reuse-map.md
-├── Category 5 — AI Economics, Pricing and Financial Planning/
+├── C05-AI Economics, Pricing and Financial Planning/
 │   ├── 12-AI-Unit-Economics-Cost-Structure-and-Margins/
 │   │   ├── 01-cost-structure-of-ai-products-inference-data-people-and-infrastructure.md
 │   │   ├── 02-cost-per-request-cost-per-task-and-cost-per-outcome.md
@@ -603,7 +603,7 @@
 │       ├── learning-plan.md
 │       ├── practice-questions.md
 │       └── prerequisites-and-artifact-reuse-map.md
-├── Category 6 — Competitive Strategy, Go-to-Market and Customer Value/
+├── C06-Competitive Strategy, Go-to-Market and Customer Value/
 │   ├── 14-Moats-Defensibility-and-Competitive-Strategy/
 │   │   ├── 01-what-makes-ai-businesses-defensible.md
 │   │   ├── 02-data-moats-and-data-flywheels-real-and-imagined.md
@@ -688,7 +688,7 @@
 │       ├── learning-plan.md
 │       ├── practice-questions.md
 │       └── prerequisites-and-artifact-reuse-map.md
-├── Category 7 — Enterprise AI Transformation, Organization and Leadership/
+├── C07-Enterprise AI Transformation, Organization and Leadership/
 │   ├── 20-Enterprise-AI-Strategy-and-Transformation/
 │   │   ├── 01-what-an-enterprise-ai-strategy-contains.md
 │   │   ├── 02-ai-maturity-models-and-assessing-where-you-are.md
@@ -768,7 +768,7 @@
 │       ├── learning-plan.md
 │       ├── practice-questions.md
 │       └── prerequisites-and-artifact-reuse-map.md
-├── Category 8 — AI Governance, Responsible Product and Trust Strategy/
+├── C08-AI Governance, Responsible Product and Trust Strategy/
 │   ├── 22-AI-Governance-Risk-Regulation-and-Policy-Strategy/
 │   │   ├── 01-ai-governance-structures-boards-and-accountability.md
 │   │   ├── 02-risk-appetite-and-use-case-tiering.md
@@ -823,7 +823,7 @@
 │       ├── learning-plan.md
 │       ├── practice-questions.md
 │       └── prerequisites-and-artifact-reuse-map.md
-├── Category 9 — Startup Strategy, Technology Commercialization and IP/
+├── C09-Startup Strategy, Technology Commercialization and IP/
 │   ├── 26-AI-Startups-Venture-and-Fundraising-Perspective/
 │   │   ├── 01-ai-startup-archetypes-and-stages.md
 │   │   ├── 02-finding-product-market-fit-in-ai.md
@@ -952,7 +952,7 @@
 │       ├── learning-plan.md
 │       ├── practice-questions.md
 │       └── prerequisites-and-artifact-reuse-map.md
-├── Category 10 — Professional Practice and Integrated Strategy Capstones/
+├── C10-Professional Practice and Integrated Strategy Capstones/
 │   ├── 28-Product-Sense-Case-Practice-and-Interview-Preparation/
 │   │   ├── 01-ai-product-manager-interview-formats.md
 │   │   ├── 02-product-sense-and-design-case-practice.md
