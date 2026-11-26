@@ -583,7 +583,7 @@ Kernel conntrack tools/counters may not be installed or accessible in WSL2. If u
 
 External DNS systems such as external-dns can reconcile DNS records from cluster resources or other sources, depending on configured providers and ownership policies. They require explicit credentials/permissions and careful ownership boundaries. This lesson does not install external-dns or create public records. Verify supported source types, provider, ownership registry, TXT/record policy, TTL, and cleanup behavior in the official docs before use.
 
-DNS-based failover is not instantaneous: resolvers, applications, and clients may cache answers, and TTL is not a universal hard cutoff for all client behavior. Global/regional load balancing and multi-cluster routing belong mainly to [M14 — Multi-cluster Networking](../). Do not promise that changing a DNS record immediately moves all active connections.
+DNS-based failover is not instantaneous: resolvers, applications, and clients may cache answers, and TTL is not a universal hard cutoff for all client behavior. Global/regional load balancing and multi-cluster routing belong mainly to [M14 — Multi-cluster Networking](../../). Do not promise that changing a DNS record immediately moves all active connections.
 
 ### Timeout ladder, keep-alive, and connection draining
 
