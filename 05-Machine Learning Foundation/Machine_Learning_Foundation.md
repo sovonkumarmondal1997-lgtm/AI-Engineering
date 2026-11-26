@@ -2829,402 +2829,411 @@
 │       │   ├── release-rollback-and-incident-runbook-template.md
 │       │   ├── requirements-risk-control-test-traceability-template.md
 │       │   └── threat-model-and-residual-risk-template.md
-│       ├── 00-Stage-6-Overview/
-│       │   ├── 01-stage-6-scope-and-boundaries.md
-│       │   ├── 02-prerequisite-map-to-stages-2d-2e-5a-5d-and-ml-specialization.md
-│       │   ├── 03-ai-product-and-solution-architecture-lifecycle.md
-│       │   ├── 04-tooling-standards-and-primary-source-register.md
-│       │   ├── 05-engineering-evidence-and-completion-gates.md
-│       │   ├── 06-core-conditional-elective-and-revisit-matrix.md
-│       │   ├── 07-local-first-sandbox-data-rights-and-explicit-spend-approval.md
-│       │   ├── 08-current-folder-prerequisite-and-downstream-boundary-map.md
-│       │   ├── 09-progressive-case-study-and-artifact-reuse-plan.md
-│       │   ├── 10-stage-exit-assessment-and-remediation.md
-│       │   ├── 11-source-version-status-and-change-verification-policy.md
-│       │   ├── Projects/
-│       │   │   ├── 01-ai-engineering-readiness-and-gap-baseline.md
+│       ├── Category 1 — AI Engineering Orientation and Architecture Readiness/
+│       │   └── 00-Stage-6-Overview/
+│       │       ├── 01-stage-6-scope-and-boundaries.md
+│       │       ├── 02-prerequisite-map-to-stages-2d-2e-5a-5d-and-ml-specialization.md
+│       │       ├── 03-ai-product-and-solution-architecture-lifecycle.md
+│       │       ├── 04-tooling-standards-and-primary-source-register.md
+│       │       ├── 05-engineering-evidence-and-completion-gates.md
+│       │       ├── 06-core-conditional-elective-and-revisit-matrix.md
+│       │       ├── 07-local-first-sandbox-data-rights-and-explicit-spend-approval.md
+│       │       ├── 08-current-folder-prerequisite-and-downstream-boundary-map.md
+│       │       ├── 09-progressive-case-study-and-artifact-reuse-plan.md
+│       │       ├── 10-stage-exit-assessment-and-remediation.md
+│       │       ├── 11-source-version-status-and-change-verification-policy.md
+│       │       ├── Projects/
+│       │       │   ├── 01-ai-engineering-readiness-and-gap-baseline.md
+│       │       │   ├── README.md
+│       │       │   └── stage-bootstrap-acceptance-criteria.md
+│       │       ├── README.md
+│       │       └── learning-plan.md
+│       ├── Category 2 — AI Product Engineering, Use-Case Discovery and Business Value/
+│       │   ├── 01-AI-Use-Case-Discovery-and-Problem-Suitability/
+│       │   │   ├── 01-business-problem-framing-and-outcome-definition.md
+│       │   │   ├── 02-stakeholder-interviews-and-user-workflow-discovery.md
+│       │   │   ├── 03-ai-suitability-and-deterministic-alternatives.md
+│       │   │   ├── 04-workflow-automation-vs-copilot-vs-agent-selection.md
+│       │   │   ├── 05-risk-value-feasibility-and-data-readiness-scoring.md
+│       │   │   ├── 06-use-case-prioritization-and-portfolio-selection.md
+│       │   │   ├── 07-baseline-process-measurement-before-ai.md
+│       │   │   ├── 08-ai-product-hypotheses-and-validation.md
+│       │   │   ├── 09-task-boundaries-exception-paths-and-harm-severity.md
+│       │   │   ├── 10-data-rights-feasibility-and-no-ai-go-no-go-criteria.md
+│       │   │   ├── Projects/
+│       │   │   │   ├── 01-business-problem-to-ai-use-case-assessment.md
+│       │   │   │   ├── 02-workflow-vs-ml-vs-llm-vs-agent-decision-study.md
+│       │   │   │   ├── 03-no-ai-baseline-and-risk-screening-workbook.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── project-acceptance-and-evidence.md
 │       │   │   ├── README.md
-│       │   │   └── stage-bootstrap-acceptance-criteria.md
-│       │   ├── README.md
-│       │   └── learning-plan.md
-│       ├── 01-AI-Use-Case-Discovery-and-Problem-Suitability/
-│       │   ├── 01-business-problem-framing-and-outcome-definition.md
-│       │   ├── 02-stakeholder-interviews-and-user-workflow-discovery.md
-│       │   ├── 03-ai-suitability-and-deterministic-alternatives.md
-│       │   ├── 04-workflow-automation-vs-copilot-vs-agent-selection.md
-│       │   ├── 05-risk-value-feasibility-and-data-readiness-scoring.md
-│       │   ├── 06-use-case-prioritization-and-portfolio-selection.md
-│       │   ├── 07-baseline-process-measurement-before-ai.md
-│       │   ├── 08-ai-product-hypotheses-and-validation.md
-│       │   ├── 09-task-boundaries-exception-paths-and-harm-severity.md
-│       │   ├── 10-data-rights-feasibility-and-no-ai-go-no-go-criteria.md
-│       │   ├── Projects/
-│       │   │   ├── 01-business-problem-to-ai-use-case-assessment.md
-│       │   │   ├── 02-workflow-vs-ml-vs-llm-vs-agent-decision-study.md
-│       │   │   ├── 03-no-ai-baseline-and-risk-screening-workbook.md
+│       │   │   ├── guided-lab-and-independent-failure-test.md
+│       │   │   ├── module-mastery-check-and-remediation.md
+│       │   │   ├── module-prerequisites-and-learning-objectives.md
+│       │   │   ├── practice-questions.md
+│       │   │   └── roadmap-AI-Use-Case-Discovery-and-Problem-Suitability.md
+│       │   ├── 02-AI-Product-Requirements-and-Experience-Engineering/
+│       │   │   ├── 01-ai-product-requirements-and-acceptance-criteria.md
+│       │   │   ├── 02-user-journeys-and-human-agent-interaction.md
+│       │   │   ├── 03-human-in-the-loop-and-human-on-the-loop-design.md
+│       │   │   ├── 04-failure-messaging-uncertainty-and-user-control.md
+│       │   │   ├── 05-accessibility-localization-and-conversation-design.md
+│       │   │   ├── 06-product-quality-guardrails-and-non-functional-requirements.md
+│       │   │   ├── 07-feedback-collection-and-user-research.md
+│       │   │   ├── 08-functional-requirements-to-testable-ai-contracts-and-traceability.md
+│       │   │   ├── 09-consent-disclosure-correction-and-human-override.md
+│       │   │   ├── 10-abstention-no-answer-and-unsupported-request-experience.md
+│       │   │   ├── Projects/
+│       │   │   │   ├── 01-ai-product-requirements-document.md
+│       │   │   │   ├── 02-human-agent-workflow-and-escalation-design.md
+│       │   │   │   ├── 03-requirement-to-acceptance-traceability-and-failure-flow.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── project-acceptance-and-evidence.md
 │       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Use-Case-Discovery-and-Problem-Suitability.md
-│       ├── 02-AI-Product-Requirements-and-Experience-Engineering/
-│       │   ├── 01-ai-product-requirements-and-acceptance-criteria.md
-│       │   ├── 02-user-journeys-and-human-agent-interaction.md
-│       │   ├── 03-human-in-the-loop-and-human-on-the-loop-design.md
-│       │   ├── 04-failure-messaging-uncertainty-and-user-control.md
-│       │   ├── 05-accessibility-localization-and-conversation-design.md
-│       │   ├── 06-product-quality-guardrails-and-non-functional-requirements.md
-│       │   ├── 07-feedback-collection-and-user-research.md
-│       │   ├── 08-functional-requirements-to-testable-ai-contracts-and-traceability.md
-│       │   ├── 09-consent-disclosure-correction-and-human-override.md
-│       │   ├── 10-abstention-no-answer-and-unsupported-request-experience.md
-│       │   ├── Projects/
-│       │   │   ├── 01-ai-product-requirements-document.md
-│       │   │   ├── 02-human-agent-workflow-and-escalation-design.md
-│       │   │   ├── 03-requirement-to-acceptance-traceability-and-failure-flow.md
+│       │   │   ├── guided-lab-and-independent-failure-test.md
+│       │   │   ├── module-mastery-check-and-remediation.md
+│       │   │   ├── module-prerequisites-and-learning-objectives.md
+│       │   │   ├── practice-questions.md
+│       │   │   └── roadmap-AI-Product-Requirements-and-Experience-Engineering.md
+│       │   └── 03-AI-Product-Metrics-and-Business-Outcome-Measurement/
+│       │       ├── 01-north-star-metrics-for-ai-products.md
+│       │       ├── 02-quality-safety-latency-and-cost-metric-hierarchies.md
+│       │       ├── 03-task-success-resolution-and-completion-rate.md
+│       │       ├── 04-human-intervention-escalation-and-rework-rate.md
+│       │       ├── 05-cost-per-successful-task-and-unit-economics.md
+│       │       ├── 06-user-adoption-retention-and-trust-measurement.md
+│       │       ├── 07-business-baselines-control-groups-and-attribution.md
+│       │       ├── 08-ab-testing-and-experimentation-for-ai-workflows.md
+│       │       ├── 09-product-outcome-dashboards-and-review-cadence.md
+│       │       ├── 10-metric-contract-denominators-slices-and-missing-outcomes.md
+│       │       ├── 11-instrumentation-exposure-logging-and-experiment-validity.md
+│       │       ├── 12-quality-matched-outcome-and-cost-comparison.md
+│       │       ├── Projects/
+│       │       │   ├── 01-ai-product-metrics-tree-and-baseline.md
+│       │       │   ├── 02-cost-per-successful-business-outcome.md
+│       │       │   ├── 03-metric-contract-and-synthetic-outcome-baseline.md
+│       │       │   ├── README.md
+│       │       │   └── project-acceptance-and-evidence.md
+│       │       ├── README.md
+│       │       ├── guided-lab-and-independent-failure-test.md
+│       │       ├── module-mastery-check-and-remediation.md
+│       │       ├── module-prerequisites-and-learning-objectives.md
+│       │       ├── practice-questions.md
+│       │       └── roadmap-AI-Product-Metrics-and-Business-Outcome-Measurement.md
+│       ├── Category 3 — Enterprise AI Solution Architecture, Security and Governance/
+│       │   ├── 04-Enterprise-AI-Solution-Architecture-Foundations/
+│       │   │   ├── 01-enterprise-ai-solution-architect-role-and-accountabilities.md
+│       │   │   ├── 02-business-capability-and-process-mapping-for-ai.md
+│       │   │   ├── 03-ai-solution-context-and-system-boundary-definition.md
+│       │   │   ├── 04-application-data-model-and-integration-architecture.md
+│       │   │   ├── 05-model-agent-tool-and-platform-boundary-design.md
+│       │   │   ├── 06-cloud-managed-self-hosted-and-hybrid-architecture-options.md
+│       │   │   ├── 07-enterprise-reference-architectures-for-ai-solutions.md
+│       │   │   ├── 08-architecture-views-and-cross-team-ownership.md
+│       │   │   ├── 09-architecture-quality-attributes-and-trade-off-analysis.md
+│       │   │   ├── 10-quality-attribute-scenarios-constraints-and-architecture-drivers.md
+│       │   │   ├── 11-dynamic-sequence-data-flow-and-control-plane-vs-data-plane-views.md
+│       │   │   ├── 12-interface-contracts-failure-domains-and-initial-capacity-envelope.md
+│       │   │   ├── Projects/
+│       │   │   │   ├── 01-enterprise-ai-current-state-and-target-state-architecture.md
+│       │   │   │   ├── 02-ai-solution-context-container-and-deployment-views.md
+│       │   │   │   ├── 03-architecture-drivers-and-interface-contract-workshop.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── project-acceptance-and-evidence.md
 │       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Product-Requirements-and-Experience-Engineering.md
-│       ├── 03-AI-Product-Metrics-and-Business-Outcome-Measurement/
-│       │   ├── 01-north-star-metrics-for-ai-products.md
-│       │   ├── 02-quality-safety-latency-and-cost-metric-hierarchies.md
-│       │   ├── 03-task-success-resolution-and-completion-rate.md
-│       │   ├── 04-human-intervention-escalation-and-rework-rate.md
-│       │   ├── 05-cost-per-successful-task-and-unit-economics.md
-│       │   ├── 06-user-adoption-retention-and-trust-measurement.md
-│       │   ├── 07-business-baselines-control-groups-and-attribution.md
-│       │   ├── 08-ab-testing-and-experimentation-for-ai-workflows.md
-│       │   ├── 09-product-outcome-dashboards-and-review-cadence.md
-│       │   ├── 10-metric-contract-denominators-slices-and-missing-outcomes.md
-│       │   ├── 11-instrumentation-exposure-logging-and-experiment-validity.md
-│       │   ├── 12-quality-matched-outcome-and-cost-comparison.md
-│       │   ├── Projects/
-│       │   │   ├── 01-ai-product-metrics-tree-and-baseline.md
-│       │   │   ├── 02-cost-per-successful-business-outcome.md
-│       │   │   ├── 03-metric-contract-and-synthetic-outcome-baseline.md
+│       │   │   ├── guided-lab-and-independent-failure-test.md
+│       │   │   ├── module-mastery-check-and-remediation.md
+│       │   │   ├── module-prerequisites-and-learning-objectives.md
+│       │   │   ├── practice-questions.md
+│       │   │   └── roadmap-Enterprise-AI-Solution-Architecture-Foundations.md
+│       │   └── 05-AI-Solution-Security-Privacy-and-Governance-Architecture/
+│       │       ├── 01-ai-solution-threat-model-and-trust-boundaries.md
+│       │       ├── 02-enterprise-identity-and-access-architecture-for-ai.md
+│       │       ├── 03-data-classification-residency-retention-and-deletion.md
+│       │       ├── 04-model-tool-and-vendor-supply-chain-assurance.md
+│       │       ├── 05-ai-risk-ownership-and-governance-operating-model.md
+│       │       ├── 06-auditability-evidence-and-accountability-design.md
+│       │       ├── 07-regulatory-and-contractual-obligations-mapping.md
+│       │       ├── 08-third-party-risk-and-procurement-assurance.md
+│       │       ├── 09-direct-indirect-prompt-injection-and-untrusted-content-boundaries.md
+│       │       ├── 10-tenant-isolation-object-level-authorization-and-delegated-tool-identity.md
+│       │       ├── 11-data-minimization-redaction-secret-handling-and-telemetry-policy.md
+│       │       ├── 12-ai-system-inventory-risk-classification-control-owners-and-residual-risk.md
+│       │       ├── 13-model-data-license-provenance-and-policy-exceptions.md
+│       │       ├── 14-jurisdiction-applicability-and-legal-review-not-self-certification.md
+│       │       ├── Projects/
+│       │       │   ├── 01-enterprise-ai-security-and-privacy-architecture.md
+│       │       │   ├── 02-ai-data-flow-trust-boundary-and-risk-register.md
+│       │       │   ├── 03-threat-model-and-negative-authorization-contract-tests.md
+│       │       │   ├── README.md
+│       │       │   └── project-acceptance-and-evidence.md
+│       │       ├── README.md
+│       │       ├── guided-lab-and-independent-failure-test.md
+│       │       ├── module-mastery-check-and-remediation.md
+│       │       ├── module-prerequisites-and-learning-objectives.md
+│       │       ├── practice-questions.md
+│       │       └── roadmap-AI-Solution-Security-Privacy-and-Governance-Architecture.md
+│       ├── Category 4 — AI Evaluation Engineering and Technology Selection/
+│       │   ├── 06-AI-Evaluation-Driven-Engineering-and-Release-Criteria/
+│       │   │   ├── 01-deterministic-tests-vs-probabilistic-ai-evaluation.md
+│       │   │   ├── 02-task-specific-eval-dataset-golden-cases-and-holdout-splits.md
+│       │   │   ├── 03-sampling-slices-edge-cases-adversarial-cases-and-severity.md
+│       │   │   ├── 04-exact-match-rubrics-groundedness-tool-correctness-and-task-success.md
+│       │   │   ├── 05-human-review-agreement-llm-as-judge-bias-and-calibration.md
+│       │   │   ├── 06-repeat-runs-uncertainty-confidence-intervals-and-paired-comparison.md
+│       │   │   ├── 07-component-vs-end-to-end-evals-and-regression-thresholds.md
+│       │   │   ├── 08-offline-online-shadow-evaluation-and-release-blockers.md
+│       │   │   ├── Projects/
+│       │   │   │   ├── 01-provider-neutral-evaluation-harness-and-regression-gate.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── project-acceptance-and-evidence.md
 │       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Product-Metrics-and-Business-Outcome-Measurement.md
-│       ├── 04-Enterprise-AI-Solution-Architecture-Foundations/
-│       │   ├── 01-enterprise-ai-solution-architect-role-and-accountabilities.md
-│       │   ├── 02-business-capability-and-process-mapping-for-ai.md
-│       │   ├── 03-ai-solution-context-and-system-boundary-definition.md
-│       │   ├── 04-application-data-model-and-integration-architecture.md
-│       │   ├── 05-model-agent-tool-and-platform-boundary-design.md
-│       │   ├── 06-cloud-managed-self-hosted-and-hybrid-architecture-options.md
-│       │   ├── 07-enterprise-reference-architectures-for-ai-solutions.md
-│       │   ├── 08-architecture-views-and-cross-team-ownership.md
-│       │   ├── 09-architecture-quality-attributes-and-trade-off-analysis.md
-│       │   ├── 10-quality-attribute-scenarios-constraints-and-architecture-drivers.md
-│       │   ├── 11-dynamic-sequence-data-flow-and-control-plane-vs-data-plane-views.md
-│       │   ├── 12-interface-contracts-failure-domains-and-initial-capacity-envelope.md
-│       │   ├── Projects/
-│       │   │   ├── 01-enterprise-ai-current-state-and-target-state-architecture.md
-│       │   │   ├── 02-ai-solution-context-container-and-deployment-views.md
-│       │   │   ├── 03-architecture-drivers-and-interface-contract-workshop.md
+│       │   │   ├── guided-lab-and-independent-failure-test.md
+│       │   │   ├── module-mastery-check-and-remediation.md
+│       │   │   ├── module-prerequisites-and-learning-objectives.md
+│       │   │   ├── practice-questions.md
+│       │   │   └── roadmap-AI-Evaluation-Driven-Engineering-and-Release-Criteria.md
+│       │   └── 07-Build-Buy-Integrate-and-Vendor-Selection/
+│       │       ├── 01-build-buy-integrate-and-adopt-decision-framework.md
+│       │       ├── 02-hosted-api-vs-open-weight-vs-self-hosted-models.md
+│       │       ├── 03-agent-framework-runtime-and-platform-selection.md
+│       │       ├── 04-cloud-provider-managed-service-and-portability-assessment.md
+│       │       ├── 05-vendor-due-diligence-security-and-assurance.md
+│       │       ├── 06-model-provider-terms-data-use-and-retention-review.md
+│       │       ├── 07-vendor-lock-in-exit-strategy-and-substitutability.md
+│       │       ├── 08-rfp-rfi-and-technical-evaluation-process.md
+│       │       ├── 09-task-matched-model-bakeoff-and-evaluation-based-selection.md
+│       │       ├── 10-model-license-open-weight-vs-open-source-and-commercial-use.md
+│       │       ├── 11-service-lifecycle-version-deprecation-quota-and-region-validation.md
+│       │       ├── Projects/
+│       │       │   ├── 01-build-buy-integrate-decision-record.md
+│       │       │   ├── 02-model-provider-and-platform-vendor-scorecard.md
+│       │       │   ├── 03-evidence-based-model-selection-and-exit-decision.md
+│       │       │   ├── README.md
+│       │       │   └── project-acceptance-and-evidence.md
+│       │       ├── README.md
+│       │       ├── guided-lab-and-independent-failure-test.md
+│       │       ├── module-mastery-check-and-remediation.md
+│       │       ├── module-prerequisites-and-learning-objectives.md
+│       │       ├── practice-questions.md
+│       │       └── roadmap-Build-Buy-Integrate-and-Vendor-Selection.md
+│       ├── Category 5 — AI Application Engineering and Enterprise Integration/
+│       │   ├── 08-AI-Application-Engineering-and-Model-API-Contracts/
+│       │   │   ├── 01-ai-application-runtime-request-lifecycle-and-provider-adapter.md
+│       │   │   ├── 02-predictive-model-vs-llm-api-contract-and-model-versioning.md
+│       │   │   ├── 03-messages-instructions-prompt-templates-and-context-window-budget.md
+│       │   │   ├── 04-structured-outputs-json-schema-and-semantic-validation.md
+│       │   │   ├── 05-refusals-truncation-invalid-output-and-abstention-handling.md
+│       │   │   ├── 06-function-calling-tool-schema-vs-actual-execution.md
+│       │   │   ├── 07-timeouts-retries-rate-limits-and-bounded-concurrency.md
+│       │   │   ├── 08-prompt-model-config-versioning-and-test-fixtures.md
+│       │   │   ├── 09-streaming-cancellation-and-usage-metadata-introduction.md
+│       │   │   ├── 10-local-mock-provider-secrets-and-privacy-safe-instrumentation.md
+│       │   │   ├── Projects/
+│       │   │   │   ├── 01-tested-model-adapter-and-structured-output-service.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── project-acceptance-and-evidence.md
 │       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-Enterprise-AI-Solution-Architecture-Foundations.md
-│       ├── 05-AI-Solution-Security-Privacy-and-Governance-Architecture/
-│       │   ├── 01-ai-solution-threat-model-and-trust-boundaries.md
-│       │   ├── 02-enterprise-identity-and-access-architecture-for-ai.md
-│       │   ├── 03-data-classification-residency-retention-and-deletion.md
-│       │   ├── 04-model-tool-and-vendor-supply-chain-assurance.md
-│       │   ├── 05-ai-risk-ownership-and-governance-operating-model.md
-│       │   ├── 06-auditability-evidence-and-accountability-design.md
-│       │   ├── 07-regulatory-and-contractual-obligations-mapping.md
-│       │   ├── 08-third-party-risk-and-procurement-assurance.md
-│       │   ├── 09-direct-indirect-prompt-injection-and-untrusted-content-boundaries.md
-│       │   ├── 10-tenant-isolation-object-level-authorization-and-delegated-tool-identity.md
-│       │   ├── 11-data-minimization-redaction-secret-handling-and-telemetry-policy.md
-│       │   ├── 12-ai-system-inventory-risk-classification-control-owners-and-residual-risk.md
-│       │   ├── 13-model-data-license-provenance-and-policy-exceptions.md
-│       │   ├── 14-jurisdiction-applicability-and-legal-review-not-self-certification.md
-│       │   ├── Projects/
-│       │   │   ├── 01-enterprise-ai-security-and-privacy-architecture.md
-│       │   │   ├── 02-ai-data-flow-trust-boundary-and-risk-register.md
-│       │   │   ├── 03-threat-model-and-negative-authorization-contract-tests.md
+│       │   │   ├── guided-lab-and-independent-failure-test.md
+│       │   │   ├── module-mastery-check-and-remediation.md
+│       │   │   ├── module-prerequisites-and-learning-objectives.md
+│       │   │   ├── practice-questions.md
+│       │   │   └── roadmap-AI-Application-Engineering-and-Model-API-Contracts.md
+│       │   └── 09-Enterprise-Data-and-Integration-Contracts-for-AI/
+│       │       ├── 01-system-of-record-source-ownership-and-data-contracts.md
+│       │       ├── 02-identity-propagation-permission-aware-data-access-and-row-level-scope.md
+│       │       ├── 03-ingestion-vs-online-access-freshness-lineage-and-provenance.md
+│       │       ├── 04-schema-versioning-mapping-validation-and-contract-testing.md
+│       │       ├── 05-read-vs-write-interfaces-idempotency-and-side-effect-ownership.md
+│       │       ├── 06-event-vs-request-integration-sync-async-and-reconciliation.md
+│       │       ├── 07-retention-deletion-propagation-and-audit-evidence.md
+│       │       ├── Projects/
+│       │       │   ├── 01-mock-enterprise-system-contract-and-access-test.md
+│       │       │   ├── README.md
+│       │       │   └── project-acceptance-and-evidence.md
+│       │       ├── README.md
+│       │       ├── guided-lab-and-independent-failure-test.md
+│       │       ├── module-mastery-check-and-remediation.md
+│       │       ├── module-prerequisites-and-learning-objectives.md
+│       │       ├── practice-questions.md
+│       │       └── roadmap-Enterprise-Data-and-Integration-Contracts-for-AI.md
+│       ├── Category 6 — RAG, Agentic AI and AI Platform Architecture/
+│       │   ├── 10-Retrieval-Augmented-Generation-Application-Architecture/
+│       │   │   ├── 01-when-to-use-rag-vs-long-context-vs-fine-tuning-vs-search.md
+│       │   │   ├── 02-document-ingestion-chunking-metadata-and-index-lifecycle.md
+│       │   │   ├── 03-lexical-dense-and-hybrid-retrieval-reranking-intuition.md
+│       │   │   ├── 04-query-to-retrieval-to-context-to-answer-with-source-citations.md
+│       │   │   ├── 05-permission-filtering-before-context-construction-and-cache-scope.md
+│       │   │   ├── 06-retrieval-recall-ranking-groundedness-and-citation-verification.md
+│       │   │   ├── 07-no-evidence-conflicting-sources-stale-index-and-deletion-tests.md
+│       │   │   ├── 08-rag-latency-cost-and-architecture-tradeoffs.md
+│       │   │   ├── Projects/
+│       │   │   │   ├── 01-permission-aware-local-rag-and-no-rag-baseline.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── project-acceptance-and-evidence.md
 │       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Solution-Security-Privacy-and-Governance-Architecture.md
-│       ├── 06-AI-Evaluation-Driven-Engineering-and-Release-Criteria/
-│       │   ├── 01-deterministic-tests-vs-probabilistic-ai-evaluation.md
-│       │   ├── 02-task-specific-eval-dataset-golden-cases-and-holdout-splits.md
-│       │   ├── 03-sampling-slices-edge-cases-adversarial-cases-and-severity.md
-│       │   ├── 04-exact-match-rubrics-groundedness-tool-correctness-and-task-success.md
-│       │   ├── 05-human-review-agreement-llm-as-judge-bias-and-calibration.md
-│       │   ├── 06-repeat-runs-uncertainty-confidence-intervals-and-paired-comparison.md
-│       │   ├── 07-component-vs-end-to-end-evals-and-regression-thresholds.md
-│       │   ├── 08-offline-online-shadow-evaluation-and-release-blockers.md
-│       │   ├── Projects/
-│       │   │   ├── 01-provider-neutral-evaluation-harness-and-regression-gate.md
+│       │   │   ├── guided-lab-and-independent-failure-test.md
+│       │   │   ├── module-mastery-check-and-remediation.md
+│       │   │   ├── module-prerequisites-and-learning-objectives.md
+│       │   │   ├── practice-questions.md
+│       │   │   └── roadmap-Retrieval-Augmented-Generation-Application-Architecture.md
+│       │   ├── 11-Agentic-Workflow-and-Tool-Orchestration-Architecture/
+│       │   │   ├── 01-deterministic-workflow-vs-agent-loop-and-autonomy-boundaries.md
+│       │   │   ├── 02-tool-contracts-input-output-validation-and-policy-enforcement.md
+│       │   │   ├── 03-agent-state-memory-checkpointing-and-resume.md
+│       │   │   ├── 04-routing-chaining-parallelism-and-evaluator-optimizer-patterns.md
+│       │   │   ├── 05-mcp-client-server-boundary-and-versioned-authorization-awareness.md
+│       │   │   ├── 06-human-approval-bound-to-actor-action-arguments-and-expiry.md
+│       │   │   ├── 07-idempotency-retries-compensation-and-side-effect-reconciliation.md
+│       │   │   ├── 08-step-time-token-tool-budgets-cancellation-and-kill-switch.md
+│       │   │   ├── 09-trajectory-evals-tool-success-vs-business-success-and-replay.md
+│       │   │   ├── 10-multi-agent-when-needed-and-handoff-trust-boundaries.md
+│       │   │   ├── Projects/
+│       │   │   │   ├── 01-bounded-single-agent-and-deterministic-workflow-comparison.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── project-acceptance-and-evidence.md
 │       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Evaluation-Driven-Engineering-and-Release-Criteria.md
-│       ├── 07-Build-Buy-Integrate-and-Vendor-Selection/
-│       │   ├── 01-build-buy-integrate-and-adopt-decision-framework.md
-│       │   ├── 02-hosted-api-vs-open-weight-vs-self-hosted-models.md
-│       │   ├── 03-agent-framework-runtime-and-platform-selection.md
-│       │   ├── 04-cloud-provider-managed-service-and-portability-assessment.md
-│       │   ├── 05-vendor-due-diligence-security-and-assurance.md
-│       │   ├── 06-model-provider-terms-data-use-and-retention-review.md
-│       │   ├── 07-vendor-lock-in-exit-strategy-and-substitutability.md
-│       │   ├── 08-rfp-rfi-and-technical-evaluation-process.md
-│       │   ├── 09-task-matched-model-bakeoff-and-evaluation-based-selection.md
-│       │   ├── 10-model-license-open-weight-vs-open-source-and-commercial-use.md
-│       │   ├── 11-service-lifecycle-version-deprecation-quota-and-region-validation.md
-│       │   ├── Projects/
-│       │   │   ├── 01-build-buy-integrate-decision-record.md
-│       │   │   ├── 02-model-provider-and-platform-vendor-scorecard.md
-│       │   │   ├── 03-evidence-based-model-selection-and-exit-decision.md
+│       │   │   ├── guided-lab-and-independent-failure-test.md
+│       │   │   ├── module-mastery-check-and-remediation.md
+│       │   │   ├── module-prerequisites-and-learning-objectives.md
+│       │   │   ├── practice-questions.md
+│       │   │   └── roadmap-Agentic-Workflow-and-Tool-Orchestration-Architecture.md
+│       │   └── 12-AI-Reference-Patterns-and-Platform-Composition/
+│       │       ├── 01-predictive-ml-batch-online-and-human-decision-support-patterns.md
+│       │       ├── 02-document-ai-extraction-validation-and-review-patterns.md
+│       │       ├── 03-search-rag-copilot-and-agent-product-composition.md
+│       │       ├── 04-multimodal-voice-and-real-time-latency-budget-awareness.md
+│       │       ├── 05-custom-model-adaptation-vs-retrieval-vs-model-api-platform-patterns.md
+│       │       ├── 06-model-gateway-eval-control-plane-and-shared-platform-boundaries.md
+│       │       ├── 07-multi-tenant-vs-dedicated-deployment-isolation-and-tradeoffs.md
+│       │       ├── Projects/
+│       │       │   ├── 01-reference-pattern-comparison-and-predictive-model-adapter.md
+│       │       │   ├── README.md
+│       │       │   └── project-acceptance-and-evidence.md
+│       │       ├── README.md
+│       │       ├── guided-lab-and-independent-failure-test.md
+│       │       ├── module-mastery-check-and-remediation.md
+│       │       ├── module-prerequisites-and-learning-objectives.md
+│       │       ├── practice-questions.md
+│       │       └── roadmap-AI-Reference-Patterns-and-Platform-Composition.md
+│       ├── Category 7 — AI Solution Economics, Capacity and Reliability Architecture/
+│       │   ├── 13-AI-Solution-TCO-Capacity-and-Commercial-Architecture/
+│       │   │   ├── 01-ai-solution-total-cost-of-ownership.md
+│       │   │   ├── 02-request-volume-token-and-inference-cost-forecasting.md
+│       │   │   ├── 03-gpu-capacity-and-hosted-provider-cost-comparison.md
+│       │   │   ├── 04-storage-network-egress-and-observability-costs.md
+│       │   │   ├── 05-cost-per-user-task-and-business-outcome.md
+│       │   │   ├── 06-growth-scenarios-sensitivity-and-break-even-analysis.md
+│       │   │   ├── 07-sla-credit-support-and-contractual-cost-considerations.md
+│       │   │   ├── 08-finops-budget-ownership-and-chargeback-design.md
+│       │   │   ├── 09-input-output-cache-reasoning-and-tool-usage-metering.md
+│       │   │   ├── 10-retries-failed-tasks-human-review-and-fully-loaded-cost-allocation.md
+│       │   │   ├── 11-capacity-estimation-peak-concurrency-queueing-and-quota-headroom.md
+│       │   │   ├── 12-quality-constrained-routing-caching-and-cost-optimization.md
+│       │   │   ├── 13-budget-alerts-vs-hard-application-limits-and-spend-reconciliation.md
+│       │   │   ├── Projects/
+│       │   │   │   ├── 01-ai-solution-tco-and-three-year-cost-model.md
+│       │   │   │   ├── 02-volume-sensitivity-and-provider-outage-scenarios.md
+│       │   │   │   ├── 03-quality-adjusted-cost-and-capacity-test.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── project-acceptance-and-evidence.md
 │       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-Build-Buy-Integrate-and-Vendor-Selection.md
-│       ├── 08-AI-Application-Engineering-and-Model-API-Contracts/
-│       │   ├── 01-ai-application-runtime-request-lifecycle-and-provider-adapter.md
-│       │   ├── 02-predictive-model-vs-llm-api-contract-and-model-versioning.md
-│       │   ├── 03-messages-instructions-prompt-templates-and-context-window-budget.md
-│       │   ├── 04-structured-outputs-json-schema-and-semantic-validation.md
-│       │   ├── 05-refusals-truncation-invalid-output-and-abstention-handling.md
-│       │   ├── 06-function-calling-tool-schema-vs-actual-execution.md
-│       │   ├── 07-timeouts-retries-rate-limits-and-bounded-concurrency.md
-│       │   ├── 08-prompt-model-config-versioning-and-test-fixtures.md
-│       │   ├── 09-streaming-cancellation-and-usage-metadata-introduction.md
-│       │   ├── 10-local-mock-provider-secrets-and-privacy-safe-instrumentation.md
-│       │   ├── Projects/
-│       │   │   ├── 01-tested-model-adapter-and-structured-output-service.md
+│       │   │   ├── guided-lab-and-independent-failure-test.md
+│       │   │   ├── module-mastery-check-and-remediation.md
+│       │   │   ├── module-prerequisites-and-learning-objectives.md
+│       │   │   ├── practice-questions.md
+│       │   │   └── roadmap-AI-Solution-TCO-and-Commercial-Architecture.md
+│       │   └── 14-AI-Solution-SLO-Continuity-and-Exit-Architecture/
+│       │       ├── 01-quality-latency-availability-and-cost-slos.md
+│       │       ├── 02-ai-quality-error-budgets-and-release-policy.md
+│       │       ├── 03-provider-outage-and-degraded-mode-architecture.md
+│       │       ├── 04-model-and-platform-portability-strategy.md
+│       │       ├── 05-business-continuity-and-disaster-recovery-objectives.md
+│       │       ├── 06-data-export-model-replacement-and-vendor-exit-plan.md
+│       │       ├── 07-operating-model-support-escalation-and-service-ownership.md
+│       │       ├── 08-sli-measurement-windows-tail-latency-and-task-quality-sampling.md
+│       │       ├── 09-traces-logs-metrics-correlation-and-redaction.md
+│       │       ├── 10-deadlines-bulkheads-backpressure-and-provider-fallback-equivalence.md
+│       │       ├── 11-backup-restore-drills-recovery-time-and-recovery-point-verification.md
+│       │       ├── 12-safety-stop-conditions-vs-error-budget-release-policy.md
+│       │       ├── Projects/
+│       │       │   ├── 01-ai-solution-slo-and-service-contract.md
+│       │       │   ├── 02-provider-failure-and-vendor-exit-exercise.md
+│       │       │   ├── 03-fault-injection-and-observed-recovery-drill.md
+│       │       │   ├── README.md
+│       │       │   └── project-acceptance-and-evidence.md
+│       │       ├── README.md
+│       │       ├── guided-lab-and-independent-failure-test.md
+│       │       ├── module-mastery-check-and-remediation.md
+│       │       ├── module-prerequisites-and-learning-objectives.md
+│       │       ├── practice-questions.md
+│       │       └── roadmap-AI-Solution-SLO-Continuity-and-Exit-Architecture.md
+│       ├── Category 8 — AI Solution Delivery, Lifecycle Management and Architecture Assurance/
+│       │   ├── 15-AI-Solution-Delivery-Release-and-Lifecycle-Integration/
+│       │   │   ├── 01-poc-vs-pilot-vs-production-exit-criteria-and-evidence.md
+│       │   │   ├── 02-delivery-slices-risk-spikes-and-integration-dependency-plan.md
+│       │   │   ├── 03-versioned-code-model-prompt-index-tool-policy-and-eval-release-bundle.md
+│       │   │   ├── 04-ci-contract-eval-security-and-performance-gates.md
+│       │   │   ├── 05-shadow-canary-feature-flags-and-staged-autonomy-release.md
+│       │   │   ├── 06-rollback-compatibility-state-reconciliation-and-emergency-stop.md
+│       │   │   ├── 07-incident-response-triage-human-escalation-and-postmortems.md
+│       │   │   ├── 08-feedback-loop-change-control-and-model-provider-upgrade-evaluation.md
+│       │   │   ├── 09-operational-handoff-support-training-and-decommissioning.md
+│       │   │   ├── Projects/
+│       │   │   │   ├── 01-local-release-gate-rollback-and-handoff-drill.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── project-acceptance-and-evidence.md
 │       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Application-Engineering-and-Model-API-Contracts.md
-│       ├── 09-Enterprise-Data-and-Integration-Contracts-for-AI/
-│       │   ├── 01-system-of-record-source-ownership-and-data-contracts.md
-│       │   ├── 02-identity-propagation-permission-aware-data-access-and-row-level-scope.md
-│       │   ├── 03-ingestion-vs-online-access-freshness-lineage-and-provenance.md
-│       │   ├── 04-schema-versioning-mapping-validation-and-contract-testing.md
-│       │   ├── 05-read-vs-write-interfaces-idempotency-and-side-effect-ownership.md
-│       │   ├── 06-event-vs-request-integration-sync-async-and-reconciliation.md
-│       │   ├── 07-retention-deletion-propagation-and-audit-evidence.md
-│       │   ├── Projects/
-│       │   │   ├── 01-mock-enterprise-system-contract-and-access-test.md
-│       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-Enterprise-Data-and-Integration-Contracts-for-AI.md
-│       ├── 10-Retrieval-Augmented-Generation-Application-Architecture/
-│       │   ├── 01-when-to-use-rag-vs-long-context-vs-fine-tuning-vs-search.md
-│       │   ├── 02-document-ingestion-chunking-metadata-and-index-lifecycle.md
-│       │   ├── 03-lexical-dense-and-hybrid-retrieval-reranking-intuition.md
-│       │   ├── 04-query-to-retrieval-to-context-to-answer-with-source-citations.md
-│       │   ├── 05-permission-filtering-before-context-construction-and-cache-scope.md
-│       │   ├── 06-retrieval-recall-ranking-groundedness-and-citation-verification.md
-│       │   ├── 07-no-evidence-conflicting-sources-stale-index-and-deletion-tests.md
-│       │   ├── 08-rag-latency-cost-and-architecture-tradeoffs.md
-│       │   ├── Projects/
-│       │   │   ├── 01-permission-aware-local-rag-and-no-rag-baseline.md
-│       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-Retrieval-Augmented-Generation-Application-Architecture.md
-│       ├── 11-Agentic-Workflow-and-Tool-Orchestration-Architecture/
-│       │   ├── 01-deterministic-workflow-vs-agent-loop-and-autonomy-boundaries.md
-│       │   ├── 02-tool-contracts-input-output-validation-and-policy-enforcement.md
-│       │   ├── 03-agent-state-memory-checkpointing-and-resume.md
-│       │   ├── 04-routing-chaining-parallelism-and-evaluator-optimizer-patterns.md
-│       │   ├── 05-mcp-client-server-boundary-and-versioned-authorization-awareness.md
-│       │   ├── 06-human-approval-bound-to-actor-action-arguments-and-expiry.md
-│       │   ├── 07-idempotency-retries-compensation-and-side-effect-reconciliation.md
-│       │   ├── 08-step-time-token-tool-budgets-cancellation-and-kill-switch.md
-│       │   ├── 09-trajectory-evals-tool-success-vs-business-success-and-replay.md
-│       │   ├── 10-multi-agent-when-needed-and-handoff-trust-boundaries.md
-│       │   ├── Projects/
-│       │   │   ├── 01-bounded-single-agent-and-deterministic-workflow-comparison.md
-│       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-Agentic-Workflow-and-Tool-Orchestration-Architecture.md
-│       ├── 12-AI-Reference-Patterns-and-Platform-Composition/
-│       │   ├── 01-predictive-ml-batch-online-and-human-decision-support-patterns.md
-│       │   ├── 02-document-ai-extraction-validation-and-review-patterns.md
-│       │   ├── 03-search-rag-copilot-and-agent-product-composition.md
-│       │   ├── 04-multimodal-voice-and-real-time-latency-budget-awareness.md
-│       │   ├── 05-custom-model-adaptation-vs-retrieval-vs-model-api-platform-patterns.md
-│       │   ├── 06-model-gateway-eval-control-plane-and-shared-platform-boundaries.md
-│       │   ├── 07-multi-tenant-vs-dedicated-deployment-isolation-and-tradeoffs.md
-│       │   ├── Projects/
-│       │   │   ├── 01-reference-pattern-comparison-and-predictive-model-adapter.md
-│       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Reference-Patterns-and-Platform-Composition.md
-│       ├── 13-AI-Solution-TCO-Capacity-and-Commercial-Architecture/
-│       │   ├── 01-ai-solution-total-cost-of-ownership.md
-│       │   ├── 02-request-volume-token-and-inference-cost-forecasting.md
-│       │   ├── 03-gpu-capacity-and-hosted-provider-cost-comparison.md
-│       │   ├── 04-storage-network-egress-and-observability-costs.md
-│       │   ├── 05-cost-per-user-task-and-business-outcome.md
-│       │   ├── 06-growth-scenarios-sensitivity-and-break-even-analysis.md
-│       │   ├── 07-sla-credit-support-and-contractual-cost-considerations.md
-│       │   ├── 08-finops-budget-ownership-and-chargeback-design.md
-│       │   ├── 09-input-output-cache-reasoning-and-tool-usage-metering.md
-│       │   ├── 10-retries-failed-tasks-human-review-and-fully-loaded-cost-allocation.md
-│       │   ├── 11-capacity-estimation-peak-concurrency-queueing-and-quota-headroom.md
-│       │   ├── 12-quality-constrained-routing-caching-and-cost-optimization.md
-│       │   ├── 13-budget-alerts-vs-hard-application-limits-and-spend-reconciliation.md
-│       │   ├── Projects/
-│       │   │   ├── 01-ai-solution-tco-and-three-year-cost-model.md
-│       │   │   ├── 02-volume-sensitivity-and-provider-outage-scenarios.md
-│       │   │   ├── 03-quality-adjusted-cost-and-capacity-test.md
-│       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Solution-TCO-and-Commercial-Architecture.md
-│       ├── 14-AI-Solution-SLO-Continuity-and-Exit-Architecture/
-│       │   ├── 01-quality-latency-availability-and-cost-slos.md
-│       │   ├── 02-ai-quality-error-budgets-and-release-policy.md
-│       │   ├── 03-provider-outage-and-degraded-mode-architecture.md
-│       │   ├── 04-model-and-platform-portability-strategy.md
-│       │   ├── 05-business-continuity-and-disaster-recovery-objectives.md
-│       │   ├── 06-data-export-model-replacement-and-vendor-exit-plan.md
-│       │   ├── 07-operating-model-support-escalation-and-service-ownership.md
-│       │   ├── 08-sli-measurement-windows-tail-latency-and-task-quality-sampling.md
-│       │   ├── 09-traces-logs-metrics-correlation-and-redaction.md
-│       │   ├── 10-deadlines-bulkheads-backpressure-and-provider-fallback-equivalence.md
-│       │   ├── 11-backup-restore-drills-recovery-time-and-recovery-point-verification.md
-│       │   ├── 12-safety-stop-conditions-vs-error-budget-release-policy.md
-│       │   ├── Projects/
-│       │   │   ├── 01-ai-solution-slo-and-service-contract.md
-│       │   │   ├── 02-provider-failure-and-vendor-exit-exercise.md
-│       │   │   ├── 03-fault-injection-and-observed-recovery-drill.md
-│       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Solution-SLO-Continuity-and-Exit-Architecture.md
-│       ├── 15-AI-Solution-Delivery-Release-and-Lifecycle-Integration/
-│       │   ├── 01-poc-vs-pilot-vs-production-exit-criteria-and-evidence.md
-│       │   ├── 02-delivery-slices-risk-spikes-and-integration-dependency-plan.md
-│       │   ├── 03-versioned-code-model-prompt-index-tool-policy-and-eval-release-bundle.md
-│       │   ├── 04-ci-contract-eval-security-and-performance-gates.md
-│       │   ├── 05-shadow-canary-feature-flags-and-staged-autonomy-release.md
-│       │   ├── 06-rollback-compatibility-state-reconciliation-and-emergency-stop.md
-│       │   ├── 07-incident-response-triage-human-escalation-and-postmortems.md
-│       │   ├── 08-feedback-loop-change-control-and-model-provider-upgrade-evaluation.md
-│       │   ├── 09-operational-handoff-support-training-and-decommissioning.md
-│       │   ├── Projects/
-│       │   │   ├── 01-local-release-gate-rollback-and-handoff-drill.md
-│       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Solution-Delivery-Release-and-Lifecycle-Integration.md
-│       ├── 16-AI-Architecture-Reviews-and-Assurance/
-│       │   ├── 01-architecture-review-board-and-approval-workflow.md
-│       │   ├── 02-architecture-decision-records-for-ai-specific-trade-offs.md
-│       │   ├── 03-design-review-checklists-and-evidence-requirements.md
-│       │   ├── 04-independent-security-privacy-and-reliability-review.md
-│       │   ├── 05-architecture-conformance-and-policy-as-code.md
-│       │   ├── 06-technical-debt-and-modernization-roadmaps.md
-│       │   ├── 07-communicating-architecture-to-business-and-technical-leaders.md
-│       │   ├── 08-requirement-risk-control-test-evidence-traceability.md
-│       │   ├── 09-review-findings-severity-waivers-owners-and-expiry.md
-│       │   ├── 10-production-readiness-signoff-and-evidence-vs-claims.md
-│       │   ├── Projects/
-│       │   │   ├── 01-enterprise-ai-architecture-review-pack.md
-│       │   │   ├── 02-architecture-risk-and-decision-defense.md
-│       │   │   ├── 03-evidence-based-review-and-remediation-register.md
-│       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── guided-lab-and-independent-failure-test.md
-│       │   ├── module-mastery-check-and-remediation.md
-│       │   ├── module-prerequisites-and-learning-objectives.md
-│       │   ├── practice-questions.md
-│       │   └── roadmap-AI-Architecture-Reviews-and-Assurance.md
-│       ├── 17-AI-Product-and-Solution-Architecture-Capstone/
-│       │   ├── Projects/
-│       │   │   ├── 01-enterprise-ai-solution-architecture-capstone.md
-│       │   │   ├── 02-ai-product-outcome-and-experimentation-capstone.md
-│       │   │   ├── 03-integrated-ai-application-release-and-architecture-defense.md
-│       │   │   ├── README.md
-│       │   │   └── project-acceptance-and-evidence.md
-│       │   ├── README.md
-│       │   ├── architecture-and-integration-rubric.md
-│       │   ├── business-case-and-product-metrics-rubric.md
-│       │   ├── capstone-requirements.md
-│       │   ├── completion-gate.md
-│       │   ├── core-and-conditional-capstone-scope.md
-│       │   ├── data-rights-risk-and-evidence-signoff.md
-│       │   ├── failure-injection-and-rollback-rubric.md
-│       │   ├── learning-plan.md
-│       │   ├── prerequisite-artifact-and-reuse-map.md
-│       │   ├── presentation-and-defense-rubric.md
-│       │   ├── security-governance-and-vendor-rubric.md
-│       │   ├── tco-slo-and-continuity-rubric.md
-│       │   └── technical-implementation-and-regression-rubric.md
+│       │   │   ├── guided-lab-and-independent-failure-test.md
+│       │   │   ├── module-mastery-check-and-remediation.md
+│       │   │   ├── module-prerequisites-and-learning-objectives.md
+│       │   │   ├── practice-questions.md
+│       │   │   └── roadmap-AI-Solution-Delivery-Release-and-Lifecycle-Integration.md
+│       │   └── 16-AI-Architecture-Reviews-and-Assurance/
+│       │       ├── 01-architecture-review-board-and-approval-workflow.md
+│       │       ├── 02-architecture-decision-records-for-ai-specific-trade-offs.md
+│       │       ├── 03-design-review-checklists-and-evidence-requirements.md
+│       │       ├── 04-independent-security-privacy-and-reliability-review.md
+│       │       ├── 05-architecture-conformance-and-policy-as-code.md
+│       │       ├── 06-technical-debt-and-modernization-roadmaps.md
+│       │       ├── 07-communicating-architecture-to-business-and-technical-leaders.md
+│       │       ├── 08-requirement-risk-control-test-evidence-traceability.md
+│       │       ├── 09-review-findings-severity-waivers-owners-and-expiry.md
+│       │       ├── 10-production-readiness-signoff-and-evidence-vs-claims.md
+│       │       ├── Projects/
+│       │       │   ├── 01-enterprise-ai-architecture-review-pack.md
+│       │       │   ├── 02-architecture-risk-and-decision-defense.md
+│       │       │   ├── 03-evidence-based-review-and-remediation-register.md
+│       │       │   ├── README.md
+│       │       │   └── project-acceptance-and-evidence.md
+│       │       ├── README.md
+│       │       ├── guided-lab-and-independent-failure-test.md
+│       │       ├── module-mastery-check-and-remediation.md
+│       │       ├── module-prerequisites-and-learning-objectives.md
+│       │       ├── practice-questions.md
+│       │       └── roadmap-AI-Architecture-Reviews-and-Assurance.md
+│       ├── Category 9 — Integrated AI Product and Solution Architecture Capstone/
+│       │   └── 17-AI-Product-and-Solution-Architecture-Capstone/
+│       │       ├── Projects/
+│       │       │   ├── 01-enterprise-ai-solution-architecture-capstone.md
+│       │       │   ├── 02-ai-product-outcome-and-experimentation-capstone.md
+│       │       │   ├── 03-integrated-ai-application-release-and-architecture-defense.md
+│       │       │   ├── README.md
+│       │       │   └── project-acceptance-and-evidence.md
+│       │       ├── README.md
+│       │       ├── architecture-and-integration-rubric.md
+│       │       ├── business-case-and-product-metrics-rubric.md
+│       │       ├── capstone-requirements.md
+│       │       ├── completion-gate.md
+│       │       ├── core-and-conditional-capstone-scope.md
+│       │       ├── data-rights-risk-and-evidence-signoff.md
+│       │       ├── failure-injection-and-rollback-rubric.md
+│       │       ├── learning-plan.md
+│       │       ├── prerequisite-artifact-and-reuse-map.md
+│       │       ├── presentation-and-defense-rubric.md
+│       │       ├── security-governance-and-vendor-rubric.md
+│       │       ├── tco-slo-and-continuity-rubric.md
+│       │       └── technical-implementation-and-regression-rubric.md
 │       └── README.md
 └── Machine_Learning_Foundation.md
 ```
