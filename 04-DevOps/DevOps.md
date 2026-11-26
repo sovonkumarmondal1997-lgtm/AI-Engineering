@@ -556,215 +556,220 @@
 │   │       └── practice-questions.md
 │   └── README.md
 ├── 03-Stage-2E.3-DevOps-for-ML-MLOps-AI-and-Agentic-AI/
-│   ├── 00-Stage-Overview-and-Completion-Gates/
-│   │   ├── README.md
-│   │   ├── core-elective-and-revisit-depth-matrix.md
-│   │   ├── learning-sequence-and-prerequisite-map.md
-│   │   ├── sandbox-budget-and-cleanup-policy.md
-│   │   ├── source-version-and-tooling-register.md
-│   │   └── stage-completion-and-evidence-rubric.md
-│   ├── 01-AI-Workload-Infrastructure-and-Artifact-Lifecycle/
-│   │   ├── 01-ml-training-batch-online-inference-rag-and-agent-workload-profiles.md
-│   │   ├── 02-code-data-model-config-and-runtime-version-manifest.md
-│   │   ├── 03-cpu-gpu-memory-storage-network-sizing-and-compatibility.md
-│   │   ├── 04-model-weights-artifact-store-integrity-and-license-evidence.md
-│   │   ├── 05-immutable-images-vs-external-model-artifacts-and-cache.md
-│   │   ├── 06-mlflow-registry-aliases-version-pinning-and-approval-boundary.md
-│   │   ├── 07-managed-ai-vs-self-hosted-responsibility-and-exit-plan.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ai-workload-infrastructure-and-artifact-lifecycle-implementation.md
+│   ├── Category 1 — AI Infrastructure, GPU and Training Platform Engineering/
+│   │   ├── 00-Stage-Overview-and-Completion-Gates/
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 02-GPU-Cluster-Operations-and-Accelerator-Runtime/
-│   │   ├── 01-gpu-drivers-container-toolkit-cuda-rocm-compatibility.md
-│   │   ├── 02-device-plugin-gpu-operator-and-node-feature-discovery.md
-│   │   ├── 03-gpu-resource-requests-node-pools-taints-and-topology.md
-│   │   ├── 04-mig-time-slicing-and-isolation-tradeoffs.md
-│   │   ├── 05-dcgm-exporter-gpu-health-memory-utilization-and-ecc.md
-│   │   ├── 06-gpu-node-upgrades-drain-and-driver-rollback.md
-│   │   ├── 07-gpu-storage-networking-and-multi-node-nccl-diagnostics-awareness.md
-│   │   ├── 08-gpu-capacity-quotas-and-spot-interruption.md
-│   │   ├── Projects/
-│   │   │   ├── 01-gpu-cluster-operations-and-accelerator-runtime-implementation.md
+│   │   │   ├── core-elective-and-revisit-depth-matrix.md
+│   │   │   ├── learning-sequence-and-prerequisite-map.md
+│   │   │   ├── sandbox-budget-and-cleanup-policy.md
+│   │   │   ├── source-version-and-tooling-register.md
+│   │   │   └── stage-completion-and-evidence-rubric.md
+│   │   ├── 01-AI-Workload-Infrastructure-and-Artifact-Lifecycle/
+│   │   │   ├── 01-ml-training-batch-online-inference-rag-and-agent-workload-profiles.md
+│   │   │   ├── 02-code-data-model-config-and-runtime-version-manifest.md
+│   │   │   ├── 03-cpu-gpu-memory-storage-network-sizing-and-compatibility.md
+│   │   │   ├── 04-model-weights-artifact-store-integrity-and-license-evidence.md
+│   │   │   ├── 05-immutable-images-vs-external-model-artifacts-and-cache.md
+│   │   │   ├── 06-mlflow-registry-aliases-version-pinning-and-approval-boundary.md
+│   │   │   ├── 07-managed-ai-vs-self-hosted-responsibility-and-exit-plan.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ai-workload-infrastructure-and-artifact-lifecycle-implementation.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-and-evidence.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 03-Training-Job-Platform-and-Batch-Compute-Operations/
-│   │   ├── 01-kubernetes-jobs-vs-kubeflow-trainer-ray-and-managed-training.md
-│   │   ├── 02-kueue-queues-quota-admission-fair-sharing-and-priority.md
-│   │   ├── 03-distributed-job-gang-scheduling-and-topology-awareness.md
-│   │   ├── 04-checkpoint-storage-resume-preemption-and-retry.md
-│   │   ├── 05-dataset-mounts-caching-and-throughput-monitoring.md
-│   │   ├── 06-job-isolation-resource-limits-and-cleanup.md
-│   │   ├── 07-workflow-orchestrator-vs-cluster-scheduler-boundaries.md
-│   │   ├── Projects/
-│   │   │   ├── 01-training-job-platform-and-batch-compute-operations-implementation.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   │   └── practice-questions.md
+│   │   ├── 02-GPU-Cluster-Operations-and-Accelerator-Runtime/
+│   │   │   ├── 01-gpu-drivers-container-toolkit-cuda-rocm-compatibility.md
+│   │   │   ├── 02-device-plugin-gpu-operator-and-node-feature-discovery.md
+│   │   │   ├── 03-gpu-resource-requests-node-pools-taints-and-topology.md
+│   │   │   ├── 04-mig-time-slicing-and-isolation-tradeoffs.md
+│   │   │   ├── 05-dcgm-exporter-gpu-health-memory-utilization-and-ecc.md
+│   │   │   ├── 06-gpu-node-upgrades-drain-and-driver-rollback.md
+│   │   │   ├── 07-gpu-storage-networking-and-multi-node-nccl-diagnostics-awareness.md
+│   │   │   ├── 08-gpu-capacity-quotas-and-spot-interruption.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-gpu-cluster-operations-and-accelerator-runtime-implementation.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-and-evidence.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 04-MLOps-Delivery-Infrastructure-and-Model-Release/
-│   │   ├── 01-ci-vs-cd-vs-continuous-training-trigger-boundaries.md
-│   │   ├── 02-reproducible-training-environments-and-pipeline-artifacts.md
-│   │   ├── 03-registry-artifact-integrity-and-promotion-approval.md
-│   │   ├── 04-data-model-and-evaluation-contract-gates.md
-│   │   ├── 05-shadow-canary-champion-challenger-and-rollback.md
-│   │   ├── 06-batch-serving-and-online-serving-infrastructure.md
-│   │   ├── 07-feature-store-registry-dependencies-and-consistency-checks.md
-│   │   ├── 08-deploy-infrastructure-without-automatic-promotion-of-retrained-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-mlops-delivery-infrastructure-and-model-release-implementation.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   │   └── practice-questions.md
+│   │   └── 03-Training-Job-Platform-and-Batch-Compute-Operations/
+│   │       ├── 01-kubernetes-jobs-vs-kubeflow-trainer-ray-and-managed-training.md
+│   │       ├── 02-kueue-queues-quota-admission-fair-sharing-and-priority.md
+│   │       ├── 03-distributed-job-gang-scheduling-and-topology-awareness.md
+│   │       ├── 04-checkpoint-storage-resume-preemption-and-retry.md
+│   │       ├── 05-dataset-mounts-caching-and-throughput-monitoring.md
+│   │       ├── 06-job-isolation-resource-limits-and-cleanup.md
+│   │       ├── 07-workflow-orchestrator-vs-cluster-scheduler-boundaries.md
+│   │       ├── Projects/
+│   │       │   ├── 01-training-job-platform-and-batch-compute-operations-implementation.md
+│   │       │   ├── README.md
+│   │       │   └── project-acceptance-and-evidence.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── guided-lab-and-independent-failure-drill.md
+│   │       └── practice-questions.md
+│   ├── Category 2 — MLOps, Model Delivery and Inference Operations/
+│   │   ├── 04-MLOps-Delivery-Infrastructure-and-Model-Release/
+│   │   │   ├── 01-ci-vs-cd-vs-continuous-training-trigger-boundaries.md
+│   │   │   ├── 02-reproducible-training-environments-and-pipeline-artifacts.md
+│   │   │   ├── 03-registry-artifact-integrity-and-promotion-approval.md
+│   │   │   ├── 04-data-model-and-evaluation-contract-gates.md
+│   │   │   ├── 05-shadow-canary-champion-challenger-and-rollback.md
+│   │   │   ├── 06-batch-serving-and-online-serving-infrastructure.md
+│   │   │   ├── 07-feature-store-registry-dependencies-and-consistency-checks.md
+│   │   │   ├── 08-deploy-infrastructure-without-automatic-promotion-of-retrained-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-mlops-delivery-infrastructure-and-model-release-implementation.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-and-evidence.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 05-AI-Inference-Serving-and-LLM-Runtime-Operations/
-│   │   ├── 01-model-server-runtime-vllm-triton-kserve-and-plain-containers.md
-│   │   ├── 02-model-loading-readiness-warmup-and-cold-starts.md
-│   │   ├── 03-streaming-http-sse-timeouts-cancellation-and-load-balancing.md
-│   │   ├── 04-queue-depth-concurrency-limits-keda-hpa-and-custom-metrics.md
-│   │   ├── 05-ttft-inter-token-latency-token-throughput-and-tail-latency.md
-│   │   ├── 06-kv-cache-and-batching-operational-metrics-not-kernel-tuning.md
-│   │   ├── 07-gpu-oom-load-shedding-retries-and-degraded-mode.md
-│   │   ├── 08-model-routing-fallback-and-version-compatible-rollback.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ai-inference-serving-and-llm-runtime-operations-implementation.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   │   └── practice-questions.md
+│   │   └── 05-AI-Inference-Serving-and-LLM-Runtime-Operations/
+│   │       ├── 01-model-server-runtime-vllm-triton-kserve-and-plain-containers.md
+│   │       ├── 02-model-loading-readiness-warmup-and-cold-starts.md
+│   │       ├── 03-streaming-http-sse-timeouts-cancellation-and-load-balancing.md
+│   │       ├── 04-queue-depth-concurrency-limits-keda-hpa-and-custom-metrics.md
+│   │       ├── 05-ttft-inter-token-latency-token-throughput-and-tail-latency.md
+│   │       ├── 06-kv-cache-and-batching-operational-metrics-not-kernel-tuning.md
+│   │       ├── 07-gpu-oom-load-shedding-retries-and-degraded-mode.md
+│   │       ├── 08-model-routing-fallback-and-version-compatible-rollback.md
+│   │       ├── Projects/
+│   │       │   ├── 01-ai-inference-serving-and-llm-runtime-operations-implementation.md
+│   │       │   ├── README.md
+│   │       │   └── project-acceptance-and-evidence.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── guided-lab-and-independent-failure-drill.md
+│   │       └── practice-questions.md
+│   ├── Category 3 — RAG, Knowledge Platform and Agentic Runtime Operations/
+│   │   ├── 06-RAG-and-Knowledge-Platform-Operations/
+│   │   │   ├── 01-document-ingestion-worker-and-vector-index-runtime-dependencies.md
+│   │   │   ├── 02-vector-store-persistence-backup-restore-and-capacity.md
+│   │   │   ├── 03-index-versioning-embedding-migration-and-dual-index-cutover.md
+│   │   │   ├── 04-tenant-isolation-acl-propagation-and-deletion-verification.md
+│   │   │   ├── 05-freshness-backlog-and-retrieval-service-health.md
+│   │   │   ├── 06-reindex-failure-recovery-and-compatible-rollback.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-rag-and-knowledge-platform-operations-implementation.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-and-evidence.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 06-RAG-and-Knowledge-Platform-Operations/
-│   │   ├── 01-document-ingestion-worker-and-vector-index-runtime-dependencies.md
-│   │   ├── 02-vector-store-persistence-backup-restore-and-capacity.md
-│   │   ├── 03-index-versioning-embedding-migration-and-dual-index-cutover.md
-│   │   ├── 04-tenant-isolation-acl-propagation-and-deletion-verification.md
-│   │   ├── 05-freshness-backlog-and-retrieval-service-health.md
-│   │   ├── 06-reindex-failure-recovery-and-compatible-rollback.md
-│   │   ├── Projects/
-│   │   │   ├── 01-rag-and-knowledge-platform-operations-implementation.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   │   └── practice-questions.md
+│   │   └── 07-Agentic-AI-Runtime-Deployment-and-Fleet-Operations/
+│   │       ├── 01-agent-runtime-worker-queue-control-plane-and-state-store.md
+│   │       ├── 02-durable-workflow-engine-temporal-or-equivalent-operations.md
+│   │       ├── 03-agent-version-prompt-tool-schema-and-state-compatibility.md
+│   │       ├── 04-bounded-concurrency-timeout-retry-idempotency-and-compensation.md
+│   │       ├── 05-worker-rollout-draining-and-in-flight-workflow-recovery.md
+│   │       ├── 06-tenant-quotas-rate-limits-loop-budgets-and-kill-switch.md
+│   │       ├── 07-mcp-tool-server-deployment-health-versioning-and-isolation.md
+│   │       ├── 08-human-approval-enforcement-and-audit-evidence-at-runtime.md
+│   │       ├── Projects/
+│   │       │   ├── 01-agentic-ai-runtime-deployment-and-fleet-operations-implementation.md
+│   │       │   ├── README.md
+│   │       │   └── project-acceptance-and-evidence.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── guided-lab-and-independent-failure-drill.md
+│   │       └── practice-questions.md
+│   ├── Category 4 — AI DevSecOps, LLMOps, AgentOps and Reliability Engineering/
+│   │   ├── 08-AI-Platform-Security-and-DevSecOps/
+│   │   │   ├── 01-model-and-dataset-artifact-provenance-sbom-and-ml-bom-awareness.md
+│   │   │   ├── 02-model-file-unsafe-deserialization-and-scan-verification.md
+│   │   │   ├── 03-workload-identity-tool-credentials-and-per-tenant-egress.md
+│   │   │   ├── 04-sandbox-runtime-gvisor-kata-or-isolated-worker-boundaries.md
+│   │   │   ├── 05-least-privilege-policy-as-code-and-deny-by-default.md
+│   │   │   ├── 06-prompt-injection-and-tool-abuse-operational-containment.md
+│   │   │   ├── 07-redacted-audit-trails-data-retention-and-break-glass.md
+│   │   │   ├── 08-security-regression-gates-and-incident-revocation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ai-platform-security-and-devsecops-implementation.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-and-evidence.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 07-Agentic-AI-Runtime-Deployment-and-Fleet-Operations/
-│   │   ├── 01-agent-runtime-worker-queue-control-plane-and-state-store.md
-│   │   ├── 02-durable-workflow-engine-temporal-or-equivalent-operations.md
-│   │   ├── 03-agent-version-prompt-tool-schema-and-state-compatibility.md
-│   │   ├── 04-bounded-concurrency-timeout-retry-idempotency-and-compensation.md
-│   │   ├── 05-worker-rollout-draining-and-in-flight-workflow-recovery.md
-│   │   ├── 06-tenant-quotas-rate-limits-loop-budgets-and-kill-switch.md
-│   │   ├── 07-mcp-tool-server-deployment-health-versioning-and-isolation.md
-│   │   ├── 08-human-approval-enforcement-and-audit-evidence-at-runtime.md
-│   │   ├── Projects/
-│   │   │   ├── 01-agentic-ai-runtime-deployment-and-fleet-operations-implementation.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   │   └── practice-questions.md
+│   │   └── 09-LLMOps-AgentOps-and-AI-Reliability/
+│   │       ├── 01-otel-genai-semantic-convention-versioning-and-trace-correlation.md
+│   │       ├── 02-token-usage-cost-latency-errors-and-task-success-metrics.md
+│   │       ├── 03-privacy-safe-traces-sampling-redaction-and-retention.md
+│   │       ├── 04-quality-eval-gate-contract-and-online-monitoring.md
+│   │       ├── 05-quality-vs-availability-slos-and-error-budget-boundaries.md
+│   │       ├── 06-provider-quota-failures-fallback-and-circuit-breaker-operations.md
+│   │       ├── 07-agent-loop-tool-failure-and-human-queue-alerts.md
+│   │       ├── 08-replay-shadow-and-staged-release-operational-evidence.md
+│   │       ├── Projects/
+│   │       │   ├── 01-llmops-agentops-and-ai-reliability-implementation.md
+│   │       │   ├── README.md
+│   │       │   └── project-acceptance-and-evidence.md
+│   │       ├── README.md
+│   │       ├── completion-gate.md
+│   │       ├── guided-lab-and-independent-failure-drill.md
+│   │       └── practice-questions.md
+│   ├── Category 5 — AI FinOps, Governed AIOps and Integrated Production Operations/
+│   │   ├── 10-AI-Infrastructure-FinOps-and-Capacity-Engineering/
+│   │   │   ├── 01-cost-per-training-run-model-endpoint-token-and-successful-task.md
+│   │   │   ├── 02-gpu-hours-utilization-idle-time-and-reserved-vs-spot.md
+│   │   │   ├── 03-metering-provider-cost-reconciliation-and-tenant-allocation.md
+│   │   │   ├── 04-quality-matched-benchmarking-and-capacity-headroom.md
+│   │   │   ├── 05-budgets-quotas-max-replicas-and-token-limits.md
+│   │   │   ├── 06-cost-anomaly-alerts-and-safe-degradation.md
+│   │   │   ├── 07-energy-efficiency-and-sustainability-awareness.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-ai-infrastructure-finops-and-capacity-engineering-implementation.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-and-evidence.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 08-AI-Platform-Security-and-DevSecOps/
-│   │   ├── 01-model-and-dataset-artifact-provenance-sbom-and-ml-bom-awareness.md
-│   │   ├── 02-model-file-unsafe-deserialization-and-scan-verification.md
-│   │   ├── 03-workload-identity-tool-credentials-and-per-tenant-egress.md
-│   │   ├── 04-sandbox-runtime-gvisor-kata-or-isolated-worker-boundaries.md
-│   │   ├── 05-least-privilege-policy-as-code-and-deny-by-default.md
-│   │   ├── 06-prompt-injection-and-tool-abuse-operational-containment.md
-│   │   ├── 07-redacted-audit-trails-data-retention-and-break-glass.md
-│   │   ├── 08-security-regression-gates-and-incident-revocation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ai-platform-security-and-devsecops-implementation.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   │   └── practice-questions.md
+│   │   ├── 11-Governed-AIOps-and-Operational-Automation/
+│   │   │   ├── 01-deterministic-monitoring-and-automation-before-llm.md
+│   │   │   ├── 02-read-only-diagnostics-evidence-collection-and-hypothesis.md
+│   │   │   ├── 03-policy-validated-change-plan-dry-run-and-approval.md
+│   │   │   ├── 04-allowlisted-actions-short-lived-identity-and-blast-radius.md
+│   │   │   ├── 05-idempotent-remediation-verification-rollback-and-stop.md
+│   │   │   ├── 06-incident-audit-trails-human-override-and-replay.md
+│   │   │   ├── 07-evaluate-false-remediation-and-cost-with-synthetic-incidents.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-governed-aiops-and-operational-automation-implementation.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── project-acceptance-and-evidence.md
 │   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 09-LLMOps-AgentOps-and-AI-Reliability/
-│   │   ├── 01-otel-genai-semantic-convention-versioning-and-trace-correlation.md
-│   │   ├── 02-token-usage-cost-latency-errors-and-task-success-metrics.md
-│   │   ├── 03-privacy-safe-traces-sampling-redaction-and-retention.md
-│   │   ├── 04-quality-eval-gate-contract-and-online-monitoring.md
-│   │   ├── 05-quality-vs-availability-slos-and-error-budget-boundaries.md
-│   │   ├── 06-provider-quota-failures-fallback-and-circuit-breaker-operations.md
-│   │   ├── 07-agent-loop-tool-failure-and-human-queue-alerts.md
-│   │   ├── 08-replay-shadow-and-staged-release-operational-evidence.md
-│   │   ├── Projects/
-│   │   │   ├── 01-llmops-agentops-and-ai-reliability-implementation.md
-│   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 10-AI-Infrastructure-FinOps-and-Capacity-Engineering/
-│   │   ├── 01-cost-per-training-run-model-endpoint-token-and-successful-task.md
-│   │   ├── 02-gpu-hours-utilization-idle-time-and-reserved-vs-spot.md
-│   │   ├── 03-metering-provider-cost-reconciliation-and-tenant-allocation.md
-│   │   ├── 04-quality-matched-benchmarking-and-capacity-headroom.md
-│   │   ├── 05-budgets-quotas-max-replicas-and-token-limits.md
-│   │   ├── 06-cost-anomaly-alerts-and-safe-degradation.md
-│   │   ├── 07-energy-efficiency-and-sustainability-awareness.md
-│   │   ├── Projects/
-│   │   │   ├── 01-ai-infrastructure-finops-and-capacity-engineering-implementation.md
-│   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 11-Governed-AIOps-and-Operational-Automation/
-│   │   ├── 01-deterministic-monitoring-and-automation-before-llm.md
-│   │   ├── 02-read-only-diagnostics-evidence-collection-and-hypothesis.md
-│   │   ├── 03-policy-validated-change-plan-dry-run-and-approval.md
-│   │   ├── 04-allowlisted-actions-short-lived-identity-and-blast-radius.md
-│   │   ├── 05-idempotent-remediation-verification-rollback-and-stop.md
-│   │   ├── 06-incident-audit-trails-human-override-and-replay.md
-│   │   ├── 07-evaluate-false-remediation-and-cost-with-synthetic-incidents.md
-│   │   ├── Projects/
-│   │   │   ├── 01-governed-aiops-and-operational-automation-implementation.md
-│   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── completion-gate.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   └── practice-questions.md
-│   ├── 12-Production-DevOps-Integrated-Capstone/
-│   │   ├── 01-integrated-ai-platform-release-and-operational-evidence-standard.md
-│   │   ├── 02-prerequisite-and-simulated-vs-real-workload-evidence-map.md
-│   │   ├── PROMPT-Production-DevOps-Integrated-Capstone.md
-│   │   ├── Projects/
-│   │   │   ├── 01-production-data-platform-deployment.md
-│   │   │   ├── 02-reliable-scheduled-pipeline-operations.md
-│   │   │   ├── 03-production-ml-service-operations.md
-│   │   │   ├── 04-end-to-end-production-devops-capstone.md
-│   │   │   ├── README.md
-│   │   │   └── project-acceptance-and-evidence.md
-│   │   ├── README.md
-│   │   ├── capstone-requirements.md
-│   │   ├── completion-gate.md
-│   │   ├── cost-and-reliability-rubric.md
-│   │   ├── guided-lab-and-independent-failure-drill.md
-│   │   ├── incident-and-recovery-rubric.md
-│   │   ├── platform-and-delivery-rubric.md
-│   │   ├── practice-questions.md
-│   │   ├── production-readiness-checklist.md
-│   │   └── security-and-release-rubric.md
+│   │   │   ├── completion-gate.md
+│   │   │   ├── guided-lab-and-independent-failure-drill.md
+│   │   │   └── practice-questions.md
+│   │   └── 12-Production-DevOps-Integrated-Capstone/
+│   │       ├── 01-integrated-ai-platform-release-and-operational-evidence-standard.md
+│   │       ├── 02-prerequisite-and-simulated-vs-real-workload-evidence-map.md
+│   │       ├── PROMPT-Production-DevOps-Integrated-Capstone.md
+│   │       ├── Projects/
+│   │       │   ├── 01-production-data-platform-deployment.md
+│   │       │   ├── 02-reliable-scheduled-pipeline-operations.md
+│   │       │   ├── 03-production-ml-service-operations.md
+│   │       │   ├── 04-end-to-end-production-devops-capstone.md
+│   │       │   ├── README.md
+│   │       │   └── project-acceptance-and-evidence.md
+│   │       ├── README.md
+│   │       ├── capstone-requirements.md
+│   │       ├── completion-gate.md
+│   │       ├── cost-and-reliability-rubric.md
+│   │       ├── guided-lab-and-independent-failure-drill.md
+│   │       ├── incident-and-recovery-rubric.md
+│   │       ├── platform-and-delivery-rubric.md
+│   │       ├── practice-questions.md
+│   │       ├── production-readiness-checklist.md
+│   │       └── security-and-release-rubric.md
 │   └── README.md
 ├── DevOps.md
 ├── README.md
