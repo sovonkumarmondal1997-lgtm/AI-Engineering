@@ -159,9 +159,9 @@ the conclusion follows from the evidence (roadmap Section 7.7).
 | Selection, combination, recommendation | 7 | 13–19 | D8–D12 |
 
 **Carry-in from earlier modules.** The requirements, constraints and decision method come from
-Module 2D.2 ([Project 02](../../02-Requirements-Constraints-and-Architecture-Decisions/Projects/02-requirements-and-architecture-decision-pack.md)),
+Module 2D.2 ([Project 02](<../../../Category 1 — Data Architecture Foundations, Modelling and Architectural Practice/02-Requirements-Constraints-and-Architecture-Decisions/Projects/02-requirements-and-architecture-decision-pack.md>)),
 and the current-state baseline from Module 2D.1
-([Project 01](../../01-Data-Architecture-Foundations-and-Principles/Projects/01-current-state-data-architecture-inventory.md)).
+([Project 01](<../../../Category 1 — Data Architecture Foundations, Modelling and Architectural Practice/01-Data-Architecture-Foundations-and-Principles/Projects/01-current-state-data-architecture-inventory.md>)).
 Those projects use their own illustrative models; this project re-derives the figures it needs
 and notes where a figure is reused (for example 4.6 GB per day of card-event volume, 4× peak
 factor, 1.5 safety factor).

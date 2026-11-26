@@ -859,479 +859,487 @@
 │   │       └── roadmap-Azure-Data-Engineering-and-Microsoft-Fabric.md
 │   └── README.md
 ├── 03-Stage-2C-Data-Architecture-and-ML-AI-Data-Engineering/
-│   ├── 00-Stage-Overview-and-Completion-Gates/
-│   │   ├── Legacy-Orientation-04-Stage-2D-Overview/
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-enterprise-data-architecture-capstone.md
+│   ├── Category 1 — Data Architecture Foundations, Modelling and Architectural Practice/
+│   │   ├── 00-Stage-Overview-and-Completion-Gates/
+│   │   │   ├── Legacy-Orientation-04-Stage-2D-Overview/
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-enterprise-data-architecture-capstone.md
+│   │   │   │   │   └── README.md
 │   │   │   │   └── README.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── core-elective-and-revisit-depth-matrix.md
-│   │   ├── learning-sequence-and-prerequisites.md
-│   │   ├── legacy-folder-03-README.md
-│   │   ├── legacy-folder-04-README.md
-│   │   ├── legacy-path-and-cross-roadmap-handoff-map.md
-│   │   ├── sandbox-budget-and-cleanup-policy.md
-│   │   ├── stage-completion-and-evidence-rubric.md
-│   │   └── tool-version-and-source-register.md
-│   ├── 01-Data-Architecture-Foundations-and-Principles/
-│   │   ├── 01-what-data-architecture-is-and-what-data-architects-do.md
-│   │   ├── 02-data-architecture-vs-data-engineering-and-solution-architecture.md
-│   │   ├── 03-business-capabilities-domains-and-data-ownership.md
-│   │   ├── 04-architecture-principles-and-quality-attributes.md
-│   │   ├── 05-data-architecture-lifecycle-and-governance.md
-│   │   ├── 06-enterprise-data-architecture-frameworks-and-reference-models.md
-│   │   ├── Projects/
-│   │   │   ├── 01-current-state-data-architecture-inventory.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Data-Architecture-Foundations-and-Principles.md
-│   ├── 02-Requirements-Constraints-and-Architecture-Decisions/
-│   │   ├── 01-stakeholder-discovery-and-business-requirements.md
-│   │   ├── 02-functional-and-non-functional-requirements.md
-│   │   ├── 03-data-volume-velocity-variety-and-growth-estimation.md
-│   │   ├── 04-latency-throughput-freshness-and-availability-targets.md
-│   │   ├── 05-constraints-assumptions-dependencies-and-risks.md
-│   │   ├── 06-architecture-trade-offs-and-decision-criteria.md
-│   │   ├── 07-architecture-decision-records-adrs.md
-│   │   ├── 08-data-sli-baselines-cost-ceilings-and-acceptance-test-traceability.md
-│   │   ├── Projects/
-│   │   │   ├── 02-requirements-and-architecture-decision-pack.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Requirements-Constraints-and-Architecture-Decisions.md
-│   ├── 03-Conceptual-Logical-and-Physical-Data-Modeling/
-│   │   ├── 01-conceptual-logical-and-physical-models.md
-│   │   ├── 02-entities-relationships-cardinality-and-constraints.md
-│   │   ├── 03-normalization-and-relational-modeling.md
-│   │   ├── 04-dimensional-modeling-facts-dimensions-and-grain.md
-│   │   ├── 05-data-vault-and-historical-modeling.md
-│   │   ├── 06-event-modeling-and-domain-driven-design.md
-│   │   ├── 07-schema-evolution-and-backward-compatibility.md
-│   │   ├── 08-model-review-naming-standards-and-data-dictionaries.md
-│   │   ├── Projects/
-│   │   │   ├── 04-enterprise-conceptual-and-logical-data-model.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Conceptual-Logical-and-Physical-Data-Modeling.md
-│   ├── 04-Data-Architecture-Patterns-and-Reference-Architectures/
-│   │   ├── 01-centralized-federated-and-domain-oriented-architectures.md
-│   │   ├── 02-data-warehouse-data-lake-and-lakehouse-patterns.md
-│   │   ├── 03-lambda-and-kappa-architectures.md
-│   │   ├── 04-data-mesh-principles-and-domain-data-products.md
-│   │   ├── 05-data-fabric-and-metadata-driven-architecture.md
-│   │   ├── 06-event-driven-and-data-sharing-patterns.md
-│   │   ├── 07-selecting-and-combining-architecture-patterns.md
-│   │   ├── Projects/
-│   │   │   ├── 03-reference-architecture-pattern-comparison.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Data-Architecture-Patterns-and-Reference-Architectures.md
-│   ├── 05-Database-and-Storage-Architecture/
-│   │   ├── 01-oltp-olap-and-operational-analytical-separation.md
-│   │   ├── 02-relational-nosql-and-specialized-database-selection.md
-│   │   ├── 03-object-storage-and-file-format-selection.md
-│   │   ├── 04-warehouse-lakehouse-and-table-format-design.md
-│   │   ├── 05-partitioning-indexing-clustering-and-data-layout.md
-│   │   ├── 06-replication-consistency-and-transaction-boundaries.md
-│   │   ├── 07-retention-archival-and-data-lifecycle-storage-tiers.md
-│   │   ├── Projects/
-│   │   │   ├── 05-storage-technology-selection-and-logical-layout.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Database-and-Storage-Architecture.md
-│   ├── 06-Data-Integration-and-Interoperability/
-│   │   ├── 01-batch-etl-elt-and-incremental-ingestion.md
-│   │   ├── 02-change-data-capture-and-database-replication.md
-│   │   ├── 03-apis-files-and-managed-connectors.md
-│   │   ├── 04-streaming-events-and-message-contracts.md
-│   │   ├── 05-data-contracts-schema-registry-and-compatibility.md
-│   │   ├── 06-data-virtualization-federation-and-data-sharing.md
-│   │   ├── 07-idempotency-deduplication-and-reconciliation.md
-│   │   ├── 08-integration-pattern-selection-and-failure-handling.md
-│   │   ├── Projects/
-│   │   │   ├── 06-cross-system-data-integration-design.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Data-Integration-and-Interoperability.md
-│   ├── 07-Enterprise-Data-Platform-and-Lakehouse-Architecture/
-│   │   ├── 01-platform-capabilities-and-logical-reference-architecture.md
-│   │   ├── 02-ingestion-storage-processing-and-consumption-zones.md
-│   │   ├── 03-bronze-silver-gold-and-data-product-boundaries.md
-│   │   ├── 04-compute-storage-and-control-plane-separation.md
-│   │   ├── 05-catalogs-metastores-and-platform-metadata.md
-│   │   ├── 06-self-service-platforms-and-developer-experience.md
-│   │   ├── 07-multi-team-isolation-and-tenant-boundaries.md
-│   │   ├── 08-platform-service-levels-and-product-thinking.md
-│   │   ├── Projects/
-│   │   │   ├── 07-enterprise-lakehouse-reference-architecture.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Enterprise-Data-Platform-and-Lakehouse-Architecture.md
-│   ├── 08-Cloud-Hybrid-and-Multi-Cloud-Data-Architecture/
-│   │   ├── 01-cloud-data-architecture-principles.md
-│   │   ├── 02-aws-data-architecture-reference-patterns.md
-│   │   ├── 03-azure-data-architecture-reference-patterns.md
-│   │   ├── 04-gcp-data-architecture-reference-patterns.md
-│   │   ├── 05-networking-identity-and-private-connectivity.md
-│   │   ├── 06-hybrid-connectivity-and-on-premises-integration.md
-│   │   ├── 07-portability-lock-in-and-multi-cloud-trade-offs.md
-│   │   ├── 08-infrastructure-as-code-and-environment-strategy.md
-│   │   ├── Projects/
-│   │   │   ├── 08-cloud-platform-architecture-comparison.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Cloud-Hybrid-and-Multi-Cloud-Data-Architecture.md
-│   ├── 09-Streaming-and-Real-Time-Data-Architecture/
-│   │   ├── 01-real-time-use-cases-and-latency-budgets.md
-│   │   ├── 02-event-brokers-topics-partitions-and-retention.md
-│   │   ├── 03-event-time-processing-ordering-and-watermarks.md
-│   │   ├── 04-stream-processing-state-and-delivery-semantics.md
-│   │   ├── 05-cdc-event-backbones-and-replay.md
-│   │   ├── 06-real-time-serving-stores-and-materialized-views.md
-│   │   ├── 07-late-events-backpressure-and-stream-failure-modes.md
-│   │   ├── Projects/
-│   │   │   ├── 09-real-time-risk-monitoring-architecture.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Streaming-and-Real-Time-Data-Architecture.md
-│   ├── 10-Data-Governance-Security-Privacy-and-Compliance/
-│   │   ├── 01-governance-operating-model-and-accountability.md
-│   │   ├── 02-data-classification-sensitivity-and-criticality.md
-│   │   ├── 03-identity-access-control-and-least-privilege.md
-│   │   ├── 04-encryption-key-management-and-secrets.md
-│   │   ├── 05-pii-masking-tokenization-and-de-identification.md
-│   │   ├── 06-consent-purpose-limitation-and-data-residency.md
-│   │   ├── 07-retention-deletion-legal-holds-and-auditability.md
-│   │   ├── 08-regulatory-controls-and-evidence-design.md
-│   │   ├── 09-governance-by-design-and-policy-enforcement.md
-│   │   ├── 10-privacy-rights-deletion-propagation-across-backups-derived-data-and-indexes.md
-│   │   ├── 11-jurisdiction-and-sector-specific-control-evidence-with-legal-review.md
-│   │   ├── Projects/
-│   │   │   ├── 10-sensitive-data-governance-and-access-design.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Data-Governance-Security-Privacy-and-Compliance.md
-│   ├── 11-Metadata-Lineage-Quality-and-Master-Data/
-│   │   ├── 01-business-technical-and-operational-metadata.md
-│   │   ├── 02-data-catalogs-discovery-and-classification.md
-│   │   ├── 03-end-to-end-lineage-and-impact-analysis.md
-│   │   ├── 04-data-quality-dimensions-and-critical-data-elements.md
-│   │   ├── 05-data-observability-and-quality-service-levels.md
-│   │   ├── 06-master-data-management-and-golden-records.md
-│   │   ├── 07-reference-data-entity-resolution-and-identifiers.md
-│   │   ├── 08-metadata-standards-and-interoperability.md
-│   │   ├── 09-metadata-catalog-lineage-interoperability-and-impact-test-design.md
-│   │   ├── Projects/
-│   │   │   ├── 11-enterprise-metadata-and-lineage-design.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Metadata-Lineage-Quality-and-Master-Data.md
-│   ├── 12-Reliability-Resilience-and-Disaster-Recovery/
-│   │   ├── 01-reliability-objectives-sli-slo-and-sla.md
-│   │   ├── 02-failure-domains-and-blast-radius.md
-│   │   ├── 03-high-availability-and-redundancy-patterns.md
-│   │   ├── 04-backup-restore-and-recovery-validation.md
-│   │   ├── 05-rpo-rto-and-disaster-recovery-strategies.md
-│   │   ├── 06-replay-reprocessing-and-backfill-architecture.md
-│   │   ├── 07-incident-response-runbooks-and-postmortems.md
-│   │   ├── 08-business-continuity-and-resilience-testing.md
-│   │   ├── Projects/
-│   │   │   ├── 12-disaster-recovery-and-resilience-plan.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Reliability-Resilience-and-Disaster-Recovery.md
-│   ├── 13-Performance-Scalability-and-Cost-Architecture/
-│   │   ├── 01-capacity-planning-and-growth-forecasting.md
-│   │   ├── 02-throughput-latency-concurrency-and-queueing.md
-│   │   ├── 03-query-performance-and-data-locality.md
-│   │   ├── 04-scaling-partitioning-sharding-and-hotspots.md
-│   │   ├── 05-caching-materialization-and-serving-trade-offs.md
-│   │   ├── 06-cost-modeling-unit-economics-and-finops.md
-│   │   ├── 07-performance-testing-and-capacity-validation.md
-│   │   ├── 08-architecture-optimization-with-measured-evidence.md
-│   │   ├── Projects/
-│   │   │   ├── 13-capacity-cost-and-performance-review.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Performance-Scalability-and-Cost-Architecture.md
-│   ├── 14-Data-Access-Serving-Semantic-and-AI-Data-Architecture/
-│   │   ├── 01-analytical-serving-patterns-and-consumer-needs.md
-│   │   ├── 02-warehouse-marts-and-semantic-layers.md
-│   │   ├── 03-operational-data-serving-and-low-latency-access.md
-│   │   ├── 04-feature-platforms-and-training-serving-consistency.md
-│   │   ├── 05-document-data-embedding-and-vector-pipelines.md
-│   │   ├── 06-rag-knowledge-data-and-permission-aware-retrieval.md
-│   │   ├── 07-data-products-apis-and-consumer-contracts.md
-│   │   ├── 08-access-patterns-cache-strategy-and-freshness.md
-│   │   ├── 09-agent-state-memory-and-evaluation-data-architecture-boundaries.md
-│   │   ├── Projects/
-│   │   │   ├── 14-analytics-and-ai-data-serving-architecture.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Data-Access-Serving-Semantic-and-AI-Data-Architecture.md
-│   ├── 15-Big-Data-ML-and-MLOps-Handoff/
-│   │   ├── 01-distributed-ml-with-spark-mllib.md
-│   │   ├── 02-feature-engineering-at-scale.md
-│   │   ├── 03-training-data-pipelines-and-dataset-versioning.md
-│   │   ├── 04-model-registry-and-batch-vs-online-inference.md
-│   │   ├── 05-data-drift-monitoring-for-ml-pipelines.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Big-Data-ML-and-MLOps-Handoff.md
-│   ├── 16-Training-Dataset-Engineering-for-ML-SLM-and-LLM/
-│   │   ├── 01-dataset-requirements-source-rights-consent-provenance-and-data-sheets.md
-│   │   ├── 02-dataset-identifiers-snapshots-manifests-checksums-and-reproducibility.md
-│   │   ├── 03-entity-time-and-group-aware-train-validation-test-splitting.md
-│   │   ├── 04-label-definition-annotation-guidelines-review-and-inter-annotator-agreement.md
-│   │   ├── 05-label-delay-censored-labels-noisy-labels-and-selection-bias-awareness.md
-│   │   ├── 06-data-cleaning-exact-and-near-duplicate-detection-minhash-and-contamination.md
-│   │   ├── 07-language-detection-pii-redaction-quality-filters-and-quarantine.md
-│   │   ├── 08-pretraining-corpus-ingestion-deduplication-and-data-mixture-versioning.md
-│   │   ├── 09-supervised-fine-tuning-chat-tool-call-and-structured-output-datasets.md
-│   │   ├── 10-preference-pair-and-reward-data-provenance-and-quality-control.md
-│   │   ├── 11-synthetic-data-generation-lineage-validation-and-bias-limitations.md
-│   │   ├── 12-tokenizer-version-token-counting-packing-sharding-and-sequence-length.md
-│   │   ├── 13-dataset-formats-arrow-parquet-hugging-face-datasets-webdataset-and-jsonl.md
-│   │   ├── 14-parallel-data-preprocessing-ray-data-spark-and-streaming-loaders.md
-│   │   ├── 15-image-audio-video-metadata-licenses-and-multimodal-sample-integrity.md
-│   │   ├── 16-train-eval-overlap-detection-data-leakage-and-holdout-protection.md
-│   │   ├── 17-deletion-propagation-dataset-withdrawal-and-downstream-model-impact.md
-│   │   ├── Projects/
-│   │   │   ├── 01-build-a-versioned-domain-training-and-fine-tuning-dataset.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 17-ML-Feature-Engineering-and-Feature-Platforms/
-│   │   ├── 01-entities-event-timestamps-created-timestamps-and-feature-contracts.md
-│   │   ├── 02-point-in-time-correct-joins-and-label-leakage-prevention.md
-│   │   ├── 03-batch-feature-computation-sql-spark-and-incremental-aggregates.md
-│   │   ├── 04-streaming-features-windowing-late-events-and-freshness.md
-│   │   ├── 05-feature-store-offline-online-registry-and-materialization.md
-│   │   ├── 06-feast-feature-views-entities-historical-and-online-retrieval.md
-│   │   ├── 07-online-store-redis-key-design-ttl-and-stale-feature-handling.md
-│   │   ├── 08-training-serving-consistency-transformation-reuse-and-skew-tests.md
-│   │   ├── 09-feature-versioning-backfills-ownership-and-access-control.md
-│   │   ├── 10-feature-quality-freshness-drift-and-null-distribution-monitoring.md
-│   │   ├── 11-feature-platform-slo-latency-cost-and-reconciliation.md
-│   │   ├── Projects/
-│   │   │   ├── 01-build-a-point-in-time-correct-offline-and-online-feature-platform.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 18-Data-Engineering-for-MLOps-and-Continuous-Training/
-│   │   ├── 01-data-versioning-dvc-lakefs-and-table-snapshot-selection.md
-│   │   ├── 02-data-to-model-lineage-mlflow-artifact-dataset-and-run-identifiers.md
-│   │   ├── 03-training-data-validation-and-schema-distribution-quality-gates.md
-│   │   ├── 04-orchestrated-feature-dataset-training-handoff-and-trigger-policy.md
-│   │   ├── 05-dataset-release-review-reproducibility-and-rollback.md
-│   │   ├── 06-batch-inference-input-output-contracts-and-idempotent-prediction-writes.md
-│   │   ├── 07-online-inference-request-prediction-actual-outcome-join-and-label-delay.md
-│   │   ├── 08-drift-data-quality-and-model-performance-distinction.md
-│   │   ├── 09-feedback-loop-sampling-bias-and-human-label-review.md
-│   │   ├── 10-retraining-data-selection-and-approval-not-blind-automatic-retraining.md
-│   │   ├── 11-monitoring-data-retention-privacy-access-and-incident-lineage.md
-│   │   ├── Projects/
-│   │   │   ├── 01-build-a-versioned-dataset-release-and-model-monitoring-data-pipeline.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 19-Unstructured-and-Multimodal-Enterprise-Data-Ingestion/
-│   │   ├── 01-document-repository-connectors-sharepoint-s3-gcs-adls-and-api-patterns.md
-│   │   ├── 02-incremental-sync-stable-source-ids-content-hashes-and-change-tokens.md
-│   │   ├── 03-pdf-docx-html-email-image-and-table-extraction-with-parser-selection.md
-│   │   ├── 04-ocr-layout-reading-order-tables-and-confidence-metadata.md
-│   │   ├── 05-audio-transcripts-video-segments-and-multimodal-metadata-awareness.md
-│   │   ├── 06-document-normalization-language-detection-and-canonical-record-schema.md
-│   │   ├── 07-source-acls-identity-mapping-classification-and-permission-inheritance.md
-│   │   ├── 08-malicious-documents-prompt-injection-marking-parser-sandbox-and-file-limits.md
-│   │   ├── 09-document-versioning-deduplication-deletes-and-tombstones.md
-│   │   ├── 10-extraction-quality-golden-documents-and-human-review.md
-│   │   ├── 11-object-store-raw-artifacts-parsed-records-and-lineage.md
-│   │   ├── Projects/
-│   │   │   ├── 01-build-an-incremental-permission-preserving-document-ingestion-pipeline.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 20-Enterprise-RAG-Knowledge-and-Vector-Data-Engineering/
-│   │   ├── 01-canonical-document-chunk-identity-and-source-citation-metadata.md
-│   │   ├── 02-chunking-strategies-semantic-layout-aware-and-parent-child.md
-│   │   ├── 03-embedding-model-version-vector-dimension-metric-and-index-compatibility.md
-│   │   ├── 04-embedding-batch-pipelines-rate-limits-retries-cache-and-cost.md
-│   │   ├── 05-pgvector-primary-lab-qdrant-milvus-weaviate-and-managed-vector-store-comparison.md
-│   │   ├── 06-metadata-filtering-tenant-boundaries-and-query-time-acl-enforcement.md
-│   │   ├── 07-sparse-dense-hybrid-indexing-bm25-and-rank-fusion-handoff.md
-│   │   ├── 08-incremental-upsert-idempotent-indexing-and-delete-reconciliation.md
-│   │   ├── 09-acl-changes-revocation-freshness-and-cache-invalidation.md
-│   │   ├── 10-index-build-blue-green-reindex-embedding-migration-and-rollback.md
-│   │   ├── 11-retrieval-dataset-relevance-labels-recall-at-k-mrr-and-ndcg.md
-│   │   ├── 12-index-freshness-completeness-latency-and-cost-per-indexed-document.md
-│   │   ├── 13-knowledge-catalog-provenance-citation-validation-and-data-product-contracts.md
-│   │   ├── Projects/
-│   │   │   ├── 01-build-a-governed-incremental-hybrid-knowledge-index.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 21-AI-Evaluation-Telemetry-and-Feedback-Data-Platforms/
-│   │   ├── 01-versioned-golden-evaluation-datasets-and-task-taxonomies.md
-│   │   ├── 02-human-annotation-rubrics-reviewer-disagreement-and-audit.md
-│   │   ├── 03-prompt-model-tool-retrieval-and-dataset-version-provenance.md
-│   │   ├── 04-trace-event-schema-run-session-span-and-correlation-identifiers.md
-│   │   ├── 05-redaction-minimization-sampling-and-sensitive-payload-storage.md
-│   │   ├── 06-llm-response-and-retrieval-feedback-outcome-joins.md
-│   │   ├── 07-evaluation-holdout-contamination-regression-and-baseline-comparison.md
-│   │   ├── 08-token-usage-latency-cost-and-cost-per-successful-outcome.md
-│   │   ├── 09-error-severity-safety-failures-and-data-quality-alerts.md
-│   │   ├── 10-offline-replay-shadow-comparison-and-human-review-queues.md
-│   │   ├── 11-retention-deletion-and-tenant-isolation-for-evaluation-data.md
-│   │   ├── Projects/
-│   │   │   ├── 01-build-an-ai-evaluation-and-observability-data-mart.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 22-Agentic-AI-Data-State-Memory-and-Enterprise-Integration/
-│   │   ├── 01-agent-data-plane-vs-agent-runtime-and-control-plane-boundaries.md
-│   │   ├── 02-workflow-run-task-tool-call-event-and-state-contracts.md
-│   │   ├── 03-durable-state-postgresql-checkpoints-and-optimistic-concurrency.md
-│   │   ├── 04-conversation-history-short-term-context-and-long-term-memory-models.md
-│   │   ├── 05-memory-write-policy-provenance-expiry-consent-and-deletion.md
-│   │   ├── 06-redis-cache-session-ttl-and-tenant-scoped-keys.md
-│   │   ├── 07-enterprise-read-connectors-crm-erp-ticketing-and-document-sources.md
-│   │   ├── 08-delegated-user-identity-authorization-and-source-of-truth-enforcement.md
-│   │   ├── 09-tool-input-output-schema-validation-and-untrusted-data-boundaries.md
-│   │   ├── 10-idempotency-event-deduplication-outbox-and-action-reconciliation.md
-│   │   ├── 11-human-approval-event-records-and-audit-evidence.md
-│   │   ├── 12-agent-trace-replay-redacted-feedback-and-operational-data-products.md
-│   │   ├── 13-cross-tenant-negative-tests-revocation-and-retention-propagation.md
-│   │   ├── 14-cost-budget-usage-metering-and-data-access-slo.md
-│   │   ├── Projects/
-│   │   │   ├── 01-build-a-governed-agent-data-plane-with-mock-tools-and-durable-state.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 23-Governed-Data-Platform-Automation-and-AI-Assisted-Operations/
-│   │   ├── 01-deterministic-automation-first-and-agent-assistance-boundaries.md
-│   │   ├── 02-metadata-lineage-quality-and-incident-context-as-agent-readable-data.md
-│   │   ├── 03-read-only-diagnostic-tools-structured-evidence-and-provenance.md
-│   │   ├── 04-policy-checked-remediation-proposals-and-human-approval.md
-│   │   ├── 05-dry-run-plan-review-and-blast-radius-limits.md
-│   │   ├── 06-bounded-retries-rate-limits-cost-quotas-and-kill-switch.md
-│   │   ├── 07-incident-replay-shadow-mode-and-comparison-with-deterministic-baseline.md
-│   │   ├── 08-approved-action-idempotency-rollback-and-recovery-verification.md
-│   │   ├── 09-operator-feedback-runbook-versioning-and-auditability.md
-│   │   ├── Projects/
-│   │   │   ├── 01-simulate-an-ai-assisted-data-platform-incident-operations-workflow.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 24-Architecture-Documentation-Reviews-and-Operating-Model/
-│   │   ├── 01-context-container-component-and-deployment-diagrams.md
-│   │   ├── 02-data-flow-and-trust-boundary-diagrams.md
-│   │   ├── 03-architecture-description-and-viewpoints.md
-│   │   ├── 04-architecture-decision-records-and-decision-log.md
-│   │   ├── 05-design-reviews-threat-models-and-risk-registers.md
-│   │   ├── 06-reference-architectures-standards-and-reusable-patterns.md
-│   │   ├── 07-team-boundaries-ownership-and-platform-operating-model.md
-│   │   ├── 08-migration-roadmaps-and-architecture-modernization.md
-│   │   ├── 09-communicating-trade-offs-to-technical-and-business-stakeholders.md
-│   │   ├── Projects/
-│   │   │   ├── 15-current-state-to-target-state-architecture-review.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Architecture-Documentation-Reviews-and-Operating-Model.md
-│   ├── 25-Enterprise-Data-Architecture-Case-Studies-and-Capstone/
-│   │   ├── 01-case-study-banking-data-platform.md
-│   │   ├── 02-case-study-customer-360-and-master-data.md
-│   │   ├── 03-case-study-real-time-fraud-and-risk-platform.md
-│   │   ├── 04-case-study-enterprise-lakehouse-modernization.md
-│   │   ├── 05-case-study-multi-cloud-data-platform.md
-│   │   ├── 06-case-study-governed-rag-and-enterprise-knowledge.md
-│   │   ├── 07-capstone-requirements-and-architecture-deliverables.md
-│   │   ├── 08-capstone-validation-defense-and-review-rubric.md
-│   │   ├── 09-case-study-ml-feature-and-training-data-platform.md
-│   │   ├── 10-case-study-governed-agent-data-plane-and-platform-operations.md
-│   │   ├── Projects/
-│   │   │   ├── 16-enterprise-data-architecture-capstone.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Enterprise-Data-Architecture-Case-Studies-and-Capstone.md
-│   ├── 26-Data-Engineering-System-Design-Interviews/
-│   │   ├── 01-system-design-interview-format-and-evaluation-rubric.md
-│   │   ├── 02-requirements-clarification-and-scoping.md
-│   │   ├── 03-back-of-the-envelope-estimation-for-data-systems.md
-│   │   ├── 04-a-reusable-design-framework-for-data-platforms.md
-│   │   ├── 05-trade-off-catalogue-batch-streaming-storage-and-engines.md
-│   │   ├── 06-diagramming-and-communicating-designs.md
-│   │   ├── 07-design-case-batch-analytics-platform.md
-│   │   ├── 08-design-case-real-time-clickstream-analytics.md
-│   │   ├── 09-design-case-cdc-replication-to-lakehouse.md
-│   │   ├── 10-design-case-ml-feature-platform.md
-│   │   ├── 11-design-case-log-and-metrics-analytics-at-scale.md
-│   │   ├── 12-design-case-ad-attribution-and-deduplication.md
-│   │   ├── 13-design-case-iot-telemetry-ingestion.md
-│   │   ├── 14-design-case-gdpr-deletion-across-a-platform.md
-│   │   ├── 15-design-case-rag-and-vector-data-platform.md
-│   │   ├── 16-failure-scenarios-and-deep-dive-follow-up-questions.md
-│   │   ├── 17-behavioural-interviews-for-data-engineers.md
-│   │   ├── 18-take-home-assignments-and-live-pipeline-coding.md
-│   │   ├── 19-mock-interview-plans-and-self-review.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Data-Engineering-System-Design-Interviews.md
-│   ├── 99-Integrated-Stage-Capstone/
-│   │   ├── 01-enterprise-data-architecture-and-migration-design.md
-│   │   ├── 02-reproducible-ml-training-and-feature-data-platform.md
-│   │   ├── 03-permission-aware-enterprise-rag-knowledge-data-platform.md
-│   │   ├── 04-governed-agent-data-state-and-evaluation-platform.md
-│   │   ├── 05-integrated-enterprise-data-platform-technical-defense.md
-│   │   ├── README.md
-│   │   ├── acceptance-criteria-and-evidence-manifest.md
-│   │   ├── architecture-and-decision-log.md
-│   │   ├── prerequisite-remediation-and-retest.md
-│   │   ├── runbook-and-recovery-drill.md
-│   │   └── security-privacy-and-cost-review.md
+│   │   │   ├── README.md
+│   │   │   ├── core-elective-and-revisit-depth-matrix.md
+│   │   │   ├── learning-sequence-and-prerequisites.md
+│   │   │   ├── legacy-folder-03-README.md
+│   │   │   ├── legacy-folder-04-README.md
+│   │   │   ├── legacy-path-and-cross-roadmap-handoff-map.md
+│   │   │   ├── sandbox-budget-and-cleanup-policy.md
+│   │   │   ├── stage-completion-and-evidence-rubric.md
+│   │   │   └── tool-version-and-source-register.md
+│   │   ├── 01-Data-Architecture-Foundations-and-Principles/
+│   │   │   ├── 01-what-data-architecture-is-and-what-data-architects-do.md
+│   │   │   ├── 02-data-architecture-vs-data-engineering-and-solution-architecture.md
+│   │   │   ├── 03-business-capabilities-domains-and-data-ownership.md
+│   │   │   ├── 04-architecture-principles-and-quality-attributes.md
+│   │   │   ├── 05-data-architecture-lifecycle-and-governance.md
+│   │   │   ├── 06-enterprise-data-architecture-frameworks-and-reference-models.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-current-state-data-architecture-inventory.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Data-Architecture-Foundations-and-Principles.md
+│   │   ├── 02-Requirements-Constraints-and-Architecture-Decisions/
+│   │   │   ├── 01-stakeholder-discovery-and-business-requirements.md
+│   │   │   ├── 02-functional-and-non-functional-requirements.md
+│   │   │   ├── 03-data-volume-velocity-variety-and-growth-estimation.md
+│   │   │   ├── 04-latency-throughput-freshness-and-availability-targets.md
+│   │   │   ├── 05-constraints-assumptions-dependencies-and-risks.md
+│   │   │   ├── 06-architecture-trade-offs-and-decision-criteria.md
+│   │   │   ├── 07-architecture-decision-records-adrs.md
+│   │   │   ├── 08-data-sli-baselines-cost-ceilings-and-acceptance-test-traceability.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 02-requirements-and-architecture-decision-pack.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Requirements-Constraints-and-Architecture-Decisions.md
+│   │   ├── 03-Conceptual-Logical-and-Physical-Data-Modeling/
+│   │   │   ├── 01-conceptual-logical-and-physical-models.md
+│   │   │   ├── 02-entities-relationships-cardinality-and-constraints.md
+│   │   │   ├── 03-normalization-and-relational-modeling.md
+│   │   │   ├── 04-dimensional-modeling-facts-dimensions-and-grain.md
+│   │   │   ├── 05-data-vault-and-historical-modeling.md
+│   │   │   ├── 06-event-modeling-and-domain-driven-design.md
+│   │   │   ├── 07-schema-evolution-and-backward-compatibility.md
+│   │   │   ├── 08-model-review-naming-standards-and-data-dictionaries.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 04-enterprise-conceptual-and-logical-data-model.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Conceptual-Logical-and-Physical-Data-Modeling.md
+│   │   └── 24-Architecture-Documentation-Reviews-and-Operating-Model/
+│   │       ├── 01-context-container-component-and-deployment-diagrams.md
+│   │       ├── 02-data-flow-and-trust-boundary-diagrams.md
+│   │       ├── 03-architecture-description-and-viewpoints.md
+│   │       ├── 04-architecture-decision-records-and-decision-log.md
+│   │       ├── 05-design-reviews-threat-models-and-risk-registers.md
+│   │       ├── 06-reference-architectures-standards-and-reusable-patterns.md
+│   │       ├── 07-team-boundaries-ownership-and-platform-operating-model.md
+│   │       ├── 08-migration-roadmaps-and-architecture-modernization.md
+│   │       ├── 09-communicating-trade-offs-to-technical-and-business-stakeholders.md
+│   │       ├── Projects/
+│   │       │   ├── 15-current-state-to-target-state-architecture-review.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       ├── practice-questions.md
+│   │       └── roadmap-Architecture-Documentation-Reviews-and-Operating-Model.md
+│   ├── Category 2 — Enterprise Data Platform, Storage and Cloud Architecture/
+│   │   ├── 04-Data-Architecture-Patterns-and-Reference-Architectures/
+│   │   │   ├── 01-centralized-federated-and-domain-oriented-architectures.md
+│   │   │   ├── 02-data-warehouse-data-lake-and-lakehouse-patterns.md
+│   │   │   ├── 03-lambda-and-kappa-architectures.md
+│   │   │   ├── 04-data-mesh-principles-and-domain-data-products.md
+│   │   │   ├── 05-data-fabric-and-metadata-driven-architecture.md
+│   │   │   ├── 06-event-driven-and-data-sharing-patterns.md
+│   │   │   ├── 07-selecting-and-combining-architecture-patterns.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 03-reference-architecture-pattern-comparison.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Data-Architecture-Patterns-and-Reference-Architectures.md
+│   │   ├── 05-Database-and-Storage-Architecture/
+│   │   │   ├── 01-oltp-olap-and-operational-analytical-separation.md
+│   │   │   ├── 02-relational-nosql-and-specialized-database-selection.md
+│   │   │   ├── 03-object-storage-and-file-format-selection.md
+│   │   │   ├── 04-warehouse-lakehouse-and-table-format-design.md
+│   │   │   ├── 05-partitioning-indexing-clustering-and-data-layout.md
+│   │   │   ├── 06-replication-consistency-and-transaction-boundaries.md
+│   │   │   ├── 07-retention-archival-and-data-lifecycle-storage-tiers.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 05-storage-technology-selection-and-logical-layout.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Database-and-Storage-Architecture.md
+│   │   ├── 07-Enterprise-Data-Platform-and-Lakehouse-Architecture/
+│   │   │   ├── 01-platform-capabilities-and-logical-reference-architecture.md
+│   │   │   ├── 02-ingestion-storage-processing-and-consumption-zones.md
+│   │   │   ├── 03-bronze-silver-gold-and-data-product-boundaries.md
+│   │   │   ├── 04-compute-storage-and-control-plane-separation.md
+│   │   │   ├── 05-catalogs-metastores-and-platform-metadata.md
+│   │   │   ├── 06-self-service-platforms-and-developer-experience.md
+│   │   │   ├── 07-multi-team-isolation-and-tenant-boundaries.md
+│   │   │   ├── 08-platform-service-levels-and-product-thinking.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 07-enterprise-lakehouse-reference-architecture.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Enterprise-Data-Platform-and-Lakehouse-Architecture.md
+│   │   └── 08-Cloud-Hybrid-and-Multi-Cloud-Data-Architecture/
+│   │       ├── 01-cloud-data-architecture-principles.md
+│   │       ├── 02-aws-data-architecture-reference-patterns.md
+│   │       ├── 03-azure-data-architecture-reference-patterns.md
+│   │       ├── 04-gcp-data-architecture-reference-patterns.md
+│   │       ├── 05-networking-identity-and-private-connectivity.md
+│   │       ├── 06-hybrid-connectivity-and-on-premises-integration.md
+│   │       ├── 07-portability-lock-in-and-multi-cloud-trade-offs.md
+│   │       ├── 08-infrastructure-as-code-and-environment-strategy.md
+│   │       ├── Projects/
+│   │       │   ├── 08-cloud-platform-architecture-comparison.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       ├── practice-questions.md
+│   │       └── roadmap-Cloud-Hybrid-and-Multi-Cloud-Data-Architecture.md
+│   ├── Category 3 — Data Integration, Streaming and Serving Architecture/
+│   │   ├── 06-Data-Integration-and-Interoperability/
+│   │   │   ├── 01-batch-etl-elt-and-incremental-ingestion.md
+│   │   │   ├── 02-change-data-capture-and-database-replication.md
+│   │   │   ├── 03-apis-files-and-managed-connectors.md
+│   │   │   ├── 04-streaming-events-and-message-contracts.md
+│   │   │   ├── 05-data-contracts-schema-registry-and-compatibility.md
+│   │   │   ├── 06-data-virtualization-federation-and-data-sharing.md
+│   │   │   ├── 07-idempotency-deduplication-and-reconciliation.md
+│   │   │   ├── 08-integration-pattern-selection-and-failure-handling.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 06-cross-system-data-integration-design.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Data-Integration-and-Interoperability.md
+│   │   ├── 09-Streaming-and-Real-Time-Data-Architecture/
+│   │   │   ├── 01-real-time-use-cases-and-latency-budgets.md
+│   │   │   ├── 02-event-brokers-topics-partitions-and-retention.md
+│   │   │   ├── 03-event-time-processing-ordering-and-watermarks.md
+│   │   │   ├── 04-stream-processing-state-and-delivery-semantics.md
+│   │   │   ├── 05-cdc-event-backbones-and-replay.md
+│   │   │   ├── 06-real-time-serving-stores-and-materialized-views.md
+│   │   │   ├── 07-late-events-backpressure-and-stream-failure-modes.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 09-real-time-risk-monitoring-architecture.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Streaming-and-Real-Time-Data-Architecture.md
+│   │   └── 14-Data-Access-Serving-Semantic-and-AI-Data-Architecture/
+│   │       ├── 01-analytical-serving-patterns-and-consumer-needs.md
+│   │       ├── 02-warehouse-marts-and-semantic-layers.md
+│   │       ├── 03-operational-data-serving-and-low-latency-access.md
+│   │       ├── 04-feature-platforms-and-training-serving-consistency.md
+│   │       ├── 05-document-data-embedding-and-vector-pipelines.md
+│   │       ├── 06-rag-knowledge-data-and-permission-aware-retrieval.md
+│   │       ├── 07-data-products-apis-and-consumer-contracts.md
+│   │       ├── 08-access-patterns-cache-strategy-and-freshness.md
+│   │       ├── 09-agent-state-memory-and-evaluation-data-architecture-boundaries.md
+│   │       ├── Projects/
+│   │       │   ├── 14-analytics-and-ai-data-serving-architecture.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       ├── practice-questions.md
+│   │       └── roadmap-Data-Access-Serving-Semantic-and-AI-Data-Architecture.md
+│   ├── Category 4 — Data Governance, Reliability and Architecture Optimization/
+│   │   ├── 10-Data-Governance-Security-Privacy-and-Compliance/
+│   │   │   ├── 01-governance-operating-model-and-accountability.md
+│   │   │   ├── 02-data-classification-sensitivity-and-criticality.md
+│   │   │   ├── 03-identity-access-control-and-least-privilege.md
+│   │   │   ├── 04-encryption-key-management-and-secrets.md
+│   │   │   ├── 05-pii-masking-tokenization-and-de-identification.md
+│   │   │   ├── 06-consent-purpose-limitation-and-data-residency.md
+│   │   │   ├── 07-retention-deletion-legal-holds-and-auditability.md
+│   │   │   ├── 08-regulatory-controls-and-evidence-design.md
+│   │   │   ├── 09-governance-by-design-and-policy-enforcement.md
+│   │   │   ├── 10-privacy-rights-deletion-propagation-across-backups-derived-data-and-indexes.md
+│   │   │   ├── 11-jurisdiction-and-sector-specific-control-evidence-with-legal-review.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 10-sensitive-data-governance-and-access-design.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Data-Governance-Security-Privacy-and-Compliance.md
+│   │   ├── 11-Metadata-Lineage-Quality-and-Master-Data/
+│   │   │   ├── 01-business-technical-and-operational-metadata.md
+│   │   │   ├── 02-data-catalogs-discovery-and-classification.md
+│   │   │   ├── 03-end-to-end-lineage-and-impact-analysis.md
+│   │   │   ├── 04-data-quality-dimensions-and-critical-data-elements.md
+│   │   │   ├── 05-data-observability-and-quality-service-levels.md
+│   │   │   ├── 06-master-data-management-and-golden-records.md
+│   │   │   ├── 07-reference-data-entity-resolution-and-identifiers.md
+│   │   │   ├── 08-metadata-standards-and-interoperability.md
+│   │   │   ├── 09-metadata-catalog-lineage-interoperability-and-impact-test-design.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 11-enterprise-metadata-and-lineage-design.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Metadata-Lineage-Quality-and-Master-Data.md
+│   │   ├── 12-Reliability-Resilience-and-Disaster-Recovery/
+│   │   │   ├── 01-reliability-objectives-sli-slo-and-sla.md
+│   │   │   ├── 02-failure-domains-and-blast-radius.md
+│   │   │   ├── 03-high-availability-and-redundancy-patterns.md
+│   │   │   ├── 04-backup-restore-and-recovery-validation.md
+│   │   │   ├── 05-rpo-rto-and-disaster-recovery-strategies.md
+│   │   │   ├── 06-replay-reprocessing-and-backfill-architecture.md
+│   │   │   ├── 07-incident-response-runbooks-and-postmortems.md
+│   │   │   ├── 08-business-continuity-and-resilience-testing.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 12-disaster-recovery-and-resilience-plan.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Reliability-Resilience-and-Disaster-Recovery.md
+│   │   └── 13-Performance-Scalability-and-Cost-Architecture/
+│   │       ├── 01-capacity-planning-and-growth-forecasting.md
+│   │       ├── 02-throughput-latency-concurrency-and-queueing.md
+│   │       ├── 03-query-performance-and-data-locality.md
+│   │       ├── 04-scaling-partitioning-sharding-and-hotspots.md
+│   │       ├── 05-caching-materialization-and-serving-trade-offs.md
+│   │       ├── 06-cost-modeling-unit-economics-and-finops.md
+│   │       ├── 07-performance-testing-and-capacity-validation.md
+│   │       ├── 08-architecture-optimization-with-measured-evidence.md
+│   │       ├── Projects/
+│   │       │   ├── 13-capacity-cost-and-performance-review.md
+│   │       │   └── README.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       ├── practice-questions.md
+│   │       └── roadmap-Performance-Scalability-and-Cost-Architecture.md
+│   ├── Category 5 — ML Training Data, Feature Platforms and MLOps Data Engineering/
+│   │   ├── 15-Big-Data-ML-and-MLOps-Handoff/
+│   │   │   ├── 01-distributed-ml-with-spark-mllib.md
+│   │   │   ├── 02-feature-engineering-at-scale.md
+│   │   │   ├── 03-training-data-pipelines-and-dataset-versioning.md
+│   │   │   ├── 04-model-registry-and-batch-vs-online-inference.md
+│   │   │   ├── 05-data-drift-monitoring-for-ml-pipelines.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Big-Data-ML-and-MLOps-Handoff.md
+│   │   ├── 16-Training-Dataset-Engineering-for-ML-SLM-and-LLM/
+│   │   │   ├── 01-dataset-requirements-source-rights-consent-provenance-and-data-sheets.md
+│   │   │   ├── 02-dataset-identifiers-snapshots-manifests-checksums-and-reproducibility.md
+│   │   │   ├── 03-entity-time-and-group-aware-train-validation-test-splitting.md
+│   │   │   ├── 04-label-definition-annotation-guidelines-review-and-inter-annotator-agreement.md
+│   │   │   ├── 05-label-delay-censored-labels-noisy-labels-and-selection-bias-awareness.md
+│   │   │   ├── 06-data-cleaning-exact-and-near-duplicate-detection-minhash-and-contamination.md
+│   │   │   ├── 07-language-detection-pii-redaction-quality-filters-and-quarantine.md
+│   │   │   ├── 08-pretraining-corpus-ingestion-deduplication-and-data-mixture-versioning.md
+│   │   │   ├── 09-supervised-fine-tuning-chat-tool-call-and-structured-output-datasets.md
+│   │   │   ├── 10-preference-pair-and-reward-data-provenance-and-quality-control.md
+│   │   │   ├── 11-synthetic-data-generation-lineage-validation-and-bias-limitations.md
+│   │   │   ├── 12-tokenizer-version-token-counting-packing-sharding-and-sequence-length.md
+│   │   │   ├── 13-dataset-formats-arrow-parquet-hugging-face-datasets-webdataset-and-jsonl.md
+│   │   │   ├── 14-parallel-data-preprocessing-ray-data-spark-and-streaming-loaders.md
+│   │   │   ├── 15-image-audio-video-metadata-licenses-and-multimodal-sample-integrity.md
+│   │   │   ├── 16-train-eval-overlap-detection-data-leakage-and-holdout-protection.md
+│   │   │   ├── 17-deletion-propagation-dataset-withdrawal-and-downstream-model-impact.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-build-a-versioned-domain-training-and-fine-tuning-dataset.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   └── practice-questions.md
+│   │   ├── 17-ML-Feature-Engineering-and-Feature-Platforms/
+│   │   │   ├── 01-entities-event-timestamps-created-timestamps-and-feature-contracts.md
+│   │   │   ├── 02-point-in-time-correct-joins-and-label-leakage-prevention.md
+│   │   │   ├── 03-batch-feature-computation-sql-spark-and-incremental-aggregates.md
+│   │   │   ├── 04-streaming-features-windowing-late-events-and-freshness.md
+│   │   │   ├── 05-feature-store-offline-online-registry-and-materialization.md
+│   │   │   ├── 06-feast-feature-views-entities-historical-and-online-retrieval.md
+│   │   │   ├── 07-online-store-redis-key-design-ttl-and-stale-feature-handling.md
+│   │   │   ├── 08-training-serving-consistency-transformation-reuse-and-skew-tests.md
+│   │   │   ├── 09-feature-versioning-backfills-ownership-and-access-control.md
+│   │   │   ├── 10-feature-quality-freshness-drift-and-null-distribution-monitoring.md
+│   │   │   ├── 11-feature-platform-slo-latency-cost-and-reconciliation.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-build-a-point-in-time-correct-offline-and-online-feature-platform.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   └── practice-questions.md
+│   │   └── 18-Data-Engineering-for-MLOps-and-Continuous-Training/
+│   │       ├── 01-data-versioning-dvc-lakefs-and-table-snapshot-selection.md
+│   │       ├── 02-data-to-model-lineage-mlflow-artifact-dataset-and-run-identifiers.md
+│   │       ├── 03-training-data-validation-and-schema-distribution-quality-gates.md
+│   │       ├── 04-orchestrated-feature-dataset-training-handoff-and-trigger-policy.md
+│   │       ├── 05-dataset-release-review-reproducibility-and-rollback.md
+│   │       ├── 06-batch-inference-input-output-contracts-and-idempotent-prediction-writes.md
+│   │       ├── 07-online-inference-request-prediction-actual-outcome-join-and-label-delay.md
+│   │       ├── 08-drift-data-quality-and-model-performance-distinction.md
+│   │       ├── 09-feedback-loop-sampling-bias-and-human-label-review.md
+│   │       ├── 10-retraining-data-selection-and-approval-not-blind-automatic-retraining.md
+│   │       ├── 11-monitoring-data-retention-privacy-access-and-incident-lineage.md
+│   │       ├── Projects/
+│   │       │   ├── 01-build-a-versioned-dataset-release-and-model-monitoring-data-pipeline.md
+│   │       │   └── project-acceptance-criteria.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       └── practice-questions.md
+│   ├── Category 6 — Multimodal, Enterprise RAG and Knowledge Data Engineering/
+│   │   ├── 19-Unstructured-and-Multimodal-Enterprise-Data-Ingestion/
+│   │   │   ├── 01-document-repository-connectors-sharepoint-s3-gcs-adls-and-api-patterns.md
+│   │   │   ├── 02-incremental-sync-stable-source-ids-content-hashes-and-change-tokens.md
+│   │   │   ├── 03-pdf-docx-html-email-image-and-table-extraction-with-parser-selection.md
+│   │   │   ├── 04-ocr-layout-reading-order-tables-and-confidence-metadata.md
+│   │   │   ├── 05-audio-transcripts-video-segments-and-multimodal-metadata-awareness.md
+│   │   │   ├── 06-document-normalization-language-detection-and-canonical-record-schema.md
+│   │   │   ├── 07-source-acls-identity-mapping-classification-and-permission-inheritance.md
+│   │   │   ├── 08-malicious-documents-prompt-injection-marking-parser-sandbox-and-file-limits.md
+│   │   │   ├── 09-document-versioning-deduplication-deletes-and-tombstones.md
+│   │   │   ├── 10-extraction-quality-golden-documents-and-human-review.md
+│   │   │   ├── 11-object-store-raw-artifacts-parsed-records-and-lineage.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-build-an-incremental-permission-preserving-document-ingestion-pipeline.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   └── practice-questions.md
+│   │   └── 20-Enterprise-RAG-Knowledge-and-Vector-Data-Engineering/
+│   │       ├── 01-canonical-document-chunk-identity-and-source-citation-metadata.md
+│   │       ├── 02-chunking-strategies-semantic-layout-aware-and-parent-child.md
+│   │       ├── 03-embedding-model-version-vector-dimension-metric-and-index-compatibility.md
+│   │       ├── 04-embedding-batch-pipelines-rate-limits-retries-cache-and-cost.md
+│   │       ├── 05-pgvector-primary-lab-qdrant-milvus-weaviate-and-managed-vector-store-comparison.md
+│   │       ├── 06-metadata-filtering-tenant-boundaries-and-query-time-acl-enforcement.md
+│   │       ├── 07-sparse-dense-hybrid-indexing-bm25-and-rank-fusion-handoff.md
+│   │       ├── 08-incremental-upsert-idempotent-indexing-and-delete-reconciliation.md
+│   │       ├── 09-acl-changes-revocation-freshness-and-cache-invalidation.md
+│   │       ├── 10-index-build-blue-green-reindex-embedding-migration-and-rollback.md
+│   │       ├── 11-retrieval-dataset-relevance-labels-recall-at-k-mrr-and-ndcg.md
+│   │       ├── 12-index-freshness-completeness-latency-and-cost-per-indexed-document.md
+│   │       ├── 13-knowledge-catalog-provenance-citation-validation-and-data-product-contracts.md
+│   │       ├── Projects/
+│   │       │   ├── 01-build-a-governed-incremental-hybrid-knowledge-index.md
+│   │       │   └── project-acceptance-criteria.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       └── practice-questions.md
+│   ├── Category 7 — Agentic AI Data, Evaluation and Governed Operations/
+│   │   ├── 21-AI-Evaluation-Telemetry-and-Feedback-Data-Platforms/
+│   │   │   ├── 01-versioned-golden-evaluation-datasets-and-task-taxonomies.md
+│   │   │   ├── 02-human-annotation-rubrics-reviewer-disagreement-and-audit.md
+│   │   │   ├── 03-prompt-model-tool-retrieval-and-dataset-version-provenance.md
+│   │   │   ├── 04-trace-event-schema-run-session-span-and-correlation-identifiers.md
+│   │   │   ├── 05-redaction-minimization-sampling-and-sensitive-payload-storage.md
+│   │   │   ├── 06-llm-response-and-retrieval-feedback-outcome-joins.md
+│   │   │   ├── 07-evaluation-holdout-contamination-regression-and-baseline-comparison.md
+│   │   │   ├── 08-token-usage-latency-cost-and-cost-per-successful-outcome.md
+│   │   │   ├── 09-error-severity-safety-failures-and-data-quality-alerts.md
+│   │   │   ├── 10-offline-replay-shadow-comparison-and-human-review-queues.md
+│   │   │   ├── 11-retention-deletion-and-tenant-isolation-for-evaluation-data.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-build-an-ai-evaluation-and-observability-data-mart.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   └── practice-questions.md
+│   │   ├── 22-Agentic-AI-Data-State-Memory-and-Enterprise-Integration/
+│   │   │   ├── 01-agent-data-plane-vs-agent-runtime-and-control-plane-boundaries.md
+│   │   │   ├── 02-workflow-run-task-tool-call-event-and-state-contracts.md
+│   │   │   ├── 03-durable-state-postgresql-checkpoints-and-optimistic-concurrency.md
+│   │   │   ├── 04-conversation-history-short-term-context-and-long-term-memory-models.md
+│   │   │   ├── 05-memory-write-policy-provenance-expiry-consent-and-deletion.md
+│   │   │   ├── 06-redis-cache-session-ttl-and-tenant-scoped-keys.md
+│   │   │   ├── 07-enterprise-read-connectors-crm-erp-ticketing-and-document-sources.md
+│   │   │   ├── 08-delegated-user-identity-authorization-and-source-of-truth-enforcement.md
+│   │   │   ├── 09-tool-input-output-schema-validation-and-untrusted-data-boundaries.md
+│   │   │   ├── 10-idempotency-event-deduplication-outbox-and-action-reconciliation.md
+│   │   │   ├── 11-human-approval-event-records-and-audit-evidence.md
+│   │   │   ├── 12-agent-trace-replay-redacted-feedback-and-operational-data-products.md
+│   │   │   ├── 13-cross-tenant-negative-tests-revocation-and-retention-propagation.md
+│   │   │   ├── 14-cost-budget-usage-metering-and-data-access-slo.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-build-a-governed-agent-data-plane-with-mock-tools-and-durable-state.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   └── practice-questions.md
+│   │   └── 23-Governed-Data-Platform-Automation-and-AI-Assisted-Operations/
+│   │       ├── 01-deterministic-automation-first-and-agent-assistance-boundaries.md
+│   │       ├── 02-metadata-lineage-quality-and-incident-context-as-agent-readable-data.md
+│   │       ├── 03-read-only-diagnostic-tools-structured-evidence-and-provenance.md
+│   │       ├── 04-policy-checked-remediation-proposals-and-human-approval.md
+│   │       ├── 05-dry-run-plan-review-and-blast-radius-limits.md
+│   │       ├── 06-bounded-retries-rate-limits-cost-quotas-and-kill-switch.md
+│   │       ├── 07-incident-replay-shadow-mode-and-comparison-with-deterministic-baseline.md
+│   │       ├── 08-approved-action-idempotency-rollback-and-recovery-verification.md
+│   │       ├── 09-operator-feedback-runbook-versioning-and-auditability.md
+│   │       ├── Projects/
+│   │       │   ├── 01-simulate-an-ai-assisted-data-platform-incident-operations-workflow.md
+│   │       │   └── project-acceptance-criteria.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       └── practice-questions.md
+│   ├── Category 8 — Architecture Case Studies, Interviews and Integrated Capstones/
+│   │   ├── 25-Enterprise-Data-Architecture-Case-Studies-and-Capstone/
+│   │   │   ├── 01-case-study-banking-data-platform.md
+│   │   │   ├── 02-case-study-customer-360-and-master-data.md
+│   │   │   ├── 03-case-study-real-time-fraud-and-risk-platform.md
+│   │   │   ├── 04-case-study-enterprise-lakehouse-modernization.md
+│   │   │   ├── 05-case-study-multi-cloud-data-platform.md
+│   │   │   ├── 06-case-study-governed-rag-and-enterprise-knowledge.md
+│   │   │   ├── 07-capstone-requirements-and-architecture-deliverables.md
+│   │   │   ├── 08-capstone-validation-defense-and-review-rubric.md
+│   │   │   ├── 09-case-study-ml-feature-and-training-data-platform.md
+│   │   │   ├── 10-case-study-governed-agent-data-plane-and-platform-operations.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 16-enterprise-data-architecture-capstone.md
+│   │   │   │   └── README.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Enterprise-Data-Architecture-Case-Studies-and-Capstone.md
+│   │   ├── 26-Data-Engineering-System-Design-Interviews/
+│   │   │   ├── 01-system-design-interview-format-and-evaluation-rubric.md
+│   │   │   ├── 02-requirements-clarification-and-scoping.md
+│   │   │   ├── 03-back-of-the-envelope-estimation-for-data-systems.md
+│   │   │   ├── 04-a-reusable-design-framework-for-data-platforms.md
+│   │   │   ├── 05-trade-off-catalogue-batch-streaming-storage-and-engines.md
+│   │   │   ├── 06-diagramming-and-communicating-designs.md
+│   │   │   ├── 07-design-case-batch-analytics-platform.md
+│   │   │   ├── 08-design-case-real-time-clickstream-analytics.md
+│   │   │   ├── 09-design-case-cdc-replication-to-lakehouse.md
+│   │   │   ├── 10-design-case-ml-feature-platform.md
+│   │   │   ├── 11-design-case-log-and-metrics-analytics-at-scale.md
+│   │   │   ├── 12-design-case-ad-attribution-and-deduplication.md
+│   │   │   ├── 13-design-case-iot-telemetry-ingestion.md
+│   │   │   ├── 14-design-case-gdpr-deletion-across-a-platform.md
+│   │   │   ├── 15-design-case-rag-and-vector-data-platform.md
+│   │   │   ├── 16-failure-scenarios-and-deep-dive-follow-up-questions.md
+│   │   │   ├── 17-behavioural-interviews-for-data-engineers.md
+│   │   │   ├── 18-take-home-assignments-and-live-pipeline-coding.md
+│   │   │   ├── 19-mock-interview-plans-and-self-review.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Data-Engineering-System-Design-Interviews.md
+│   │   └── 99-Integrated-Stage-Capstone/
+│   │       ├── 01-enterprise-data-architecture-and-migration-design.md
+│   │       ├── 02-reproducible-ml-training-and-feature-data-platform.md
+│   │       ├── 03-permission-aware-enterprise-rag-knowledge-data-platform.md
+│   │       ├── 04-governed-agent-data-state-and-evaluation-platform.md
+│   │       ├── 05-integrated-enterprise-data-platform-technical-defense.md
+│   │       ├── README.md
+│   │       ├── acceptance-criteria-and-evidence-manifest.md
+│   │       ├── architecture-and-decision-log.md
+│   │       ├── prerequisite-remediation-and-retest.md
+│   │       ├── runbook-and-recovery-drill.md
+│   │       └── security-privacy-and-cost-review.md
 │   └── README.md
 ├── Data_Engineering_&_Architecture.md
 ├── README.md
