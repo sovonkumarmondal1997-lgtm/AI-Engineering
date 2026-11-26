@@ -3,7 +3,7 @@
 ```text
 01-Computer Fundamentals/
 ├── 01-Computer & Digital Foundation/
-│   ├── Category 1 — Computing and Digital Foundations/
+│   ├── C01-Computing and Digital Foundations/
 │   │   ├── 00-Stage-0-Overview/
 │   │   │   ├── README.md
 │   │   │   ├── authoritative-learning-resources-and-reference-register.md
@@ -68,7 +68,7 @@
 │   │       ├── learning-notes.md
 │   │       ├── module-review-and-mastery-check.md
 │   │       └── practice-questions.md
-│   ├── Category 2 — Computer Hardware and Processor Architecture/
+│   ├── C02-Computer Hardware and Processor Architecture/
 │   │   ├── 03-Digital-Logic-and-Computer-Building-Blocks/
 │   │   │   ├── 01-electric-signals-voltage-and-digital-states.md
 │   │   │   ├── 02-transistors-as-switches-and-cmos-intuition.md
@@ -228,7 +228,7 @@
 │   │       ├── learning-notes.md
 │   │       ├── module-review-and-mastery-check.md
 │   │       └── practice-questions.md
-│   ├── Category 3 — Operating Systems, Runtimes and Virtualization/
+│   ├── C03-Operating Systems, Runtimes and Virtualization/
 │   │   ├── 08-Operating-Systems-and-Process-Management/
 │   │   │   ├── 01-what-an-operating-system-does.md
 │   │   │   ├── 02-windows-linux-macos-and-unix-like-systems.md
@@ -364,7 +364,7 @@
 │   │       ├── learning-notes.md
 │   │       ├── module-review-and-mastery-check.md
 │   │       └── practice-questions.md
-│   ├── Category 4 — Networking, Security and Reliability/
+│   ├── C04-Networking, Security and Reliability/
 │   │   ├── 13-Computer-Networks-and-Internet-Fundamentals/
 │   │   │   ├── 01-networks-lan-wan-and-internet.md
 │   │   │   ├── 02-ethernet-wifi-network-interface-and-mac-address.md
@@ -420,7 +420,7 @@
 │   │       ├── learning-notes.md
 │   │       ├── module-review-and-mastery-check.md
 │   │       └── practice-questions.md
-│   ├── Category 5 — Developer Tools and Programming Readiness/
+│   ├── C05-Developer Tools and Programming Readiness/
 │   │   ├── 11-Terminal-Shell-and-Linux-Fundamentals/
 │   │   │   ├── 01-terminal-shell-console-and-command-line-interfaces.md
 │   │   │   ├── 02-windows-powershell-linux-shell-and-wsl-or-vm-options.md
@@ -480,7 +480,7 @@
 │   │       ├── learning-notes.md
 │   │       ├── module-review-and-mastery-check.md
 │   │       └── practice-questions.md
-│   ├── Category 6 — System Performance Engineering and Integrated Assessment/
+│   ├── C06-System Performance Engineering and Integrated Assessment/
 │   │   ├── 17-System-Performance-Measurement-and-Troubleshooting/
 │   │   │   ├── 01-latency-throughput-capacity-and-utilization.md
 │   │   │   ├── 02-time-units-clock-frequency-and-data-rate-calculations.md
