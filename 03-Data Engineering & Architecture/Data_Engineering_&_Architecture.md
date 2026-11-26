@@ -2,8 +2,8 @@
 
 ```text
 03-Data Engineering & Architecture/
-├── 01-Stage-2A-Data-Engineering-Foundations/
-│   ├── Category 1 — Data Engineering and Operational Environment Foundations/
+├── 01-Data-Engineering-Foundations/
+│   ├── C01-Data Engineering and Operational Environment Foundations/
 │   │   ├── 00-Stage-Overview-and-Completion-Gates/
 │   │   │   ├── README.md
 │   │   │   ├── core-elective-and-revisit-depth-matrix.md
@@ -59,7 +59,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Linux-and-Shell-for-Data-Servers.md
-│   ├── Category 2 — SQL, Database Connectivity and Data Modelling/
+│   ├── C02-SQL, Database Connectivity and Data Modelling/
 │   │   ├── 04-SQL-for-Data-Engineers/
 │   │   │   ├── 01-select-filter-sort-and-null-semantics.md
 │   │   │   ├── 02-joins-and-join-explosion.md
@@ -111,7 +111,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Data-Modelling-for-Analytics.md
-│   ├── Category 3 — Data Processing, Storage Formats and Analytical Engines/
+│   ├── C03-Data Processing, Storage Formats and Analytical Engines/
 │   │   ├── 07-Numerical-Computing-with-NumPy/
 │   │   │   ├── 01-ndarray-dtypes-and-memory-layout.md
 │   │   │   ├── 02-vectorization-and-broadcasting.md
@@ -173,7 +173,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Columnar-Engines-Arrow-Polars-and-DuckDB.md
-│   ├── Category 4 — Data Ingestion, Transformation and Pipeline Engineering/
+│   ├── C04-Data Ingestion, Transformation and Pipeline Engineering/
 │   │   ├── 11-Data-Ingestion-and-Extraction-Patterns/
 │   │   │   ├── 01-http-fundamentals-for-data-extraction.md
 │   │   │   ├── 02-httpx-and-requests-sessions-and-timeouts.md
@@ -223,7 +223,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Transformation-Patterns-and-Pipeline-Design.md
-│   ├── Category 5 — Data Quality, Contracts and Pipeline Testing/
+│   ├── C05-Data Quality, Contracts and Pipeline Testing/
 │   │   ├── 13-Data-Validation-Contracts-and-Quality/
 │   │   │   ├── 01-data-quality-dimensions.md
 │   │   │   ├── 02-pydantic-models-validators-and-serialization.md
@@ -252,7 +252,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Testing-Data-Pipelines.md
-│   ├── Category 6 — Analytics Engineering Foundations and Integrated Assessment/
+│   ├── C06-Analytics Engineering Foundations and Integrated Assessment/
 │   │   ├── 16-Analytics-Foundations-for-Data-Engineers/
 │   │   │   ├── 01-descriptive-statistics-and-distributions-at-scale.md
 │   │   │   ├── 02-sampling-and-approximate-algorithms-hyperloglog-and-sketches.md
@@ -278,8 +278,8 @@
 │   │       ├── runbook-and-recovery-drill.md
 │   │       └── security-privacy-and-cost-review.md
 │   └── README.md
-├── 02-Stage-2B-Enterprise-Data-and-Platform-Engineering/
-│   ├── Category 1 — Cloud Data Infrastructure and Deployment Engineering/
+├── 02-Enterprise-Data-and-Platform-Engineering/
+│   ├── C01-Cloud Data Infrastructure and Deployment Engineering/
 │   │   ├── 00-Stage-Overview-and-Completion-Gates/
 │   │   │   ├── Legacy-Orientation-01-Stage-2-Overview/
 │   │   │   │   ├── Projects/
@@ -340,7 +340,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Containers-Infrastructure-and-CI-CD-for-Data.md
-│   ├── Category 2 — Distributed Data Processing, Storage and Database Engineering/
+│   ├── C02-Distributed Data Processing, Storage and Database Engineering/
 │   │   ├── 06-Distributed-Processing-with-PySpark/
 │   │   │   ├── 01-distributed-computing-driver-executors-and-cluster-managers.md
 │   │   │   ├── 02-sparksession-configuration-and-deploy-modes.md
@@ -411,7 +411,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Hadoop-Ecosystem-and-Legacy-Big-Data.md
-│   ├── Category 3 — Streaming, Event-Driven and CDC Engineering/
+│   ├── C03-Streaming, Event-Driven and CDC Engineering/
 │   │   ├── 09-Streaming-and-Event-Driven-Data/
 │   │   │   ├── 01-event-streams-vs-message-queues.md
 │   │   │   ├── 02-kafka-topics-partitions-offsets-and-replication.md
@@ -469,7 +469,7 @@
 │   │       ├── README.md
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       └── practice-questions.md
-│   ├── Category 4 — Analytics Engineering, Query Engines and Data Serving/
+│   ├── C04-Analytics Engineering, Query Engines and Data Serving/
 │   │   ├── 04-dbt-and-Analytics-Engineering/
 │   │   │   ├── 01-dbt-project-structure-and-materializations.md
 │   │   │   ├── 02-sources-seeds-snapshots-and-incremental-models.md
@@ -509,7 +509,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Serving-Data-for-Analytics-ML-and-AI.md
-│   ├── Category 5 — Data Orchestration, Governance, DataOps and Optimization/
+│   ├── C05-Data Orchestration, Governance, DataOps and Optimization/
 │   │   ├── 03-Observability-Lineage-Governance-and-Security/
 │   │   │   ├── 01-pipeline-metrics-and-run-metadata.md
 │   │   │   ├── 02-opentelemetry-tracing-for-pipelines.md
@@ -579,7 +579,7 @@
 │   │       ├── README.md
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       └── practice-questions.md
-│   ├── Category 6 — Enterprise Data Platform Engineering and Integrated Assessment/
+│   ├── C06-Enterprise Data Platform Engineering and Integrated Assessment/
 │   │   ├── 15-Data-Platform-Architecture-and-Data-Products/
 │   │   │   ├── 01-lambda-vs-kappa-architecture.md
 │   │   │   ├── 02-data-mesh-principles-and-domain-ownership.md
@@ -767,7 +767,7 @@
 │   │       ├── prerequisite-remediation-and-retest.md
 │   │       ├── runbook-and-recovery-drill.md
 │   │       └── security-privacy-and-cost-review.md
-│   ├── Category 7 — Cloud and Commercial Data Platform Specializations/
+│   ├── C07-Cloud and Commercial Data Platform Specializations/
 │   │   ├── 18-AWS-Data-Engineering-Deep-Dive/
 │   │   │   ├── 01-aws-data-services-landscape-and-reference-architectures.md
 │   │   │   ├── 02-s3-tables-access-points-and-batch-operations.md
@@ -858,8 +858,8 @@
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Azure-Data-Engineering-and-Microsoft-Fabric.md
 │   └── README.md
-├── 03-Stage-2C-Data-Architecture-and-ML-AI-Data-Engineering/
-│   ├── Category 1 — Data Architecture Foundations, Modelling and Architectural Practice/
+├── 03-Data-Architecture-and-ML-AI-Data-Engineering/
+│   ├── C01-Data Architecture Foundations, Modelling and Architectural Practice/
 │   │   ├── 00-Stage-Overview-and-Completion-Gates/
 │   │   │   ├── Legacy-Orientation-04-Stage-2D-Overview/
 │   │   │   │   ├── Projects/
@@ -938,7 +938,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Architecture-Documentation-Reviews-and-Operating-Model.md
-│   ├── Category 2 — Enterprise Data Platform, Storage and Cloud Architecture/
+│   ├── C02-Enterprise Data Platform, Storage and Cloud Architecture/
 │   │   ├── 04-Data-Architecture-Patterns-and-Reference-Architectures/
 │   │   │   ├── 01-centralized-federated-and-domain-oriented-architectures.md
 │   │   │   ├── 02-data-warehouse-data-lake-and-lakehouse-patterns.md
@@ -1001,7 +1001,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Cloud-Hybrid-and-Multi-Cloud-Data-Architecture.md
-│   ├── Category 3 — Data Integration, Streaming and Serving Architecture/
+│   ├── C03-Data Integration, Streaming and Serving Architecture/
 │   │   ├── 06-Data-Integration-and-Interoperability/
 │   │   │   ├── 01-batch-etl-elt-and-incremental-ingestion.md
 │   │   │   ├── 02-change-data-capture-and-database-replication.md
@@ -1050,7 +1050,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Data-Access-Serving-Semantic-and-AI-Data-Architecture.md
-│   ├── Category 4 — Data Governance, Reliability and Architecture Optimization/
+│   ├── C04-Data Governance, Reliability and Architecture Optimization/
 │   │   ├── 10-Data-Governance-Security-Privacy-and-Compliance/
 │   │   │   ├── 01-governance-operating-model-and-accountability.md
 │   │   │   ├── 02-data-classification-sensitivity-and-criticality.md
@@ -1119,7 +1119,7 @@
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Performance-Scalability-and-Cost-Architecture.md
-│   ├── Category 5 — ML Training Data, Feature Platforms and MLOps Data Engineering/
+│   ├── C05-ML Training Data, Feature Platforms and MLOps Data Engineering/
 │   │   ├── 15-Big-Data-ML-and-MLOps-Handoff/
 │   │   │   ├── 01-distributed-ml-with-spark-mllib.md
 │   │   │   ├── 02-feature-engineering-at-scale.md
@@ -1190,7 +1190,7 @@
 │   │       ├── README.md
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       └── practice-questions.md
-│   ├── Category 6 — Multimodal, Enterprise RAG and Knowledge Data Engineering/
+│   ├── C06-Multimodal, Enterprise RAG and Knowledge Data Engineering/
 │   │   ├── 19-Unstructured-and-Multimodal-Enterprise-Data-Ingestion/
 │   │   │   ├── 01-document-repository-connectors-sharepoint-s3-gcs-adls-and-api-patterns.md
 │   │   │   ├── 02-incremental-sync-stable-source-ids-content-hashes-and-change-tokens.md
@@ -1229,7 +1229,7 @@
 │   │       ├── README.md
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       └── practice-questions.md
-│   ├── Category 7 — Agentic AI Data, Evaluation and Governed Operations/
+│   ├── C07-Agentic AI Data, Evaluation and Governed Operations/
 │   │   ├── 21-AI-Evaluation-Telemetry-and-Feedback-Data-Platforms/
 │   │   │   ├── 01-versioned-golden-evaluation-datasets-and-task-taxonomies.md
 │   │   │   ├── 02-human-annotation-rubrics-reviewer-disagreement-and-audit.md
@@ -1285,7 +1285,7 @@
 │   │       ├── README.md
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       └── practice-questions.md
-│   ├── Category 8 — Architecture Case Studies, Interviews and Integrated Capstones/
+│   ├── C08-Architecture Case Studies, Interviews and Integrated Capstones/
 │   │   ├── 25-Enterprise-Data-Architecture-Case-Studies-and-Capstone/
 │   │   │   ├── 01-case-study-banking-data-platform.md
 │   │   │   ├── 02-case-study-customer-360-and-master-data.md
