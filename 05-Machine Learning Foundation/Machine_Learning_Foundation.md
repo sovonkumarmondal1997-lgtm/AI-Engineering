@@ -366,399 +366,408 @@
 │   │   │       └── practice-questions.md
 │   │   └── README.md
 │   ├── 02-Mathematics for Machine Learning/
-│   │   ├── 00-Stage-4-Overview/
-│   │   │   ├── PROMPT-Overview.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-math-for-ml-notebook-library.md
+│   │   ├── Category 1 — Mathematical Orientation and Learning Readiness/
+│   │   │   └── 00-Stage-4-Overview/
+│   │   │       ├── PROMPT-Overview.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-math-for-ml-notebook-library.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── stage-capstone-acceptance-and-evidence.md
+│   │   │       ├── README.md
+│   │   │       ├── core-conditional-elective-and-revisit-matrix.md
+│   │   │       ├── how-4b-connects-to-4a-and-4c.md
+│   │   │       ├── learning-plan.md
+│   │   │       ├── ordered-prerequisites-and-dependency-map.md
+│   │   │       ├── source-and-chapter-register.md
+│   │   │       └── stage-exit-assessment-and-remediation.md
+│   │   ├── Category 2 — Numerical Computing and Mathematical Verification/
+│   │   │   └── 01-Numerical-Computing-and-Mathematical-Verification/
+│   │   │       ├── 01-arrays-shapes-axes-dtypes-and-indexing-for-math.md
+│   │   │       ├── 02-elementwise-operations-reductions-and-shape-assertions.md
+│   │   │       ├── 03-seeded-random-generators-and-reproducible-experiments.md
+│   │   │       ├── 04-floating-point-arithmetic-and-numerical-error.md
+│   │   │       ├── 05-absolute-relative-error-tolerances-and-allclose.md
+│   │   │       ├── 06-finite-precision-roundoff-cancellation-overflow-and-underflow.md
+│   │   │       ├── 07-stable-log1p-expm1-and-log-domain-computation.md
+│   │   │       ├── 08-verification-with-hand-calculation-invariants-and-library-oracles.md
+│   │   │       ├── PROMPT-Numerical-Computing-and-Mathematical-Verification.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-math-array-and-floating-point-failure-lab.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 3 — Linear Algebra and Analytic Geometry/
+│   │   │   ├── 02-Vectors-Dot-Product-and-Norms/
+│   │   │   │   ├── 01-vectors-in-n-dimensions-and-numpy-arrays.md
+│   │   │   │   ├── 02-dot-product-and-its-geometric-meaning.md
+│   │   │   │   ├── 03-projection-onto-a-vector.md
+│   │   │   │   ├── 04-norms-l1-l2-and-infinity-and-distance.md
+│   │   │   │   ├── 05-inner-product-properties-cauchy-schwarz-and-triangle-inequality.md
+│   │   │   │   ├── 06-linear-combinations-span-and-linear-independence.md
+│   │   │   │   ├── PROMPT-Vectors-Dot-Product-and-Norms.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-vector-operations-library-in-numpy.md
+│   │   │   │   │   ├── 02-geometry-of-dot-product-explorer.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── stage-capstone-acceptance-and-evidence.md
-│   │   │   ├── README.md
-│   │   │   ├── core-conditional-elective-and-revisit-matrix.md
-│   │   │   ├── how-4b-connects-to-4a-and-4c.md
-│   │   │   ├── learning-plan.md
-│   │   │   ├── ordered-prerequisites-and-dependency-map.md
-│   │   │   ├── source-and-chapter-register.md
-│   │   │   └── stage-exit-assessment-and-remediation.md
-│   │   ├── 01-Numerical-Computing-and-Mathematical-Verification/
-│   │   │   ├── 01-arrays-shapes-axes-dtypes-and-indexing-for-math.md
-│   │   │   ├── 02-elementwise-operations-reductions-and-shape-assertions.md
-│   │   │   ├── 03-seeded-random-generators-and-reproducible-experiments.md
-│   │   │   ├── 04-floating-point-arithmetic-and-numerical-error.md
-│   │   │   ├── 05-absolute-relative-error-tolerances-and-allclose.md
-│   │   │   ├── 06-finite-precision-roundoff-cancellation-overflow-and-underflow.md
-│   │   │   ├── 07-stable-log1p-expm1-and-log-domain-computation.md
-│   │   │   ├── 08-verification-with-hand-calculation-invariants-and-library-oracles.md
-│   │   │   ├── PROMPT-Numerical-Computing-and-Mathematical-Verification.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-math-array-and-floating-point-failure-lab.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 03-Matrices-and-Linear-Transformations/
+│   │   │   │   ├── 01-matrices-as-data-tables-and-linear-maps.md
+│   │   │   │   ├── 02-matrix-vector-and-matrix-matrix-multiplication.md
+│   │   │   │   ├── 03-transpose-identity-and-special-matrices.md
+│   │   │   │   ├── 04-outer-product-hadamard-product-and-trace.md
+│   │   │   │   ├── 05-matrix-shapes-broadcasting-and-batching.md
+│   │   │   │   ├── 06-linear-transformations-rotation-scaling-and-shear.md
+│   │   │   │   ├── 07-solving-ax-equals-b-and-gaussian-elimination.md
+│   │   │   │   ├── 08-determinants-and-invertibility.md
+│   │   │   │   ├── 09-matrix-inverse-and-when-it-fails.md
+│   │   │   │   ├── 10-rank-and-column-space-intuition.md
+│   │   │   │   ├── 11-affine-maps-and-bias-terms.md
+│   │   │   │   ├── PROMPT-Matrices-and-Linear-Transformations.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-matrix-operations-from-scratch.md
+│   │   │   │   │   ├── 02-gaussian-elimination-solver.md
+│   │   │   │   │   ├── 03-linear-transformation-visualizer.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 02-Vectors-Dot-Product-and-Norms/
-│   │   │   ├── 01-vectors-in-n-dimensions-and-numpy-arrays.md
-│   │   │   ├── 02-dot-product-and-its-geometric-meaning.md
-│   │   │   ├── 03-projection-onto-a-vector.md
-│   │   │   ├── 04-norms-l1-l2-and-infinity-and-distance.md
-│   │   │   ├── 05-inner-product-properties-cauchy-schwarz-and-triangle-inequality.md
-│   │   │   ├── 06-linear-combinations-span-and-linear-independence.md
-│   │   │   ├── PROMPT-Vectors-Dot-Product-and-Norms.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-vector-operations-library-in-numpy.md
-│   │   │   │   ├── 02-geometry-of-dot-product-explorer.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 04-Vector-Spaces-Orthogonality-and-Least-Squares/
+│   │   │   │   ├── 01-vector-spaces-subspaces-basis-and-change-of-basis.md
+│   │   │   │   ├── 02-four-fundamental-subspaces-and-the-rank-nullity-theorem.md
+│   │   │   │   ├── 03-orthogonality-orthonormal-bases-and-gram-schmidt.md
+│   │   │   │   ├── 04-orthogonal-projections-onto-subspaces-and-the-geometry-of-least-squares.md
+│   │   │   │   ├── 05-lu-qr-and-cholesky-decompositions.md
+│   │   │   │   ├── 06-least-squares-via-qr-and-rank-deficient-systems.md
+│   │   │   │   ├── PROMPT-Vector-Spaces-Orthogonality-and-Least-Squares.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-gram-schmidt-qr-and-cholesky-from-scratch.md
+│   │   │   │   │   ├── 02-rank-nullity-and-least-squares-lab.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 03-Matrices-and-Linear-Transformations/
-│   │   │   ├── 01-matrices-as-data-tables-and-linear-maps.md
-│   │   │   ├── 02-matrix-vector-and-matrix-matrix-multiplication.md
-│   │   │   ├── 03-transpose-identity-and-special-matrices.md
-│   │   │   ├── 04-outer-product-hadamard-product-and-trace.md
-│   │   │   ├── 05-matrix-shapes-broadcasting-and-batching.md
-│   │   │   ├── 06-linear-transformations-rotation-scaling-and-shear.md
-│   │   │   ├── 07-solving-ax-equals-b-and-gaussian-elimination.md
-│   │   │   ├── 08-determinants-and-invertibility.md
-│   │   │   ├── 09-matrix-inverse-and-when-it-fails.md
-│   │   │   ├── 10-rank-and-column-space-intuition.md
-│   │   │   ├── 11-affine-maps-and-bias-terms.md
-│   │   │   ├── PROMPT-Matrices-and-Linear-Transformations.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-matrix-operations-from-scratch.md
-│   │   │   │   ├── 02-gaussian-elimination-solver.md
-│   │   │   │   ├── 03-linear-transformation-visualizer.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 05-Eigenvalues-SVD-and-Low-Rank-Structure/
+│   │   │   │   ├── 01-eigenvalues-and-eigenvectors.md
+│   │   │   │   ├── 02-eigendecomposition-and-matrix-powers.md
+│   │   │   │   ├── 03-the-spectral-theorem-for-symmetric-matrices.md
+│   │   │   │   ├── 04-positive-definite-and-positive-semidefinite-matrices.md
+│   │   │   │   ├── 05-singular-value-decomposition-intuition-and-computation.md
+│   │   │   │   ├── 06-low-rank-approximation.md
+│   │   │   │   ├── 07-pseudoinverse-and-minimum-norm-solution-intuition.md
+│   │   │   │   ├── 08-condition-numbers-residuals-and-why-solve-not-invert.md
+│   │   │   │   ├── 09-matrix-norms-frobenius-and-spectral.md
+│   │   │   │   ├── PROMPT-Eigenvalues-SVD-and-Low-Rank-Structure.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-eigenvalue-power-iteration.md
+│   │   │   │   │   ├── 02-image-compression-with-svd.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 04-Vector-Spaces-Orthogonality-and-Least-Squares/
-│   │   │   ├── 01-vector-spaces-subspaces-basis-and-change-of-basis.md
-│   │   │   ├── 02-four-fundamental-subspaces-and-the-rank-nullity-theorem.md
-│   │   │   ├── 03-orthogonality-orthonormal-bases-and-gram-schmidt.md
-│   │   │   ├── 04-orthogonal-projections-onto-subspaces-and-the-geometry-of-least-squares.md
-│   │   │   ├── 05-lu-qr-and-cholesky-decompositions.md
-│   │   │   ├── 06-least-squares-via-qr-and-rank-deficient-systems.md
-│   │   │   ├── PROMPT-Vector-Spaces-Orthogonality-and-Least-Squares.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-gram-schmidt-qr-and-cholesky-from-scratch.md
-│   │   │   │   ├── 02-rank-nullity-and-least-squares-lab.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   └── 06-Similarity-Distance-and-Embedding-Geometry/
+│   │   │       ├── 01-cosine-similarity.md
+│   │   │       ├── 02-euclidean-versus-cosine-versus-dot-product-similarity.md
+│   │   │       ├── 03-metric-axioms-minkowski-distance-and-feature-scaling.md
+│   │   │       ├── 04-high-dimensional-geometry-and-the-curse-of-dimensionality.md
+│   │   │       ├── PROMPT-Similarity-Distance-and-Embedding-Geometry.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-word-vector-similarity-explorer.md
+│   │   │       │   ├── 02-curse-of-dimensionality-experiments.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 4 — Differential, Integral and Multivariable Calculus/
+│   │   │   ├── 07-Derivatives-and-Single-Variable-Optimization/
+│   │   │   │   ├── 01-the-derivative-from-limits-slope-of-a-curve.md
+│   │   │   │   ├── 02-continuity-differentiability-and-one-sided-derivatives.md
+│   │   │   │   ├── 03-derivative-rules.md
+│   │   │   │   ├── 04-derivatives-of-exponential-logarithmic-and-trigonometric-functions.md
+│   │   │   │   ├── 05-the-chain-rule.md
+│   │   │   │   ├── 06-implicit-differentiation-and-derivatives-of-inverse-functions.md
+│   │   │   │   ├── 07-derivatives-of-sigmoid-tanh-and-relu.md
+│   │   │   │   ├── 08-second-derivatives-and-curvature.md
+│   │   │   │   ├── 09-first-order-taylor-linearization-and-local-quadratic-approximation.md
+│   │   │   │   ├── 10-finding-minima-and-maxima.md
+│   │   │   │   ├── 11-numerical-versus-analytical-derivatives-and-gradient-checking.md
+│   │   │   │   ├── PROMPT-Derivatives-and-Single-Variable-Optimization.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-symbolic-and-numerical-derivative-comparison.md
+│   │   │   │   │   ├── 02-numerical-gradient-checker.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 05-Eigenvalues-SVD-and-Low-Rank-Structure/
-│   │   │   ├── 01-eigenvalues-and-eigenvectors.md
-│   │   │   ├── 02-eigendecomposition-and-matrix-powers.md
-│   │   │   ├── 03-the-spectral-theorem-for-symmetric-matrices.md
-│   │   │   ├── 04-positive-definite-and-positive-semidefinite-matrices.md
-│   │   │   ├── 05-singular-value-decomposition-intuition-and-computation.md
-│   │   │   ├── 06-low-rank-approximation.md
-│   │   │   ├── 07-pseudoinverse-and-minimum-norm-solution-intuition.md
-│   │   │   ├── 08-condition-numbers-residuals-and-why-solve-not-invert.md
-│   │   │   ├── 09-matrix-norms-frobenius-and-spectral.md
-│   │   │   ├── PROMPT-Eigenvalues-SVD-and-Low-Rank-Structure.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-eigenvalue-power-iteration.md
-│   │   │   │   ├── 02-image-compression-with-svd.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 08-Integral-Calculus/
+│   │   │   │   ├── 01-antiderivatives-and-the-indefinite-integral.md
+│   │   │   │   ├── 02-definite-integrals-and-the-fundamental-theorem-of-calculus.md
+│   │   │   │   ├── 03-integration-by-substitution-and-by-parts.md
+│   │   │   │   ├── 04-improper-integrals.md
+│   │   │   │   ├── 05-numerical-integration-riemann-sums-and-the-trapezoid-rule.md
+│   │   │   │   ├── 06-double-integrals-introduction.md
+│   │   │   │   ├── 07-iterated-integrals-fubini-conditions-and-regions.md
+│   │   │   │   ├── 08-jacobian-determinant-and-change-of-variables-intuition.md
+│   │   │   │   ├── PROMPT-Integral-Calculus.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-numerical-integration-toolkit.md
+│   │   │   │   │   ├── 02-area-under-a-density-curve-lab.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 06-Similarity-Distance-and-Embedding-Geometry/
-│   │   │   ├── 01-cosine-similarity.md
-│   │   │   ├── 02-euclidean-versus-cosine-versus-dot-product-similarity.md
-│   │   │   ├── 03-metric-axioms-minkowski-distance-and-feature-scaling.md
-│   │   │   ├── 04-high-dimensional-geometry-and-the-curse-of-dimensionality.md
-│   │   │   ├── PROMPT-Similarity-Distance-and-Embedding-Geometry.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-word-vector-similarity-explorer.md
-│   │   │   │   ├── 02-curse-of-dimensionality-experiments.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   └── 09-Multivariable-Calculus-and-Gradients/
+│   │   │       ├── 01-functions-of-several-variables-and-level-sets.md
+│   │   │       ├── 02-partial-derivatives.md
+│   │   │       ├── 03-gradients-and-the-direction-of-steepest-ascent.md
+│   │   │       ├── 04-directional-derivatives-total-derivative-and-multivariable-chain-rule.md
+│   │   │       ├── 05-jacobian-and-hessian-introduction-with-shape-conventions.md
+│   │   │       ├── 06-computational-graphs-and-backpropagation-by-hand.md
+│   │   │       ├── PROMPT-Multivariable-Calculus-and-Gradients.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-gradient-field-and-contour-plotter.md
+│   │   │       │   ├── 02-backpropagation-by-hand-on-a-tiny-network.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 5 — Probability Theory and Statistical Distributions/
+│   │   │   ├── 10-Probability-Fundamentals/
+│   │   │   │   ├── 01-sample-spaces-events-and-probability-axioms.md
+│   │   │   │   ├── 02-conditional-probability-and-the-multiplication-rule.md
+│   │   │   │   ├── 03-law-of-total-probability-and-bayes-theorem.md
+│   │   │   │   ├── 04-independence.md
+│   │   │   │   ├── 05-random-variables-discrete-and-continuous.md
+│   │   │   │   ├── 06-pmf-pdf-and-cdf.md
+│   │   │   │   ├── 07-expectation-and-variance.md
+│   │   │   │   ├── 08-linearity-of-expectation-moments-and-variance-of-sums.md
+│   │   │   │   ├── 09-covariance-and-correlation.md
+│   │   │   │   ├── PROMPT-Probability-Fundamentals.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-probability-simulations.md
+│   │   │   │   │   ├── 02-bayes-spam-filter-by-hand.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 07-Derivatives-and-Single-Variable-Optimization/
-│   │   │   ├── 01-the-derivative-from-limits-slope-of-a-curve.md
-│   │   │   ├── 02-continuity-differentiability-and-one-sided-derivatives.md
-│   │   │   ├── 03-derivative-rules.md
-│   │   │   ├── 04-derivatives-of-exponential-logarithmic-and-trigonometric-functions.md
-│   │   │   ├── 05-the-chain-rule.md
-│   │   │   ├── 06-implicit-differentiation-and-derivatives-of-inverse-functions.md
-│   │   │   ├── 07-derivatives-of-sigmoid-tanh-and-relu.md
-│   │   │   ├── 08-second-derivatives-and-curvature.md
-│   │   │   ├── 09-first-order-taylor-linearization-and-local-quadratic-approximation.md
-│   │   │   ├── 10-finding-minima-and-maxima.md
-│   │   │   ├── 11-numerical-versus-analytical-derivatives-and-gradient-checking.md
-│   │   │   ├── PROMPT-Derivatives-and-Single-Variable-Optimization.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-symbolic-and-numerical-derivative-comparison.md
-│   │   │   │   ├── 02-numerical-gradient-checker.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 11-Common-Distributions/
+│   │   │   │   ├── 01-bernoulli-and-binomial.md
+│   │   │   │   ├── 02-categorical-multinomial-and-softmax.md
+│   │   │   │   ├── 03-poisson-distribution.md
+│   │   │   │   ├── 04-uniform-and-exponential-distributions.md
+│   │   │   │   ├── 05-normal-distribution.md
+│   │   │   │   ├── 06-geometric-and-negative-binomial-distributions.md
+│   │   │   │   ├── 07-student-t-chi-square-and-f-distributions-for-inference.md
+│   │   │   │   ├── 08-beta-and-dirichlet-distributions-in-outline.md
+│   │   │   │   ├── PROMPT-Common-Distributions.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-distribution-gallery-and-fitting.md
+│   │   │   │   │   ├── 02-poisson-event-rate-simulator.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 08-Integral-Calculus/
-│   │   │   ├── 01-antiderivatives-and-the-indefinite-integral.md
-│   │   │   ├── 02-definite-integrals-and-the-fundamental-theorem-of-calculus.md
-│   │   │   ├── 03-integration-by-substitution-and-by-parts.md
-│   │   │   ├── 04-improper-integrals.md
-│   │   │   ├── 05-numerical-integration-riemann-sums-and-the-trapezoid-rule.md
-│   │   │   ├── 06-double-integrals-introduction.md
-│   │   │   ├── 07-iterated-integrals-fubini-conditions-and-regions.md
-│   │   │   ├── 08-jacobian-determinant-and-change-of-variables-intuition.md
-│   │   │   ├── PROMPT-Integral-Calculus.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-numerical-integration-toolkit.md
-│   │   │   │   ├── 02-area-under-a-density-curve-lab.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 12-Joint-Probability-and-Multivariate-Distributions/
+│   │   │   │   ├── 01-joint-distributions-and-marginalization.md
+│   │   │   │   ├── 02-conditional-distributions-and-conditional-independence.md
+│   │   │   │   ├── 03-covariance-matrices.md
+│   │   │   │   ├── 04-correlation-matrices-and-covariance-as-psd.md
+│   │   │   │   ├── 05-the-multivariate-gaussian-distribution.md
+│   │   │   │   ├── 06-conditional-expectation.md
+│   │   │   │   ├── 07-law-of-total-expectation-and-law-of-total-variance.md
+│   │   │   │   ├── 08-change-of-variables-for-random-variables.md
+│   │   │   │   ├── 09-random-vector-affine-transformations-and-gaussian-conditioning.md
+│   │   │   │   ├── PROMPT-Joint-Probability-and-Multivariate-Distributions.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-multivariate-gaussian-explorer.md
+│   │   │   │   │   ├── 02-joint-marginal-and-conditional-gaussian-lab.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 09-Multivariable-Calculus-and-Gradients/
-│   │   │   ├── 01-functions-of-several-variables-and-level-sets.md
-│   │   │   ├── 02-partial-derivatives.md
-│   │   │   ├── 03-gradients-and-the-direction-of-steepest-ascent.md
-│   │   │   ├── 04-directional-derivatives-total-derivative-and-multivariable-chain-rule.md
-│   │   │   ├── 05-jacobian-and-hessian-introduction-with-shape-conventions.md
-│   │   │   ├── 06-computational-graphs-and-backpropagation-by-hand.md
-│   │   │   ├── PROMPT-Multivariable-Calculus-and-Gradients.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-gradient-field-and-contour-plotter.md
-│   │   │   │   ├── 02-backpropagation-by-hand-on-a-tiny-network.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   └── 13-Sampling-and-Limit-Theorems/
+│   │   │       ├── 01-random-sampling-and-inverse-transform-sampling.md
+│   │   │       ├── 02-iid-assumptions-sampling-with-and-without-replacement.md
+│   │   │       ├── 03-monte-carlo-estimates-and-standard-error-intuition.md
+│   │   │       ├── 04-law-of-large-numbers.md
+│   │   │       ├── 05-central-limit-theorem.md
+│   │   │       ├── 06-lln-and-clt-assumptions-and-when-they-fail.md
+│   │   │       ├── 07-sampling-distributions-and-standard-error.md
+│   │   │       ├── PROMPT-Sampling-and-Limit-Theorems.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-sampling-from-a-next-token-distribution.md
+│   │   │       │   ├── 02-clt-and-lln-simulation-lab.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 6 — Statistical Inference, Estimation and Decision Theory/
+│   │   │   ├── 14-Inferential-Statistics-for-Experiments-and-Evals/
+│   │   │   │   ├── 01-confidence-intervals.md
+│   │   │   │   ├── 02-bootstrap-resampling.md
+│   │   │   │   ├── 03-hypothesis-testing-and-p-values.md
+│   │   │   │   ├── 04-type-i-type-ii-errors-and-null-distribution.md
+│   │   │   │   ├── 05-multiple-testing-and-false-discovery-rate-intuition.md
+│   │   │   │   ├── 06-t-tests-and-paired-tests-for-model-comparison.md
+│   │   │   │   ├── 07-tests-for-proportions-and-ab-testing.md
+│   │   │   │   ├── 08-chi-square-tests-and-nonparametric-permutation-tests.md
+│   │   │   │   ├── 09-paired-vs-independent-and-clustered-observations.md
+│   │   │   │   ├── 10-effect-size-sample-size-and-statistical-power.md
+│   │   │   │   ├── 11-correlation-versus-causation-confounding-and-sampling-bias.md
+│   │   │   │   ├── PROMPT-Inferential-Statistics-for-Experiments-and-Evals.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-is-prompt-b-really-better.md
+│   │   │   │   │   ├── 02-bootstrap-confidence-interval-lab.md
+│   │   │   │   │   ├── 03-ab-test-analysis-report.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 10-Probability-Fundamentals/
-│   │   │   ├── 01-sample-spaces-events-and-probability-axioms.md
-│   │   │   ├── 02-conditional-probability-and-the-multiplication-rule.md
-│   │   │   ├── 03-law-of-total-probability-and-bayes-theorem.md
-│   │   │   ├── 04-independence.md
-│   │   │   ├── 05-random-variables-discrete-and-continuous.md
-│   │   │   ├── 06-pmf-pdf-and-cdf.md
-│   │   │   ├── 07-expectation-and-variance.md
-│   │   │   ├── 08-linearity-of-expectation-moments-and-variance-of-sums.md
-│   │   │   ├── 09-covariance-and-correlation.md
-│   │   │   ├── PROMPT-Probability-Fundamentals.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-probability-simulations.md
-│   │   │   │   ├── 02-bayes-spam-filter-by-hand.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   └── 15-Likelihood-Estimation-and-Statistical-Decision-Foundations/
+│   │   │       ├── 01-likelihood-and-log-likelihood.md
+│   │   │       ├── 02-maximum-likelihood-estimation.md
+│   │   │       ├── 03-method-of-moments-and-identifiability.md
+│   │   │       ├── 04-properties-of-estimators-bias-variance-and-consistency.md
+│   │   │       ├── 05-maximum-a-posteriori-estimation-and-priors-as-regularization.md
+│   │   │       ├── 06-empirical-risk-expected-risk-and-generalization.md
+│   │   │       ├── 07-train-validation-test-generalization-and-data-leakage-mathematical-intuition.md
+│   │   │       ├── 08-bayes-decision-rule-expected-loss-and-bias-variance-decomposition.md
+│   │   │       ├── PROMPT-Likelihood-Estimation-and-Statistical-Decision-Foundations.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-mle-and-map-estimation-lab.md
+│   │   │       │   ├── 02-mle-map-and-risk-derivation-workbook.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 7 — Information Theory for Machine Learning/
+│   │   │   └── 16-Information-Theory-for-ML/
+│   │   │       ├── 01-information-and-surprise.md
+│   │   │       ├── 02-entropy.md
+│   │   │       ├── 03-cross-entropy-as-a-loss.md
+│   │   │       ├── 04-bernoulli-and-categorical-negative-log-likelihood-equivalence.md
+│   │   │       ├── 05-numerical-stability-logsumexp-and-stable-softmax.md
+│   │   │       ├── 06-kl-divergence.md
+│   │   │       ├── 07-perplexity.md
+│   │   │       ├── PROMPT-Information-Theory-for-ML.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-compute-perplexity-of-text.md
+│   │   │       │   ├── 02-entropy-and-kl-explorer.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 8 — Mathematical Optimization/
+│   │   │   └── 17-Optimization-Fundamentals/
+│   │   │       ├── 01-loss-functions-mse-mae-and-huber.md
+│   │   │       ├── 02-objective-vs-loss-regularization-and-empirical-risk.md
+│   │   │       ├── 03-gradient-descent.md
+│   │   │       ├── 04-convexity-smoothness-and-subgradient-intuition.md
+│   │   │       ├── 05-learning-rate-and-convergence.md
+│   │   │       ├── 06-gradient-descent-stopping-criteria-and-feature-conditioning.md
+│   │   │       ├── 07-stochastic-and-mini-batch-gradient-descent.md
+│   │   │       ├── 08-momentum-rmsprop-and-adam-intuition.md
+│   │   │       ├── PROMPT-Optimization-Fundamentals.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-gradient-descent-visualizer.md
+│   │   │       │   ├── 02-optimizer-comparison-sgd-momentum-adam.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 9 — Applied Mathematics for Machine Learning Algorithms/
+│   │   │   ├── 18-Linear-Models-Mathematics/
+│   │   │   │   ├── 01-linear-regression-design-matrix-and-residuals.md
+│   │   │   │   ├── 02-the-normal-equation-and-closed-form-solution.md
+│   │   │   │   ├── 03-normal-equations-rank-assumptions-and-qr-svd-instead-of-explicit-inverse.md
+│   │   │   │   ├── 04-gradient-descent-versus-closed-form-for-linear-regression.md
+│   │   │   │   ├── 05-logistic-regression-sigmoid-and-log-loss-gradient.md
+│   │   │   │   ├── 06-multiclass-softmax-regression-and-cross-entropy-gradient-intuition.md
+│   │   │   │   ├── 07-ridge-and-lasso-regularization-mathematics.md
+│   │   │   │   ├── 08-l1-subgradients-l2-gradient-and-elastic-net-intuition.md
+│   │   │   │   ├── PROMPT-Linear-Models-Mathematics.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-linear-regression-from-scratch-in-numpy.md
+│   │   │   │   │   ├── 02-logistic-regression-from-scratch.md
+│   │   │   │   │   ├── 03-ridge-versus-lasso-comparison.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 11-Common-Distributions/
-│   │   │   ├── 01-bernoulli-and-binomial.md
-│   │   │   ├── 02-categorical-multinomial-and-softmax.md
-│   │   │   ├── 03-poisson-distribution.md
-│   │   │   ├── 04-uniform-and-exponential-distributions.md
-│   │   │   ├── 05-normal-distribution.md
-│   │   │   ├── 06-geometric-and-negative-binomial-distributions.md
-│   │   │   ├── 07-student-t-chi-square-and-f-distributions-for-inference.md
-│   │   │   ├── 08-beta-and-dirichlet-distributions-in-outline.md
-│   │   │   ├── PROMPT-Common-Distributions.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-distribution-gallery-and-fitting.md
-│   │   │   │   ├── 02-poisson-event-rate-simulator.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 12-Joint-Probability-and-Multivariate-Distributions/
-│   │   │   ├── 01-joint-distributions-and-marginalization.md
-│   │   │   ├── 02-conditional-distributions-and-conditional-independence.md
-│   │   │   ├── 03-covariance-matrices.md
-│   │   │   ├── 04-correlation-matrices-and-covariance-as-psd.md
-│   │   │   ├── 05-the-multivariate-gaussian-distribution.md
-│   │   │   ├── 06-conditional-expectation.md
-│   │   │   ├── 07-law-of-total-expectation-and-law-of-total-variance.md
-│   │   │   ├── 08-change-of-variables-for-random-variables.md
-│   │   │   ├── 09-random-vector-affine-transformations-and-gaussian-conditioning.md
-│   │   │   ├── PROMPT-Joint-Probability-and-Multivariate-Distributions.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-multivariate-gaussian-explorer.md
-│   │   │   │   ├── 02-joint-marginal-and-conditional-gaussian-lab.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 13-Sampling-and-Limit-Theorems/
-│   │   │   ├── 01-random-sampling-and-inverse-transform-sampling.md
-│   │   │   ├── 02-iid-assumptions-sampling-with-and-without-replacement.md
-│   │   │   ├── 03-monte-carlo-estimates-and-standard-error-intuition.md
-│   │   │   ├── 04-law-of-large-numbers.md
-│   │   │   ├── 05-central-limit-theorem.md
-│   │   │   ├── 06-lln-and-clt-assumptions-and-when-they-fail.md
-│   │   │   ├── 07-sampling-distributions-and-standard-error.md
-│   │   │   ├── PROMPT-Sampling-and-Limit-Theorems.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-sampling-from-a-next-token-distribution.md
-│   │   │   │   ├── 02-clt-and-lln-simulation-lab.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 14-Inferential-Statistics-for-Experiments-and-Evals/
-│   │   │   ├── 01-confidence-intervals.md
-│   │   │   ├── 02-bootstrap-resampling.md
-│   │   │   ├── 03-hypothesis-testing-and-p-values.md
-│   │   │   ├── 04-type-i-type-ii-errors-and-null-distribution.md
-│   │   │   ├── 05-multiple-testing-and-false-discovery-rate-intuition.md
-│   │   │   ├── 06-t-tests-and-paired-tests-for-model-comparison.md
-│   │   │   ├── 07-tests-for-proportions-and-ab-testing.md
-│   │   │   ├── 08-chi-square-tests-and-nonparametric-permutation-tests.md
-│   │   │   ├── 09-paired-vs-independent-and-clustered-observations.md
-│   │   │   ├── 10-effect-size-sample-size-and-statistical-power.md
-│   │   │   ├── 11-correlation-versus-causation-confounding-and-sampling-bias.md
-│   │   │   ├── PROMPT-Inferential-Statistics-for-Experiments-and-Evals.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-is-prompt-b-really-better.md
-│   │   │   │   ├── 02-bootstrap-confidence-interval-lab.md
-│   │   │   │   ├── 03-ab-test-analysis-report.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 15-Likelihood-Estimation-and-Statistical-Decision-Foundations/
-│   │   │   ├── 01-likelihood-and-log-likelihood.md
-│   │   │   ├── 02-maximum-likelihood-estimation.md
-│   │   │   ├── 03-method-of-moments-and-identifiability.md
-│   │   │   ├── 04-properties-of-estimators-bias-variance-and-consistency.md
-│   │   │   ├── 05-maximum-a-posteriori-estimation-and-priors-as-regularization.md
-│   │   │   ├── 06-empirical-risk-expected-risk-and-generalization.md
-│   │   │   ├── 07-train-validation-test-generalization-and-data-leakage-mathematical-intuition.md
-│   │   │   ├── 08-bayes-decision-rule-expected-loss-and-bias-variance-decomposition.md
-│   │   │   ├── PROMPT-Likelihood-Estimation-and-Statistical-Decision-Foundations.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-mle-and-map-estimation-lab.md
-│   │   │   │   ├── 02-mle-map-and-risk-derivation-workbook.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 16-Information-Theory-for-ML/
-│   │   │   ├── 01-information-and-surprise.md
-│   │   │   ├── 02-entropy.md
-│   │   │   ├── 03-cross-entropy-as-a-loss.md
-│   │   │   ├── 04-bernoulli-and-categorical-negative-log-likelihood-equivalence.md
-│   │   │   ├── 05-numerical-stability-logsumexp-and-stable-softmax.md
-│   │   │   ├── 06-kl-divergence.md
-│   │   │   ├── 07-perplexity.md
-│   │   │   ├── PROMPT-Information-Theory-for-ML.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-compute-perplexity-of-text.md
-│   │   │   │   ├── 02-entropy-and-kl-explorer.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 17-Optimization-Fundamentals/
-│   │   │   ├── 01-loss-functions-mse-mae-and-huber.md
-│   │   │   ├── 02-objective-vs-loss-regularization-and-empirical-risk.md
-│   │   │   ├── 03-gradient-descent.md
-│   │   │   ├── 04-convexity-smoothness-and-subgradient-intuition.md
-│   │   │   ├── 05-learning-rate-and-convergence.md
-│   │   │   ├── 06-gradient-descent-stopping-criteria-and-feature-conditioning.md
-│   │   │   ├── 07-stochastic-and-mini-batch-gradient-descent.md
-│   │   │   ├── 08-momentum-rmsprop-and-adam-intuition.md
-│   │   │   ├── PROMPT-Optimization-Fundamentals.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-gradient-descent-visualizer.md
-│   │   │   │   ├── 02-optimizer-comparison-sgd-momentum-adam.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 18-Linear-Models-Mathematics/
-│   │   │   ├── 01-linear-regression-design-matrix-and-residuals.md
-│   │   │   ├── 02-the-normal-equation-and-closed-form-solution.md
-│   │   │   ├── 03-normal-equations-rank-assumptions-and-qr-svd-instead-of-explicit-inverse.md
-│   │   │   ├── 04-gradient-descent-versus-closed-form-for-linear-regression.md
-│   │   │   ├── 05-logistic-regression-sigmoid-and-log-loss-gradient.md
-│   │   │   ├── 06-multiclass-softmax-regression-and-cross-entropy-gradient-intuition.md
-│   │   │   ├── 07-ridge-and-lasso-regularization-mathematics.md
-│   │   │   ├── 08-l1-subgradients-l2-gradient-and-elastic-net-intuition.md
-│   │   │   ├── PROMPT-Linear-Models-Mathematics.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-linear-regression-from-scratch-in-numpy.md
-│   │   │   │   ├── 02-logistic-regression-from-scratch.md
-│   │   │   │   ├── 03-ridge-versus-lasso-comparison.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 19-Mathematical-Bridges-to-Classical-ML/
-│   │   │   ├── 01-pca-centering-covariance-eigenvectors-and-explained-variance.md
-│   │   │   ├── 02-knn-metric-choice-and-neighborhood-geometry.md
-│   │   │   ├── 03-naive-bayes-factorization-and-log-domain-prediction.md
-│   │   │   ├── 04-k-means-objective-centroid-update-and-local-optima.md
-│   │   │   ├── 05-decision-tree-impurity-information-gain-and-split-objectives.md
-│   │   │   ├── 06-svm-margin-hinge-loss-and-primal-geometry.md
-│   │   │   ├── 07-kernel-similarity-and-positive-semidefinite-gram-matrix-intuition.md
-│   │   │   ├── PROMPT-Mathematical-Bridges-to-Classical-ML.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-classical-ml-objectives-and-pca-workbook.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   └── 19-Mathematical-Bridges-to-Classical-ML/
+│   │   │       ├── 01-pca-centering-covariance-eigenvectors-and-explained-variance.md
+│   │   │       ├── 02-knn-metric-choice-and-neighborhood-geometry.md
+│   │   │       ├── 03-naive-bayes-factorization-and-log-domain-prediction.md
+│   │   │       ├── 04-k-means-objective-centroid-update-and-local-optima.md
+│   │   │       ├── 05-decision-tree-impurity-information-gain-and-split-objectives.md
+│   │   │       ├── 06-svm-margin-hinge-loss-and-primal-geometry.md
+│   │   │       ├── 07-kernel-similarity-and-positive-semidefinite-gram-matrix-intuition.md
+│   │   │       ├── PROMPT-Mathematical-Bridges-to-Classical-ML.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-classical-ml-objectives-and-pca-workbook.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
 │   │   └── README.md
 │   ├── 03-Advanced Mathematics for Machine Learning & Deep Learning/
 │   │   ├── 00-Stage-4C-Overview/
