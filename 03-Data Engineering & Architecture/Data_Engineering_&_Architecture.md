@@ -279,310 +279,381 @@
 │   │       └── security-privacy-and-cost-review.md
 │   └── README.md
 ├── 02-Stage-2B-Enterprise-Data-and-Platform-Engineering/
-│   ├── 00-Stage-Overview-and-Completion-Gates/
-│   │   ├── Legacy-Orientation-01-Stage-2-Overview/
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-api-to-warehouse-incremental-ingestion.md
-│   │   │   │   ├── 02-cdc-replication-postgres-to-lakehouse.md
-│   │   │   │   ├── 03-orchestrated-elt-with-airflow-and-dbt.md
-│   │   │   │   ├── 04-lakehouse-medallion-pipeline-with-pyspark-and-delta.md
-│   │   │   │   ├── 05-real-time-kafka-streaming-pipeline.md
-│   │   │   │   ├── 06-data-quality-and-observability-platform.md
-│   │   │   │   ├── 07-capstone-end-to-end-data-platform.md
+│   ├── Category 1 — Cloud Data Infrastructure and Deployment Engineering/
+│   │   ├── 00-Stage-Overview-and-Completion-Gates/
+│   │   │   ├── Legacy-Orientation-01-Stage-2-Overview/
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-api-to-warehouse-incremental-ingestion.md
+│   │   │   │   │   ├── 02-cdc-replication-postgres-to-lakehouse.md
+│   │   │   │   │   ├── 03-orchestrated-elt-with-airflow-and-dbt.md
+│   │   │   │   │   ├── 04-lakehouse-medallion-pipeline-with-pyspark-and-delta.md
+│   │   │   │   │   ├── 05-real-time-kafka-streaming-pipeline.md
+│   │   │   │   │   ├── 06-data-quality-and-observability-platform.md
+│   │   │   │   │   ├── 07-capstone-end-to-end-data-platform.md
+│   │   │   │   │   └── README.md
 │   │   │   │   └── README.md
-│   │   │   └── README.md
-│   │   ├── Legacy-Orientation-02-Gap-Modules-Overview/
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-dockerized-local-data-lab.md
-│   │   │   │   ├── 02-remote-server-pipeline-operations.md
-│   │   │   │   ├── 03-aws-serverless-lakehouse.md
-│   │   │   │   ├── 04-databricks-lakehouse-platform.md
-│   │   │   │   ├── 05-system-design-interview-portfolio.md
+│   │   │   ├── Legacy-Orientation-02-Gap-Modules-Overview/
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-dockerized-local-data-lab.md
+│   │   │   │   │   ├── 02-remote-server-pipeline-operations.md
+│   │   │   │   │   ├── 03-aws-serverless-lakehouse.md
+│   │   │   │   │   ├── 04-databricks-lakehouse-platform.md
+│   │   │   │   │   ├── 05-system-design-interview-portfolio.md
+│   │   │   │   │   └── README.md
 │   │   │   │   └── README.md
-│   │   │   └── README.md
-│   │   ├── README.md
-│   │   ├── core-elective-and-revisit-depth-matrix.md
-│   │   ├── learning-sequence-and-prerequisites.md
-│   │   ├── legacy-folder-02-README.md
-│   │   ├── legacy-path-and-cross-roadmap-handoff-map.md
-│   │   ├── sandbox-budget-and-cleanup-policy.md
-│   │   ├── stage-completion-and-evidence-rubric.md
-│   │   └── tool-version-and-source-register.md
-│   ├── 01-Cloud-Storage-and-Cloud-Data-Platforms/
-│   │   ├── 01-object-storage-s3-gcs-and-adls.md
-│   │   ├── 02-boto3-and-s3-operations.md
-│   │   ├── 03-fsspec-and-cloud-agnostic-file-access.md
-│   │   ├── 04-iam-roles-and-least-privilege-for-pipelines.md
-│   │   ├── 05-cloud-warehouses-snowflake-bigquery-and-redshift.md
-│   │   ├── 06-python-warehouse-connectors-and-bulk-loads.md
-│   │   ├── 07-serverless-data-processing.md
-│   │   ├── 08-managed-spark-databricks-emr-and-dataproc.md
-│   │   ├── 09-storage-classes-and-lifecycle-policies.md
-│   │   ├── 10-local-s3-compatible-object-storage-minio-and-bucket-layout.md
-│   │   ├── 11-object-storage-consistency-multipart-upload-and-versioning.md
-│   │   ├── 12-cloud-budget-alerts-vs-hard-limits-expiry-and-teardown.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Cloud-Storage-and-Cloud-Data-Platforms.md
-│   ├── 02-Containers-Infrastructure-and-CI-CD-for-Data/
-│   │   ├── 01-docker-images-for-python-pipelines.md
-│   │   ├── 02-docker-compose-for-local-data-stacks.md
-│   │   ├── 03-kubernetes-concepts-for-data-workloads.md
-│   │   ├── 04-terraform-basics-for-data-infrastructure.md
-│   │   ├── 05-ci-pipelines-for-data-projects.md
-│   │   ├── 06-environment-promotion-dev-staging-and-prod.md
-│   │   ├── 07-cloud-secrets-managers.md
-│   │   ├── 08-compose-to-managed-service-deployment-handoff-and-secret-injection.md
-│   │   ├── 09-data-infrastructure-review-and-rollback-before-cloud-provisioning.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Containers-Infrastructure-and-CI-CD-for-Data.md
-│   ├── 03-Observability-Lineage-Governance-and-Security/
-│   │   ├── 01-pipeline-metrics-and-run-metadata.md
-│   │   ├── 02-opentelemetry-tracing-for-pipelines.md
-│   │   ├── 03-alerting-and-on-call-for-data.md
-│   │   ├── 04-data-lineage-with-openlineage.md
-│   │   ├── 05-data-catalogs-and-metadata-management.md
-│   │   ├── 06-pii-detection-masking-and-tokenization.md
-│   │   ├── 07-encryption-at-rest-and-in-transit.md
-│   │   ├── 08-row-and-column-level-access-control.md
-│   │   ├── 09-retention-deletion-and-gdpr-compliance.md
-│   │   ├── 10-data-incident-response-and-postmortems.md
-│   │   ├── 11-catalog-lab-openmetadata-or-datahub-and-openlineage-event-validation.md
-│   │   ├── 12-data-classification-audit-and-deletion-propagation-evidence.md
-│   │   ├── 13-jurisdiction-specific-compliance-verification-dpdp-gdpr-and-sector-policy.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Observability-Lineage-Governance-and-Security.md
-│   ├── 04-dbt-and-Analytics-Engineering/
-│   │   ├── 01-dbt-project-structure-and-materializations.md
-│   │   ├── 02-sources-seeds-snapshots-and-incremental-models.md
-│   │   ├── 03-jinja-macros-and-packages.md
-│   │   ├── 04-tests-contracts-and-model-governance.md
-│   │   ├── 05-documentation-lineage-and-exposures.md
-│   │   ├── 06-dbt-performance-and-slim-ci.md
-│   │   ├── 07-semantic-layer-and-metricflow.md
-│   │   ├── 08-deploying-dbt-with-airflow-and-dbt-cloud.md
-│   │   ├── 09-dbt-unit-tests-and-data-tests-incremental-regression-fixtures.md
-│   │   ├── 10-dbt-state-selection-defer-and-environment-specific-artifacts.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-dbt-and-Analytics-Engineering.md
-│   ├── 05-Orchestration-and-Workflow-Management/
-│   │   ├── 01-dags-dependencies-and-scheduling-concepts.md
-│   │   ├── 02-limits-of-cron-and-why-orchestrators-exist.md
-│   │   ├── 03-apache-airflow-architecture.md
-│   │   ├── 04-airflow-dags-operators-and-taskflow-api.md
-│   │   ├── 05-airflow-connections-variables-hooks-and-xcoms.md
-│   │   ├── 06-sensors-deferrable-operators-and-data-aware-scheduling.md
-│   │   ├── 07-task-retries-slas-and-failure-callbacks.md
-│   │   ├── 08-backfills-catchup-and-partitioned-runs.md
-│   │   ├── 09-dagster-software-defined-assets.md
-│   │   ├── 10-prefect-flows-and-tasks.md
-│   │   ├── 11-testing-and-validating-dags.md
-│   │   ├── 12-airflow-version-aware-asset-scheduling-and-sla-deadline-compatibility.md
-│   │   ├── 13-airflow-executors-pools-concurrency-and-scheduler-health.md
-│   │   ├── 14-airflow-dag-parse-tests-and-idempotent-task-boundaries.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Orchestration-and-Workflow-Management.md
-│   ├── 06-Distributed-Processing-with-PySpark/
-│   │   ├── 01-distributed-computing-driver-executors-and-cluster-managers.md
-│   │   ├── 02-sparksession-configuration-and-deploy-modes.md
-│   │   ├── 03-rdds-vs-dataframes.md
-│   │   ├── 04-transformations-actions-and-lazy-evaluation.md
-│   │   ├── 05-dataframe-api-select-filter-and-withcolumn.md
-│   │   ├── 06-spark-sql-and-temporary-views.md
-│   │   ├── 07-joins-shuffle-and-broadcast-joins.md
-│   │   ├── 08-partitioning-repartition-and-coalesce.md
-│   │   ├── 09-data-skew-and-salting.md
-│   │   ├── 10-caching-and-persistence-levels.md
-│   │   ├── 11-python-udfs-vs-pandas-udfs-vs-built-ins.md
-│   │   ├── 12-catalyst-optimizer-and-explain-plans.md
-│   │   ├── 13-adaptive-query-execution.md
-│   │   ├── 14-data-sources-save-modes-and-bucketing.md
-│   │   ├── 15-spark-ui-and-debugging-slow-jobs.md
-│   │   ├── 16-testing-pyspark-code.md
-│   │   ├── 17-spark-driver-executor-memory-spill-and-failure-recovery.md
-│   │   ├── 18-spark-schema-evolution-data-quality-and-skew-benchmark.md
-│   │   ├── 19-spark-version-java-python-and-table-format-compatibility.md
-│   │   ├── README.md
-│   │   ├── interview-practice.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Distributed-Processing-with-PySpark.md
-│   ├── 07-Lakehouse-Table-Formats/
-│   │   ├── 01-why-open-table-formats-exist.md
-│   │   ├── 02-delta-lake-transaction-log.md
-│   │   ├── 03-apache-iceberg-snapshots-and-manifests.md
-│   │   ├── 04-apache-hudi-overview.md
-│   │   ├── 05-acid-merge-update-and-delete-on-data-lakes.md
-│   │   ├── 06-time-travel-and-table-versioning.md
-│   │   ├── 07-compaction-z-ordering-and-liquid-clustering.md
-│   │   ├── 08-vacuum-retention-and-table-maintenance.md
-│   │   ├── 09-catalogs-hive-metastore-glue-unity-and-polaris.md
-│   │   ├── 10-iceberg-schema-and-partition-evolution-and-snapshot-expiry.md
-│   │   ├── 11-delta-optimistic-concurrency-conflict-retry-and-isolation.md
-│   │   ├── 12-hudi-copy-on-write-vs-merge-on-read-and-compaction.md
-│   │   ├── 13-table-catalog-interoperability-and-engine-specific-feature-matrix.md
-│   │   ├── README.md
-│   │   ├── interview-practice.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Lakehouse-Table-Formats.md
-│   ├── 08-NoSQL-and-Distributed-Databases/
-│   │   ├── 01-nosql-families-and-when-to-use-them.md
-│   │   ├── 02-cap-theorem-and-consistency-models.md
-│   │   ├── 03-mongodb-document-modelling-and-aggregation.md
-│   │   ├── 04-cassandra-wide-column-partitioning-and-tombstones.md
-│   │   ├── 05-dynamodb-single-table-design-and-streams.md
-│   │   ├── 06-redis-caching-and-data-structures.md
-│   │   ├── 07-elasticsearch-and-opensearch-for-search-and-logs.md
-│   │   ├── 08-graph-databases-neo4j-and-cypher.md
-│   │   ├── 09-change-streams-and-nosql-to-lakehouse-ingestion.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-NoSQL-and-Distributed-Databases.md
-│   ├── 09-Streaming-and-Event-Driven-Data/
-│   │   ├── 01-event-streams-vs-message-queues.md
-│   │   ├── 02-kafka-topics-partitions-offsets-and-replication.md
-│   │   ├── 03-kafka-producers-in-python.md
-│   │   ├── 04-kafka-consumers-and-consumer-groups.md
-│   │   ├── 05-delivery-semantics-at-most-at-least-and-exactly-once.md
-│   │   ├── 06-protobuf-and-schema-registry.md
-│   │   ├── 07-event-time-processing-time-and-watermarks.md
-│   │   ├── 08-tumbling-sliding-and-session-windows.md
-│   │   ├── 09-stateful-stream-processing.md
-│   │   ├── 10-spark-structured-streaming.md
-│   │   ├── 11-apache-flink-and-pyflink-overview.md
-│   │   ├── 12-debezium-cdc-streams-into-kafka.md
-│   │   ├── 13-backpressure-and-consumer-lag.md
-│   │   ├── 14-kafka-key-partition-order-retention-compaction-and-rebalance.md
-│   │   ├── 15-kafka-producer-idempotence-transactions-and-external-sink-boundaries.md
-│   │   ├── 16-kafka-authentication-authorization-and-topic-quota-awareness.md
-│   │   ├── README.md
-│   │   ├── interview-practice.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Streaming-and-Event-Driven-Data.md
-│   ├── 10-Production-CDC-and-Connector-Engineering/
-│   │   ├── 01-database-logs-wal-binlog-lsn-and-change-event-envelope.md
-│   │   ├── 02-debezium-postgres-connector-and-logical-replication-slot-lifecycle.md
-│   │   ├── 03-kafka-connect-workers-tasks-offsets-and-connectors.md
-│   │   ├── 04-initial-snapshots-incremental-snapshots-and-snapshot-stream-boundary.md
-│   │   ├── 05-schema-history-ddl-evolution-and-connector-compatibility.md
-│   │   ├── 06-keys-before-after-images-deletes-tombstones-and-transaction-order.md
-│   │   ├── 07-outbox-pattern-and-consistent-source-of-truth.md
-│   │   ├── 08-offset-commit-sink-upsert-and-idempotent-consumption.md
-│   │   ├── 09-schema-registry-avro-protobuf-and-json-schema-compatibility.md
-│   │   ├── 10-replication-lag-wal-growth-slot-recovery-and-reconciliation.md
-│   │   ├── 11-connector-secrets-networking-quarantine-and-safe-replay.md
-│   │   ├── Projects/
-│   │   │   ├── 01-recover-a-postgres-debezium-kafka-to-lakehouse-cdc-pipeline.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 11-Production-Stream-Processing-and-Flink/
-│   │   ├── 01-spark-structured-streaming-checkpoints-output-modes-and-trigger-selection.md
-│   │   ├── 02-stream-stream-and-stream-static-joins-with-watermark-bounds.md
-│   │   ├── 03-state-store-size-state-ttl-late-data-and-retraction-strategies.md
-│   │   ├── 04-sink-specific-delivery-guarantees-transactional-or-idempotent-sinks.md
-│   │   ├── 05-flink-datastream-and-table-sql-apis-event-time-and-state.md
-│   │   ├── 06-flink-keyed-state-checkpoints-savepoints-and-rescaling.md
-│   │   ├── 07-streaming-backpressure-skew-lag-and-state-observability.md
-│   │   ├── 08-replay-deduplication-schema-changes-and-disaster-recovery.md
-│   │   ├── 09-apache-beam-portable-processing-model-and-runner-awareness.md
-│   │   ├── 10-benchmark-batch-vs-streaming-and-operational-cost.md
-│   │   ├── Projects/
-│   │   │   ├── 01-fault-inject-and-recover-an-event-time-risk-pipeline.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 12-Real-Time-OLAP-and-Query-Engines/
-│   │   ├── 01-clickhouse-architecture-and-mergetree.md
-│   │   ├── 02-apache-druid-and-apache-pinot-overview.md
-│   │   ├── 03-trino-and-presto-federated-queries.md
-│   │   ├── 04-starrocks-and-doris-overview.md
-│   │   ├── 05-materialized-views-and-pre-aggregation.md
-│   │   ├── 06-choosing-an-olap-engine-for-low-latency-dashboards.md
-│   │   ├── 07-clickhouse-ingestion-deduplication-and-materialized-view-correctness.md
-│   │   ├── 08-trino-catalogs-query-federation-and-pushdown-lab.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Real-Time-OLAP-and-Query-Engines.md
-│   ├── 13-Serving-Data-for-Analytics-ML-and-AI/
-│   │   ├── 01-fastapi-data-services.md
-│   │   ├── 02-serving-aggregates-and-caching-layers.md
-│   │   ├── 03-semantic-layers-and-metric-definitions.md
-│   │   ├── 04-feature-stores-and-ml-handoff.md
-│   │   ├── 05-embedding-and-vector-data-pipelines.md
-│   │   ├── 06-serving-layer-contracts-freshness-and-consumer-isolation.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Serving-Data-for-Analytics-ML-and-AI.md
-│   ├── 14-Performance-Scaling-and-Cost-Optimization/
-│   │   ├── 01-estimating-data-size-and-memory-footprint.md
-│   │   ├── 02-predicate-pushdown-and-projection-pruning.md
-│   │   ├── 03-parallel-dataframes-with-dask.md
-│   │   ├── 04-ray-data-overview.md
-│   │   ├── 05-numba-and-cython-for-hot-loops.md
-│   │   ├── 06-benchmarking-pipelines.md
-│   │   ├── 07-compute-cost-optimization.md
-│   │   ├── 08-cost-per-gb-per-run-and-per-consumer-with-quality-and-slo-guardrails.md
-│   │   ├── 09-benchmark-design-repeatability-and-data-skew.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Performance-Scaling-and-Cost-Optimization.md
-│   ├── 15-Data-Platform-Architecture-and-Data-Products/
-│   │   ├── 01-lambda-vs-kappa-architecture.md
-│   │   ├── 02-data-mesh-principles-and-domain-ownership.md
-│   │   ├── 03-data-products-and-slas.md
-│   │   ├── 03_data_products_and_slas/
-│   │   │   ├── CONSUMER_ONBOARDING.md
 │   │   │   ├── README.md
-│   │   │   ├── data/
-│   │   │   │   ├── consumer_list.json
-│   │   │   │   ├── orders_snapshot.json
-│   │   │   │   ├── schema_v1.json
-│   │   │   │   ├── schema_v2_breaking.json
-│   │   │   │   └── slo_history.json
-│   │   │   ├── product_lab.py
-│   │   │   ├── pyproject.toml
-│   │   │   ├── reports/
-│   │   │   │   ├── notification_outbox.json
-│   │   │   │   └── slo_report.json
-│   │   │   ├── specs/
-│   │   │   │   ├── customer_360.yaml
-│   │   │   │   └── orders.yaml
-│   │   │   └── tests/
-│   │   │       └── test_product_lab.py
-│   │   ├── 04-master-data-management-and-entity-resolution/
+│   │   │   ├── core-elective-and-revisit-depth-matrix.md
+│   │   │   ├── learning-sequence-and-prerequisites.md
+│   │   │   ├── legacy-folder-02-README.md
+│   │   │   ├── legacy-path-and-cross-roadmap-handoff-map.md
+│   │   │   ├── sandbox-budget-and-cleanup-policy.md
+│   │   │   ├── stage-completion-and-evidence-rubric.md
+│   │   │   └── tool-version-and-source-register.md
+│   │   ├── 01-Cloud-Storage-and-Cloud-Data-Platforms/
+│   │   │   ├── 01-object-storage-s3-gcs-and-adls.md
+│   │   │   ├── 02-boto3-and-s3-operations.md
+│   │   │   ├── 03-fsspec-and-cloud-agnostic-file-access.md
+│   │   │   ├── 04-iam-roles-and-least-privilege-for-pipelines.md
+│   │   │   ├── 05-cloud-warehouses-snowflake-bigquery-and-redshift.md
+│   │   │   ├── 06-python-warehouse-connectors-and-bulk-loads.md
+│   │   │   ├── 07-serverless-data-processing.md
+│   │   │   ├── 08-managed-spark-databricks-emr-and-dataproc.md
+│   │   │   ├── 09-storage-classes-and-lifecycle-policies.md
+│   │   │   ├── 10-local-s3-compatible-object-storage-minio-and-bucket-layout.md
+│   │   │   ├── 11-object-storage-consistency-multipart-upload-and-versioning.md
+│   │   │   ├── 12-cloud-budget-alerts-vs-hard-limits-expiry-and-teardown.md
 │   │   │   ├── README.md
-│   │   │   ├── data/
-│   │   │   │   ├── incremental_records.json
-│   │   │   │   └── source_records.json
-│   │   │   ├── pyproject.toml
-│   │   │   ├── reports/
-│   │   │   │   └── run_report.json
-│   │   │   ├── resolver.py
-│   │   │   ├── run_lab.py
-│   │   │   ├── splink_runner.py
-│   │   │   └── tests/
-│   │   │       └── test_resolver.py
-│   │   ├── 04-master-data-management-and-entity-resolution.md
-│   │   ├── 05-metadata-driven-platform-design/
-│   │   │   ├── 05_metadata_platform/
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Cloud-Storage-and-Cloud-Data-Platforms.md
+│   │   └── 02-Containers-Infrastructure-and-CI-CD-for-Data/
+│   │       ├── 01-docker-images-for-python-pipelines.md
+│   │       ├── 02-docker-compose-for-local-data-stacks.md
+│   │       ├── 03-kubernetes-concepts-for-data-workloads.md
+│   │       ├── 04-terraform-basics-for-data-infrastructure.md
+│   │       ├── 05-ci-pipelines-for-data-projects.md
+│   │       ├── 06-environment-promotion-dev-staging-and-prod.md
+│   │       ├── 07-cloud-secrets-managers.md
+│   │       ├── 08-compose-to-managed-service-deployment-handoff-and-secret-injection.md
+│   │       ├── 09-data-infrastructure-review-and-rollback-before-cloud-provisioning.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       ├── practice-questions.md
+│   │       └── roadmap-Containers-Infrastructure-and-CI-CD-for-Data.md
+│   ├── Category 2 — Distributed Data Processing, Storage and Database Engineering/
+│   │   ├── 06-Distributed-Processing-with-PySpark/
+│   │   │   ├── 01-distributed-computing-driver-executors-and-cluster-managers.md
+│   │   │   ├── 02-sparksession-configuration-and-deploy-modes.md
+│   │   │   ├── 03-rdds-vs-dataframes.md
+│   │   │   ├── 04-transformations-actions-and-lazy-evaluation.md
+│   │   │   ├── 05-dataframe-api-select-filter-and-withcolumn.md
+│   │   │   ├── 06-spark-sql-and-temporary-views.md
+│   │   │   ├── 07-joins-shuffle-and-broadcast-joins.md
+│   │   │   ├── 08-partitioning-repartition-and-coalesce.md
+│   │   │   ├── 09-data-skew-and-salting.md
+│   │   │   ├── 10-caching-and-persistence-levels.md
+│   │   │   ├── 11-python-udfs-vs-pandas-udfs-vs-built-ins.md
+│   │   │   ├── 12-catalyst-optimizer-and-explain-plans.md
+│   │   │   ├── 13-adaptive-query-execution.md
+│   │   │   ├── 14-data-sources-save-modes-and-bucketing.md
+│   │   │   ├── 15-spark-ui-and-debugging-slow-jobs.md
+│   │   │   ├── 16-testing-pyspark-code.md
+│   │   │   ├── 17-spark-driver-executor-memory-spill-and-failure-recovery.md
+│   │   │   ├── 18-spark-schema-evolution-data-quality-and-skew-benchmark.md
+│   │   │   ├── 19-spark-version-java-python-and-table-format-compatibility.md
+│   │   │   ├── README.md
+│   │   │   ├── interview-practice.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Distributed-Processing-with-PySpark.md
+│   │   ├── 07-Lakehouse-Table-Formats/
+│   │   │   ├── 01-why-open-table-formats-exist.md
+│   │   │   ├── 02-delta-lake-transaction-log.md
+│   │   │   ├── 03-apache-iceberg-snapshots-and-manifests.md
+│   │   │   ├── 04-apache-hudi-overview.md
+│   │   │   ├── 05-acid-merge-update-and-delete-on-data-lakes.md
+│   │   │   ├── 06-time-travel-and-table-versioning.md
+│   │   │   ├── 07-compaction-z-ordering-and-liquid-clustering.md
+│   │   │   ├── 08-vacuum-retention-and-table-maintenance.md
+│   │   │   ├── 09-catalogs-hive-metastore-glue-unity-and-polaris.md
+│   │   │   ├── 10-iceberg-schema-and-partition-evolution-and-snapshot-expiry.md
+│   │   │   ├── 11-delta-optimistic-concurrency-conflict-retry-and-isolation.md
+│   │   │   ├── 12-hudi-copy-on-write-vs-merge-on-read-and-compaction.md
+│   │   │   ├── 13-table-catalog-interoperability-and-engine-specific-feature-matrix.md
+│   │   │   ├── README.md
+│   │   │   ├── interview-practice.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Lakehouse-Table-Formats.md
+│   │   ├── 08-NoSQL-and-Distributed-Databases/
+│   │   │   ├── 01-nosql-families-and-when-to-use-them.md
+│   │   │   ├── 02-cap-theorem-and-consistency-models.md
+│   │   │   ├── 03-mongodb-document-modelling-and-aggregation.md
+│   │   │   ├── 04-cassandra-wide-column-partitioning-and-tombstones.md
+│   │   │   ├── 05-dynamodb-single-table-design-and-streams.md
+│   │   │   ├── 06-redis-caching-and-data-structures.md
+│   │   │   ├── 07-elasticsearch-and-opensearch-for-search-and-logs.md
+│   │   │   ├── 08-graph-databases-neo4j-and-cypher.md
+│   │   │   ├── 09-change-streams-and-nosql-to-lakehouse-ingestion.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-NoSQL-and-Distributed-Databases.md
+│   │   └── 23-Hadoop-Ecosystem-and-Legacy-Big-Data/
+│   │       ├── 01-hdfs-architecture-namenode-datanodes-and-replication.md
+│   │       ├── 02-yarn-resource-management.md
+│   │       ├── 03-mapreduce-model-and-why-spark-replaced-it.md
+│   │       ├── 04-hive-metastore-and-hiveql.md
+│   │       ├── 05-hbase-and-wide-column-on-hdfs.md
+│   │       ├── 06-sqoop-flume-and-oozie-legacy-tooling.md
+│   │       ├── 07-migrating-hadoop-workloads-to-cloud-lakehouse.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       ├── practice-questions.md
+│   │       └── roadmap-Hadoop-Ecosystem-and-Legacy-Big-Data.md
+│   ├── Category 3 — Streaming, Event-Driven and CDC Engineering/
+│   │   ├── 09-Streaming-and-Event-Driven-Data/
+│   │   │   ├── 01-event-streams-vs-message-queues.md
+│   │   │   ├── 02-kafka-topics-partitions-offsets-and-replication.md
+│   │   │   ├── 03-kafka-producers-in-python.md
+│   │   │   ├── 04-kafka-consumers-and-consumer-groups.md
+│   │   │   ├── 05-delivery-semantics-at-most-at-least-and-exactly-once.md
+│   │   │   ├── 06-protobuf-and-schema-registry.md
+│   │   │   ├── 07-event-time-processing-time-and-watermarks.md
+│   │   │   ├── 08-tumbling-sliding-and-session-windows.md
+│   │   │   ├── 09-stateful-stream-processing.md
+│   │   │   ├── 10-spark-structured-streaming.md
+│   │   │   ├── 11-apache-flink-and-pyflink-overview.md
+│   │   │   ├── 12-debezium-cdc-streams-into-kafka.md
+│   │   │   ├── 13-backpressure-and-consumer-lag.md
+│   │   │   ├── 14-kafka-key-partition-order-retention-compaction-and-rebalance.md
+│   │   │   ├── 15-kafka-producer-idempotence-transactions-and-external-sink-boundaries.md
+│   │   │   ├── 16-kafka-authentication-authorization-and-topic-quota-awareness.md
+│   │   │   ├── README.md
+│   │   │   ├── interview-practice.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Streaming-and-Event-Driven-Data.md
+│   │   ├── 10-Production-CDC-and-Connector-Engineering/
+│   │   │   ├── 01-database-logs-wal-binlog-lsn-and-change-event-envelope.md
+│   │   │   ├── 02-debezium-postgres-connector-and-logical-replication-slot-lifecycle.md
+│   │   │   ├── 03-kafka-connect-workers-tasks-offsets-and-connectors.md
+│   │   │   ├── 04-initial-snapshots-incremental-snapshots-and-snapshot-stream-boundary.md
+│   │   │   ├── 05-schema-history-ddl-evolution-and-connector-compatibility.md
+│   │   │   ├── 06-keys-before-after-images-deletes-tombstones-and-transaction-order.md
+│   │   │   ├── 07-outbox-pattern-and-consistent-source-of-truth.md
+│   │   │   ├── 08-offset-commit-sink-upsert-and-idempotent-consumption.md
+│   │   │   ├── 09-schema-registry-avro-protobuf-and-json-schema-compatibility.md
+│   │   │   ├── 10-replication-lag-wal-growth-slot-recovery-and-reconciliation.md
+│   │   │   ├── 11-connector-secrets-networking-quarantine-and-safe-replay.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-recover-a-postgres-debezium-kafka-to-lakehouse-cdc-pipeline.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   └── practice-questions.md
+│   │   └── 11-Production-Stream-Processing-and-Flink/
+│   │       ├── 01-spark-structured-streaming-checkpoints-output-modes-and-trigger-selection.md
+│   │       ├── 02-stream-stream-and-stream-static-joins-with-watermark-bounds.md
+│   │       ├── 03-state-store-size-state-ttl-late-data-and-retraction-strategies.md
+│   │       ├── 04-sink-specific-delivery-guarantees-transactional-or-idempotent-sinks.md
+│   │       ├── 05-flink-datastream-and-table-sql-apis-event-time-and-state.md
+│   │       ├── 06-flink-keyed-state-checkpoints-savepoints-and-rescaling.md
+│   │       ├── 07-streaming-backpressure-skew-lag-and-state-observability.md
+│   │       ├── 08-replay-deduplication-schema-changes-and-disaster-recovery.md
+│   │       ├── 09-apache-beam-portable-processing-model-and-runner-awareness.md
+│   │       ├── 10-benchmark-batch-vs-streaming-and-operational-cost.md
+│   │       ├── Projects/
+│   │       │   ├── 01-fault-inject-and-recover-an-event-time-risk-pipeline.md
+│   │       │   └── project-acceptance-criteria.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       └── practice-questions.md
+│   ├── Category 4 — Analytics Engineering, Query Engines and Data Serving/
+│   │   ├── 04-dbt-and-Analytics-Engineering/
+│   │   │   ├── 01-dbt-project-structure-and-materializations.md
+│   │   │   ├── 02-sources-seeds-snapshots-and-incremental-models.md
+│   │   │   ├── 03-jinja-macros-and-packages.md
+│   │   │   ├── 04-tests-contracts-and-model-governance.md
+│   │   │   ├── 05-documentation-lineage-and-exposures.md
+│   │   │   ├── 06-dbt-performance-and-slim-ci.md
+│   │   │   ├── 07-semantic-layer-and-metricflow.md
+│   │   │   ├── 08-deploying-dbt-with-airflow-and-dbt-cloud.md
+│   │   │   ├── 09-dbt-unit-tests-and-data-tests-incremental-regression-fixtures.md
+│   │   │   ├── 10-dbt-state-selection-defer-and-environment-specific-artifacts.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-dbt-and-Analytics-Engineering.md
+│   │   ├── 12-Real-Time-OLAP-and-Query-Engines/
+│   │   │   ├── 01-clickhouse-architecture-and-mergetree.md
+│   │   │   ├── 02-apache-druid-and-apache-pinot-overview.md
+│   │   │   ├── 03-trino-and-presto-federated-queries.md
+│   │   │   ├── 04-starrocks-and-doris-overview.md
+│   │   │   ├── 05-materialized-views-and-pre-aggregation.md
+│   │   │   ├── 06-choosing-an-olap-engine-for-low-latency-dashboards.md
+│   │   │   ├── 07-clickhouse-ingestion-deduplication-and-materialized-view-correctness.md
+│   │   │   ├── 08-trino-catalogs-query-federation-and-pushdown-lab.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Real-Time-OLAP-and-Query-Engines.md
+│   │   └── 13-Serving-Data-for-Analytics-ML-and-AI/
+│   │       ├── 01-fastapi-data-services.md
+│   │       ├── 02-serving-aggregates-and-caching-layers.md
+│   │       ├── 03-semantic-layers-and-metric-definitions.md
+│   │       ├── 04-feature-stores-and-ml-handoff.md
+│   │       ├── 05-embedding-and-vector-data-pipelines.md
+│   │       ├── 06-serving-layer-contracts-freshness-and-consumer-isolation.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       ├── practice-questions.md
+│   │       └── roadmap-Serving-Data-for-Analytics-ML-and-AI.md
+│   ├── Category 5 — Data Orchestration, Governance, DataOps and Optimization/
+│   │   ├── 03-Observability-Lineage-Governance-and-Security/
+│   │   │   ├── 01-pipeline-metrics-and-run-metadata.md
+│   │   │   ├── 02-opentelemetry-tracing-for-pipelines.md
+│   │   │   ├── 03-alerting-and-on-call-for-data.md
+│   │   │   ├── 04-data-lineage-with-openlineage.md
+│   │   │   ├── 05-data-catalogs-and-metadata-management.md
+│   │   │   ├── 06-pii-detection-masking-and-tokenization.md
+│   │   │   ├── 07-encryption-at-rest-and-in-transit.md
+│   │   │   ├── 08-row-and-column-level-access-control.md
+│   │   │   ├── 09-retention-deletion-and-gdpr-compliance.md
+│   │   │   ├── 10-data-incident-response-and-postmortems.md
+│   │   │   ├── 11-catalog-lab-openmetadata-or-datahub-and-openlineage-event-validation.md
+│   │   │   ├── 12-data-classification-audit-and-deletion-propagation-evidence.md
+│   │   │   ├── 13-jurisdiction-specific-compliance-verification-dpdp-gdpr-and-sector-policy.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Observability-Lineage-Governance-and-Security.md
+│   │   ├── 05-Orchestration-and-Workflow-Management/
+│   │   │   ├── 01-dags-dependencies-and-scheduling-concepts.md
+│   │   │   ├── 02-limits-of-cron-and-why-orchestrators-exist.md
+│   │   │   ├── 03-apache-airflow-architecture.md
+│   │   │   ├── 04-airflow-dags-operators-and-taskflow-api.md
+│   │   │   ├── 05-airflow-connections-variables-hooks-and-xcoms.md
+│   │   │   ├── 06-sensors-deferrable-operators-and-data-aware-scheduling.md
+│   │   │   ├── 07-task-retries-slas-and-failure-callbacks.md
+│   │   │   ├── 08-backfills-catchup-and-partitioned-runs.md
+│   │   │   ├── 09-dagster-software-defined-assets.md
+│   │   │   ├── 10-prefect-flows-and-tasks.md
+│   │   │   ├── 11-testing-and-validating-dags.md
+│   │   │   ├── 12-airflow-version-aware-asset-scheduling-and-sla-deadline-compatibility.md
+│   │   │   ├── 13-airflow-executors-pools-concurrency-and-scheduler-health.md
+│   │   │   ├── 14-airflow-dag-parse-tests-and-idempotent-task-boundaries.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Orchestration-and-Workflow-Management.md
+│   │   ├── 14-Performance-Scaling-and-Cost-Optimization/
+│   │   │   ├── 01-estimating-data-size-and-memory-footprint.md
+│   │   │   ├── 02-predicate-pushdown-and-projection-pruning.md
+│   │   │   ├── 03-parallel-dataframes-with-dask.md
+│   │   │   ├── 04-ray-data-overview.md
+│   │   │   ├── 05-numba-and-cython-for-hot-loops.md
+│   │   │   ├── 06-benchmarking-pipelines.md
+│   │   │   ├── 07-compute-cost-optimization.md
+│   │   │   ├── 08-cost-per-gb-per-run-and-per-consumer-with-quality-and-slo-guardrails.md
+│   │   │   ├── 09-benchmark-design-repeatability-and-data-skew.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Performance-Scaling-and-Cost-Optimization.md
+│   │   └── 17-DataOps-Release-Reliability-and-Operational-Engineering/
+│   │       ├── 01-data-ci-cd-source-control-artifact-versioning-and-environment-isolation.md
+│   │       ├── 02-data-migrations-expand-contract-and-backward-compatible-deployments.md
+│   │       ├── 03-schema-and-data-contract-ci-with-consumer-compatibility-tests.md
+│   │       ├── 04-shadow-runs-dual-write-and-output-reconciliation.md
+│   │       ├── 05-data-release-gates-promotion-rollback-and-forward-fix.md
+│   │       ├── 06-orchestrator-pools-concurrency-limits-priority-and-backfill-budget.md
+│   │       ├── 07-data-slos-error-budgets-freshness-and-completeness-alerts.md
+│   │       ├── 08-catalog-lineage-incident-impact-and-ownership-routing.md
+│   │       ├── 09-recovery-drills-restore-replay-and-verified-rpo-rto.md
+│   │       ├── 10-finops-tagging-unit-cost-and-budget-enforcement.md
+│   │       ├── 11-runbooks-on-call-postmortems-and-operational-readiness.md
+│   │       ├── Projects/
+│   │       │   ├── 01-release-and-recover-a-production-style-data-pipeline.md
+│   │       │   └── project-acceptance-criteria.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       └── practice-questions.md
+│   ├── Category 6 — Enterprise Data Platform Engineering and Integrated Assessment/
+│   │   ├── 15-Data-Platform-Architecture-and-Data-Products/
+│   │   │   ├── 01-lambda-vs-kappa-architecture.md
+│   │   │   ├── 02-data-mesh-principles-and-domain-ownership.md
+│   │   │   ├── 03-data-products-and-slas.md
+│   │   │   ├── 03_data_products_and_slas/
+│   │   │   │   ├── CONSUMER_ONBOARDING.md
+│   │   │   │   ├── README.md
+│   │   │   │   ├── data/
+│   │   │   │   │   ├── consumer_list.json
+│   │   │   │   │   ├── orders_snapshot.json
+│   │   │   │   │   ├── schema_v1.json
+│   │   │   │   │   ├── schema_v2_breaking.json
+│   │   │   │   │   └── slo_history.json
+│   │   │   │   ├── product_lab.py
+│   │   │   │   ├── pyproject.toml
+│   │   │   │   ├── reports/
+│   │   │   │   │   ├── notification_outbox.json
+│   │   │   │   │   └── slo_report.json
+│   │   │   │   ├── specs/
+│   │   │   │   │   ├── customer_360.yaml
+│   │   │   │   │   └── orders.yaml
+│   │   │   │   └── tests/
+│   │   │   │       └── test_product_lab.py
+│   │   │   ├── 04-master-data-management-and-entity-resolution/
+│   │   │   │   ├── README.md
+│   │   │   │   ├── data/
+│   │   │   │   │   ├── incremental_records.json
+│   │   │   │   │   └── source_records.json
+│   │   │   │   ├── pyproject.toml
+│   │   │   │   ├── reports/
+│   │   │   │   │   └── run_report.json
+│   │   │   │   ├── resolver.py
+│   │   │   │   ├── run_lab.py
+│   │   │   │   ├── splink_runner.py
+│   │   │   │   └── tests/
+│   │   │   │       └── test_resolver.py
+│   │   │   ├── 04-master-data-management-and-entity-resolution.md
+│   │   │   ├── 05-metadata-driven-platform-design/
+│   │   │   │   ├── 05_metadata_platform/
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   ├── configs/
+│   │   │   │   │   │   ├── customers.yaml
+│   │   │   │   │   │   ├── orders.yaml
+│   │   │   │   │   │   └── product_catalog.yaml
+│   │   │   │   │   ├── data/
+│   │   │   │   │   │   ├── data_customers.csv
+│   │   │   │   │   │   ├── data_orders.csv
+│   │   │   │   │   │   └── data_products.csv
+│   │   │   │   │   ├── fixtures/
+│   │   │   │   │   │   ├── expected_crm_plan_contract.json
+│   │   │   │   │   │   └── legacy_customers_v1.yaml
+│   │   │   │   │   ├── generated/
+│   │   │   │   │   │   ├── commerce_orders.plan.json
+│   │   │   │   │   │   ├── crm_customers.plan.json
+│   │   │   │   │   │   ├── erp_product_catalog.plan.json
+│   │   │   │   │   │   ├── governance_policies.json
+│   │   │   │   │   │   ├── stg_commerce_orders.sql
+│   │   │   │   │   │   ├── stg_crm_customers.sql
+│   │   │   │   │   │   └── stg_erp_product_catalog.sql
+│   │   │   │   │   ├── metadata_platform.py
+│   │   │   │   │   ├── pyproject.toml
+│   │   │   │   │   ├── reports/
+│   │   │   │   │   │   ├── commerce_orders.openlineage.json
+│   │   │   │   │   │   ├── crm_customers.openlineage.json
+│   │   │   │   │   │   ├── erp_product_catalog.openlineage.json
+│   │   │   │   │   │   └── run_history.jsonl
+│   │   │   │   │   ├── run_lab.py
+│   │   │   │   │   ├── schema/
+│   │   │   │   │   │   ├── generate_json_schema.py
+│   │   │   │   │   │   └── metadata-v2.schema.json
+│   │   │   │   │   ├── templates/
+│   │   │   │   │   │   └── staging_model.sql.j2
+│   │   │   │   │   └── tests/
+│   │   │   │   │       └── test_platform.py
 │   │   │   │   ├── README.md
 │   │   │   │   ├── configs/
 │   │   │   │   │   ├── customers.yaml
@@ -599,7 +670,9 @@
 │   │   │   │   │   ├── commerce_orders.plan.json
 │   │   │   │   │   ├── crm_customers.plan.json
 │   │   │   │   │   ├── erp_product_catalog.plan.json
+│   │   │   │   │   ├── generated_manifest.json
 │   │   │   │   │   ├── governance_policies.json
+│   │   │   │   │   ├── sources.yml
 │   │   │   │   │   ├── stg_commerce_orders.sql
 │   │   │   │   │   ├── stg_crm_customers.sql
 │   │   │   │   │   └── stg_erp_product_catalog.sql
@@ -613,243 +686,177 @@
 │   │   │   │   ├── run_lab.py
 │   │   │   │   ├── schema/
 │   │   │   │   │   ├── generate_json_schema.py
-│   │   │   │   │   └── metadata-v2.schema.json
+│   │   │   │   │   └── metadata-v3.schema.json
 │   │   │   │   ├── templates/
 │   │   │   │   │   └── staging_model.sql.j2
 │   │   │   │   └── tests/
 │   │   │   │       └── test_platform.py
+│   │   │   ├── 05-metadata-driven-platform-design.md
+│   │   │   ├── 06-multi-tenant-and-multi-region-data-platforms/
+│   │   │   │   └── experiments/
+│   │   │   │       └── 06_multi_tenant/
+│   │   │   │           ├── README.md
+│   │   │   │           ├── docker-compose.yml
+│   │   │   │           ├── docs/
+│   │   │   │           │   ├── architecture.md
+│   │   │   │           │   └── offboarding.md
+│   │   │   │           ├── outputs/
+│   │   │   │           │   ├── 11111111-1111-1111-1111-111111111111-export-manifest.json
+│   │   │   │           │   └── audit.jsonl
+│   │   │   │           ├── postgres/
+│   │   │   │           │   ├── bootstrap.sql
+│   │   │   │           │   └── silo_variant.sql
+│   │   │   │           ├── pyproject.toml
+│   │   │   │           ├── run_lab.py
+│   │   │   │           ├── tenancy_lab.py
+│   │   │   │           └── tests/
+│   │   │   │               ├── test_postgres_rls.py
+│   │   │   │               └── test_simulation.py
+│   │   │   ├── 06-multi-tenant-and-multi-region-data-platforms.md
+│   │   │   ├── 07-build-vs-buy-and-vendor-selection/
+│   │   │   │   └── experiments/
+│   │   │   │       └── 07_build_vs_buy/
+│   │   │   │           ├── README.md
+│   │   │   │           ├── assumptions.json
+│   │   │   │           ├── docs/
+│   │   │   │           │   └── adr/
+│   │   │   │           │       └── ADR-007.md
+│   │   │   │           ├── model.py
+│   │   │   │           ├── outputs/
+│   │   │   │           │   ├── scorecard_results.csv
+│   │   │   │           │   └── tco_results.csv
+│   │   │   │           ├── poc_plan.md
+│   │   │   │           ├── scorecard.json
+│   │   │   │           └── tests/
+│   │   │   │               └── test_model.py
+│   │   │   ├── 07-build-vs-buy-and-vendor-selection.md
+│   │   │   ├── 08-canonical-metadata-schema-migration-v2-to-v3-and-regression-evidence.md
+│   │   │   ├── 09-operational-data-product-slo-and-consumer-contract-verification.md
 │   │   │   ├── README.md
-│   │   │   ├── configs/
-│   │   │   │   ├── customers.yaml
-│   │   │   │   ├── orders.yaml
-│   │   │   │   └── product_catalog.yaml
-│   │   │   ├── data/
-│   │   │   │   ├── data_customers.csv
-│   │   │   │   ├── data_orders.csv
-│   │   │   │   └── data_products.csv
-│   │   │   ├── fixtures/
-│   │   │   │   ├── expected_crm_plan_contract.json
-│   │   │   │   └── legacy_customers_v1.yaml
-│   │   │   ├── generated/
-│   │   │   │   ├── commerce_orders.plan.json
-│   │   │   │   ├── crm_customers.plan.json
-│   │   │   │   ├── erp_product_catalog.plan.json
-│   │   │   │   ├── generated_manifest.json
-│   │   │   │   ├── governance_policies.json
-│   │   │   │   ├── sources.yml
-│   │   │   │   ├── stg_commerce_orders.sql
-│   │   │   │   ├── stg_crm_customers.sql
-│   │   │   │   └── stg_erp_product_catalog.sql
-│   │   │   ├── metadata_platform.py
-│   │   │   ├── pyproject.toml
-│   │   │   ├── reports/
-│   │   │   │   ├── commerce_orders.openlineage.json
-│   │   │   │   ├── crm_customers.openlineage.json
-│   │   │   │   ├── erp_product_catalog.openlineage.json
-│   │   │   │   └── run_history.jsonl
-│   │   │   ├── run_lab.py
-│   │   │   ├── schema/
-│   │   │   │   ├── generate_json_schema.py
-│   │   │   │   └── metadata-v3.schema.json
-│   │   │   ├── templates/
-│   │   │   │   └── staging_model.sql.j2
-│   │   │   └── tests/
-│   │   │       └── test_platform.py
-│   │   ├── 05-metadata-driven-platform-design.md
-│   │   ├── 06-multi-tenant-and-multi-region-data-platforms/
-│   │   │   └── experiments/
-│   │   │       └── 06_multi_tenant/
-│   │   │           ├── README.md
-│   │   │           ├── docker-compose.yml
-│   │   │           ├── docs/
-│   │   │           │   ├── architecture.md
-│   │   │           │   └── offboarding.md
-│   │   │           ├── outputs/
-│   │   │           │   ├── 11111111-1111-1111-1111-111111111111-export-manifest.json
-│   │   │           │   └── audit.jsonl
-│   │   │           ├── postgres/
-│   │   │           │   ├── bootstrap.sql
-│   │   │           │   └── silo_variant.sql
-│   │   │           ├── pyproject.toml
-│   │   │           ├── run_lab.py
-│   │   │           ├── tenancy_lab.py
-│   │   │           └── tests/
-│   │   │               ├── test_postgres_rls.py
-│   │   │               └── test_simulation.py
-│   │   ├── 06-multi-tenant-and-multi-region-data-platforms.md
-│   │   ├── 07-build-vs-buy-and-vendor-selection/
-│   │   │   └── experiments/
-│   │   │       └── 07_build_vs_buy/
-│   │   │           ├── README.md
-│   │   │           ├── assumptions.json
-│   │   │           ├── docs/
-│   │   │           │   └── adr/
-│   │   │           │       └── ADR-007.md
-│   │   │           ├── model.py
-│   │   │           ├── outputs/
-│   │   │           │   ├── scorecard_results.csv
-│   │   │           │   └── tco_results.csv
-│   │   │           ├── poc_plan.md
-│   │   │           ├── scorecard.json
-│   │   │           └── tests/
-│   │   │               └── test_model.py
-│   │   ├── 07-build-vs-buy-and-vendor-selection.md
-│   │   ├── 08-canonical-metadata-schema-migration-v2-to-v3-and-regression-evidence.md
-│   │   ├── 09-operational-data-product-slo-and-consumer-contract-verification.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Data-Platform-Architecture-and-Data-Products.md
-│   ├── 16-Self-Service-Data-Platform-Engineering/
-│   │   ├── 01-platform-as-product-user-journeys-and-golden-paths.md
-│   │   ├── 02-control-plane-vs-data-plane-and-resource-lifecycle.md
-│   │   ├── 03-declarative-pipeline-specs-schema-validation-and-plan-generation.md
-│   │   ├── 04-connector-registry-dataset-registry-and-template-catalog.md
-│   │   ├── 05-self-service-provisioning-with-reviewed-iac-and-service-accounts.md
-│   │   ├── 06-tenant-onboarding-rbac-quotas-isolation-and-offboarding.md
-│   │   ├── 07-policy-as-code-admission-checks-and-approved-exception-workflow.md
-│   │   ├── 08-workflow-registry-deployment-promotion-and-versioned-contracts.md
-│   │   ├── 09-developer-portal-catalog-discovery-and-consumer-onboarding.md
-│   │   ├── 10-platform-api-and-cli-with-dry-run-idempotency-and-audit-events.md
-│   │   ├── 11-metadata-event-bus-and-reconciliation-of-desired-vs-actual-state.md
-│   │   ├── 12-usage-metering-chargeback-showback-and-platform-slo.md
-│   │   ├── 13-platform-adoption-metrics-and-operating-model.md
-│   │   ├── Projects/
-│   │   │   ├── 01-build-a-metadata-driven-self-service-pipeline-control-plane.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 17-DataOps-Release-Reliability-and-Operational-Engineering/
-│   │   ├── 01-data-ci-cd-source-control-artifact-versioning-and-environment-isolation.md
-│   │   ├── 02-data-migrations-expand-contract-and-backward-compatible-deployments.md
-│   │   ├── 03-schema-and-data-contract-ci-with-consumer-compatibility-tests.md
-│   │   ├── 04-shadow-runs-dual-write-and-output-reconciliation.md
-│   │   ├── 05-data-release-gates-promotion-rollback-and-forward-fix.md
-│   │   ├── 06-orchestrator-pools-concurrency-limits-priority-and-backfill-budget.md
-│   │   ├── 07-data-slos-error-budgets-freshness-and-completeness-alerts.md
-│   │   ├── 08-catalog-lineage-incident-impact-and-ownership-routing.md
-│   │   ├── 09-recovery-drills-restore-replay-and-verified-rpo-rto.md
-│   │   ├── 10-finops-tagging-unit-cost-and-budget-enforcement.md
-│   │   ├── 11-runbooks-on-call-postmortems-and-operational-readiness.md
-│   │   ├── Projects/
-│   │   │   ├── 01-release-and-recover-a-production-style-data-pipeline.md
-│   │   │   └── project-acceptance-criteria.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   └── practice-questions.md
-│   ├── 18-AWS-Data-Engineering-Deep-Dive/
-│   │   ├── 01-aws-data-services-landscape-and-reference-architectures.md
-│   │   ├── 02-s3-tables-access-points-and-batch-operations.md
-│   │   ├── 03-glue-data-catalog-crawlers-and-schema-management.md
-│   │   ├── 04-glue-etl-jobs-and-glue-data-quality.md
-│   │   ├── 05-athena-advanced-partition-projection-ctas-and-iceberg.md
-│   │   ├── 06-lake-formation-permissions-and-governance.md
-│   │   ├── 07-redshift-deep-dive-serverless-spectrum-and-data-sharing.md
-│   │   ├── 08-kinesis-data-streams-firehose-and-msk.md
-│   │   ├── 09-emr-on-ec2-eks-and-serverless.md
-│   │   ├── 10-step-functions-eventbridge-and-mwaa-orchestration.md
-│   │   ├── 11-dms-and-zero-etl-integrations.md
-│   │   ├── 12-cloudwatch-cloudtrail-and-cost-explorer-for-data.md
-│   │   ├── 13-kms-vpc-endpoints-and-private-networking-for-data.md
-│   │   ├── 14-sagemaker-unified-studio-and-datazone-overview.md
-│   │   ├── 15-aws-budget-guardrails-iam-sandbox-and-verified-teardown.md
-│   │   ├── README.md
-│   │   ├── interview-practice.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-AWS-Data-Engineering-Deep-Dive.md
-│   ├── 19-Databricks-Lakehouse-Platform-Deep-Dive/
-│   │   ├── 01-databricks-architecture-workspaces-and-planes.md
-│   │   ├── 02-compute-clusters-serverless-and-sql-warehouses.md
-│   │   ├── 03-notebooks-git-folders-and-project-structure.md
-│   │   ├── 04-unity-catalog-deep-dive-volumes-locations-and-permissions.md
-│   │   ├── 05-auto-loader-and-incremental-file-ingestion.md
-│   │   ├── 06-lakeflow-connect-managed-ingestion.md
-│   │   ├── 07-lakeflow-declarative-pipelines-and-expectations.md
-│   │   ├── 08-lakeflow-jobs-orchestration.md
-│   │   ├── 09-photon-performance-and-predictive-optimization.md
-│   │   ├── 10-databricks-sql-ai-bi-dashboards-and-genie.md
-│   │   ├── 11-delta-sharing-and-marketplace.md
-│   │   ├── 12-databricks-asset-bundles-and-ci-cd.md
-│   │   ├── 13-cost-management-and-system-tables.md
-│   │   ├── 14-mlflow-and-feature-engineering-handoff.md
-│   │   ├── 15-declarative-automation-bundles-former-asset-bundles-version-aware-deployment.md
-│   │   ├── 16-lakeflow-feature-availability-and-workspace-cost-guardrails.md
-│   │   ├── README.md
-│   │   ├── interview-practice.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Databricks-Lakehouse-Platform-Deep-Dive.md
-│   ├── 20-Snowflake-Deep-Dive/
-│   │   ├── 01-snowflake-architecture-storage-compute-and-services.md
-│   │   ├── 02-virtual-warehouses-sizing-and-scaling.md
-│   │   ├── 03-micro-partitions-clustering-and-pruning.md
-│   │   ├── 04-stages-copy-into-and-snowpipe.md
-│   │   ├── 05-streams-tasks-and-dynamic-tables.md
-│   │   ├── 06-snowpark-python-and-udfs.md
-│   │   ├── 07-time-travel-cloning-and-zero-copy.md
-│   │   ├── 08-rbac-masking-policies-and-row-access.md
-│   │   ├── 09-data-sharing-and-marketplace.md
-│   │   ├── 10-cost-monitoring-and-resource-monitors.md
-│   │   ├── 11-snowflake-budgets-vs-resource-monitors-and-serverless-spend.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Snowflake-Deep-Dive.md
-│   ├── 21-Google-Cloud-BigQuery-and-GCP-Data-Engineering/
-│   │   ├── 01-gcp-data-services-landscape.md
-│   │   ├── 02-bigquery-architecture-slots-and-storage.md
-│   │   ├── 03-partitioning-clustering-and-query-cost-control.md
-│   │   ├── 04-bigquery-loading-streaming-and-external-tables.md
-│   │   ├── 05-bigquery-ml-and-scheduled-queries.md
-│   │   ├── 06-pubsub-and-dataflow-apache-beam.md
-│   │   ├── 07-dataproc-and-dataproc-serverless.md
-│   │   ├── 08-cloud-composer-and-workflows.md
-│   │   ├── 09-dataplex-iam-and-governance.md
-│   │   ├── 10-bigquery-job-cost-estimation-max-bytes-billed-and-quotas.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Google-Cloud-BigQuery-and-GCP-Data-Engineering.md
-│   ├── 22-Azure-Data-Engineering-and-Microsoft-Fabric/
-│   │   ├── 01-azure-data-services-landscape.md
-│   │   ├── 02-adls-gen2-and-blob-storage.md
-│   │   ├── 03-azure-data-factory-pipelines-and-mapping-data-flows.md
-│   │   ├── 04-synapse-analytics-dedicated-and-serverless-pools.md
-│   │   ├── 05-event-hubs-and-stream-analytics.md
-│   │   ├── 06-microsoft-fabric-lakehouse-and-onelake.md
-│   │   ├── 07-azure-databricks-integration.md
-│   │   ├── 08-entra-id-rbac-and-key-vault.md
-│   │   ├── 09-purview-governance-and-lineage.md
-│   │   ├── 10-fabric-capacity-and-workspace-guardrails-and-service-lifecycle.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Azure-Data-Engineering-and-Microsoft-Fabric.md
-│   ├── 23-Hadoop-Ecosystem-and-Legacy-Big-Data/
-│   │   ├── 01-hdfs-architecture-namenode-datanodes-and-replication.md
-│   │   ├── 02-yarn-resource-management.md
-│   │   ├── 03-mapreduce-model-and-why-spark-replaced-it.md
-│   │   ├── 04-hive-metastore-and-hiveql.md
-│   │   ├── 05-hbase-and-wide-column-on-hdfs.md
-│   │   ├── 06-sqoop-flume-and-oozie-legacy-tooling.md
-│   │   ├── 07-migrating-hadoop-workloads-to-cloud-lakehouse.md
-│   │   ├── README.md
-│   │   ├── practice-lab-and-acceptance-evidence.md
-│   │   ├── practice-questions.md
-│   │   └── roadmap-Hadoop-Ecosystem-and-Legacy-Big-Data.md
-│   ├── 99-Integrated-Stage-Capstone/
-│   │   ├── 01-enterprise-batch-and-streaming-lakehouse-platform.md
-│   │   ├── 02-self-service-data-product-onboarding-and-dataops-release.md
-│   │   ├── 03-platform-reliability-security-cost-and-disaster-recovery-drill.md
-│   │   ├── 04-one-primary-cloud-or-managed-platform-deployment-and-teardown.md
-│   │   ├── README.md
-│   │   ├── acceptance-criteria-and-evidence-manifest.md
-│   │   ├── architecture-and-decision-log.md
-│   │   ├── prerequisite-remediation-and-retest.md
-│   │   ├── runbook-and-recovery-drill.md
-│   │   └── security-privacy-and-cost-review.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Data-Platform-Architecture-and-Data-Products.md
+│   │   ├── 16-Self-Service-Data-Platform-Engineering/
+│   │   │   ├── 01-platform-as-product-user-journeys-and-golden-paths.md
+│   │   │   ├── 02-control-plane-vs-data-plane-and-resource-lifecycle.md
+│   │   │   ├── 03-declarative-pipeline-specs-schema-validation-and-plan-generation.md
+│   │   │   ├── 04-connector-registry-dataset-registry-and-template-catalog.md
+│   │   │   ├── 05-self-service-provisioning-with-reviewed-iac-and-service-accounts.md
+│   │   │   ├── 06-tenant-onboarding-rbac-quotas-isolation-and-offboarding.md
+│   │   │   ├── 07-policy-as-code-admission-checks-and-approved-exception-workflow.md
+│   │   │   ├── 08-workflow-registry-deployment-promotion-and-versioned-contracts.md
+│   │   │   ├── 09-developer-portal-catalog-discovery-and-consumer-onboarding.md
+│   │   │   ├── 10-platform-api-and-cli-with-dry-run-idempotency-and-audit-events.md
+│   │   │   ├── 11-metadata-event-bus-and-reconciliation-of-desired-vs-actual-state.md
+│   │   │   ├── 12-usage-metering-chargeback-showback-and-platform-slo.md
+│   │   │   ├── 13-platform-adoption-metrics-and-operating-model.md
+│   │   │   ├── Projects/
+│   │   │   │   ├── 01-build-a-metadata-driven-self-service-pipeline-control-plane.md
+│   │   │   │   └── project-acceptance-criteria.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   └── practice-questions.md
+│   │   └── 99-Integrated-Stage-Capstone/
+│   │       ├── 01-enterprise-batch-and-streaming-lakehouse-platform.md
+│   │       ├── 02-self-service-data-product-onboarding-and-dataops-release.md
+│   │       ├── 03-platform-reliability-security-cost-and-disaster-recovery-drill.md
+│   │       ├── 04-one-primary-cloud-or-managed-platform-deployment-and-teardown.md
+│   │       ├── README.md
+│   │       ├── acceptance-criteria-and-evidence-manifest.md
+│   │       ├── architecture-and-decision-log.md
+│   │       ├── prerequisite-remediation-and-retest.md
+│   │       ├── runbook-and-recovery-drill.md
+│   │       └── security-privacy-and-cost-review.md
+│   ├── Category 7 — Cloud and Commercial Data Platform Specializations/
+│   │   ├── 18-AWS-Data-Engineering-Deep-Dive/
+│   │   │   ├── 01-aws-data-services-landscape-and-reference-architectures.md
+│   │   │   ├── 02-s3-tables-access-points-and-batch-operations.md
+│   │   │   ├── 03-glue-data-catalog-crawlers-and-schema-management.md
+│   │   │   ├── 04-glue-etl-jobs-and-glue-data-quality.md
+│   │   │   ├── 05-athena-advanced-partition-projection-ctas-and-iceberg.md
+│   │   │   ├── 06-lake-formation-permissions-and-governance.md
+│   │   │   ├── 07-redshift-deep-dive-serverless-spectrum-and-data-sharing.md
+│   │   │   ├── 08-kinesis-data-streams-firehose-and-msk.md
+│   │   │   ├── 09-emr-on-ec2-eks-and-serverless.md
+│   │   │   ├── 10-step-functions-eventbridge-and-mwaa-orchestration.md
+│   │   │   ├── 11-dms-and-zero-etl-integrations.md
+│   │   │   ├── 12-cloudwatch-cloudtrail-and-cost-explorer-for-data.md
+│   │   │   ├── 13-kms-vpc-endpoints-and-private-networking-for-data.md
+│   │   │   ├── 14-sagemaker-unified-studio-and-datazone-overview.md
+│   │   │   ├── 15-aws-budget-guardrails-iam-sandbox-and-verified-teardown.md
+│   │   │   ├── README.md
+│   │   │   ├── interview-practice.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-AWS-Data-Engineering-Deep-Dive.md
+│   │   ├── 19-Databricks-Lakehouse-Platform-Deep-Dive/
+│   │   │   ├── 01-databricks-architecture-workspaces-and-planes.md
+│   │   │   ├── 02-compute-clusters-serverless-and-sql-warehouses.md
+│   │   │   ├── 03-notebooks-git-folders-and-project-structure.md
+│   │   │   ├── 04-unity-catalog-deep-dive-volumes-locations-and-permissions.md
+│   │   │   ├── 05-auto-loader-and-incremental-file-ingestion.md
+│   │   │   ├── 06-lakeflow-connect-managed-ingestion.md
+│   │   │   ├── 07-lakeflow-declarative-pipelines-and-expectations.md
+│   │   │   ├── 08-lakeflow-jobs-orchestration.md
+│   │   │   ├── 09-photon-performance-and-predictive-optimization.md
+│   │   │   ├── 10-databricks-sql-ai-bi-dashboards-and-genie.md
+│   │   │   ├── 11-delta-sharing-and-marketplace.md
+│   │   │   ├── 12-databricks-asset-bundles-and-ci-cd.md
+│   │   │   ├── 13-cost-management-and-system-tables.md
+│   │   │   ├── 14-mlflow-and-feature-engineering-handoff.md
+│   │   │   ├── 15-declarative-automation-bundles-former-asset-bundles-version-aware-deployment.md
+│   │   │   ├── 16-lakeflow-feature-availability-and-workspace-cost-guardrails.md
+│   │   │   ├── README.md
+│   │   │   ├── interview-practice.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Databricks-Lakehouse-Platform-Deep-Dive.md
+│   │   ├── 20-Snowflake-Deep-Dive/
+│   │   │   ├── 01-snowflake-architecture-storage-compute-and-services.md
+│   │   │   ├── 02-virtual-warehouses-sizing-and-scaling.md
+│   │   │   ├── 03-micro-partitions-clustering-and-pruning.md
+│   │   │   ├── 04-stages-copy-into-and-snowpipe.md
+│   │   │   ├── 05-streams-tasks-and-dynamic-tables.md
+│   │   │   ├── 06-snowpark-python-and-udfs.md
+│   │   │   ├── 07-time-travel-cloning-and-zero-copy.md
+│   │   │   ├── 08-rbac-masking-policies-and-row-access.md
+│   │   │   ├── 09-data-sharing-and-marketplace.md
+│   │   │   ├── 10-cost-monitoring-and-resource-monitors.md
+│   │   │   ├── 11-snowflake-budgets-vs-resource-monitors-and-serverless-spend.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Snowflake-Deep-Dive.md
+│   │   ├── 21-Google-Cloud-BigQuery-and-GCP-Data-Engineering/
+│   │   │   ├── 01-gcp-data-services-landscape.md
+│   │   │   ├── 02-bigquery-architecture-slots-and-storage.md
+│   │   │   ├── 03-partitioning-clustering-and-query-cost-control.md
+│   │   │   ├── 04-bigquery-loading-streaming-and-external-tables.md
+│   │   │   ├── 05-bigquery-ml-and-scheduled-queries.md
+│   │   │   ├── 06-pubsub-and-dataflow-apache-beam.md
+│   │   │   ├── 07-dataproc-and-dataproc-serverless.md
+│   │   │   ├── 08-cloud-composer-and-workflows.md
+│   │   │   ├── 09-dataplex-iam-and-governance.md
+│   │   │   ├── 10-bigquery-job-cost-estimation-max-bytes-billed-and-quotas.md
+│   │   │   ├── README.md
+│   │   │   ├── practice-lab-and-acceptance-evidence.md
+│   │   │   ├── practice-questions.md
+│   │   │   └── roadmap-Google-Cloud-BigQuery-and-GCP-Data-Engineering.md
+│   │   └── 22-Azure-Data-Engineering-and-Microsoft-Fabric/
+│   │       ├── 01-azure-data-services-landscape.md
+│   │       ├── 02-adls-gen2-and-blob-storage.md
+│   │       ├── 03-azure-data-factory-pipelines-and-mapping-data-flows.md
+│   │       ├── 04-synapse-analytics-dedicated-and-serverless-pools.md
+│   │       ├── 05-event-hubs-and-stream-analytics.md
+│   │       ├── 06-microsoft-fabric-lakehouse-and-onelake.md
+│   │       ├── 07-azure-databricks-integration.md
+│   │       ├── 08-entra-id-rbac-and-key-vault.md
+│   │       ├── 09-purview-governance-and-lineage.md
+│   │       ├── 10-fabric-capacity-and-workspace-guardrails-and-service-lifecycle.md
+│   │       ├── README.md
+│   │       ├── practice-lab-and-acceptance-evidence.md
+│   │       ├── practice-questions.md
+│   │       └── roadmap-Azure-Data-Engineering-and-Microsoft-Fabric.md
 │   └── README.md
 ├── 03-Stage-2C-Data-Architecture-and-ML-AI-Data-Engineering/
 │   ├── 00-Stage-Overview-and-Completion-Gates/
