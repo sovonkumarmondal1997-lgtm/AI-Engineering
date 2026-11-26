@@ -4,358 +4,366 @@
 05-Machine Learning Foundation/
 ├── 01-Machine_Learning_Mathematics/
 │   ├── 01-Basic Mathematics Prerequisite/
-│   │   ├── 00-Prerequisite-Overview/
-│   │   │   ├── PROMPT-Prerequisite-Overview.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-prerequisite-math-workbook-and-readiness-check.md
+│   │   ├── Category 1 — Prerequisite Orientation and Readiness/
+│   │   │   └── 00-Prerequisite-Overview/
+│   │   │       ├── PROMPT-Prerequisite-Overview.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-prerequisite-math-workbook-and-readiness-check.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── stage-capstone-acceptance-and-evidence.md
+│   │   │       ├── README.md
+│   │   │       ├── core-conditional-elective-and-revisit-matrix.md
+│   │   │       ├── how-4a-connects-to-4b-and-4c.md
+│   │   │       ├── learning-plan.md
+│   │   │       ├── ordered-prerequisites-and-dependency-map.md
+│   │   │       ├── readiness-checklist-and-self-assessment.md
+│   │   │       ├── source-and-chapter-register.md
+│   │   │       └── stage-exit-assessment-and-remediation.md
+│   │   ├── Category 2 — Arithmetic and Mathematical Literacy/
+│   │   │   ├── 01-Number-Systems-and-Arithmetic-Essentials/
+│   │   │   │   ├── 01-number-types-and-the-number-line.md
+│   │   │   │   ├── 02-whole-number-and-integer-arithmetic-four-operations-and-division-by-zero.md
+│   │   │   │   ├── 03-sets-set-notation-and-venn-diagrams.md
+│   │   │   │   ├── 04-set-union-intersection-complement-and-subsets.md
+│   │   │   │   ├── 05-negative-numbers-and-absolute-value.md
+│   │   │   │   ├── 06-place-value-decimals-and-rounding.md
+│   │   │   │   ├── 07-order-of-operations.md
+│   │   │   │   ├── 08-factors-multiples-primes-and-gcd-lcm-essentials.md
+│   │   │   │   ├── 09-estimation-mental-math-and-sanity-checks.md
+│   │   │   │   ├── 10-units-conversions-and-dimensional-consistency.md
+│   │   │   │   ├── PROMPT-Number-Systems-and-Arithmetic-Essentials.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-number-system-explorer-in-python.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── stage-capstone-acceptance-and-evidence.md
-│   │   │   ├── README.md
-│   │   │   ├── core-conditional-elective-and-revisit-matrix.md
-│   │   │   ├── how-4a-connects-to-4b-and-4c.md
-│   │   │   ├── learning-plan.md
-│   │   │   ├── ordered-prerequisites-and-dependency-map.md
-│   │   │   ├── readiness-checklist-and-self-assessment.md
-│   │   │   ├── source-and-chapter-register.md
-│   │   │   └── stage-exit-assessment-and-remediation.md
-│   │   ├── 01-Number-Systems-and-Arithmetic-Essentials/
-│   │   │   ├── 01-number-types-and-the-number-line.md
-│   │   │   ├── 02-whole-number-and-integer-arithmetic-four-operations-and-division-by-zero.md
-│   │   │   ├── 03-sets-set-notation-and-venn-diagrams.md
-│   │   │   ├── 04-set-union-intersection-complement-and-subsets.md
-│   │   │   ├── 05-negative-numbers-and-absolute-value.md
-│   │   │   ├── 06-place-value-decimals-and-rounding.md
-│   │   │   ├── 07-order-of-operations.md
-│   │   │   ├── 08-factors-multiples-primes-and-gcd-lcm-essentials.md
-│   │   │   ├── 09-estimation-mental-math-and-sanity-checks.md
-│   │   │   ├── 10-units-conversions-and-dimensional-consistency.md
-│   │   │   ├── PROMPT-Number-Systems-and-Arithmetic-Essentials.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-number-system-explorer-in-python.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 02-Fractions-Ratios-and-Percentages/
+│   │   │   │   ├── 01-fractions-meaning-equivalence-and-simplifying.md
+│   │   │   │   ├── 02-comparing-and-ordering-fractions.md
+│   │   │   │   ├── 03-fraction-arithmetic.md
+│   │   │   │   ├── 04-decimal-arithmetic-and-conversion-with-repeating-decimals.md
+│   │   │   │   ├── 05-converting-between-fractions-decimals-and-percentages.md
+│   │   │   │   ├── 06-ratios-simplifying-and-equivalent-ratios.md
+│   │   │   │   ├── 07-rates-and-unit-rates.md
+│   │   │   │   ├── 08-direct-and-inverse-proportion.md
+│   │   │   │   ├── 09-percentages-of-quantities-increase-decrease-and-reverse.md
+│   │   │   │   ├── 10-percentage-points-versus-percentage-change.md
+│   │   │   │   ├── 11-weighted-averages.md
+│   │   │   │   ├── PROMPT-Fractions-Ratios-and-Percentages.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-percentage-and-ratio-calculator.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 02-Fractions-Ratios-and-Percentages/
-│   │   │   ├── 01-fractions-meaning-equivalence-and-simplifying.md
-│   │   │   ├── 02-comparing-and-ordering-fractions.md
-│   │   │   ├── 03-fraction-arithmetic.md
-│   │   │   ├── 04-decimal-arithmetic-and-conversion-with-repeating-decimals.md
-│   │   │   ├── 05-converting-between-fractions-decimals-and-percentages.md
-│   │   │   ├── 06-ratios-simplifying-and-equivalent-ratios.md
-│   │   │   ├── 07-rates-and-unit-rates.md
-│   │   │   ├── 08-direct-and-inverse-proportion.md
-│   │   │   ├── 09-percentages-of-quantities-increase-decrease-and-reverse.md
-│   │   │   ├── 10-percentage-points-versus-percentage-change.md
-│   │   │   ├── 11-weighted-averages.md
-│   │   │   ├── PROMPT-Fractions-Ratios-and-Percentages.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-percentage-and-ratio-calculator.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   └── 03-Mathematical-Notation-Reasoning-and-Math-in-Code/
+│   │   │       ├── 01-symbols-for-equality-approximation-and-inequality.md
+│   │   │       ├── 02-greek-letters-in-mathematics.md
+│   │   │       ├── 03-subscripts-superscripts-and-indices.md
+│   │   │       ├── 04-reading-formulas-left-to-right-assumptions-and-conditions.md
+│   │   │       ├── 05-basic-logic-if-then-counterexamples-and-necessary-vs-sufficient.md
+│   │   │       ├── 06-quantifiers-for-all-there-exists-and-direct-proof-intuition.md
+│   │   │       ├── 07-problem-solving-strategy-and-verifying-answers.md
+│   │   │       ├── 08-reading-research-style-mathematics.md
+│   │   │       ├── 09-translating-formulas-into-python-and-numpy.md
+│   │   │       ├── PROMPT-Mathematical-Notation-Reasoning-and-Math-in-Code.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-formula-to-python-translation-workbook.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 3 — Algebra, Functions and Mathematical Modeling/
+│   │   │   ├── 04-Exponents-Roots-and-Growth/
+│   │   │   │   ├── 01-powers-bases-exponents-squares-and-cubes.md
+│   │   │   │   ├── 02-exponent-laws.md
+│   │   │   │   ├── 03-zero-and-negative-exponents.md
+│   │   │   │   ├── 04-fractional-exponents-roots-and-radicals.md
+│   │   │   │   ├── 05-scientific-notation-and-orders-of-magnitude.md
+│   │   │   │   ├── 06-compound-growth-and-decay-linear-versus-exponential.md
+│   │   │   │   ├── 07-the-constant-e-and-continuous-growth.md
+│   │   │   │   ├── 08-powers-of-two-and-binary-scale.md
+│   │   │   │   ├── PROMPT-Exponents-Roots-and-Growth.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-exponential-growth-and-scale-visualizer.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 03-Mathematical-Notation-Reasoning-and-Math-in-Code/
-│   │   │   ├── 01-symbols-for-equality-approximation-and-inequality.md
-│   │   │   ├── 02-greek-letters-in-mathematics.md
-│   │   │   ├── 03-subscripts-superscripts-and-indices.md
-│   │   │   ├── 04-reading-formulas-left-to-right-assumptions-and-conditions.md
-│   │   │   ├── 05-basic-logic-if-then-counterexamples-and-necessary-vs-sufficient.md
-│   │   │   ├── 06-quantifiers-for-all-there-exists-and-direct-proof-intuition.md
-│   │   │   ├── 07-problem-solving-strategy-and-verifying-answers.md
-│   │   │   ├── 08-reading-research-style-mathematics.md
-│   │   │   ├── 09-translating-formulas-into-python-and-numpy.md
-│   │   │   ├── PROMPT-Mathematical-Notation-Reasoning-and-Math-in-Code.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-formula-to-python-translation-workbook.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 05-Algebra-Foundations/
+│   │   │   │   ├── 01-variables-constants-coefficients-terms-and-expressions.md
+│   │   │   │   ├── 02-translating-words-into-expressions.md
+│   │   │   │   ├── 03-like-terms-simplifying-and-the-distributive-property.md
+│   │   │   │   ├── 04-expanding-brackets-and-algebraic-identities.md
+│   │   │   │   ├── 05-factorization-fundamentals.md
+│   │   │   │   ├── 06-substitution-and-evaluating-formulas.md
+│   │   │   │   ├── 07-rearranging-formulas.md
+│   │   │   │   ├── 08-algebraic-fractions.md
+│   │   │   │   ├── 09-polynomials-and-basic-terminology.md
+│   │   │   │   ├── 10-common-algebra-mistakes.md
+│   │   │   │   ├── PROMPT-Algebra-Foundations.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-symbolic-algebra-checker-with-sympy.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 04-Exponents-Roots-and-Growth/
-│   │   │   ├── 01-powers-bases-exponents-squares-and-cubes.md
-│   │   │   ├── 02-exponent-laws.md
-│   │   │   ├── 03-zero-and-negative-exponents.md
-│   │   │   ├── 04-fractional-exponents-roots-and-radicals.md
-│   │   │   ├── 05-scientific-notation-and-orders-of-magnitude.md
-│   │   │   ├── 06-compound-growth-and-decay-linear-versus-exponential.md
-│   │   │   ├── 07-the-constant-e-and-continuous-growth.md
-│   │   │   ├── 08-powers-of-two-and-binary-scale.md
-│   │   │   ├── PROMPT-Exponents-Roots-and-Growth.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-exponential-growth-and-scale-visualizer.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 06-Equations-Inequalities-and-Systems/
+│   │   │   │   ├── 01-equations-and-the-balance-principle.md
+│   │   │   │   ├── 02-solving-linear-equations.md
+│   │   │   │   ├── 03-linear-equations-with-brackets-fractions-and-variables-on-both-sides.md
+│   │   │   │   ├── 04-translating-word-problems-into-equations.md
+│   │   │   │   ├── 05-factoring-trinomials-and-solving-quadratics-by-factoring.md
+│   │   │   │   ├── 06-completing-the-square.md
+│   │   │   │   ├── 07-the-quadratic-formula-and-the-discriminant.md
+│   │   │   │   ├── 08-solving-linear-inequalities.md
+│   │   │   │   ├── 09-compound-inequalities-solution-sets-and-interval-notation.md
+│   │   │   │   ├── 10-absolute-value-equations-and-inequalities.md
+│   │   │   │   ├── 11-systems-of-linear-equations-by-substitution.md
+│   │   │   │   ├── 12-systems-of-linear-equations-by-elimination.md
+│   │   │   │   ├── 13-special-cases-no-solution-and-infinitely-many-solutions.md
+│   │   │   │   ├── 14-three-variable-systems-and-the-bridge-to-matrices.md
+│   │   │   │   ├── 15-checking-solutions-and-extraneous-results.md
+│   │   │   │   ├── PROMPT-Equations-Inequalities-and-Systems.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-equation-and-system-solver-toolkit.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 05-Algebra-Foundations/
-│   │   │   ├── 01-variables-constants-coefficients-terms-and-expressions.md
-│   │   │   ├── 02-translating-words-into-expressions.md
-│   │   │   ├── 03-like-terms-simplifying-and-the-distributive-property.md
-│   │   │   ├── 04-expanding-brackets-and-algebraic-identities.md
-│   │   │   ├── 05-factorization-fundamentals.md
-│   │   │   ├── 06-substitution-and-evaluating-formulas.md
-│   │   │   ├── 07-rearranging-formulas.md
-│   │   │   ├── 08-algebraic-fractions.md
-│   │   │   ├── 09-polynomials-and-basic-terminology.md
-│   │   │   ├── 10-common-algebra-mistakes.md
-│   │   │   ├── PROMPT-Algebra-Foundations.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-symbolic-algebra-checker-with-sympy.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 07-Functions-and-Graphs/
+│   │   │   │   ├── 01-cartesian-plane-plotting-and-reading-coordinates.md
+│   │   │   │   ├── 02-what-a-function-is-and-function-notation.md
+│   │   │   │   ├── 03-domain-and-range.md
+│   │   │   │   ├── 04-variables-parameters-and-independent-versus-dependent.md
+│   │   │   │   ├── 05-evaluating-and-piecewise-functions.md
+│   │   │   │   ├── 06-linear-functions-slope-intercepts-and-line-equations.md
+│   │   │   │   ├── 07-intersection-of-lines-and-the-geometry-of-linear-systems.md
+│   │   │   │   ├── 08-quadratic-functions-and-parabolas.md
+│   │   │   │   ├── 09-polynomial-functions-and-end-behavior.md
+│   │   │   │   ├── 10-rational-functions-restrictions-and-asymptote-intuition.md
+│   │   │   │   ├── 11-function-composition.md
+│   │   │   │   ├── 12-inverse-functions.md
+│   │   │   │   ├── 13-increasing-decreasing-extrema-and-curvature-intuition.md
+│   │   │   │   ├── 14-transformations-and-how-parameters-change-graphs.md
+│   │   │   │   ├── 15-reading-graph-scales-and-avoiding-misleading-charts.md
+│   │   │   │   ├── PROMPT-Functions-and-Graphs.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-function-domain-composition-and-graph-plotter.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 06-Equations-Inequalities-and-Systems/
-│   │   │   ├── 01-equations-and-the-balance-principle.md
-│   │   │   ├── 02-solving-linear-equations.md
-│   │   │   ├── 03-linear-equations-with-brackets-fractions-and-variables-on-both-sides.md
-│   │   │   ├── 04-translating-word-problems-into-equations.md
-│   │   │   ├── 05-factoring-trinomials-and-solving-quadratics-by-factoring.md
-│   │   │   ├── 06-completing-the-square.md
-│   │   │   ├── 07-the-quadratic-formula-and-the-discriminant.md
-│   │   │   ├── 08-solving-linear-inequalities.md
-│   │   │   ├── 09-compound-inequalities-solution-sets-and-interval-notation.md
-│   │   │   ├── 10-absolute-value-equations-and-inequalities.md
-│   │   │   ├── 11-systems-of-linear-equations-by-substitution.md
-│   │   │   ├── 12-systems-of-linear-equations-by-elimination.md
-│   │   │   ├── 13-special-cases-no-solution-and-infinitely-many-solutions.md
-│   │   │   ├── 14-three-variable-systems-and-the-bridge-to-matrices.md
-│   │   │   ├── 15-checking-solutions-and-extraneous-results.md
-│   │   │   ├── PROMPT-Equations-Inequalities-and-Systems.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-equation-and-system-solver-toolkit.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   └── 08-Logarithms/
+│   │   │       ├── 01-what-logarithms-mean-and-the-exponent-log-relationship.md
+│   │   │       ├── 02-common-and-natural-logarithms-and-evaluating-them.md
+│   │   │       ├── 03-logarithm-rules.md
+│   │   │       ├── 04-change-of-base.md
+│   │   │       ├── 05-solving-exponential-equations.md
+│   │   │       ├── 06-solving-logarithmic-equations.md
+│   │   │       ├── 07-logarithmic-scales.md
+│   │   │       ├── 08-why-logarithms-matter-in-machine-learning.md
+│   │   │       ├── 09-exponential-and-logarithmic-functions-and-graphs.md
+│   │   │       ├── 10-activation-shapes-sigmoid-tanh-and-relu.md
+│   │   │       ├── PROMPT-Logarithms.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-logarithm-scale-and-log-likelihood-demo.md
+│   │   │       │   ├── 02-function-plotter-and-activation-gallery.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 4 — Geometry, Trigonometry and Vector Foundations/
+│   │   │   ├── 09-Geometry-and-Trigonometry/
+│   │   │   │   ├── 01-points-lines-angles-parallel-and-perpendicular.md
+│   │   │   │   ├── 02-triangles-and-the-pythagorean-theorem.md
+│   │   │   │   ├── 03-distance-midpoint-and-circles-in-the-plane.md
+│   │   │   │   ├── 04-degrees-and-radians.md
+│   │   │   │   ├── 05-right-triangle-trigonometry.md
+│   │   │   │   ├── 06-unit-circle-and-basic-trigonometric-identities.md
+│   │   │   │   ├── 07-periodic-functions-and-sine-cosine-graphs.md
+│   │   │   │   ├── 08-sine-cosine-phase-shift-frequency-and-amplitude.md
+│   │   │   │   ├── PROMPT-Geometry-and-Trigonometry.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-trigonometry-and-unit-circle-visualizer.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 07-Functions-and-Graphs/
-│   │   │   ├── 01-cartesian-plane-plotting-and-reading-coordinates.md
-│   │   │   ├── 02-what-a-function-is-and-function-notation.md
-│   │   │   ├── 03-domain-and-range.md
-│   │   │   ├── 04-variables-parameters-and-independent-versus-dependent.md
-│   │   │   ├── 05-evaluating-and-piecewise-functions.md
-│   │   │   ├── 06-linear-functions-slope-intercepts-and-line-equations.md
-│   │   │   ├── 07-intersection-of-lines-and-the-geometry-of-linear-systems.md
-│   │   │   ├── 08-quadratic-functions-and-parabolas.md
-│   │   │   ├── 09-polynomial-functions-and-end-behavior.md
-│   │   │   ├── 10-rational-functions-restrictions-and-asymptote-intuition.md
-│   │   │   ├── 11-function-composition.md
-│   │   │   ├── 12-inverse-functions.md
-│   │   │   ├── 13-increasing-decreasing-extrema-and-curvature-intuition.md
-│   │   │   ├── 14-transformations-and-how-parameters-change-graphs.md
-│   │   │   ├── 15-reading-graph-scales-and-avoiding-misleading-charts.md
-│   │   │   ├── PROMPT-Functions-and-Graphs.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-function-domain-composition-and-graph-plotter.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   └── 10-Vectors-as-Arrows-and-Data-Points/
+│   │   │       ├── 01-scalars-vectors-and-points-versus-vectors.md
+│   │   │       ├── 02-vector-addition-subtraction-and-scaling-in-2d-and-3d.md
+│   │   │       ├── 03-vector-length-and-unit-vectors.md
+│   │   │       ├── 04-direction-angle-and-perpendicularity-intuition.md
+│   │   │       ├── 05-data-points-as-lists-of-numbers.md
+│   │   │       ├── PROMPT-Vectors-as-Arrows-and-Data-Points.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-vector-arrows-and-angle-explorer.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 5 — Sequences, Series and Discrete Mathematics/
+│   │   │   ├── 11-Sequences-Series-and-Summation/
+│   │   │   │   ├── 01-sequences-terms-indices-and-explicit-formulas.md
+│   │   │   │   ├── 02-arithmetic-sequences.md
+│   │   │   │   ├── 03-geometric-sequences.md
+│   │   │   │   ├── 04-recursive-definitions-and-recurrence-relations.md
+│   │   │   │   ├── 05-summation-and-product-notation.md
+│   │   │   │   ├── 06-finite-sums-and-series-formulas.md
+│   │   │   │   ├── 07-infinite-sequences-and-the-idea-of-convergence.md
+│   │   │   │   ├── 08-infinite-geometric-series.md
+│   │   │   │   ├── 09-finite-vs-infinite-sums-and-convergence-counterexamples.md
+│   │   │   │   ├── PROMPT-Sequences-Series-and-Summation.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-sequence-and-series-explorer.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 08-Logarithms/
-│   │   │   ├── 01-what-logarithms-mean-and-the-exponent-log-relationship.md
-│   │   │   ├── 02-common-and-natural-logarithms-and-evaluating-them.md
-│   │   │   ├── 03-logarithm-rules.md
-│   │   │   ├── 04-change-of-base.md
-│   │   │   ├── 05-solving-exponential-equations.md
-│   │   │   ├── 06-solving-logarithmic-equations.md
-│   │   │   ├── 07-logarithmic-scales.md
-│   │   │   ├── 08-why-logarithms-matter-in-machine-learning.md
-│   │   │   ├── 09-exponential-and-logarithmic-functions-and-graphs.md
-│   │   │   ├── 10-activation-shapes-sigmoid-tanh-and-relu.md
-│   │   │   ├── PROMPT-Logarithms.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-logarithm-scale-and-log-likelihood-demo.md
-│   │   │   │   ├── 02-function-plotter-and-activation-gallery.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   └── 12-Counting-and-Combinatorics/
+│   │   │       ├── 01-the-counting-principle.md
+│   │   │       ├── 02-factorials-and-permutations.md
+│   │   │       ├── 03-combinations-and-binomial-coefficients.md
+│   │   │       ├── 04-pascals-triangle-and-the-binomial-theorem.md
+│   │   │       ├── 05-inclusion-exclusion.md
+│   │   │       ├── 06-counting-with-restrictions-and-combinatorial-explosion.md
+│   │   │       ├── PROMPT-Counting-and-Combinatorics.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-counting-and-combinatorics-calculator.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 6 — Statistics and Probability Foundations/
+│   │   │   ├── 13-Data-Collection-Sampling-and-Statistical-Reasoning/
+│   │   │   │   ├── 01-observations-variables-measurement-scales-and-units.md
+│   │   │   │   ├── 02-populations-samples-parameters-and-statistics.md
+│   │   │   │   ├── 03-random-stratified-cluster-and-systematic-sampling-intuition.md
+│   │   │   │   ├── 04-selection-nonresponse-measurement-bias-and-representativeness.md
+│   │   │   │   ├── 05-observational-studies-vs-randomized-experiments-and-confounding.md
+│   │   │   │   ├── PROMPT-Data-Collection-Sampling-and-Statistical-Reasoning.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-sampling-bias-and-study-design-workbook.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 09-Geometry-and-Trigonometry/
-│   │   │   ├── 01-points-lines-angles-parallel-and-perpendicular.md
-│   │   │   ├── 02-triangles-and-the-pythagorean-theorem.md
-│   │   │   ├── 03-distance-midpoint-and-circles-in-the-plane.md
-│   │   │   ├── 04-degrees-and-radians.md
-│   │   │   ├── 05-right-triangle-trigonometry.md
-│   │   │   ├── 06-unit-circle-and-basic-trigonometric-identities.md
-│   │   │   ├── 07-periodic-functions-and-sine-cosine-graphs.md
-│   │   │   ├── 08-sine-cosine-phase-shift-frequency-and-amplitude.md
-│   │   │   ├── PROMPT-Geometry-and-Trigonometry.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-trigonometry-and-unit-circle-visualizer.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   ├── 14-Descriptive-Statistics-Basics/
+│   │   │   │   ├── 01-types-of-data.md
+│   │   │   │   ├── 02-frequency-tables-relative-frequencies-and-distribution-shapes.md
+│   │   │   │   ├── 03-mean-median-and-mode.md
+│   │   │   │   ├── 04-range-variance-and-standard-deviation-of-data.md
+│   │   │   │   ├── 05-sample-vs-population-variance-and-why-n-minus-one.md
+│   │   │   │   ├── 06-quartiles-percentiles-iqr-and-outliers.md
+│   │   │   │   ├── 07-histograms-box-plots-and-scatter-plots.md
+│   │   │   │   ├── 08-skewness-and-robust-summaries-intuition.md
+│   │   │   │   ├── 09-scatterplots-association-and-correlation-intuition.md
+│   │   │   │   ├── 10-z-scores-and-standardization.md
+│   │   │   │   ├── 11-population-sample-and-common-data-pitfalls.md
+│   │   │   │   ├── PROMPT-Descriptive-Statistics-Basics.md
+│   │   │   │   ├── Projects/
+│   │   │   │   │   ├── 01-descriptive-statistics-from-scratch.md
+│   │   │   │   │   ├── README.md
+│   │   │   │   │   └── project-acceptance-criteria.md
 │   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 10-Vectors-as-Arrows-and-Data-Points/
-│   │   │   ├── 01-scalars-vectors-and-points-versus-vectors.md
-│   │   │   ├── 02-vector-addition-subtraction-and-scaling-in-2d-and-3d.md
-│   │   │   ├── 03-vector-length-and-unit-vectors.md
-│   │   │   ├── 04-direction-angle-and-perpendicularity-intuition.md
-│   │   │   ├── 05-data-points-as-lists-of-numbers.md
-│   │   │   ├── PROMPT-Vectors-as-Arrows-and-Data-Points.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-vector-arrows-and-angle-explorer.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 11-Sequences-Series-and-Summation/
-│   │   │   ├── 01-sequences-terms-indices-and-explicit-formulas.md
-│   │   │   ├── 02-arithmetic-sequences.md
-│   │   │   ├── 03-geometric-sequences.md
-│   │   │   ├── 04-recursive-definitions-and-recurrence-relations.md
-│   │   │   ├── 05-summation-and-product-notation.md
-│   │   │   ├── 06-finite-sums-and-series-formulas.md
-│   │   │   ├── 07-infinite-sequences-and-the-idea-of-convergence.md
-│   │   │   ├── 08-infinite-geometric-series.md
-│   │   │   ├── 09-finite-vs-infinite-sums-and-convergence-counterexamples.md
-│   │   │   ├── PROMPT-Sequences-Series-and-Summation.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-sequence-and-series-explorer.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 12-Counting-and-Combinatorics/
-│   │   │   ├── 01-the-counting-principle.md
-│   │   │   ├── 02-factorials-and-permutations.md
-│   │   │   ├── 03-combinations-and-binomial-coefficients.md
-│   │   │   ├── 04-pascals-triangle-and-the-binomial-theorem.md
-│   │   │   ├── 05-inclusion-exclusion.md
-│   │   │   ├── 06-counting-with-restrictions-and-combinatorial-explosion.md
-│   │   │   ├── PROMPT-Counting-and-Combinatorics.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-counting-and-combinatorics-calculator.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 13-Data-Collection-Sampling-and-Statistical-Reasoning/
-│   │   │   ├── 01-observations-variables-measurement-scales-and-units.md
-│   │   │   ├── 02-populations-samples-parameters-and-statistics.md
-│   │   │   ├── 03-random-stratified-cluster-and-systematic-sampling-intuition.md
-│   │   │   ├── 04-selection-nonresponse-measurement-bias-and-representativeness.md
-│   │   │   ├── 05-observational-studies-vs-randomized-experiments-and-confounding.md
-│   │   │   ├── PROMPT-Data-Collection-Sampling-and-Statistical-Reasoning.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-sampling-bias-and-study-design-workbook.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 14-Descriptive-Statistics-Basics/
-│   │   │   ├── 01-types-of-data.md
-│   │   │   ├── 02-frequency-tables-relative-frequencies-and-distribution-shapes.md
-│   │   │   ├── 03-mean-median-and-mode.md
-│   │   │   ├── 04-range-variance-and-standard-deviation-of-data.md
-│   │   │   ├── 05-sample-vs-population-variance-and-why-n-minus-one.md
-│   │   │   ├── 06-quartiles-percentiles-iqr-and-outliers.md
-│   │   │   ├── 07-histograms-box-plots-and-scatter-plots.md
-│   │   │   ├── 08-skewness-and-robust-summaries-intuition.md
-│   │   │   ├── 09-scatterplots-association-and-correlation-intuition.md
-│   │   │   ├── 10-z-scores-and-standardization.md
-│   │   │   ├── 11-population-sample-and-common-data-pitfalls.md
-│   │   │   ├── PROMPT-Descriptive-Statistics-Basics.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-descriptive-statistics-from-scratch.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 15-Elementary-Probability-and-Randomness/
-│   │   │   ├── 01-random-experiments-outcomes-sample-spaces-and-events.md
-│   │   │   ├── 02-probability-as-long-run-frequency-and-model-based-probability.md
-│   │   │   ├── 03-complement-union-intersection-and-addition-rules.md
-│   │   │   ├── 04-conditional-probability-using-two-way-tables-and-tree-diagrams.md
-│   │   │   ├── 05-independence-vs-mutual-exclusivity-and-base-rates.md
-│   │   │   ├── 06-bayes-rule-with-natural-frequencies.md
-│   │   │   ├── 07-random-variables-and-expected-value-by-weighted-average.md
-│   │   │   ├── 08-empirical-simulation-and-sampling-variation-intuition.md
-│   │   │   ├── 09-sample-to-population-inference-uncertainty-and-confidence-interval-intuition.md
-│   │   │   ├── PROMPT-Elementary-Probability-and-Randomness.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-conditional-probability-and-bayes-simulation.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 16-Limits-and-Rates-of-Change-Bridge/
-│   │   │   ├── 01-average-rate-of-change-and-secant-lines.md
-│   │   │   ├── 02-instantaneous-rate-of-change-and-tangent-slope-intuition.md
-│   │   │   ├── 03-limits-of-functions-numerically-and-graphically.md
-│   │   │   ├── 04-limit-laws-and-continuity-intuition.md
-│   │   │   ├── 05-limits-at-infinity-and-asymptotes.md
-│   │   │   ├── 06-accumulation-and-area-under-a-curve-intuition.md
-│   │   │   ├── PROMPT-Limits-and-Rates-of-Change-Bridge.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-secant-to-tangent-limit-visualizer.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
-│   │   ├── 17-Complex-Numbers-Optional/
-│   │   │   ├── 01-imaginary-unit-and-complex-arithmetic.md
-│   │   │   ├── 02-complex-plane-modulus-and-conjugate.md
-│   │   │   ├── 03-polar-form-and-eulers-formula-introduction.md
-│   │   │   ├── PROMPT-Complex-Numbers-Optional.md
-│   │   │   ├── Projects/
-│   │   │   │   ├── 01-complex-plane-visualizer.md
-│   │   │   │   ├── README.md
-│   │   │   │   └── project-acceptance-criteria.md
-│   │   │   ├── README.md
-│   │   │   ├── guided-exercises-and-independent-verification.md
-│   │   │   ├── module-mastery-check-and-remediation.md
-│   │   │   ├── module-prerequisites-and-learning-objectives.md
-│   │   │   └── practice-questions.md
+│   │   │   │   ├── guided-exercises-and-independent-verification.md
+│   │   │   │   ├── module-mastery-check-and-remediation.md
+│   │   │   │   ├── module-prerequisites-and-learning-objectives.md
+│   │   │   │   └── practice-questions.md
+│   │   │   └── 15-Elementary-Probability-and-Randomness/
+│   │   │       ├── 01-random-experiments-outcomes-sample-spaces-and-events.md
+│   │   │       ├── 02-probability-as-long-run-frequency-and-model-based-probability.md
+│   │   │       ├── 03-complement-union-intersection-and-addition-rules.md
+│   │   │       ├── 04-conditional-probability-using-two-way-tables-and-tree-diagrams.md
+│   │   │       ├── 05-independence-vs-mutual-exclusivity-and-base-rates.md
+│   │   │       ├── 06-bayes-rule-with-natural-frequencies.md
+│   │   │       ├── 07-random-variables-and-expected-value-by-weighted-average.md
+│   │   │       ├── 08-empirical-simulation-and-sampling-variation-intuition.md
+│   │   │       ├── 09-sample-to-population-inference-uncertainty-and-confidence-interval-intuition.md
+│   │   │       ├── PROMPT-Elementary-Probability-and-Randomness.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-conditional-probability-and-bayes-simulation.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 7 — Pre-Calculus and Calculus Readiness/
+│   │   │   └── 16-Limits-and-Rates-of-Change-Bridge/
+│   │   │       ├── 01-average-rate-of-change-and-secant-lines.md
+│   │   │       ├── 02-instantaneous-rate-of-change-and-tangent-slope-intuition.md
+│   │   │       ├── 03-limits-of-functions-numerically-and-graphically.md
+│   │   │       ├── 04-limit-laws-and-continuity-intuition.md
+│   │   │       ├── 05-limits-at-infinity-and-asymptotes.md
+│   │   │       ├── 06-accumulation-and-area-under-a-curve-intuition.md
+│   │   │       ├── PROMPT-Limits-and-Rates-of-Change-Bridge.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-secant-to-tangent-limit-visualizer.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
+│   │   ├── Category 8 — Optional Mathematical Extensions/
+│   │   │   └── 17-Complex-Numbers-Optional/
+│   │   │       ├── 01-imaginary-unit-and-complex-arithmetic.md
+│   │   │       ├── 02-complex-plane-modulus-and-conjugate.md
+│   │   │       ├── 03-polar-form-and-eulers-formula-introduction.md
+│   │   │       ├── PROMPT-Complex-Numbers-Optional.md
+│   │   │       ├── Projects/
+│   │   │       │   ├── 01-complex-plane-visualizer.md
+│   │   │       │   ├── README.md
+│   │   │       │   └── project-acceptance-criteria.md
+│   │   │       ├── README.md
+│   │   │       ├── guided-exercises-and-independent-verification.md
+│   │   │       ├── module-mastery-check-and-remediation.md
+│   │   │       ├── module-prerequisites-and-learning-objectives.md
+│   │   │       └── practice-questions.md
 │   │   └── README.md
 │   ├── 02-Mathematics for Machine Learning/
 │   │   ├── 00-Stage-4-Overview/
@@ -2756,20 +2764,16 @@
 ├── 03-AI_Engineering_and_Solution_Architecture/
 │   └── 03-AI Product Engineering and Enterprise AI Solution Architecture/
 │       ├── 00-Shared_Standards_and_Templates/
+│       │   ├── README.md
 │       │   ├── architecture-decision-and-view-template.md
 │       │   ├── cost-capacity-and-slo-evidence-template.md
 │       │   ├── eval-dataset-and-release-gate-template.md
 │       │   ├── model-provider-and-data-rights-register-template.md
 │       │   ├── project-evidence-and-claims-rubric.md
-│       │   ├── README.md
 │       │   ├── release-rollback-and-incident-runbook-template.md
 │       │   ├── requirements-risk-control-test-traceability-template.md
 │       │   └── threat-model-and-residual-risk-template.md
 │       ├── 00-Stage-6-Overview/
-│       │   ├── Projects/
-│       │   │   ├── 01-ai-engineering-readiness-and-gap-baseline.md
-│       │   │   ├── README.md
-│       │   │   └── stage-bootstrap-acceptance-criteria.md
 │       │   ├── 01-stage-6-scope-and-boundaries.md
 │       │   ├── 02-prerequisite-map-to-stages-2d-2e-5a-5d-and-ml-specialization.md
 │       │   ├── 03-ai-product-and-solution-architecture-lifecycle.md
@@ -2781,15 +2785,13 @@
 │       │   ├── 09-progressive-case-study-and-artifact-reuse-plan.md
 │       │   ├── 10-stage-exit-assessment-and-remediation.md
 │       │   ├── 11-source-version-status-and-change-verification-policy.md
-│       │   ├── learning-plan.md
-│       │   └── README.md
-│       ├── 01-AI-Use-Case-Discovery-and-Problem-Suitability/
 │       │   ├── Projects/
-│       │   │   ├── 01-business-problem-to-ai-use-case-assessment.md
-│       │   │   ├── 02-workflow-vs-ml-vs-llm-vs-agent-decision-study.md
-│       │   │   ├── 03-no-ai-baseline-and-risk-screening-workbook.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
+│       │   │   ├── 01-ai-engineering-readiness-and-gap-baseline.md
+│       │   │   ├── README.md
+│       │   │   └── stage-bootstrap-acceptance-criteria.md
+│       │   ├── README.md
+│       │   └── learning-plan.md
+│       ├── 01-AI-Use-Case-Discovery-and-Problem-Suitability/
 │       │   ├── 01-business-problem-framing-and-outcome-definition.md
 │       │   ├── 02-stakeholder-interviews-and-user-workflow-discovery.md
 │       │   ├── 03-ai-suitability-and-deterministic-alternatives.md
@@ -2800,19 +2802,19 @@
 │       │   ├── 08-ai-product-hypotheses-and-validation.md
 │       │   ├── 09-task-boundaries-exception-paths-and-harm-severity.md
 │       │   ├── 10-data-rights-feasibility-and-no-ai-go-no-go-criteria.md
+│       │   ├── Projects/
+│       │   │   ├── 01-business-problem-to-ai-use-case-assessment.md
+│       │   │   ├── 02-workflow-vs-ml-vs-llm-vs-agent-decision-study.md
+│       │   │   ├── 03-no-ai-baseline-and-risk-screening-workbook.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Use-Case-Discovery-and-Problem-Suitability.md
 │       ├── 02-AI-Product-Requirements-and-Experience-Engineering/
-│       │   ├── Projects/
-│       │   │   ├── 01-ai-product-requirements-document.md
-│       │   │   ├── 02-human-agent-workflow-and-escalation-design.md
-│       │   │   ├── 03-requirement-to-acceptance-traceability-and-failure-flow.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-ai-product-requirements-and-acceptance-criteria.md
 │       │   ├── 02-user-journeys-and-human-agent-interaction.md
 │       │   ├── 03-human-in-the-loop-and-human-on-the-loop-design.md
@@ -2823,19 +2825,19 @@
 │       │   ├── 08-functional-requirements-to-testable-ai-contracts-and-traceability.md
 │       │   ├── 09-consent-disclosure-correction-and-human-override.md
 │       │   ├── 10-abstention-no-answer-and-unsupported-request-experience.md
+│       │   ├── Projects/
+│       │   │   ├── 01-ai-product-requirements-document.md
+│       │   │   ├── 02-human-agent-workflow-and-escalation-design.md
+│       │   │   ├── 03-requirement-to-acceptance-traceability-and-failure-flow.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Product-Requirements-and-Experience-Engineering.md
 │       ├── 03-AI-Product-Metrics-and-Business-Outcome-Measurement/
-│       │   ├── Projects/
-│       │   │   ├── 01-ai-product-metrics-tree-and-baseline.md
-│       │   │   ├── 02-cost-per-successful-business-outcome.md
-│       │   │   ├── 03-metric-contract-and-synthetic-outcome-baseline.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-north-star-metrics-for-ai-products.md
 │       │   ├── 02-quality-safety-latency-and-cost-metric-hierarchies.md
 │       │   ├── 03-task-success-resolution-and-completion-rate.md
@@ -2848,19 +2850,19 @@
 │       │   ├── 10-metric-contract-denominators-slices-and-missing-outcomes.md
 │       │   ├── 11-instrumentation-exposure-logging-and-experiment-validity.md
 │       │   ├── 12-quality-matched-outcome-and-cost-comparison.md
+│       │   ├── Projects/
+│       │   │   ├── 01-ai-product-metrics-tree-and-baseline.md
+│       │   │   ├── 02-cost-per-successful-business-outcome.md
+│       │   │   ├── 03-metric-contract-and-synthetic-outcome-baseline.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Product-Metrics-and-Business-Outcome-Measurement.md
 │       ├── 04-Enterprise-AI-Solution-Architecture-Foundations/
-│       │   ├── Projects/
-│       │   │   ├── 01-enterprise-ai-current-state-and-target-state-architecture.md
-│       │   │   ├── 02-ai-solution-context-container-and-deployment-views.md
-│       │   │   ├── 03-architecture-drivers-and-interface-contract-workshop.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-enterprise-ai-solution-architect-role-and-accountabilities.md
 │       │   ├── 02-business-capability-and-process-mapping-for-ai.md
 │       │   ├── 03-ai-solution-context-and-system-boundary-definition.md
@@ -2873,19 +2875,19 @@
 │       │   ├── 10-quality-attribute-scenarios-constraints-and-architecture-drivers.md
 │       │   ├── 11-dynamic-sequence-data-flow-and-control-plane-vs-data-plane-views.md
 │       │   ├── 12-interface-contracts-failure-domains-and-initial-capacity-envelope.md
+│       │   ├── Projects/
+│       │   │   ├── 01-enterprise-ai-current-state-and-target-state-architecture.md
+│       │   │   ├── 02-ai-solution-context-container-and-deployment-views.md
+│       │   │   ├── 03-architecture-drivers-and-interface-contract-workshop.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-Enterprise-AI-Solution-Architecture-Foundations.md
 │       ├── 05-AI-Solution-Security-Privacy-and-Governance-Architecture/
-│       │   ├── Projects/
-│       │   │   ├── 01-enterprise-ai-security-and-privacy-architecture.md
-│       │   │   ├── 02-ai-data-flow-trust-boundary-and-risk-register.md
-│       │   │   ├── 03-threat-model-and-negative-authorization-contract-tests.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-ai-solution-threat-model-and-trust-boundaries.md
 │       │   ├── 02-enterprise-identity-and-access-architecture-for-ai.md
 │       │   ├── 03-data-classification-residency-retention-and-deletion.md
@@ -2900,17 +2902,19 @@
 │       │   ├── 12-ai-system-inventory-risk-classification-control-owners-and-residual-risk.md
 │       │   ├── 13-model-data-license-provenance-and-policy-exceptions.md
 │       │   ├── 14-jurisdiction-applicability-and-legal-review-not-self-certification.md
+│       │   ├── Projects/
+│       │   │   ├── 01-enterprise-ai-security-and-privacy-architecture.md
+│       │   │   ├── 02-ai-data-flow-trust-boundary-and-risk-register.md
+│       │   │   ├── 03-threat-model-and-negative-authorization-contract-tests.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Solution-Security-Privacy-and-Governance-Architecture.md
 │       ├── 06-AI-Evaluation-Driven-Engineering-and-Release-Criteria/
-│       │   ├── Projects/
-│       │   │   ├── 01-provider-neutral-evaluation-harness-and-regression-gate.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-deterministic-tests-vs-probabilistic-ai-evaluation.md
 │       │   ├── 02-task-specific-eval-dataset-golden-cases-and-holdout-splits.md
 │       │   ├── 03-sampling-slices-edge-cases-adversarial-cases-and-severity.md
@@ -2919,19 +2923,17 @@
 │       │   ├── 06-repeat-runs-uncertainty-confidence-intervals-and-paired-comparison.md
 │       │   ├── 07-component-vs-end-to-end-evals-and-regression-thresholds.md
 │       │   ├── 08-offline-online-shadow-evaluation-and-release-blockers.md
+│       │   ├── Projects/
+│       │   │   ├── 01-provider-neutral-evaluation-harness-and-regression-gate.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Evaluation-Driven-Engineering-and-Release-Criteria.md
 │       ├── 07-Build-Buy-Integrate-and-Vendor-Selection/
-│       │   ├── Projects/
-│       │   │   ├── 01-build-buy-integrate-decision-record.md
-│       │   │   ├── 02-model-provider-and-platform-vendor-scorecard.md
-│       │   │   ├── 03-evidence-based-model-selection-and-exit-decision.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-build-buy-integrate-and-adopt-decision-framework.md
 │       │   ├── 02-hosted-api-vs-open-weight-vs-self-hosted-models.md
 │       │   ├── 03-agent-framework-runtime-and-platform-selection.md
@@ -2943,17 +2945,19 @@
 │       │   ├── 09-task-matched-model-bakeoff-and-evaluation-based-selection.md
 │       │   ├── 10-model-license-open-weight-vs-open-source-and-commercial-use.md
 │       │   ├── 11-service-lifecycle-version-deprecation-quota-and-region-validation.md
+│       │   ├── Projects/
+│       │   │   ├── 01-build-buy-integrate-decision-record.md
+│       │   │   ├── 02-model-provider-and-platform-vendor-scorecard.md
+│       │   │   ├── 03-evidence-based-model-selection-and-exit-decision.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-Build-Buy-Integrate-and-Vendor-Selection.md
 │       ├── 08-AI-Application-Engineering-and-Model-API-Contracts/
-│       │   ├── Projects/
-│       │   │   ├── 01-tested-model-adapter-and-structured-output-service.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-ai-application-runtime-request-lifecycle-and-provider-adapter.md
 │       │   ├── 02-predictive-model-vs-llm-api-contract-and-model-versioning.md
 │       │   ├── 03-messages-instructions-prompt-templates-and-context-window-budget.md
@@ -2964,17 +2968,17 @@
 │       │   ├── 08-prompt-model-config-versioning-and-test-fixtures.md
 │       │   ├── 09-streaming-cancellation-and-usage-metadata-introduction.md
 │       │   ├── 10-local-mock-provider-secrets-and-privacy-safe-instrumentation.md
+│       │   ├── Projects/
+│       │   │   ├── 01-tested-model-adapter-and-structured-output-service.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Application-Engineering-and-Model-API-Contracts.md
 │       ├── 09-Enterprise-Data-and-Integration-Contracts-for-AI/
-│       │   ├── Projects/
-│       │   │   ├── 01-mock-enterprise-system-contract-and-access-test.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-system-of-record-source-ownership-and-data-contracts.md
 │       │   ├── 02-identity-propagation-permission-aware-data-access-and-row-level-scope.md
 │       │   ├── 03-ingestion-vs-online-access-freshness-lineage-and-provenance.md
@@ -2982,17 +2986,17 @@
 │       │   ├── 05-read-vs-write-interfaces-idempotency-and-side-effect-ownership.md
 │       │   ├── 06-event-vs-request-integration-sync-async-and-reconciliation.md
 │       │   ├── 07-retention-deletion-propagation-and-audit-evidence.md
+│       │   ├── Projects/
+│       │   │   ├── 01-mock-enterprise-system-contract-and-access-test.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-Enterprise-Data-and-Integration-Contracts-for-AI.md
 │       ├── 10-Retrieval-Augmented-Generation-Application-Architecture/
-│       │   ├── Projects/
-│       │   │   ├── 01-permission-aware-local-rag-and-no-rag-baseline.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-when-to-use-rag-vs-long-context-vs-fine-tuning-vs-search.md
 │       │   ├── 02-document-ingestion-chunking-metadata-and-index-lifecycle.md
 │       │   ├── 03-lexical-dense-and-hybrid-retrieval-reranking-intuition.md
@@ -3001,17 +3005,17 @@
 │       │   ├── 06-retrieval-recall-ranking-groundedness-and-citation-verification.md
 │       │   ├── 07-no-evidence-conflicting-sources-stale-index-and-deletion-tests.md
 │       │   ├── 08-rag-latency-cost-and-architecture-tradeoffs.md
+│       │   ├── Projects/
+│       │   │   ├── 01-permission-aware-local-rag-and-no-rag-baseline.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-Retrieval-Augmented-Generation-Application-Architecture.md
 │       ├── 11-Agentic-Workflow-and-Tool-Orchestration-Architecture/
-│       │   ├── Projects/
-│       │   │   ├── 01-bounded-single-agent-and-deterministic-workflow-comparison.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-deterministic-workflow-vs-agent-loop-and-autonomy-boundaries.md
 │       │   ├── 02-tool-contracts-input-output-validation-and-policy-enforcement.md
 │       │   ├── 03-agent-state-memory-checkpointing-and-resume.md
@@ -3022,17 +3026,17 @@
 │       │   ├── 08-step-time-token-tool-budgets-cancellation-and-kill-switch.md
 │       │   ├── 09-trajectory-evals-tool-success-vs-business-success-and-replay.md
 │       │   ├── 10-multi-agent-when-needed-and-handoff-trust-boundaries.md
+│       │   ├── Projects/
+│       │   │   ├── 01-bounded-single-agent-and-deterministic-workflow-comparison.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-Agentic-Workflow-and-Tool-Orchestration-Architecture.md
 │       ├── 12-AI-Reference-Patterns-and-Platform-Composition/
-│       │   ├── Projects/
-│       │   │   ├── 01-reference-pattern-comparison-and-predictive-model-adapter.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-predictive-ml-batch-online-and-human-decision-support-patterns.md
 │       │   ├── 02-document-ai-extraction-validation-and-review-patterns.md
 │       │   ├── 03-search-rag-copilot-and-agent-product-composition.md
@@ -3040,19 +3044,17 @@
 │       │   ├── 05-custom-model-adaptation-vs-retrieval-vs-model-api-platform-patterns.md
 │       │   ├── 06-model-gateway-eval-control-plane-and-shared-platform-boundaries.md
 │       │   ├── 07-multi-tenant-vs-dedicated-deployment-isolation-and-tradeoffs.md
+│       │   ├── Projects/
+│       │   │   ├── 01-reference-pattern-comparison-and-predictive-model-adapter.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Reference-Patterns-and-Platform-Composition.md
 │       ├── 13-AI-Solution-TCO-Capacity-and-Commercial-Architecture/
-│       │   ├── Projects/
-│       │   │   ├── 01-ai-solution-tco-and-three-year-cost-model.md
-│       │   │   ├── 02-volume-sensitivity-and-provider-outage-scenarios.md
-│       │   │   ├── 03-quality-adjusted-cost-and-capacity-test.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-ai-solution-total-cost-of-ownership.md
 │       │   ├── 02-request-volume-token-and-inference-cost-forecasting.md
 │       │   ├── 03-gpu-capacity-and-hosted-provider-cost-comparison.md
@@ -3066,19 +3068,19 @@
 │       │   ├── 11-capacity-estimation-peak-concurrency-queueing-and-quota-headroom.md
 │       │   ├── 12-quality-constrained-routing-caching-and-cost-optimization.md
 │       │   ├── 13-budget-alerts-vs-hard-application-limits-and-spend-reconciliation.md
+│       │   ├── Projects/
+│       │   │   ├── 01-ai-solution-tco-and-three-year-cost-model.md
+│       │   │   ├── 02-volume-sensitivity-and-provider-outage-scenarios.md
+│       │   │   ├── 03-quality-adjusted-cost-and-capacity-test.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Solution-TCO-and-Commercial-Architecture.md
 │       ├── 14-AI-Solution-SLO-Continuity-and-Exit-Architecture/
-│       │   ├── Projects/
-│       │   │   ├── 01-ai-solution-slo-and-service-contract.md
-│       │   │   ├── 02-provider-failure-and-vendor-exit-exercise.md
-│       │   │   ├── 03-fault-injection-and-observed-recovery-drill.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-quality-latency-availability-and-cost-slos.md
 │       │   ├── 02-ai-quality-error-budgets-and-release-policy.md
 │       │   ├── 03-provider-outage-and-degraded-mode-architecture.md
@@ -3091,17 +3093,19 @@
 │       │   ├── 10-deadlines-bulkheads-backpressure-and-provider-fallback-equivalence.md
 │       │   ├── 11-backup-restore-drills-recovery-time-and-recovery-point-verification.md
 │       │   ├── 12-safety-stop-conditions-vs-error-budget-release-policy.md
+│       │   ├── Projects/
+│       │   │   ├── 01-ai-solution-slo-and-service-contract.md
+│       │   │   ├── 02-provider-failure-and-vendor-exit-exercise.md
+│       │   │   ├── 03-fault-injection-and-observed-recovery-drill.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Solution-SLO-Continuity-and-Exit-Architecture.md
 │       ├── 15-AI-Solution-Delivery-Release-and-Lifecycle-Integration/
-│       │   ├── Projects/
-│       │   │   ├── 01-local-release-gate-rollback-and-handoff-drill.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-poc-vs-pilot-vs-production-exit-criteria-and-evidence.md
 │       │   ├── 02-delivery-slices-risk-spikes-and-integration-dependency-plan.md
 │       │   ├── 03-versioned-code-model-prompt-index-tool-policy-and-eval-release-bundle.md
@@ -3111,19 +3115,17 @@
 │       │   ├── 07-incident-response-triage-human-escalation-and-postmortems.md
 │       │   ├── 08-feedback-loop-change-control-and-model-provider-upgrade-evaluation.md
 │       │   ├── 09-operational-handoff-support-training-and-decommissioning.md
+│       │   ├── Projects/
+│       │   │   ├── 01-local-release-gate-rollback-and-handoff-drill.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Solution-Delivery-Release-and-Lifecycle-Integration.md
 │       ├── 16-AI-Architecture-Reviews-and-Assurance/
-│       │   ├── Projects/
-│       │   │   ├── 01-enterprise-ai-architecture-review-pack.md
-│       │   │   ├── 02-architecture-risk-and-decision-defense.md
-│       │   │   ├── 03-evidence-based-review-and-remediation-register.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
 │       │   ├── 01-architecture-review-board-and-approval-workflow.md
 │       │   ├── 02-architecture-decision-records-for-ai-specific-trade-offs.md
 │       │   ├── 03-design-review-checklists-and-evidence-requirements.md
@@ -3134,19 +3136,26 @@
 │       │   ├── 08-requirement-risk-control-test-evidence-traceability.md
 │       │   ├── 09-review-findings-severity-waivers-owners-and-expiry.md
 │       │   ├── 10-production-readiness-signoff-and-evidence-vs-claims.md
+│       │   ├── Projects/
+│       │   │   ├── 01-enterprise-ai-architecture-review-pack.md
+│       │   │   ├── 02-architecture-risk-and-decision-defense.md
+│       │   │   ├── 03-evidence-based-review-and-remediation-register.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── guided-lab-and-independent-failure-test.md
 │       │   ├── module-mastery-check-and-remediation.md
 │       │   ├── module-prerequisites-and-learning-objectives.md
 │       │   ├── practice-questions.md
-│       │   ├── README.md
 │       │   └── roadmap-AI-Architecture-Reviews-and-Assurance.md
 │       ├── 17-AI-Product-and-Solution-Architecture-Capstone/
 │       │   ├── Projects/
 │       │   │   ├── 01-enterprise-ai-solution-architecture-capstone.md
 │       │   │   ├── 02-ai-product-outcome-and-experimentation-capstone.md
 │       │   │   ├── 03-integrated-ai-application-release-and-architecture-defense.md
-│       │   │   ├── project-acceptance-and-evidence.md
-│       │   │   └── README.md
+│       │   │   ├── README.md
+│       │   │   └── project-acceptance-and-evidence.md
+│       │   ├── README.md
 │       │   ├── architecture-and-integration-rubric.md
 │       │   ├── business-case-and-product-metrics-rubric.md
 │       │   ├── capstone-requirements.md
@@ -3157,7 +3166,6 @@
 │       │   ├── learning-plan.md
 │       │   ├── prerequisite-artifact-and-reuse-map.md
 │       │   ├── presentation-and-defense-rubric.md
-│       │   ├── README.md
 │       │   ├── security-governance-and-vendor-rubric.md
 │       │   ├── tco-slo-and-continuity-rubric.md
 │       │   └── technical-implementation-and-regression-rubric.md
