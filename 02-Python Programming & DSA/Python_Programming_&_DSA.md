@@ -13,7 +13,7 @@
 │   │   ├── project-readme-template.md
 │   │   ├── security-and-data-handling-checklist.md
 │   │   └── test-plan-and-edge-case-template.md
-│   ├── Category 1 — Programming and Computational Thinking Foundations/
+│   ├── C01-Programming and Computational Thinking Foundations/
 │   │   ├── 00-Stage-1-Overview/
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-personal-expense-ledger-cli/
@@ -389,7 +389,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Problem-Solving-Collections-and-Algorithmic-Habits.md
-│   ├── Category 2 — Practical Python and Data Processing/
+│   ├── C02-Practical Python and Data Processing/
 │   │   ├── 06-Exceptions-Validation-and-Resource-Management/
 │   │   │   ├── 01-exceptions-validation-and-useful-errors.md
 │   │   │   ├── 02-syntax-runtime-and-logic-errors-and-tracebacks.md
@@ -488,7 +488,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Data-Visualization-and-Notebook-Workflows.md
-│   ├── Category 3 — Object-Oriented and Advanced Python Programming/
+│   ├── C03-Object-Oriented and Advanced Python Programming/
 │   │   ├── 10-Object-Oriented-Programming-and-Data-Modelling/
 │   │   │   ├── 01-classes-and-objects-from-first-principles.md
 │   │   │   ├── 02-self-instance-methods-and-init-from-first-principles.md
@@ -566,7 +566,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Advanced-Python-Data-Model-and-Object-Design.md
-│   ├── Category 4 — Software Design, Architecture and Package Engineering/
+│   ├── C04-Software Design, Architecture and Package Engineering/
 │   │   ├── 08-Modules-Packages-Dependencies-and-Code-Quality/
 │   │   │   ├── 01-imports-modules-and-main.md
 │   │   │   ├── 02-absolute-relative-imports-module-search-path-and-circular-imports.md
@@ -652,7 +652,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Code-Reading-Refactoring-and-Code-Review.md
-│   ├── Category 5 — Software Quality, Security and Production Engineering/
+│   ├── C05-Software Quality, Security and Production Engineering/
 │   │   ├── 09-Testing-and-Systematic-Debugging/
 │   │   │   ├── 01-test-levels-unit-integration-and-end-to-end.md
 │   │   │   ├── 02-pytest-assertions-fixtures-and-parametrization.md
@@ -731,7 +731,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Advanced-Testing-and-Test-Architecture.md
-│   ├── Category 6 — Concurrency, Parallelism and Performance Engineering/
+│   ├── C06-Concurrency, Parallelism and Performance Engineering/
 │   │   ├── 19-Concurrency-Parallelism-and-Asynchronous-Python/
 │   │   │   ├── 01-concurrency-vocabulary.md
 │   │   │   ├── 02-io-bound-vs-cpu-bound-work-and-choosing-a-concurrency-model.md
@@ -775,7 +775,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Profiling-Memory-and-Runtime-Performance.md
-│   ├── Category 7 — Advanced Python Language and Runtime Engineering/
+│   ├── C07-Advanced Python Language and Runtime Engineering/
 │   │   ├── 24-Modern-Python-Language-Features-and-Version-Compatibility/
 │   │   │   ├── 01-f-string-internals-and-template-strings.md
 │   │   │   ├── 02-the-warnings-module-and-deprecations.md
@@ -848,7 +848,7 @@
 │   │   ├── readiness-rubric-and-remediation-template.md
 │   │   ├── role-specific-preparation-template.md
 │   │   └── spaced-repetition-and-error-log-template.md
-│   ├── Category 1 — Algorithmic Foundations and Problem-Solving/
+│   ├── C01-Algorithmic Foundations and Problem-Solving/
 │   │   ├── 00-Stage-3-Overview/
 │   │   │   ├── PROMPT-Stage-3-Overview.md
 │   │   │   ├── Projects/
@@ -945,7 +945,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── pattern-and-prerequisite-map.md
 │   │       └── practice-questions.md
-│   ├── Category 2 — Sequence, Search, Sorting and Range Patterns/
+│   ├── C02-Sequence, Search, Sorting and Range Patterns/
 │   │   ├── 04-Arrays-Strings-and-Hashing/
 │   │   │   ├── 01-arrays-and-dynamic-arrays.md
 │   │   │   ├── 02-strings-and-immutability.md
@@ -1119,7 +1119,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── pattern-and-prerequisite-map.md
 │   │       └── practice-questions.md
-│   ├── Category 3 — Abstract and Advanced Data Structures/
+│   ├── C03-Abstract and Advanced Data Structures/
 │   │   ├── 11-Linked-Lists-and-Pointer-Manipulation/
 │   │   │   ├── 01-singly-and-doubly-linked-lists.md
 │   │   │   ├── 02-node-references-and-singly-doubly-circular-list-operations.md
@@ -1272,7 +1272,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── pattern-and-prerequisite-map.md
 │   │       └── practice-questions.md
-│   ├── Category 4 — Graph Algorithms and Network Optimization/
+│   ├── C04-Graph Algorithms and Network Optimization/
 │   │   ├── 18-Graphs-BFS-DFS-Union-Find-and-Core-Shortest-Paths/
 │   │   │   ├── 01-graph-representations.md
 │   │   │   ├── 02-directed-vs-undirected-and-weighted-vs-unweighted-graphs.md
@@ -1339,7 +1339,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── pattern-and-prerequisite-map.md
 │   │       └── practice-questions.md
-│   ├── Category 5 — Algorithm Design Paradigms and Optimization/
+│   ├── C05-Algorithm Design Paradigms and Optimization/
 │   │   ├── 09-Recursion-and-Divide-and-Conquer/
 │   │   │   ├── 01-recursion-and-the-call-stack.md
 │   │   │   ├── 02-recursion-trees-and-recursive-complexity.md
@@ -1486,7 +1486,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── pattern-and-prerequisite-map.md
 │   │       └── practice-questions.md
-│   ├── Category 6 — Specialized Mathematical, Bitwise and String Algorithms/
+│   ├── C06-Specialized Mathematical, Bitwise and String Algorithms/
 │   │   ├── 22-Bit-Manipulation-and-Bitwise-Algorithms/
 │   │   │   ├── 01-binary-representation-and-bitwise-operators.md
 │   │   │   ├── 02-bit-masks-and-bit-flags.md
@@ -1555,7 +1555,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── pattern-and-prerequisite-map.md
 │   │       └── practice-questions.md
-│   ├── Category 7 — Applied DSA for Data, Systems and AI Engineering/
+│   ├── C07-Applied DSA for Data, Systems and AI Engineering/
 │   │   ├── 29-Probabilistic-Streaming-and-Advanced-Data-Structures/
 │   │   │   ├── 01-why-approximate-data-structures-exist.md
 │   │   │   ├── 02-bloom-filter-and-counting-bloom-filter.md
@@ -1655,7 +1655,7 @@
 │   │       ├── completion-gate.md
 │   │       ├── pattern-and-prerequisite-map.md
 │   │       └── practice-questions.md
-│   ├── Category 8 — Interview Preparation, Practice and Integrated Capstones/
+│   ├── C08-Interview Preparation, Practice and Integrated Capstones/
 │   │   ├── 33-Interview-Pattern-Recognition-and-Constraint-Driven-Selection/
 │   │   │   ├── 01-pattern-recognition-and-problem-classification.md
 │   │   │   ├── 02-pattern-recognition-drills.md
