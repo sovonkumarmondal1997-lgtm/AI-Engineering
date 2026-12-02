@@ -531,59 +531,70 @@
 │   └── README.md
 ├── 02-Linux_Fundamentals/
 │   ├── 00-Stage-1-Overview/
-│   │   ├── README.md
-│   │   ├── command-reference-and-installation-matrix.md
-│   │   ├── learning-plan.md
-│   │   ├── official-linux-reference-and-documentation-register.md
-│   │   ├── prerequisites-and-linux-lab-setup.md
-│   │   ├── progress-tracker-and-mastery-gates.md
-│   │   ├── role-wise-linux-skill-map.md
-│   │   ├── safe-command-execution-policy.md
-│   │   └── stage-0-to-stage-1-transition.md
+│   │   ├── SC01-Learning-Planning-Prerequisites-and-Stage-Transition/
+│   │   │   ├── learning-plan.md
+│   │   │   ├── prerequisites-and-linux-lab-setup.md
+│   │   │   └── stage-0-to-stage-1-transition.md
+│   │   ├── SC02-Command-References-and-Safe-Execution/
+│   │   │   ├── command-reference-and-installation-matrix.md
+│   │   │   ├── official-linux-reference-and-documentation-register.md
+│   │   │   └── safe-command-execution-policy.md
+│   │   ├── SC03-Progress-Mastery-and-Role-Readiness/
+│   │   │   ├── progress-tracker-and-mastery-gates.md
+│   │   │   └── role-wise-linux-skill-map.md
+│   │   └── README.md
 │   ├── 01-Linux-Fundamentals-and-Command-Line/
-│   │   ├── 01-linux-distributions-kernel-user-space-and-shell.md
-│   │   ├── 02-linux-lab-setup-ubuntu-vm-wsl-and-safe-sandbox.md
-│   │   ├── 03-terminal-shell-console-and-tty.md
-│   │   ├── 04-command-syntax-options-arguments-and-exit-status.md
-│   │   ├── 05-help-man-info-apropos-whatis-and-command-help.md
-│   │   ├── 06-whoami-id-hostname-uname-and-os-release.md
-│   │   ├── 07-pwd-ls-cd-and-directory-navigation.md
-│   │   ├── 08-absolute-relative-paths-dot-dot-and-home.md
-│   │   ├── 09-mkdir-rmdir-touch-and-mktemp.md
-│   │   ├── 10-cp-mv-ln-and-safe-rm.md
-│   │   ├── 11-cat-tac-less-more-head-and-tail.md
-│   │   ├── 12-file-stat-readlink-and-realpath.md
-│   │   ├── 13-which-type-command-whereis-and-path.md
-│   │   ├── 14-shell-expansion-globbing-and-hidden-files.md
-│   │   ├── 15-single-double-quotes-escaping-and-whitespace.md
-│   │   ├── 16-stdin-stdout-stderr-and-file-descriptors.md
-│   │   ├── 17-redirection-append-here-documents-and-here-strings.md
-│   │   ├── 18-pipes-tee-and-command-composition.md
-│   │   ├── 19-exit-status-and-command-chaining-and-or-semicolon.md
-│   │   ├── 20-shell-variables-export-env-printenv-and-unset.md
-│   │   ├── 21-path-home-shell-and-locale-configuration.md
-│   │   ├── 22-bash-startup-files-profile-bashrc-and-login-shells.md
-│   │   ├── 23-history-reverse-search-tab-completion-and-aliases.md
-│   │   ├── 24-command-substitution-and-arithmetic-expansion.md
-│   │   ├── 25-jobs-bg-fg-nohup-disown-and-terminal-sessions.md
-│   │   ├── 26-screen-and-tmux-session-management.md
-│   │   ├── 27-date-cal-timezones-and-timestamps.md
-│   │   ├── 28-printf-echo-read-and-terminal-input.md
-│   │   ├── 29-clear-reset-stty-and-terminal-recovery.md
-│   │   ├── 30-bash-scripts-shebang-execution-and-arguments.md
-│   │   ├── 31-bash-parameters-positional-arguments-and-shift.md
-│   │   ├── 32-bash-test-brackets-comparisons-and-exit-codes.md
-│   │   ├── 33-bash-if-elif-else-and-case.md
-│   │   ├── 34-bash-for-while-until-and-loop-control.md
-│   │   ├── 35-bash-functions-local-variables-and-return-status.md
-│   │   ├── 36-bash-indexed-and-associative-arrays.md
-│   │   ├── 37-bash-getopts-and-script-help.md
-│   │   ├── 38-bash-set-options-pipefail-and-error-handling.md
-│   │   ├── 39-bash-trap-cleanup-and-temporary-files.md
-│   │   ├── 40-bash-debugging-bash-n-bash-x-and-shellcheck.md
-│   │   ├── 41-safe-shell-scripting-quoting-untrusted-input-and-no-eval.md
-│   │   ├── 42-portable-posix-shell-vs-bash-and-when-to-use-python.md
-│   │   ├── 43-terminal-text-editing-with-nano-and-vim.md
+│   │   ├── SC01-Linux-Architecture-Environment-and-Command-Basics/
+│   │   │   ├── 01-linux-distributions-kernel-user-space-and-shell.md
+│   │   │   ├── 02-linux-lab-setup-ubuntu-vm-wsl-and-safe-sandbox.md
+│   │   │   ├── 03-terminal-shell-console-and-tty.md
+│   │   │   ├── 04-command-syntax-options-arguments-and-exit-status.md
+│   │   │   ├── 05-help-man-info-apropos-whatis-and-command-help.md
+│   │   │   └── 06-whoami-id-hostname-uname-and-os-release.md
+│   │   ├── SC02-Filesystem-Navigation-and-Safe-File-Operations/
+│   │   │   ├── 07-pwd-ls-cd-and-directory-navigation.md
+│   │   │   ├── 08-absolute-relative-paths-dot-dot-and-home.md
+│   │   │   ├── 09-mkdir-rmdir-touch-and-mktemp.md
+│   │   │   ├── 10-cp-mv-ln-and-safe-rm.md
+│   │   │   ├── 11-cat-tac-less-more-head-and-tail.md
+│   │   │   └── 12-file-stat-readlink-and-realpath.md
+│   │   ├── SC03-Command-Resolution-Expansion-and-Quoting/
+│   │   │   ├── 13-which-type-command-whereis-and-path.md
+│   │   │   ├── 14-shell-expansion-globbing-and-hidden-files.md
+│   │   │   └── 15-single-double-quotes-escaping-and-whitespace.md
+│   │   ├── SC04-Standard-Streams-Redirection-Pipes-and-Command-Chaining/
+│   │   │   ├── 16-stdin-stdout-stderr-and-file-descriptors.md
+│   │   │   ├── 17-redirection-append-here-documents-and-here-strings.md
+│   │   │   ├── 18-pipes-tee-and-command-composition.md
+│   │   │   └── 19-exit-status-and-command-chaining-and-or-semicolon.md
+│   │   ├── SC05-Shell-Environment-Configuration-and-Productivity/
+│   │   │   ├── 20-shell-variables-export-env-printenv-and-unset.md
+│   │   │   ├── 21-path-home-shell-and-locale-configuration.md
+│   │   │   ├── 22-bash-startup-files-profile-bashrc-and-login-shells.md
+│   │   │   ├── 23-history-reverse-search-tab-completion-and-aliases.md
+│   │   │   └── 24-command-substitution-and-arithmetic-expansion.md
+│   │   ├── SC06-Job-Control-Terminal-Sessions-and-Interactive-Utilities/
+│   │   │   ├── 25-jobs-bg-fg-nohup-disown-and-terminal-sessions.md
+│   │   │   ├── 26-screen-and-tmux-session-management.md
+│   │   │   ├── 27-date-cal-timezones-and-timestamps.md
+│   │   │   ├── 28-printf-echo-read-and-terminal-input.md
+│   │   │   ├── 29-clear-reset-stty-and-terminal-recovery.md
+│   │   │   └── 43-terminal-text-editing-with-nano-and-vim.md
+│   │   ├── SC07-Bash-Scripting-Fundamentals-and-Control-Flow/
+│   │   │   ├── 30-bash-scripts-shebang-execution-and-arguments.md
+│   │   │   ├── 31-bash-parameters-positional-arguments-and-shift.md
+│   │   │   ├── 32-bash-test-brackets-comparisons-and-exit-codes.md
+│   │   │   ├── 33-bash-if-elif-else-and-case.md
+│   │   │   ├── 34-bash-for-while-until-and-loop-control.md
+│   │   │   ├── 35-bash-functions-local-variables-and-return-status.md
+│   │   │   ├── 36-bash-indexed-and-associative-arrays.md
+│   │   │   └── 37-bash-getopts-and-script-help.md
+│   │   ├── SC08-Reliable-Secure-and-Portable-Shell-Scripting/
+│   │   │   ├── 38-bash-set-options-pipefail-and-error-handling.md
+│   │   │   ├── 39-bash-trap-cleanup-and-temporary-files.md
+│   │   │   ├── 40-bash-debugging-bash-n-bash-x-and-shellcheck.md
+│   │   │   ├── 41-safe-shell-scripting-quoting-untrusted-input-and-no-eval.md
+│   │   │   └── 42-portable-posix-shell-vs-bash-and-when-to-use-python.md
 │   │   ├── Labs/
 │   │   │   ├── 01-terminal-navigation-and-help-scavenger-hunt.md
 │   │   │   ├── 02-safe-file-operations-in-a-sandbox.md
@@ -606,56 +617,68 @@
 │   │   ├── mastery-assessment.md
 │   │   └── practice-questions.md
 │   ├── 02-Linux-Filesystem-and-System-Administration/
-│   │   ├── 01-linux-filesystem-hierarchy-bin-etc-var-home-opt-tmp-usr.md
-│   │   ├── 02-proc-sys-dev-and-virtual-filesystems.md
-│   │   ├── 03-file-types-inodes-links-and-directory-entries.md
-│   │   ├── 04-users-groups-uids-gids-and-id-groups-getent.md
-│   │   ├── 05-passwd-useradd-usermod-userdel-and-group-management.md
-│   │   ├── 06-ownership-chown-chgrp-and-permissions-chmod.md
-│   │   ├── 07-symbolic-and-octal-permissions-and-umask.md
-│   │   ├── 08-setuid-setgid-sticky-bit-and-security-implications.md
-│   │   ├── 09-access-control-lists-getfacl-and-setfacl.md
-│   │   ├── 10-sudo-su-least-privilege-and-safe-visudo-concepts.md
-│   │   ├── 11-find-by-name-type-size-time-owner-and-permissions.md
-│   │   ├── 12-locate-updatedb-and-search-index-awareness.md
-│   │   ├── 13-df-du-filesystem-capacity-and-inode-usage.md
-│   │   ├── 14-lsblk-blkid-findmnt-and-storage-device-inventory.md
-│   │   ├── 15-mount-umount-fstab-and-safe-read-only-mounts.md
-│   │   ├── 16-partitions-filesystems-lvm-and-raid-awareness.md
-│   │   ├── 17-filesystem-checks-fsck-and-offline-recovery-awareness.md
-│   │   ├── 18-sync-buffered-writes-and-data-durability.md
-│   │   ├── 19-tar-archive-creation-listing-and-safe-extraction.md
-│   │   ├── 20-gzip-gunzip-zcat-bzip2-xz-and-zstd.md
-│   │   ├── 21-zip-unzip-and-archive-integrity.md
-│   │   ├── 22-sha256sum-sha512sum-and-checksum-verification.md
-│   │   ├── 23-cmp-diff-and-file-integrity-comparison.md
-│   │   ├── 24-apt-apt-cache-dpkg-and-debian-package-management.md
-│   │   ├── 25-dnf-rpm-and-other-distribution-package-managers.md
-│   │   ├── 26-package-repositories-signatures-updates-and-pinning.md
-│   │   ├── 27-systemd-service-units-and-systemctl-status-start-stop.md
-│   │   ├── 28-systemctl-enable-disable-restart-and-daemon-reload.md
-│   │   ├── 29-journalctl-filtering-boot-unit-time-and-priority.md
-│   │   ├── 30-var-log-logs-logrotate-and-retention.md
-│   │   ├── 31-cron-crontab-and-scheduling-syntax.md
-│   │   ├── 32-systemd-timers-at-and-time-based-job-management.md
-│   │   ├── 33-system-time-timedatectl-and-chrony-awareness.md
-│   │   ├── 34-hostnamectl-localectl-and-host-configuration.md
-│   │   ├── 35-ulimit-prlimit-and-resource-limits.md
-│   │   ├── 36-cgroups-namespaces-and-container-resource-awareness.md
-│   │   ├── 37-ssh-key-file-permissions-and-local-secrets-hygiene.md
-│   │   ├── 38-backup-copy-rotation-restore-and-verification.md
-│   │   ├── 39-rsync-local-backups-dry-run-and-exclude.md
-│   │   ├── 40-os-patching-service-restart-and-rollback-planning.md
-│   │   ├── 41-filesystem-encryption-and-secret-storage-awareness.md
-│   │   ├── 42-selinux-apparmor-and-mandatory-access-control-awareness.md
-│   │   ├── 43-system-boot-shutdown-reboot-and-safe-maintenance.md
-│   │   ├── 44-gpt-partitions-filesystems-and-lvm-practical-basics.md
-│   │   ├── 45-swap-configuration-and-persistent-uuid-based-mounts.md
-│   │   ├── 46-nfs-network-filesystems-and-automount-awareness.md
-│   │   ├── 47-custom-systemd-service-unit-configuration.md
-│   │   ├── 48-kernel-parameters-and-sysctl-awareness.md
-│   │   ├── 49-selinux-and-apparmor-denial-diagnosis.md
-│   │   ├── 50-systemd-targets-rescue-mode-and-boot-recovery.md
+│   │   ├── SC01-Filesystem-Architecture-and-File-Search/
+│   │   │   ├── 01-linux-filesystem-hierarchy-bin-etc-var-home-opt-tmp-usr.md
+│   │   │   ├── 02-proc-sys-dev-and-virtual-filesystems.md
+│   │   │   ├── 03-file-types-inodes-links-and-directory-entries.md
+│   │   │   ├── 11-find-by-name-type-size-time-owner-and-permissions.md
+│   │   │   └── 12-locate-updatedb-and-search-index-awareness.md
+│   │   ├── SC02-Users-Groups-Permissions-and-Privilege-Management/
+│   │   │   ├── 04-users-groups-uids-gids-and-id-groups-getent.md
+│   │   │   ├── 05-passwd-useradd-usermod-userdel-and-group-management.md
+│   │   │   ├── 06-ownership-chown-chgrp-and-permissions-chmod.md
+│   │   │   ├── 07-symbolic-and-octal-permissions-and-umask.md
+│   │   │   ├── 08-setuid-setgid-sticky-bit-and-security-implications.md
+│   │   │   ├── 09-access-control-lists-getfacl-and-setfacl.md
+│   │   │   └── 10-sudo-su-least-privilege-and-safe-visudo-concepts.md
+│   │   ├── SC03-Storage-Inventory-Mounts-and-Filesystem-Reliability/
+│   │   │   ├── 13-df-du-filesystem-capacity-and-inode-usage.md
+│   │   │   ├── 14-lsblk-blkid-findmnt-and-storage-device-inventory.md
+│   │   │   ├── 15-mount-umount-fstab-and-safe-read-only-mounts.md
+│   │   │   ├── 16-partitions-filesystems-lvm-and-raid-awareness.md
+│   │   │   ├── 17-filesystem-checks-fsck-and-offline-recovery-awareness.md
+│   │   │   └── 18-sync-buffered-writes-and-data-durability.md
+│   │   ├── SC04-Archives-Compression-and-Integrity-Verification/
+│   │   │   ├── 19-tar-archive-creation-listing-and-safe-extraction.md
+│   │   │   ├── 20-gzip-gunzip-zcat-bzip2-xz-and-zstd.md
+│   │   │   ├── 21-zip-unzip-and-archive-integrity.md
+│   │   │   ├── 22-sha256sum-sha512sum-and-checksum-verification.md
+│   │   │   └── 23-cmp-diff-and-file-integrity-comparison.md
+│   │   ├── SC05-Package-Management-and-OS-Patching/
+│   │   │   ├── 24-apt-apt-cache-dpkg-and-debian-package-management.md
+│   │   │   ├── 25-dnf-rpm-and-other-distribution-package-managers.md
+│   │   │   ├── 26-package-repositories-signatures-updates-and-pinning.md
+│   │   │   └── 40-os-patching-service-restart-and-rollback-planning.md
+│   │   ├── SC06-Systemd-Services-and-Logging/
+│   │   │   ├── 27-systemd-service-units-and-systemctl-status-start-stop.md
+│   │   │   ├── 28-systemctl-enable-disable-restart-and-daemon-reload.md
+│   │   │   ├── 29-journalctl-filtering-boot-unit-time-and-priority.md
+│   │   │   ├── 30-var-log-logs-logrotate-and-retention.md
+│   │   │   └── 47-custom-systemd-service-unit-configuration.md
+│   │   ├── SC07-Scheduled-Jobs-Time-and-Host-Configuration/
+│   │   │   ├── 31-cron-crontab-and-scheduling-syntax.md
+│   │   │   ├── 32-systemd-timers-at-and-time-based-job-management.md
+│   │   │   ├── 33-system-time-timedatectl-and-chrony-awareness.md
+│   │   │   └── 34-hostnamectl-localectl-and-host-configuration.md
+│   │   ├── SC08-Resource-Limits-Kernel-Parameters-and-Isolation/
+│   │   │   ├── 35-ulimit-prlimit-and-resource-limits.md
+│   │   │   ├── 36-cgroups-namespaces-and-container-resource-awareness.md
+│   │   │   └── 48-kernel-parameters-and-sysctl-awareness.md
+│   │   ├── SC09-System-Security-Secrets-and-Mandatory-Access-Control/
+│   │   │   ├── 37-ssh-key-file-permissions-and-local-secrets-hygiene.md
+│   │   │   ├── 41-filesystem-encryption-and-secret-storage-awareness.md
+│   │   │   ├── 42-selinux-apparmor-and-mandatory-access-control-awareness.md
+│   │   │   └── 49-selinux-and-apparmor-denial-diagnosis.md
+│   │   ├── SC10-Backups-Synchronization-and-Restore/
+│   │   │   ├── 38-backup-copy-rotation-restore-and-verification.md
+│   │   │   └── 39-rsync-local-backups-dry-run-and-exclude.md
+│   │   ├── SC11-System-Boot-Maintenance-and-Recovery/
+│   │   │   ├── 43-system-boot-shutdown-reboot-and-safe-maintenance.md
+│   │   │   └── 50-systemd-targets-rescue-mode-and-boot-recovery.md
+│   │   ├── SC12-Practical-Storage-LVM-Swap-and-Network-Filesystems/
+│   │   │   ├── 44-gpt-partitions-filesystems-and-lvm-practical-basics.md
+│   │   │   ├── 45-swap-configuration-and-persistent-uuid-based-mounts.md
+│   │   │   └── 46-nfs-network-filesystems-and-automount-awareness.md
 │   │   ├── Labs/
 │   │   │   ├── 01-filesystem-map-and-inode-inspection.md
 │   │   │   ├── 02-users-groups-permissions-and-acl-lab-in-disposable-vm.md
@@ -679,45 +702,55 @@
 │   │   ├── mastery-assessment.md
 │   │   └── practice-questions.md
 │   ├── 03-Linux-Text-and-Data-Processing/
-│   │   ├── 01-text-binary-files-newlines-encodings-and-locale.md
-│   │   ├── 02-wc-line-word-byte-counts-and-data-volume.md
-│   │   ├── 03-head-tail-and-streaming-large-file-previews.md
-│   │   ├── 04-grep-pattern-search-case-inversion-and-line-numbers.md
-│   │   ├── 05-grep-extended-regex-fixed-strings-and-recursive-search.md
-│   │   ├── 06-regular-expressions-anchors-classes-groups-and-quantifiers.md
-│   │   ├── 07-ripgrep-rg-and-fast-source-code-search.md
-│   │   ├── 08-cut-delimiters-fields-and-character-ranges.md
-│   │   ├── 09-paste-join-and-comm-with-sorted-inputs.md
-│   │   ├── 10-sort-numeric-human-version-key-and-stable-sorting.md
-│   │   ├── 11-uniq-counts-and-deduplication-after-sorting.md
-│   │   ├── 12-tr-translation-deletion-and-squeezing.md
-│   │   ├── 13-sed-addresses-substitution-and-stream-editing.md
-│   │   ├── 14-sed-capture-groups-multiple-expressions-and-safe-file-edits.md
-│   │   ├── 15-awk-records-fields-and-pattern-action-model.md
-│   │   ├── 16-awk-filtering-computed-columns-and-formatting.md
-│   │   ├── 17-awk-grouping-counts-sums-and-aggregations.md
-│   │   ├── 18-xargs-batching-null-delimiters-and-safe-filename-handling.md
-│   │   ├── 19-find-print0-exec-and-safe-bulk-processing.md
-│   │   ├── 20-tee-split-and-csplit-for-streams-and-file-chunks.md
-│   │   ├── 21-fold-column-nl-and-readable-output.md
-│   │   ├── 22-strings-od-xxd-and-hexdump-binary-inspection.md
-│   │   ├── 23-iconv-encoding-conversion-and-invalid-input.md
-│   │   ├── 24-base64-encoding-decoding-and-why-it-is-not-encryption.md
-│   │   ├── 25-dos2unix-unix2dos-and-line-ending-normalization.md
-│   │   ├── 26-csv-tsv-delimiters-headers-and-quoted-field-pitfalls.md
-│   │   ├── 27-csvkit-or-miller-for-structured-csv-processing.md
-│   │   ├── 28-jq-json-types-selectors-and-pretty-printing.md
-│   │   ├── 29-jq-filter-map-select-and-object-construction.md
-│   │   ├── 30-jq-grouping-aggregation-and-jsonl-processing.md
-│   │   ├── 31-yq-yaml-processing-and-implementation-differences.md
-│   │   ├── 32-compressed-streams-zcat-zgrep-and-zstdcat.md
-│   │   ├── 33-log-parsing-timestamps-levels-and-request-identifiers.md
-│   │   ├── 34-data-validation-empty-files-missing-values-and-schema-awareness.md
-│   │   ├── 35-stream-processing-vs-loading-entire-files-into-memory.md
-│   │   ├── 36-pipeline-failures-sigpipe-pipefail-and-partial-output.md
-│   │   ├── 37-safe-output-staging-atomic-rename-and-idempotency.md
-│   │   ├── 38-large-data-sorting-temporary-space-and-parallelism.md
-│   │   ├── 39-reproducible-data-manifests-counts-checksums-and-provenance.md
+│   │   ├── SC01-Text-Data-Fundamentals-and-File-Inspection/
+│   │   │   ├── 01-text-binary-files-newlines-encodings-and-locale.md
+│   │   │   ├── 02-wc-line-word-byte-counts-and-data-volume.md
+│   │   │   └── 03-head-tail-and-streaming-large-file-previews.md
+│   │   ├── SC02-Search-Pattern-Matching-and-Regular-Expressions/
+│   │   │   ├── 04-grep-pattern-search-case-inversion-and-line-numbers.md
+│   │   │   ├── 05-grep-extended-regex-fixed-strings-and-recursive-search.md
+│   │   │   ├── 06-regular-expressions-anchors-classes-groups-and-quantifiers.md
+│   │   │   └── 07-ripgrep-rg-and-fast-source-code-search.md
+│   │   ├── SC03-Field-Extraction-Joins-Sorting-and-Deduplication/
+│   │   │   ├── 08-cut-delimiters-fields-and-character-ranges.md
+│   │   │   ├── 09-paste-join-and-comm-with-sorted-inputs.md
+│   │   │   ├── 10-sort-numeric-human-version-key-and-stable-sorting.md
+│   │   │   └── 11-uniq-counts-and-deduplication-after-sorting.md
+│   │   ├── SC04-Text-Transformation-and-Stream-Editing/
+│   │   │   ├── 12-tr-translation-deletion-and-squeezing.md
+│   │   │   ├── 13-sed-addresses-substitution-and-stream-editing.md
+│   │   │   └── 14-sed-capture-groups-multiple-expressions-and-safe-file-edits.md
+│   │   ├── SC05-AWK-Data-Processing-and-Aggregation/
+│   │   │   ├── 15-awk-records-fields-and-pattern-action-model.md
+│   │   │   ├── 16-awk-filtering-computed-columns-and-formatting.md
+│   │   │   └── 17-awk-grouping-counts-sums-and-aggregations.md
+│   │   ├── SC06-Safe-Bulk-Processing-Stream-Splitting-and-Formatting/
+│   │   │   ├── 18-xargs-batching-null-delimiters-and-safe-filename-handling.md
+│   │   │   ├── 19-find-print0-exec-and-safe-bulk-processing.md
+│   │   │   ├── 20-tee-split-and-csplit-for-streams-and-file-chunks.md
+│   │   │   └── 21-fold-column-nl-and-readable-output.md
+│   │   ├── SC07-Binary-Inspection-Encoding-and-Normalization/
+│   │   │   ├── 22-strings-od-xxd-and-hexdump-binary-inspection.md
+│   │   │   ├── 23-iconv-encoding-conversion-and-invalid-input.md
+│   │   │   ├── 24-base64-encoding-decoding-and-why-it-is-not-encryption.md
+│   │   │   └── 25-dos2unix-unix2dos-and-line-ending-normalization.md
+│   │   ├── SC08-Structured-Data-CSV-TSV-JSON-JSONL-and-YAML/
+│   │   │   ├── 26-csv-tsv-delimiters-headers-and-quoted-field-pitfalls.md
+│   │   │   ├── 27-csvkit-or-miller-for-structured-csv-processing.md
+│   │   │   ├── 28-jq-json-types-selectors-and-pretty-printing.md
+│   │   │   ├── 29-jq-filter-map-select-and-object-construction.md
+│   │   │   ├── 30-jq-grouping-aggregation-and-jsonl-processing.md
+│   │   │   └── 31-yq-yaml-processing-and-implementation-differences.md
+│   │   ├── SC09-Compressed-Streams-and-Log-Processing/
+│   │   │   ├── 32-compressed-streams-zcat-zgrep-and-zstdcat.md
+│   │   │   └── 33-log-parsing-timestamps-levels-and-request-identifiers.md
+│   │   ├── SC10-Reliable-Scalable-and-Reproducible-Data-Pipelines/
+│   │   │   ├── 34-data-validation-empty-files-missing-values-and-schema-awareness.md
+│   │   │   ├── 35-stream-processing-vs-loading-entire-files-into-memory.md
+│   │   │   ├── 36-pipeline-failures-sigpipe-pipefail-and-partial-output.md
+│   │   │   ├── 37-safe-output-staging-atomic-rename-and-idempotency.md
+│   │   │   ├── 38-large-data-sorting-temporary-space-and-parallelism.md
+│   │   │   └── 39-reproducible-data-manifests-counts-checksums-and-provenance.md
 │   │   ├── Labs/
 │   │   │   ├── 01-search-and-filter-source-and-log-files.md
 │   │   │   ├── 02-regex-and-sed-redaction-on-synthetic-data.md
@@ -741,43 +774,51 @@
 │   │   ├── mastery-assessment.md
 │   │   └── practice-questions.md
 │   ├── 04-Linux-Networking-and-Remote-Server-Management/
-│   │   ├── 01-network-interfaces-ip-addresses-subnets-and-loopback.md
-│   │   ├── 02-ip-addr-link-route-and-neighbor.md
-│   │   ├── 03-hostname-hosts-resolv-conf-and-nss-resolution.md
-│   │   ├── 04-ping-and-icmp-connectivity-limitations.md
-│   │   ├── 05-ip-route-get-default-gateway-and-routing-diagnosis.md
-│   │   ├── 06-traceroute-tracepath-and-mtr.md
-│   │   ├── 07-getent-hosts-dig-host-and-nslookup.md
-│   │   ├── 08-ss-listening-sockets-connections-and-port-inspection.md
-│   │   ├── 09-lsof-network-sockets-and-process-ownership.md
-│   │   ├── 10-netcat-nc-tcp-udp-and-local-port-testing.md
-│   │   ├── 11-curl-http-methods-headers-and-response-codes.md
-│   │   ├── 12-curl-query-parameters-json-body-and-file-downloads.md
-│   │   ├── 13-curl-timeouts-retries-timing-and-safe-credential-handling.md
-│   │   ├── 14-wget-downloads-resume-and-integrity-verification.md
-│   │   ├── 15-http-https-tls-certificates-and-openssl-s-client.md
-│   │   ├── 16-proxy-environment-variables-and-no-proxy.md
-│   │   ├── 17-ssh-client-server-host-keys-and-known-hosts.md
-│   │   ├── 18-ssh-keygen-key-pairs-passphrases-and-ssh-agent.md
-│   │   ├── 19-ssh-config-host-aliases-identities-and-jump-hosts.md
-│   │   ├── 20-ssh-copy-id-authorized-keys-and-access-verification.md
-│   │   ├── 21-remote-command-execution-and-quoting.md
-│   │   ├── 22-scp-and-sftp-secure-file-transfer.md
-│   │   ├── 23-rsync-over-ssh-incremental-transfer-and-resume.md
-│   │   ├── 24-ssh-local-port-forwarding-and-remote-jupyter-access.md
-│   │   ├── 25-ssh-remote-and-dynamic-forwarding-awareness.md
-│   │   ├── 26-remote-tmux-and-long-running-training-jobs.md
-│   │   ├── 27-ssh-connectivity-authentication-and-verbose-debugging.md
-│   │   ├── 28-firewall-basics-ufw-firewalld-and-nftables-awareness.md
-│   │   ├── 29-networkmanager-nmcli-and-network-configuration-awareness.md
-│   │   ├── 30-network-capture-with-tcpdump-on-authorized-lab-interfaces.md
-│   │   ├── 31-tcp-retransmissions-latency-throughput-and-packet-loss.md
-│   │   ├── 32-iperf3-bandwidth-testing-on-authorized-lab-hosts.md
-│   │   ├── 33-network-namespaces-and-container-networking-awareness.md
-│   │   ├── 34-api-endpoint-health-checks-with-curl-and-jq.md
-│   │   ├── 35-remote-service-health-checks-and-log-collection.md
-│   │   ├── 36-secure-server-access-hardening-and-key-rotation-awareness.md
-│   │   ├── 37-basic-firewall-rule-configuration-and-verification.md
+│   │   ├── SC01-Network-Interfaces-Routing-DNS-and-Configuration/
+│   │   │   ├── 01-network-interfaces-ip-addresses-subnets-and-loopback.md
+│   │   │   ├── 02-ip-addr-link-route-and-neighbor.md
+│   │   │   ├── 03-hostname-hosts-resolv-conf-and-nss-resolution.md
+│   │   │   ├── 04-ping-and-icmp-connectivity-limitations.md
+│   │   │   ├── 05-ip-route-get-default-gateway-and-routing-diagnosis.md
+│   │   │   ├── 06-traceroute-tracepath-and-mtr.md
+│   │   │   ├── 07-getent-hosts-dig-host-and-nslookup.md
+│   │   │   └── 29-networkmanager-nmcli-and-network-configuration-awareness.md
+│   │   ├── SC02-Sockets-Ports-and-Connectivity-Testing/
+│   │   │   ├── 08-ss-listening-sockets-connections-and-port-inspection.md
+│   │   │   ├── 09-lsof-network-sockets-and-process-ownership.md
+│   │   │   └── 10-netcat-nc-tcp-udp-and-local-port-testing.md
+│   │   ├── SC03-HTTP-HTTPS-Downloads-TLS-and-Proxies/
+│   │   │   ├── 11-curl-http-methods-headers-and-response-codes.md
+│   │   │   ├── 12-curl-query-parameters-json-body-and-file-downloads.md
+│   │   │   ├── 13-curl-timeouts-retries-timing-and-safe-credential-handling.md
+│   │   │   ├── 14-wget-downloads-resume-and-integrity-verification.md
+│   │   │   ├── 15-http-https-tls-certificates-and-openssl-s-client.md
+│   │   │   └── 16-proxy-environment-variables-and-no-proxy.md
+│   │   ├── SC04-SSH-Authentication-Configuration-and-Remote-Execution/
+│   │   │   ├── 17-ssh-client-server-host-keys-and-known-hosts.md
+│   │   │   ├── 18-ssh-keygen-key-pairs-passphrases-and-ssh-agent.md
+│   │   │   ├── 19-ssh-config-host-aliases-identities-and-jump-hosts.md
+│   │   │   ├── 20-ssh-copy-id-authorized-keys-and-access-verification.md
+│   │   │   ├── 21-remote-command-execution-and-quoting.md
+│   │   │   └── 27-ssh-connectivity-authentication-and-verbose-debugging.md
+│   │   ├── SC05-Secure-Transfers-Tunneling-and-Remote-Sessions/
+│   │   │   ├── 22-scp-and-sftp-secure-file-transfer.md
+│   │   │   ├── 23-rsync-over-ssh-incremental-transfer-and-resume.md
+│   │   │   ├── 24-ssh-local-port-forwarding-and-remote-jupyter-access.md
+│   │   │   ├── 25-ssh-remote-and-dynamic-forwarding-awareness.md
+│   │   │   └── 26-remote-tmux-and-long-running-training-jobs.md
+│   │   ├── SC06-Firewalls-and-Remote-Access-Hardening/
+│   │   │   ├── 28-firewall-basics-ufw-firewalld-and-nftables-awareness.md
+│   │   │   ├── 36-secure-server-access-hardening-and-key-rotation-awareness.md
+│   │   │   └── 37-basic-firewall-rule-configuration-and-verification.md
+│   │   ├── SC07-Network-Capture-Performance-and-Container-Networking/
+│   │   │   ├── 30-network-capture-with-tcpdump-on-authorized-lab-interfaces.md
+│   │   │   ├── 31-tcp-retransmissions-latency-throughput-and-packet-loss.md
+│   │   │   ├── 32-iperf3-bandwidth-testing-on-authorized-lab-hosts.md
+│   │   │   └── 33-network-namespaces-and-container-networking-awareness.md
+│   │   ├── SC08-API-and-Remote-Service-Health-Diagnostics/
+│   │   │   ├── 34-api-endpoint-health-checks-with-curl-and-jq.md
+│   │   │   └── 35-remote-service-health-checks-and-log-collection.md
 │   │   ├── Labs/
 │   │   │   ├── 01-interface-route-and-dns-diagnosis.md
 │   │   │   ├── 02-localhost-port-and-http-endpoint-testing.md
@@ -801,52 +842,64 @@
 │   │   ├── mastery-assessment.md
 │   │   └── practice-questions.md
 │   ├── 05-Linux-Performance-Monitoring-and-Troubleshooting/
-│   │   ├── 01-resource-model-cpu-memory-storage-network-and-accelerators.md
-│   │   ├── 02-measurement-baselines-units-sampling-and-observer-overhead.md
-│   │   ├── 03-uptime-w-load-average-and-linux-pressure.md
-│   │   ├── 04-ps-process-tree-pstree-and-process-states.md
-│   │   ├── 05-pgrep-pkill-kill-signals-and-graceful-termination.md
-│   │   ├── 06-top-htop-and-per-process-resource-observation.md
-│   │   ├── 07-nice-renice-and-cpu-scheduling-priority.md
-│   │   ├── 08-lscpu-nproc-and-cpu-topology.md
-│   │   ├── 09-proc-cpuinfo-meminfo-and-process-status.md
-│   │   ├── 10-free-available-memory-page-cache-and-swap.md
-│   │   ├── 11-vmstat-memory-paging-run-queue-and-io-wait.md
-│   │   ├── 12-pidstat-per-process-cpu-memory-and-io.md
-│   │   ├── 13-mpstat-per-core-utilization-and-cpu-imbalance.md
-│   │   ├── 14-sar-system-activity-and-historical-metrics.md
-│   │   ├── 15-iostat-device-latency-utilization-and-throughput.md
-│   │   ├── 16-iotop-and-per-process-disk-io.md
-│   │   ├── 17-lsblk-lspci-lsusb-and-hardware-inventory.md
-│   │   ├── 18-lsof-open-files-deleted-files-and-descriptors.md
-│   │   ├── 19-proc-pid-fd-and-file-descriptor-exhaustion.md
-│   │   ├── 20-strace-system-call-tracing-on-owned-processes.md
-│   │   ├── 21-time-real-user-system-and-repeatable-measurements.md
-│   │   ├── 22-perf-stat-and-hardware-counter-awareness.md
-│   │   ├── 23-numactl-lstopo-and-numa-locality-awareness.md
-│   │   ├── 24-cgroup-resource-limits-cpu-memory-and-oom-events.md
-│   │   ├── 25-proc-pressure-cpu-memory-io-and-pressure-stall-information.md
-│   │   ├── 26-dmesg-journalctl-kernel-and-hardware-errors.md
-│   │   ├── 27-sensors-temperature-and-thermal-throttling-awareness.md
-│   │   ├── 28-smartctl-nvme-smart-log-and-drive-health-awareness.md
-│   │   ├── 29-nvidia-smi-gpu-inventory-utilization-memory-and-temperature.md
-│   │   ├── 30-nvidia-smi-processes-query-gpu-and-sampling.md
-│   │   ├── 31-nvidia-smi-topology-and-gpu-interconnect-awareness.md
-│   │   ├── 32-rocm-smi-amd-smi-and-vendor-specific-gpu-tool-awareness.md
-│   │   ├── 33-gpu-driver-runtime-compatibility-and-device-visibility.md
-│   │   ├── 34-cpu-bound-memory-bound-io-bound-and-network-bound-workloads.md
-│   │   ├── 35-out-of-memory-swap-thrashing-and-memory-leak-symptoms.md
-│   │   ├── 36-disk-full-inode-full-and-deleted-open-file-incidents.md
-│   │   ├── 37-high-load-low-cpu-and-blocked-io-diagnosis.md
-│   │   ├── 38-stuck-processes-zombies-orphans-and-signal-diagnosis.md
-│   │   ├── 39-permission-denied-path-not-found-and-executable-errors.md
-│   │   ├── 40-port-conflicts-dns-failures-and-connection-timeouts.md
-│   │   ├── 41-systemd-failed-service-and-log-correlated-troubleshooting.md
-│   │   ├── 42-training-job-slowdown-gpu-starvation-and-data-loading-bottlenecks.md
-│   │   ├── 43-inference-latency-throughput-and-resource-saturation-basics.md
-│   │   ├── 44-controlled-benchmarking-with-fio-and-stress-ng-awareness.md
-│   │   ├── 45-incident-triage-hypothesis-evidence-and-root-cause-analysis.md
-│   │   ├── 46-safe-remediation-rollback-verification-and-postmortems.md
+│   │   ├── SC01-Performance-Fundamentals-and-System-Baselines/
+│   │   │   ├── 01-resource-model-cpu-memory-storage-network-and-accelerators.md
+│   │   │   ├── 02-measurement-baselines-units-sampling-and-observer-overhead.md
+│   │   │   └── 03-uptime-w-load-average-and-linux-pressure.md
+│   │   ├── SC02-Process-Inspection-Signals-and-Scheduling/
+│   │   │   ├── 04-ps-process-tree-pstree-and-process-states.md
+│   │   │   ├── 05-pgrep-pkill-kill-signals-and-graceful-termination.md
+│   │   │   ├── 06-top-htop-and-per-process-resource-observation.md
+│   │   │   └── 07-nice-renice-and-cpu-scheduling-priority.md
+│   │   ├── SC03-CPU-Memory-and-System-Activity-Monitoring/
+│   │   │   ├── 08-lscpu-nproc-and-cpu-topology.md
+│   │   │   ├── 09-proc-cpuinfo-meminfo-and-process-status.md
+│   │   │   ├── 10-free-available-memory-page-cache-and-swap.md
+│   │   │   ├── 11-vmstat-memory-paging-run-queue-and-io-wait.md
+│   │   │   ├── 12-pidstat-per-process-cpu-memory-and-io.md
+│   │   │   ├── 13-mpstat-per-core-utilization-and-cpu-imbalance.md
+│   │   │   └── 14-sar-system-activity-and-historical-metrics.md
+│   │   ├── SC04-Storage-IO-Open-Files-and-File-Descriptors/
+│   │   │   ├── 15-iostat-device-latency-utilization-and-throughput.md
+│   │   │   ├── 16-iotop-and-per-process-disk-io.md
+│   │   │   ├── 18-lsof-open-files-deleted-files-and-descriptors.md
+│   │   │   └── 19-proc-pid-fd-and-file-descriptor-exhaustion.md
+│   │   ├── SC05-Hardware-Inventory-Kernel-Errors-and-Device-Health/
+│   │   │   ├── 17-lsblk-lspci-lsusb-and-hardware-inventory.md
+│   │   │   ├── 26-dmesg-journalctl-kernel-and-hardware-errors.md
+│   │   │   ├── 27-sensors-temperature-and-thermal-throttling-awareness.md
+│   │   │   └── 28-smartctl-nvme-smart-log-and-drive-health-awareness.md
+│   │   ├── SC06-System-Call-Tracing-Profiling-and-NUMA/
+│   │   │   ├── 20-strace-system-call-tracing-on-owned-processes.md
+│   │   │   ├── 21-time-real-user-system-and-repeatable-measurements.md
+│   │   │   ├── 22-perf-stat-and-hardware-counter-awareness.md
+│   │   │   └── 23-numactl-lstopo-and-numa-locality-awareness.md
+│   │   ├── SC07-Resource-Limits-and-Pressure-Monitoring/
+│   │   │   ├── 24-cgroup-resource-limits-cpu-memory-and-oom-events.md
+│   │   │   └── 25-proc-pressure-cpu-memory-io-and-pressure-stall-information.md
+│   │   ├── SC08-GPU-Monitoring-and-Accelerator-Compatibility/
+│   │   │   ├── 29-nvidia-smi-gpu-inventory-utilization-memory-and-temperature.md
+│   │   │   ├── 30-nvidia-smi-processes-query-gpu-and-sampling.md
+│   │   │   ├── 31-nvidia-smi-topology-and-gpu-interconnect-awareness.md
+│   │   │   ├── 32-rocm-smi-amd-smi-and-vendor-specific-gpu-tool-awareness.md
+│   │   │   └── 33-gpu-driver-runtime-compatibility-and-device-visibility.md
+│   │   ├── SC09-Resource-Bottlenecks-and-Process-Failure-Diagnosis/
+│   │   │   ├── 34-cpu-bound-memory-bound-io-bound-and-network-bound-workloads.md
+│   │   │   ├── 35-out-of-memory-swap-thrashing-and-memory-leak-symptoms.md
+│   │   │   ├── 36-disk-full-inode-full-and-deleted-open-file-incidents.md
+│   │   │   ├── 37-high-load-low-cpu-and-blocked-io-diagnosis.md
+│   │   │   └── 38-stuck-processes-zombies-orphans-and-signal-diagnosis.md
+│   │   ├── SC10-Application-Network-and-Service-Troubleshooting/
+│   │   │   ├── 39-permission-denied-path-not-found-and-executable-errors.md
+│   │   │   ├── 40-port-conflicts-dns-failures-and-connection-timeouts.md
+│   │   │   └── 41-systemd-failed-service-and-log-correlated-troubleshooting.md
+│   │   ├── SC11-ML-Training-and-AI-Inference-Performance/
+│   │   │   ├── 42-training-job-slowdown-gpu-starvation-and-data-loading-bottlenecks.md
+│   │   │   └── 43-inference-latency-throughput-and-resource-saturation-basics.md
+│   │   ├── SC12-Controlled-Benchmarking-Incident-Response-and-Recovery/
+│   │   │   ├── 44-controlled-benchmarking-with-fio-and-stress-ng-awareness.md
+│   │   │   ├── 45-incident-triage-hypothesis-evidence-and-root-cause-analysis.md
+│   │   │   └── 46-safe-remediation-rollback-verification-and-postmortems.md
 │   │   ├── Labs/
 │   │   │   ├── 01-collect-cpu-memory-disk-and-network-baseline.md
 │   │   │   ├── 02-identify-cpu-bound-vs-io-bound-synthetic-workloads.md
@@ -870,15 +923,18 @@
 │   │   ├── mastery-assessment.md
 │   │   └── practice-questions.md
 │   ├── 06-Integrated-Capstone-and-Linux-Readiness/
-│   │   ├── 01-end-to-end-linux-data-to-ai-workload-operations.md
-│   │   ├── 02-multi-host-troubleshooting-and-recovery-simulation.md
-│   │   ├── 03-command-line-practical-examination.md
-│   │   ├── 04-bash-scripting-practical-examination.md
-│   │   ├── 05-incident-diagnosis-and-evidence-review.md
-│   │   ├── 06-engineering-role-readiness-checklist.md
-│   │   ├── 07-capstone-acceptance-rubric.md
-│   │   ├── 08-portfolio-evidence-and-runbook-template.md
-│   │   ├── 09-next-stage-transition-and-revision-plan.md
+│   │   ├── SC01-Integrated-Capstone-Projects-and-Evidence/
+│   │   │   ├── 01-end-to-end-linux-data-to-ai-workload-operations.md
+│   │   │   ├── 02-multi-host-troubleshooting-and-recovery-simulation.md
+│   │   │   ├── 07-capstone-acceptance-rubric.md
+│   │   │   └── 08-portfolio-evidence-and-runbook-template.md
+│   │   ├── SC02-Practical-Examinations-and-Incident-Assessment/
+│   │   │   ├── 03-command-line-practical-examination.md
+│   │   │   ├── 04-bash-scripting-practical-examination.md
+│   │   │   └── 05-incident-diagnosis-and-evidence-review.md
+│   │   ├── SC03-Engineering-Readiness-and-Stage-Transition/
+│   │   │   ├── 06-engineering-role-readiness-checklist.md
+│   │   │   └── 09-next-stage-transition-and-revision-plan.md
 │   │   └── README.md
 │   └── README.md
 ├── Computer_Fundamentals.md
