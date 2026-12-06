@@ -6260,37 +6260,45 @@
 ├── C03-Applied AI Engineering Specializations/
 │   ├── 15-Agentic_AI_Security_and_Trust_Engineering/
 │   │   ├── 00-Agentic_AI_Security_Overview/
-│   │   │   ├── 01-group-15-scope-and-boundaries-with-g4-g11-and-g12.md
-│   │   │   ├── 02-prerequisite-map-to-agent-tools-memory-and-llm-security.md
-│   │   │   ├── 03-agentic-threat-taxonomy-and-source-register.md
-│   │   │   ├── 04-security-test-and-evidence-standards.md
-│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── SC01-Scope-Prerequisites-Learning-Plan-and-Track-Selection/
+│   │   │   │   ├── 01-group-15-scope-and-boundaries-with-g4-g11-and-g12.md
+│   │   │   │   ├── 02-prerequisite-map-to-agent-tools-memory-and-llm-security.md
+│   │   │   │   ├── core-conditional-elective-track-matrix.md
+│   │   │   │   ├── cross-group-prerequisite-and-revisit-map.md
+│   │   │   │   └── learning-plan.md
+│   │   │   ├── SC02-Tooling-Data-Rights-Sandbox-and-Source-Verification/
+│   │   │   │   ├── 03-agentic-threat-taxonomy-and-source-register.md
+│   │   │   │   ├── budget-data-license-and-sandbox-readiness.md
+│   │   │   │   └── current-source-and-tool-compatibility-register.md
+│   │   │   ├── SC03-Evaluation-Evidence-Completion-Gates-and-Remediation/
+│   │   │   │   ├── 04-security-test-and-evidence-standards.md
+│   │   │   │   ├── 05-completion-gate.md
+│   │   │   │   └── capstone-evidence-and-remediation-plan.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agentic-security-lab-and-threat-model-bootstrap.md
 │   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   ├── budget-data-license-and-sandbox-readiness.md
-│   │   │   ├── capstone-evidence-and-remediation-plan.md
-│   │   │   ├── core-conditional-elective-track-matrix.md
-│   │   │   ├── cross-group-prerequisite-and-revisit-map.md
-│   │   │   ├── current-source-and-tool-compatibility-register.md
-│   │   │   └── learning-plan.md
+│   │   │   └── README.md
 │   │   ├── 01-Agentic-Threat-Modeling-and-Attack-Analysis/
-│   │   │   ├── 01-agentic-system-assets-and-trust-boundaries.md
-│   │   │   ├── 02-agent-identity-tool-memory-and-message-attack-surfaces.md
-│   │   │   ├── 03-agentic-attack-trees-and-abuse-cases.md
-│   │   │   ├── 04-goal-hijack-and-objective-manipulation.md
-│   │   │   ├── 05-tool-misuse-and-capability-abuse.md
-│   │   │   ├── 06-identity-privilege-and-delegation-abuse.md
-│   │   │   ├── 07-agent-supply-chain-and-dependency-threats.md
-│   │   │   ├── 08-unexpected-code-execution-and-exfiltration-paths.md
-│   │   │   ├── 09-memory-context-and-retrieval-poisoning.md
-│   │   │   ├── 10-inter-agent-message-spoofing-and-trust-abuse.md
-│   │   │   ├── 11-cascading-failures-and-agent-amplification.md
-│   │   │   ├── 12-human-agent-trust-and-social-engineering.md
-│   │   │   ├── 13-rogue-agent-behavior-and-loss-of-control.md
-│   │   │   ├── 14-owasp-asi-risk-to-control-mapping-and-residual-risk-register.md
-│   │   │   ├── 15-data-flow-diagrams-action-risk-tiers-and-control-ownership.md
+│   │   │   ├── SC01-Asset-Trust-Boundary-and-Attack-Surface-Modeling/
+│   │   │   │   ├── 01-agentic-system-assets-and-trust-boundaries.md
+│   │   │   │   ├── 02-agent-identity-tool-memory-and-message-attack-surfaces.md
+│   │   │   │   └── 03-agentic-attack-trees-and-abuse-cases.md
+│   │   │   ├── SC02-Objective-Capability-Identity-and-Execution-Abuse/
+│   │   │   │   ├── 04-goal-hijack-and-objective-manipulation.md
+│   │   │   │   ├── 05-tool-misuse-and-capability-abuse.md
+│   │   │   │   ├── 06-identity-privilege-and-delegation-abuse.md
+│   │   │   │   └── 08-unexpected-code-execution-and-exfiltration-paths.md
+│   │   │   ├── SC03-Supply-Chain-Memory-and-Inter-Agent-Integrity-Threats/
+│   │   │   │   ├── 07-agent-supply-chain-and-dependency-threats.md
+│   │   │   │   ├── 09-memory-context-and-retrieval-poisoning.md
+│   │   │   │   └── 10-inter-agent-message-spoofing-and-trust-abuse.md
+│   │   │   ├── SC04-Cascading-Failures-Human-Trust-and-Loss-of-Control/
+│   │   │   │   ├── 11-cascading-failures-and-agent-amplification.md
+│   │   │   │   ├── 12-human-agent-trust-and-social-engineering.md
+│   │   │   │   └── 13-rogue-agent-behavior-and-loss-of-control.md
+│   │   │   ├── SC05-Risk-to-Control-Mapping-and-Residual-Risk/
+│   │   │   │   ├── 14-owasp-asi-risk-to-control-mapping-and-residual-risk-register.md
+│   │   │   │   └── 15-data-flow-diagrams-action-risk-tiers-and-control-ownership.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agentic-system-threat-model-and-attack-tree.md
 │   │   │   │   ├── 02-agentic-attack-surface-inventory.md
@@ -6303,18 +6311,21 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Agentic-Threat-Modeling-and-Attack-Analysis.md
 │   │   ├── 02-Agent-Identity-Delegation-and-Trust-Models/
-│   │   │   ├── 01-human-agent-tool-and-service-principal-relationships.md
-│   │   │   ├── 02-identity-propagation-across-agent-handoffs.md
-│   │   │   ├── 03-delegated-authority-and-permission-bounds.md
-│   │   │   ├── 04-confused-deputy-and-privilege-escalation-scenarios.md
-│   │   │   ├── 05-cross-agent-trust-and-trust-downgrade.md
-│   │   │   ├── 06-authorization-context-and-purpose-binding.md
-│   │   │   ├── 07-credential-expiry-revocation-and-session-termination.md
-│   │   │   ├── 08-testing-authorization-at-the-time-of-action.md
-│   │   │   ├── 09-workload-identity-token-audience-and-actor-chain-validation.md
-│   │   │   ├── 10-oauth-token-exchange-and-sender-constrained-credentials.md
-│   │   │   ├── 11-policy-decision-enforcement-and-deny-by-default.md
-│   │   │   ├── 12-approval-binding-to-action-arguments-expiry-and-policy-version.md
+│   │   │   ├── SC01-Principal-Relationships-Delegation-and-Trust-Boundaries/
+│   │   │   │   ├── 01-human-agent-tool-and-service-principal-relationships.md
+│   │   │   │   ├── 02-identity-propagation-across-agent-handoffs.md
+│   │   │   │   ├── 03-delegated-authority-and-permission-bounds.md
+│   │   │   │   ├── 04-confused-deputy-and-privilege-escalation-scenarios.md
+│   │   │   │   └── 05-cross-agent-trust-and-trust-downgrade.md
+│   │   │   ├── SC02-Authorization-Context-Policy-and-Action-Approval/
+│   │   │   │   ├── 06-authorization-context-and-purpose-binding.md
+│   │   │   │   ├── 08-testing-authorization-at-the-time-of-action.md
+│   │   │   │   ├── 11-policy-decision-enforcement-and-deny-by-default.md
+│   │   │   │   └── 12-approval-binding-to-action-arguments-expiry-and-policy-version.md
+│   │   │   ├── SC03-Credential-Lifecycle-Token-Validation-and-Exchange/
+│   │   │   │   ├── 07-credential-expiry-revocation-and-session-termination.md
+│   │   │   │   ├── 09-workload-identity-token-audience-and-actor-chain-validation.md
+│   │   │   │   └── 10-oauth-token-exchange-and-sender-constrained-credentials.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agent-delegation-abuse-simulation.md
 │   │   │   │   ├── 02-agent-identity-and-trust-policy-test-suite.md
@@ -6327,17 +6338,20 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Agent-Identity-Delegation-and-Trust-Models.md
 │   │   ├── 03-Agentic-Supply-Chain-and-Tool-Trust/
-│   │   │   ├── 01-agent-tool-and-mcp-server-provenance.md
-│   │   │   ├── 02-tool-registry-approval-and-publisher-identity.md
-│   │   │   ├── 03-dependency-model-and-artifact-integrity.md
-│   │   │   ├── 04-tool-permission-manifests-and-capability-declarations.md
-│   │   │   ├── 05-third-party-agent-and-plugin-assurance.md
-│   │   │   ├── 06-malicious-tool-update-and-compromise-scenarios.md
-│   │   │   ├── 07-quarantine-revocation-and-emergency-disablement.md
-│   │   │   ├── 08-agent-and-tool-supply-chain-evidence.md
-│   │   │   ├── 09-mcp-authorization-and-token-audience-no-token-passthrough.md
-│   │   │   ├── 10-tool-schema-digest-pinning-and-capability-change-review.md
-│   │   │   ├── 11-sbom-attestation-verification-and-revocation-policy.md
+│   │   │   ├── SC01-Tool-Registration-Provenance-and-Third-Party-Assurance/
+│   │   │   │   ├── 01-agent-tool-and-mcp-server-provenance.md
+│   │   │   │   ├── 02-tool-registry-approval-and-publisher-identity.md
+│   │   │   │   ├── 03-dependency-model-and-artifact-integrity.md
+│   │   │   │   └── 05-third-party-agent-and-plugin-assurance.md
+│   │   │   ├── SC02-Capability-Manifests-MCP-Authorization-and-Schema-Integrity/
+│   │   │   │   ├── 04-tool-permission-manifests-and-capability-declarations.md
+│   │   │   │   ├── 09-mcp-authorization-and-token-audience-no-token-passthrough.md
+│   │   │   │   └── 10-tool-schema-digest-pinning-and-capability-change-review.md
+│   │   │   ├── SC03-Compromise-Response-Revocation-and-Supply-Chain-Evidence/
+│   │   │   │   ├── 06-malicious-tool-update-and-compromise-scenarios.md
+│   │   │   │   ├── 07-quarantine-revocation-and-emergency-disablement.md
+│   │   │   │   ├── 08-agent-and-tool-supply-chain-evidence.md
+│   │   │   │   └── 11-sbom-attestation-verification-and-revocation-policy.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agent-tool-supply-chain-assessment.md
 │   │   │   │   ├── 02-untrusted-mcp-server-quarantine-exercise.md
@@ -6350,14 +6364,17 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Agentic-Supply-Chain-and-Tool-Trust.md
 │   │   ├── 04-Agent-Runtime-Policy-Enforcement-and-Containment/
-│   │   │   ├── 01-tool-call-policy-gateway-and-independent-enforcement.md
-│   │   │   ├── 02-typed-tool-arguments-resource-scope-and-effect-validation.md
-│   │   │   ├── 03-sandbox-filesystem-process-network-and-secret-isolation.md
-│   │   │   ├── 04-default-deny-egress-and-sensitive-output-policy.md
-│   │   │   ├── 05-bounded-step-time-token-cost-and-concurrency-budgets.md
-│   │   │   ├── 06-human-approval-bound-to-exact-effect-and-revalidation.md
-│   │   │   ├── 07-idempotent-effects-cancellation-compensation-and-reconciliation.md
-│   │   │   ├── 08-independent-stop-switch-and-safe-state-on-policy-failure.md
+│   │   │   ├── SC01-Independent-Policy-Gateway-Effect-Validation-and-Approval/
+│   │   │   │   ├── 01-tool-call-policy-gateway-and-independent-enforcement.md
+│   │   │   │   ├── 02-typed-tool-arguments-resource-scope-and-effect-validation.md
+│   │   │   │   └── 06-human-approval-bound-to-exact-effect-and-revalidation.md
+│   │   │   ├── SC02-Sandbox-Isolation-Egress-and-Output-Controls/
+│   │   │   │   ├── 03-sandbox-filesystem-process-network-and-secret-isolation.md
+│   │   │   │   └── 04-default-deny-egress-and-sensitive-output-policy.md
+│   │   │   ├── SC03-Execution-Budgets-Effect-Reconciliation-and-Emergency-Stop/
+│   │   │   │   ├── 05-bounded-step-time-token-cost-and-concurrency-budgets.md
+│   │   │   │   ├── 07-idempotent-effects-cancellation-compensation-and-reconciliation.md
+│   │   │   │   └── 08-independent-stop-switch-and-safe-state-on-policy-failure.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-bounded-agent-runtime-with-policy-gateway-and-failure-injection.md
 │   │   │   │   ├── README.md
@@ -6369,17 +6386,20 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Agent-Runtime-Policy-Enforcement-and-Containment.md
 │   │   ├── 05-Secure-Inter-Agent-Communication-Patterns/
-│   │   │   ├── 01-agent-message-threat-model.md
-│   │   │   ├── 02-authenticated-agent-discovery-and-registration.md
-│   │   │   ├── 03-message-integrity-signatures-and-provenance.md
-│   │   │   ├── 04-replay-protection-nonces-and-message-expiry.md
-│   │   │   ├── 05-schema-validation-and-contract-versioning.md
-│   │   │   ├── 06-agent-to-agent-authorization-and-policy-checks.md
-│   │   │   ├── 07-secure-broker-and-transport-integration.md
-│   │   │   ├── 08-trace-correlation-and-forensic-message-history.md
-│   │   │   ├── 09-a2a-agent-card-capability-validation-and-task-ownership.md
-│   │   │   ├── 10-authenticated-callbacks-and-async-task-idempotency.md
-│   │   │   ├── 11-protocol-version-negotiation-and-fail-closed-downgrade.md
+│   │   │   ├── SC01-Agent-Discovery-Identity-and-Message-Integrity/
+│   │   │   │   ├── 01-agent-message-threat-model.md
+│   │   │   │   ├── 02-authenticated-agent-discovery-and-registration.md
+│   │   │   │   ├── 03-message-integrity-signatures-and-provenance.md
+│   │   │   │   └── 04-replay-protection-nonces-and-message-expiry.md
+│   │   │   ├── SC02-Protocol-Contracts-Authorization-and-Version-Negotiation/
+│   │   │   │   ├── 05-schema-validation-and-contract-versioning.md
+│   │   │   │   ├── 06-agent-to-agent-authorization-and-policy-checks.md
+│   │   │   │   ├── 09-a2a-agent-card-capability-validation-and-task-ownership.md
+│   │   │   │   └── 11-protocol-version-negotiation-and-fail-closed-downgrade.md
+│   │   │   ├── SC03-Secure-Transport-Async-Callbacks-and-Forensic-Traceability/
+│   │   │   │   ├── 07-secure-broker-and-transport-integration.md
+│   │   │   │   ├── 08-trace-correlation-and-forensic-message-history.md
+│   │   │   │   └── 10-authenticated-callbacks-and-async-task-idempotency.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-signed-agent-message-and-replay-defense-lab.md
 │   │   │   │   ├── 02-inter-agent-trust-boundary-test-harness.md
@@ -6392,17 +6412,20 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Secure-Inter-Agent-Communication-Patterns.md
 │   │   ├── 06-Memory-and-Context-Poisoning-Defense/
-│   │   │   ├── 01-memory-trust-levels-and-source-provenance.md
-│   │   │   ├── 02-persistent-memory-poisoning-attacks.md
-│   │   │   ├── 03-retrieved-content-and-indirect-injection-chains.md
-│   │   │   ├── 04-memory-write-authorization-and-validation.md
-│   │   │   ├── 05-context-separation-and-untrusted-content-labeling.md
-│   │   │   ├── 06-memory-expiry-quarantine-and-revocation.md
-│   │   │   ├── 07-poisoning-detection-and-anomaly-analysis.md
-│   │   │   ├── 08-memory-integrity-backup-and-safe-restoration.md
-│   │   │   ├── 09-memory-read-authorization-and-cross-tenant-state-isolation.md
-│   │   │   ├── 10-summary-embedding-cache-invalidation-after-revocation.md
-│   │   │   ├── 11-memory-state-reconciliation-and-provenance-on-restore.md
+│   │   │   ├── SC01-Memory-Provenance-Poisoning-and-Untrusted-Context/
+│   │   │   │   ├── 01-memory-trust-levels-and-source-provenance.md
+│   │   │   │   ├── 02-persistent-memory-poisoning-attacks.md
+│   │   │   │   ├── 03-retrieved-content-and-indirect-injection-chains.md
+│   │   │   │   └── 05-context-separation-and-untrusted-content-labeling.md
+│   │   │   ├── SC02-Memory-Authorization-Isolation-and-Revocation/
+│   │   │   │   ├── 04-memory-write-authorization-and-validation.md
+│   │   │   │   ├── 06-memory-expiry-quarantine-and-revocation.md
+│   │   │   │   ├── 09-memory-read-authorization-and-cross-tenant-state-isolation.md
+│   │   │   │   └── 10-summary-embedding-cache-invalidation-after-revocation.md
+│   │   │   ├── SC03-Detection-Integrity-Restoration-and-State-Reconciliation/
+│   │   │   │   ├── 07-poisoning-detection-and-anomaly-analysis.md
+│   │   │   │   ├── 08-memory-integrity-backup-and-safe-restoration.md
+│   │   │   │   └── 11-memory-state-reconciliation-and-provenance-on-restore.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-memory-poisoning-detection-and-recovery-lab.md
 │   │   │   │   ├── 02-untrusted-context-provenance-enforcement.md
@@ -6415,18 +6438,22 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Memory-and-Context-Poisoning-Defense.md
 │   │   ├── 07-Agentic-Red-Teaming-and-Adversarial-Simulation/
-│   │   │   ├── 01-agentic-red-team-scope-and-rules-of-engagement.md
-│   │   │   ├── 02-goal-hijack-and-tool-abuse-test-cases.md
-│   │   │   ├── 03-delegation-and-privilege-abuse-test-cases.md
-│   │   │   ├── 04-memory-poisoning-and-context-manipulation-tests.md
-│   │   │   ├── 05-inter-agent-spoofing-and-replay-tests.md
-│   │   │   ├── 06-agent-cascade-and-runaway-execution-tests.md
-│   │   │   ├── 07-human-approval-bypass-and-trust-exploitation-tests.md
-│   │   │   ├── 08-security-regression-suite-and-ci-integration.md
-│   │   │   ├── 09-purple-team-remediation-and-retest.md
-│   │   │   ├── 10-authorized-sandbox-fixtures-and-no-external-side-effect-test-oracles.md
-│   │   │   ├── 11-security-test-coverage-repeated-runs-and-independent-holdout.md
-│   │   │   ├── 12-approval-integrity-and-denied-action-regression-gate.md
+│   │   │   ├── SC01-Authorized-Red-Team-Scope-Fixtures-and-Evaluation-Design/
+│   │   │   │   ├── 01-agentic-red-team-scope-and-rules-of-engagement.md
+│   │   │   │   ├── 10-authorized-sandbox-fixtures-and-no-external-side-effect-test-oracles.md
+│   │   │   │   └── 11-security-test-coverage-repeated-runs-and-independent-holdout.md
+│   │   │   ├── SC02-Goal-Tool-Delegation-and-Human-Approval-Abuse-Tests/
+│   │   │   │   ├── 02-goal-hijack-and-tool-abuse-test-cases.md
+│   │   │   │   ├── 03-delegation-and-privilege-abuse-test-cases.md
+│   │   │   │   └── 07-human-approval-bypass-and-trust-exploitation-tests.md
+│   │   │   ├── SC03-Memory-Inter-Agent-and-Cascading-Failure-Simulations/
+│   │   │   │   ├── 04-memory-poisoning-and-context-manipulation-tests.md
+│   │   │   │   ├── 05-inter-agent-spoofing-and-replay-tests.md
+│   │   │   │   └── 06-agent-cascade-and-runaway-execution-tests.md
+│   │   │   ├── SC04-Regression-Gates-Remediation-and-Retest/
+│   │   │   │   ├── 08-security-regression-suite-and-ci-integration.md
+│   │   │   │   ├── 09-purple-team-remediation-and-retest.md
+│   │   │   │   └── 12-approval-integrity-and-denied-action-regression-gate.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agentic-purple-team-exercise.md
 │   │   │   │   ├── 02-cascading-agent-failure-chaos-exercise.md
@@ -6439,16 +6466,19 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Agentic-Red-Teaming-and-Adversarial-Simulation.md
 │   │   ├── 08-Agentic-Security-Operations-and-Incident-Response/
-│   │   │   ├── 01-agentic-security-telemetry-and-detection-signals.md
-│   │   │   ├── 02-agent-behavior-baselines-and-anomaly-detection.md
-│   │   │   ├── 03-agent-disablement-and-credential-revocation-playbooks.md
-│   │   │   ├── 04-tool-quarantine-and-network-isolation-procedures.md
-│   │   │   ├── 05-forensic-preservation-of-agent-runs-and-messages.md
-│   │   │   ├── 06-incident-severity-escalation-and-human-ownership.md
-│   │   │   ├── 07-recovery-validation-and-post-incident-learning.md
-│   │   │   ├── 08-tamper-evident-redacted-audit-records-and-evidence-access.md
-│   │   │   ├── 09-independent-kill-switch-and-control-plane-failure-drills.md
-│   │   │   ├── 10-post-recovery-policy-version-and-credential-reconciliation.md
+│   │   │   ├── SC01-Security-Telemetry-Anomaly-Detection-and-Forensic-Evidence/
+│   │   │   │   ├── 01-agentic-security-telemetry-and-detection-signals.md
+│   │   │   │   ├── 02-agent-behavior-baselines-and-anomaly-detection.md
+│   │   │   │   ├── 05-forensic-preservation-of-agent-runs-and-messages.md
+│   │   │   │   └── 08-tamper-evident-redacted-audit-records-and-evidence-access.md
+│   │   │   ├── SC02-Containment-Revocation-Isolation-and-Emergency-Stop/
+│   │   │   │   ├── 03-agent-disablement-and-credential-revocation-playbooks.md
+│   │   │   │   ├── 04-tool-quarantine-and-network-isolation-procedures.md
+│   │   │   │   └── 09-independent-kill-switch-and-control-plane-failure-drills.md
+│   │   │   ├── SC03-Incident-Ownership-Recovery-and-Reconciliation/
+│   │   │   │   ├── 06-incident-severity-escalation-and-human-ownership.md
+│   │   │   │   ├── 07-recovery-validation-and-post-incident-learning.md
+│   │   │   │   └── 10-post-recovery-policy-version-and-credential-reconciliation.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-agent-compromise-containment-and-recovery-drill.md
 │   │   │   │   ├── 02-agentic-security-incident-postmortem.md
@@ -6481,33 +6511,39 @@
 │   │   └── specialization-track-selection-and-ordered-learning-path.md
 │   ├── 16-Enterprise_RAG_and_Knowledge_Operations/
 │   │   ├── 00-Enterprise_RAG_Operations_Overview/
-│   │   │   ├── 01-group-16-scope-and-boundaries-with-g3-g4-and-g13.md
-│   │   │   ├── 02-prerequisite-map-to-existing-rag-and-data-architecture-lessons.md
-│   │   │   ├── 03-enterprise-knowledge-lifecycle-and-operating-model.md
-│   │   │   ├── 04-evaluation-and-governance-standards.md
-│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── SC01-Scope-Prerequisites-Learning-Plan-and-Track-Selection/
+│   │   │   │   ├── 01-group-16-scope-and-boundaries-with-g3-g4-and-g13.md
+│   │   │   │   ├── 02-prerequisite-map-to-existing-rag-and-data-architecture-lessons.md
+│   │   │   │   ├── 03-enterprise-knowledge-lifecycle-and-operating-model.md
+│   │   │   │   ├── core-conditional-elective-track-matrix.md
+│   │   │   │   ├── cross-group-prerequisite-and-revisit-map.md
+│   │   │   │   └── learning-plan.md
+│   │   │   ├── SC02-Tooling-Data-Rights-Sandbox-and-Source-Verification/
+│   │   │   │   ├── budget-data-license-and-sandbox-readiness.md
+│   │   │   │   └── current-source-and-tool-compatibility-register.md
+│   │   │   ├── SC03-Evaluation-Evidence-Completion-Gates-and-Remediation/
+│   │   │   │   ├── 04-evaluation-and-governance-standards.md
+│   │   │   │   ├── 05-completion-gate.md
+│   │   │   │   └── capstone-evidence-and-remediation-plan.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-enterprise-knowledge-source-and-risk-inventory.md
 │   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   ├── budget-data-license-and-sandbox-readiness.md
-│   │   │   ├── capstone-evidence-and-remediation-plan.md
-│   │   │   ├── core-conditional-elective-track-matrix.md
-│   │   │   ├── cross-group-prerequisite-and-revisit-map.md
-│   │   │   ├── current-source-and-tool-compatibility-register.md
-│   │   │   └── learning-plan.md
+│   │   │   └── README.md
 │   │   ├── 01-Enterprise-Knowledge-Governance-and-Operations/
-│   │   │   ├── 01-knowledge-domain-ownership-and-stewardship.md
-│   │   │   ├── 02-source-onboarding-review-and-approval.md
-│   │   │   ├── 03-data-classification-and-sensitive-content-handling.md
-│   │   │   ├── 04-source-trust-ranking-and-conflict-resolution-policy.md
-│   │   │   ├── 05-audit-logs-and-access-review-evidence.md
-│   │   │   ├── 06-knowledge-incident-response-and-breach-investigation.md
-│   │   │   ├── 07-governance-of-generated-summaries-and-derived-content.md
-│   │   │   ├── 08-operating-model-for-enterprise-knowledge-platforms.md
-│   │   │   ├── 09-source-onboarding-risk-tier-data-residency-and-processor-review.md
-│   │   │   ├── 10-least-privilege-approval-and-data-classification-before-ingestion.md
-│   │   │   ├── 11-knowledge-owner-access-review-and-retention-exception-evidence.md
+│   │   │   ├── SC01-Knowledge-Ownership-Source-Approval-and-Risk-Assessment/
+│   │   │   │   ├── 01-knowledge-domain-ownership-and-stewardship.md
+│   │   │   │   ├── 02-source-onboarding-review-and-approval.md
+│   │   │   │   ├── 08-operating-model-for-enterprise-knowledge-platforms.md
+│   │   │   │   └── 09-source-onboarding-risk-tier-data-residency-and-processor-review.md
+│   │   │   ├── SC02-Classification-Trust-Policies-and-Derived-Content-Governance/
+│   │   │   │   ├── 03-data-classification-and-sensitive-content-handling.md
+│   │   │   │   ├── 04-source-trust-ranking-and-conflict-resolution-policy.md
+│   │   │   │   ├── 07-governance-of-generated-summaries-and-derived-content.md
+│   │   │   │   └── 10-least-privilege-approval-and-data-classification-before-ingestion.md
+│   │   │   ├── SC03-Access-Review-Audit-Incident-and-Retention-Evidence/
+│   │   │   │   ├── 05-audit-logs-and-access-review-evidence.md
+│   │   │   │   ├── 06-knowledge-incident-response-and-breach-investigation.md
+│   │   │   │   └── 11-knowledge-owner-access-review-and-retention-exception-evidence.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-enterprise-knowledge-governance-operating-model.md
 │   │   │   │   ├── 02-knowledge-source-risk-and-retention-register.md
@@ -6520,18 +6556,21 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Enterprise-Knowledge-Governance-and-Operations.md
 │   │   ├── 02-Permission-Synchronization-and-Access-Control/
-│   │   │   ├── 01-source-acl-and-principal-models.md
-│   │   │   ├── 02-user-group-role-and-attribute-mapping.md
-│   │   │   ├── 03-permission-ingestion-and-index-synchronization.md
-│   │   │   ├── 04-query-time-authorization-and-policy-enforcement.md
-│   │   │   ├── 05-permission-change-propagation-and-revocation.md
-│   │   │   ├── 06-tenant-and-security-domain-index-isolation.md
-│   │   │   ├── 07-row-document-chunk-and-field-level-access-control.md
-│   │   │   ├── 08-negative-testing-for-cross-user-and-cross-tenant-leakage.md
-│   │   │   ├── 09-deny-by-default-on-missing-acl-and-policy-service-failure.md
-│   │   │   ├── 10-identity-aware-cache-keys-and-revocation-invalidation.md
-│   │   │   ├── 11-authorization-across-lexical-vector-graph-and-summary-retrieval.md
-│   │   │   ├── 12-acl-inheritance-nested-groups-and-deny-precedence-tests.md
+│   │   │   ├── SC01-Principal-Mapping-ACL-Models-and-Permission-Synchronization/
+│   │   │   │   ├── 01-source-acl-and-principal-models.md
+│   │   │   │   ├── 02-user-group-role-and-attribute-mapping.md
+│   │   │   │   ├── 03-permission-ingestion-and-index-synchronization.md
+│   │   │   │   ├── 05-permission-change-propagation-and-revocation.md
+│   │   │   │   └── 12-acl-inheritance-nested-groups-and-deny-precedence-tests.md
+│   │   │   ├── SC02-Query-Time-Authorization-Isolation-and-Fail-Closed-Policy/
+│   │   │   │   ├── 04-query-time-authorization-and-policy-enforcement.md
+│   │   │   │   ├── 06-tenant-and-security-domain-index-isolation.md
+│   │   │   │   ├── 07-row-document-chunk-and-field-level-access-control.md
+│   │   │   │   ├── 09-deny-by-default-on-missing-acl-and-policy-service-failure.md
+│   │   │   │   └── 11-authorization-across-lexical-vector-graph-and-summary-retrieval.md
+│   │   │   ├── SC03-Cross-Tenant-Negative-Tests-and-Cache-Revocation/
+│   │   │   │   ├── 08-negative-testing-for-cross-user-and-cross-tenant-leakage.md
+│   │   │   │   └── 10-identity-aware-cache-keys-and-revocation-invalidation.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-permission-aware-enterprise-retrieval-system.md
 │   │   │   │   ├── 02-permission-revocation-and-stale-index-security-test.md
@@ -6544,17 +6583,20 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Permission-Synchronization-and-Access-Control.md
 │   │   ├── 03-Enterprise-Knowledge-Source-Connectors/
-│   │   │   ├── 01-enterprise-knowledge-source-inventory-and-contracts.md
-│   │   │   ├── 02-connector-architecture-and-source-adapters.md
-│   │   │   ├── 03-oauth-service-accounts-and-source-authorization.md
-│   │   │   ├── 04-pagination-rate-limits-and-provider-quotas.md
-│   │   │   ├── 05-incremental-sync-change-detection-and-checkpoints.md
-│   │   │   ├── 06-webhooks-polling-and-event-driven-ingestion.md
-│   │   │   ├── 07-source-schema-mapping-and-normalization.md
-│   │   │   ├── 08-connector-versioning-health-and-maintenance.md
-│   │   │   ├── 09-opaque-cursor-expiry-full-resync-and-provider-specific-change-semantics.md
-│   │   │   ├── 10-idempotent-upserts-out-of-order-events-and-checkpoint-commit.md
-│   │   │   ├── 11-source-to-index-inventory-reconciliation-and-dead-letter-replay.md
+│   │   │   ├── SC01-Source-Contracts-Connector-Architecture-Authorization-and-Schema/
+│   │   │   │   ├── 01-enterprise-knowledge-source-inventory-and-contracts.md
+│   │   │   │   ├── 02-connector-architecture-and-source-adapters.md
+│   │   │   │   ├── 03-oauth-service-accounts-and-source-authorization.md
+│   │   │   │   └── 07-source-schema-mapping-and-normalization.md
+│   │   │   ├── SC02-Incremental-Sync-Event-Processing-and-Checkpoint-Integrity/
+│   │   │   │   ├── 04-pagination-rate-limits-and-provider-quotas.md
+│   │   │   │   ├── 05-incremental-sync-change-detection-and-checkpoints.md
+│   │   │   │   ├── 06-webhooks-polling-and-event-driven-ingestion.md
+│   │   │   │   ├── 09-opaque-cursor-expiry-full-resync-and-provider-specific-change-semantics.md
+│   │   │   │   └── 10-idempotent-upserts-out-of-order-events-and-checkpoint-commit.md
+│   │   │   ├── SC03-Connector-Lifecycle-Health-Reconciliation-and-Replay/
+│   │   │   │   ├── 08-connector-versioning-health-and-maintenance.md
+│   │   │   │   └── 11-source-to-index-inventory-reconciliation-and-dead-letter-replay.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-multi-source-enterprise-connector-framework.md
 │   │   │   │   ├── 02-incremental-sync-and-webhook-ingestion.md
@@ -6567,16 +6609,19 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Enterprise-Knowledge-Source-Connectors.md
 │   │   ├── 04-Document-Versioning-Provenance-and-Lineage/
-│   │   │   ├── 01-document-identities-and-stable-source-references.md
-│   │   │   ├── 02-document-versioning-and-change-history.md
-│   │   │   ├── 03-source-provenance-and-trust-labels.md
-│   │   │   ├── 04-lineage-from-source-to-chunk-to-vector-to-answer.md
-│   │   │   ├── 05-citation-integrity-and-source-location-preservation.md
-│   │   │   ├── 06-duplicate-content-and-conflicting-source-resolution.md
-│   │   │   ├── 07-reproducible-index-builds-and-artifact-manifests.md
-│   │   │   ├── 08-content-hashes-bitemporal-validity-and-source-version-identity.md
-│   │   │   ├── 09-page-cell-span-anchors-and-citation-resolution-after-reindex.md
-│   │   │   ├── 10-derived-graph-summary-and-embedding-lineage-manifests.md
+│   │   │   ├── SC01-Document-Identity-Versioning-and-Temporal-Validity/
+│   │   │   │   ├── 01-document-identities-and-stable-source-references.md
+│   │   │   │   ├── 02-document-versioning-and-change-history.md
+│   │   │   │   └── 08-content-hashes-bitemporal-validity-and-source-version-identity.md
+│   │   │   ├── SC02-Provenance-Lineage-Citations-and-Anchor-Resolution/
+│   │   │   │   ├── 03-source-provenance-and-trust-labels.md
+│   │   │   │   ├── 04-lineage-from-source-to-chunk-to-vector-to-answer.md
+│   │   │   │   ├── 05-citation-integrity-and-source-location-preservation.md
+│   │   │   │   ├── 09-page-cell-span-anchors-and-citation-resolution-after-reindex.md
+│   │   │   │   └── 10-derived-graph-summary-and-embedding-lineage-manifests.md
+│   │   │   ├── SC03-Duplicate-Conflict-Resolution-and-Reproducible-Index-Builds/
+│   │   │   │   ├── 06-duplicate-content-and-conflicting-source-resolution.md
+│   │   │   │   └── 07-reproducible-index-builds-and-artifact-manifests.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-source-to-answer-provenance-trace.md
 │   │   │   │   ├── 02-document-version-and-lineage-audit.md
@@ -6589,14 +6634,17 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Document-Versioning-Provenance-and-Lineage.md
 │   │   ├── 05-Enterprise-Document-Processing-and-Index-Release-Engineering/
-│   │   │   ├── 01-document-format-routing-ocr-layout-tables-and-structured-extraction.md
-│   │   │   ├── 02-safe-parser-execution-resource-limits-and-quarantine.md
-│   │   │   ├── 03-document-quality-checks-and-page-cell-span-anchor-preservation.md
-│   │   │   ├── 04-hierarchical-chunking-and-permission-inheritance.md
-│   │   │   ├── 05-embedding-model-version-dimension-and-index-schema-contracts.md
-│   │   │   ├── 06-incremental-reprocessing-and-content-hash-deduplication.md
-│   │   │   ├── 07-immutable-index-release-manifests-and-validation.md
-│   │   │   ├── 08-parse-failure-queues-and-source-to-index-coverage-verification.md
+│   │   │   ├── SC01-Secure-Document-Parsing-Extraction-and-Quality-Control/
+│   │   │   │   ├── 01-document-format-routing-ocr-layout-tables-and-structured-extraction.md
+│   │   │   │   ├── 02-safe-parser-execution-resource-limits-and-quarantine.md
+│   │   │   │   ├── 03-document-quality-checks-and-page-cell-span-anchor-preservation.md
+│   │   │   │   └── 08-parse-failure-queues-and-source-to-index-coverage-verification.md
+│   │   │   ├── SC02-Permission-Aware-Chunking-Embedding-and-Index-Contracts/
+│   │   │   │   ├── 04-hierarchical-chunking-and-permission-inheritance.md
+│   │   │   │   └── 05-embedding-model-version-dimension-and-index-schema-contracts.md
+│   │   │   ├── SC03-Incremental-Reprocessing-and-Immutable-Index-Releases/
+│   │   │   │   ├── 06-incremental-reprocessing-and-content-hash-deduplication.md
+│   │   │   │   └── 07-immutable-index-release-manifests-and-validation.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-mixed-document-ingestion-and-versioned-index-release.md
 │   │   │   │   ├── README.md
@@ -6608,17 +6656,20 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Enterprise-Document-Processing-and-Index-Release-Engineering.md
 │   │   ├── 06-Freshness-Deletion-Retention-and-Knowledge-Lifecycle/
-│   │   │   ├── 01-freshness-slos-and-source-to-index-lag.md
-│   │   │   ├── 02-stale-document-and-stale-permission-detection.md
-│   │   │   ├── 03-source-deletion-and-tombstone-propagation.md
-│   │   │   ├── 04-index-vector-cache-and-derived-data-deletion.md
-│   │   │   ├── 05-retention-legal-hold-and-expiry-policies.md
-│   │   │   ├── 06-reindexing-backfills-and-safe-index-migration.md
-│   │   │   ├── 07-rollback-and-recovery-of-knowledge-indexes.md
-│   │   │   ├── 08-knowledge-owner-review-and-deprecation-workflows.md
-│   │   │   ├── 09-deletion-ledger-and-restore-without-resurrecting-revoked-data.md
-│   │   │   ├── 10-legal-hold-exception-and-backup-expiry-verification.md
-│   │   │   ├── 11-dual-index-migration-catch-up-and-atomic-routing-switch.md
+│   │   │   ├── SC01-Freshness-Permission-Staleness-and-Knowledge-Owner-Review/
+│   │   │   │   ├── 01-freshness-slos-and-source-to-index-lag.md
+│   │   │   │   ├── 02-stale-document-and-stale-permission-detection.md
+│   │   │   │   └── 08-knowledge-owner-review-and-deprecation-workflows.md
+│   │   │   ├── SC02-Deletion-Retention-Legal-Hold-and-Restore-Integrity/
+│   │   │   │   ├── 03-source-deletion-and-tombstone-propagation.md
+│   │   │   │   ├── 04-index-vector-cache-and-derived-data-deletion.md
+│   │   │   │   ├── 05-retention-legal-hold-and-expiry-policies.md
+│   │   │   │   ├── 09-deletion-ledger-and-restore-without-resurrecting-revoked-data.md
+│   │   │   │   └── 10-legal-hold-exception-and-backup-expiry-verification.md
+│   │   │   ├── SC03-Reindex-Migration-Cutover-and-Recovery/
+│   │   │   │   ├── 06-reindexing-backfills-and-safe-index-migration.md
+│   │   │   │   ├── 07-rollback-and-recovery-of-knowledge-indexes.md
+│   │   │   │   └── 11-dual-index-migration-catch-up-and-atomic-routing-switch.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-knowledge-freshness-slo-and-staleness-dashboard.md
 │   │   │   │   ├── 02-end-to-end-document-deletion-and-verification.md
@@ -6631,17 +6682,20 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Freshness-Deletion-Retention-and-Knowledge-Lifecycle.md
 │   │   ├── 07-Enterprise-Retrieval-Quality-and-Observability/
-│   │   │   ├── 01-retrieval-quality-by-source-domain-and-permission.md
-│   │   │   ├── 02-freshness-coverage-and-source-health-metrics.md
-│   │   │   ├── 03-retrieval-failure-taxonomy-and-diagnosis.md
-│   │   │   ├── 04-conflicting-outdated-and-low-confidence-evidence.md
-│   │   │   ├── 05-structured-unstructured-and-hybrid-knowledge-retrieval.md
-│   │   │   ├── 06-query-routing-and-domain-specific-retrieval.md
-│   │   │   ├── 07-answer-provenance-and-evidence-completeness.md
-│   │   │   ├── 08-rag-quality-slos-and-operational-alerts.md
-│   │   │   ├── 09-authorized-relevance-labels-recall-at-k-ndcg-and-answer-citation-entailment.md
-│   │   │   ├── 10-unanswerable-conflicting-and-revoked-evidence-abstention.md
-│   │   │   ├── 11-slice-confidence-intervals-and-quality-adjusted-cost-per-grounded-answer.md
+│   │   │   ├── SC01-Retrieval-Routing-Failure-Diagnosis-and-Evidence-Quality/
+│   │   │   │   ├── 03-retrieval-failure-taxonomy-and-diagnosis.md
+│   │   │   │   ├── 04-conflicting-outdated-and-low-confidence-evidence.md
+│   │   │   │   ├── 05-structured-unstructured-and-hybrid-knowledge-retrieval.md
+│   │   │   │   ├── 06-query-routing-and-domain-specific-retrieval.md
+│   │   │   │   ├── 07-answer-provenance-and-evidence-completeness.md
+│   │   │   │   └── 10-unanswerable-conflicting-and-revoked-evidence-abstention.md
+│   │   │   ├── SC02-Retrieval-Relevance-Permission-Slices-and-Statistical-Evaluation/
+│   │   │   │   ├── 01-retrieval-quality-by-source-domain-and-permission.md
+│   │   │   │   ├── 09-authorized-relevance-labels-recall-at-k-ndcg-and-answer-citation-entailment.md
+│   │   │   │   └── 11-slice-confidence-intervals-and-quality-adjusted-cost-per-grounded-answer.md
+│   │   │   ├── SC03-Freshness-Coverage-Source-Health-and-Quality-SLOs/
+│   │   │   │   ├── 02-freshness-coverage-and-source-health-metrics.md
+│   │   │   │   └── 08-rag-quality-slos-and-operational-alerts.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-retrieval-quality-segmented-by-user-role.md
 │   │   │   │   ├── 02-rag-observability-and-failure-investigation.md
@@ -6654,14 +6708,18 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Enterprise-Retrieval-Quality-and-Observability.md
 │   │   ├── 08-Secure-Knowledge-Serving-and-GraphRAG-Integration/
-│   │   │   ├── 01-permission-aware-hybrid-retrieval-and-reranker-boundaries.md
-│   │   │   ├── 02-structured-data-query-policy-and-read-only-contracts.md
-│   │   │   ├── 03-graph-entity-edge-community-summary-provenance-and-permissions.md
-│   │   │   ├── 04-local-global-graph-retrieval-versus-hybrid-baseline.md
-│   │   │   ├── 05-identity-and-policy-version-aware-cache-invalidation.md
-│   │   │   ├── 06-grounded-answer-claim-citation-verification-and-abstention.md
-│   │   │   ├── 07-query-budget-load-shedding-and-degraded-mode.md
-│   │   │   ├── 08-index-release-routing-canary-and-quality-security-rollback.md
+│   │   │   ├── SC01-Permission-Aware-Hybrid-and-Structured-Data-Retrieval/
+│   │   │   │   ├── 01-permission-aware-hybrid-retrieval-and-reranker-boundaries.md
+│   │   │   │   ├── 02-structured-data-query-policy-and-read-only-contracts.md
+│   │   │   │   └── 05-identity-and-policy-version-aware-cache-invalidation.md
+│   │   │   ├── SC02-GraphRAG-Provenance-Authorization-and-Baseline-Comparison/
+│   │   │   │   ├── 03-graph-entity-edge-community-summary-provenance-and-permissions.md
+│   │   │   │   └── 04-local-global-graph-retrieval-versus-hybrid-baseline.md
+│   │   │   ├── SC03-Grounded-Answers-Claim-Verification-and-Abstention/
+│   │   │   │   └── 06-grounded-answer-claim-citation-verification-and-abstention.md
+│   │   │   ├── SC04-Serving-Budgets-Load-Shedding-and-Index-Release-Safety/
+│   │   │   │   ├── 07-query-budget-load-shedding-and-degraded-mode.md
+│   │   │   │   └── 08-index-release-routing-canary-and-quality-security-rollback.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-permission-aware-hybrid-and-graph-knowledge-serving-benchmark.md
 │   │   │   │   ├── README.md
@@ -6693,32 +6751,38 @@
 │   │   └── specialization-track-selection-and-ordered-learning-path.md
 │   ├── 17-Real_Time_Multimodal_and_Voice_Agent_Applications/
 │   │   ├── 00-Real_Time_Multimodal_Agent_Overview/
-│   │   │   ├── 01-group-17-scope-and-boundaries-with-g2-g3-and-g4.md
-│   │   │   ├── 02-prerequisite-map-to-audio-vision-and-agent-foundations.md
-│   │   │   ├── 03-real-time-agent-application-lifecycle.md
-│   │   │   ├── 04-latency-quality-and-safety-evaluation-standards.md
-│   │   │   ├── 05-completion-gate.md
+│   │   │   ├── SC01-Scope-Prerequisites-Learning-Plan-and-Track-Selection/
+│   │   │   │   ├── 01-group-17-scope-and-boundaries-with-g2-g3-and-g4.md
+│   │   │   │   ├── 02-prerequisite-map-to-audio-vision-and-agent-foundations.md
+│   │   │   │   ├── 03-real-time-agent-application-lifecycle.md
+│   │   │   │   ├── core-conditional-elective-track-matrix.md
+│   │   │   │   ├── cross-group-prerequisite-and-revisit-map.md
+│   │   │   │   └── learning-plan.md
+│   │   │   ├── SC02-Tooling-Data-Rights-Sandbox-and-Source-Verification/
+│   │   │   │   ├── budget-data-license-and-sandbox-readiness.md
+│   │   │   │   └── current-source-and-tool-compatibility-register.md
+│   │   │   ├── SC03-Evaluation-Evidence-Completion-Gates-and-Remediation/
+│   │   │   │   ├── 04-latency-quality-and-safety-evaluation-standards.md
+│   │   │   │   ├── 05-completion-gate.md
+│   │   │   │   └── capstone-evidence-and-remediation-plan.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-real-time-agent-lab-bootstrap.md
 │   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   ├── budget-data-license-and-sandbox-readiness.md
-│   │   │   ├── capstone-evidence-and-remediation-plan.md
-│   │   │   ├── core-conditional-elective-track-matrix.md
-│   │   │   ├── cross-group-prerequisite-and-revisit-map.md
-│   │   │   ├── current-source-and-tool-compatibility-register.md
-│   │   │   └── learning-plan.md
+│   │   │   └── README.md
 │   │   ├── 01-Real-Time-Privacy-Safety-and-User-Control/
-│   │   │   ├── 01-live-audio-video-consent-and-transparency.md
-│   │   │   ├── 02-recording-transcription-and-retention-controls.md
-│   │   │   ├── 03-sensitive-content-and-private-context-protection.md
-│   │   │   ├── 04-live-tool-permission-and-action-confirmation.md
-│   │   │   ├── 05-safety-escalation-and-human-takeover.md
-│   │   │   ├── 06-deepfake-spoofing-and-voice-impersonation-risks.md
-│   │   │   ├── 07-real-time-session-auditability.md
-│   │   │   ├── 08-session-identity-short-lived-client-credentials-and-call-authentication.md
-│   │   │   ├── 09-consent-revocation-recording-stop-and-derived-data-deletion.md
-│   │   │   ├── 10-voice-is-not-identity-proof-and-high-risk-action-step-up.md
+│   │   │   ├── SC01-Live-Consent-Recording-Privacy-and-Deletion/
+│   │   │   │   ├── 01-live-audio-video-consent-and-transparency.md
+│   │   │   │   ├── 02-recording-transcription-and-retention-controls.md
+│   │   │   │   ├── 03-sensitive-content-and-private-context-protection.md
+│   │   │   │   └── 09-consent-revocation-recording-stop-and-derived-data-deletion.md
+│   │   │   ├── SC02-Session-Identity-Tool-Permissions-and-Step-Up-Verification/
+│   │   │   │   ├── 04-live-tool-permission-and-action-confirmation.md
+│   │   │   │   ├── 06-deepfake-spoofing-and-voice-impersonation-risks.md
+│   │   │   │   ├── 08-session-identity-short-lived-client-credentials-and-call-authentication.md
+│   │   │   │   └── 10-voice-is-not-identity-proof-and-high-risk-action-step-up.md
+│   │   │   ├── SC03-Safety-Escalation-Human-Takeover-and-Auditability/
+│   │   │   │   ├── 05-safety-escalation-and-human-takeover.md
+│   │   │   │   └── 07-real-time-session-auditability.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-live-session-consent-and-data-retention-audit.md
 │   │   │   │   ├── 02-voice-agent-safety-and-human-escalation-tests.md
@@ -6731,18 +6795,21 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Real-Time-Privacy-Safety-and-User-Control.md
 │   │   ├── 02-Voice-and-Multimodal-Agent-Evaluation/
-│   │   │   ├── 01-speech-recognition-quality-and-domain-robustness.md
-│   │   │   ├── 02-response-latency-and-end-of-turn-metrics.md
-│   │   │   ├── 03-turn-taking-and-interruption-success-metrics.md
-│   │   │   ├── 04-conversation-completion-and-human-transfer-quality.md
-│   │   │   ├── 05-tool-execution-correctness-during-live-sessions.md
-│   │   │   ├── 06-noise-accent-and-channel-robustness.md
-│   │   │   ├── 07-multimodal-grounding-and-cross-modal-consistency.md
-│   │   │   ├── 08-human-evaluation-and-conversation-review.md
-│   │   │   ├── 09-live-regression-and-simulation-harnesses.md
-│   │   │   ├── 10-end-to-end-first-audible-response-p50-p95-p99-and-timeout-accounting.md
-│   │   │   ├── 11-network-jitter-packet-loss-and-false-interruption-metrics.md
-│   │   │   ├── 12-task-success-cost-per-resolved-session-and-slice-uncertainty.md
+│   │   │   ├── SC01-Speech-Multimodal-Grounding-and-Channel-Robustness/
+│   │   │   │   ├── 01-speech-recognition-quality-and-domain-robustness.md
+│   │   │   │   ├── 06-noise-accent-and-channel-robustness.md
+│   │   │   │   └── 07-multimodal-grounding-and-cross-modal-consistency.md
+│   │   │   ├── SC02-Latency-Turn-Taking-and-Transport-Quality-Metrics/
+│   │   │   │   ├── 02-response-latency-and-end-of-turn-metrics.md
+│   │   │   │   ├── 03-turn-taking-and-interruption-success-metrics.md
+│   │   │   │   ├── 10-end-to-end-first-audible-response-p50-p95-p99-and-timeout-accounting.md
+│   │   │   │   └── 11-network-jitter-packet-loss-and-false-interruption-metrics.md
+│   │   │   ├── SC03-Task-Completion-Tool-Correctness-Human-Review-and-Eval-Harnesses/
+│   │   │   │   ├── 04-conversation-completion-and-human-transfer-quality.md
+│   │   │   │   ├── 05-tool-execution-correctness-during-live-sessions.md
+│   │   │   │   ├── 08-human-evaluation-and-conversation-review.md
+│   │   │   │   ├── 09-live-regression-and-simulation-harnesses.md
+│   │   │   │   └── 12-task-success-cost-per-resolved-session-and-slice-uncertainty.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-voice-agent-quality-and-latency-benchmark.md
 │   │   │   │   ├── 02-interruption-and-recovery-evaluation-suite.md
@@ -6755,14 +6822,17 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Voice-and-Multimodal-Agent-Evaluation.md
 │   │   ├── 03-Real-Time-Media-Transport-and-Session-Engineering/
-│   │   │   ├── 01-media-control-plane-and-data-plane-contracts.md
-│   │   │   ├── 02-webrtc-signaling-ice-stun-turn-and-secure-session-setup.md
-│   │   │   ├── 03-websocket-streaming-framing-and-backpressure.md
-│   │   │   ├── 04-audio-codecs-pcm-opus-resampling-and-frame-boundaries.md
-│   │   │   ├── 05-rtp-timestamps-jitter-buffer-packet-loss-and-clock-drift.md
-│   │   │   ├── 06-sip-telephony-signaling-and-media-bridge-optional.md
-│   │   │   ├── 07-reconnection-session-resume-and-duplicate-event-handling.md
-│   │   │   ├── 08-network-impairment-simulation-and-transport-quality-metrics.md
+│   │   │   ├── SC01-Session-Architecture-Signaling-and-Transport-Protocols/
+│   │   │   │   ├── 01-media-control-plane-and-data-plane-contracts.md
+│   │   │   │   ├── 02-webrtc-signaling-ice-stun-turn-and-secure-session-setup.md
+│   │   │   │   ├── 03-websocket-streaming-framing-and-backpressure.md
+│   │   │   │   └── 06-sip-telephony-signaling-and-media-bridge-optional.md
+│   │   │   ├── SC02-Audio-Framing-RTP-Timing-and-Network-Impairments/
+│   │   │   │   ├── 04-audio-codecs-pcm-opus-resampling-and-frame-boundaries.md
+│   │   │   │   ├── 05-rtp-timestamps-jitter-buffer-packet-loss-and-clock-drift.md
+│   │   │   │   └── 08-network-impairment-simulation-and-transport-quality-metrics.md
+│   │   │   ├── SC03-Session-Reconnection-Recovery-and-Event-Deduplication/
+│   │   │   │   └── 07-reconnection-session-resume-and-duplicate-event-handling.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-local-realtime-media-session-with-network-impairment-tests.md
 │   │   │   │   ├── README.md
@@ -6774,18 +6844,21 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Real-Time-Media-Transport-and-Session-Engineering.md
 │   │   ├── 04-Voice-Agent-Conversation-Architecture/
-│   │   │   ├── 01-voice-agent-application-architecture.md
-│   │   │   ├── 02-speech-to-text-and-text-to-speech-pipeline-design.md
-│   │   │   ├── 03-streaming-audio-and-incremental-transcription.md
-│   │   │   ├── 04-voice-activity-detection-and-endpointing.md
-│   │   │   ├── 05-turn-taking-and-conversation-state.md
-│   │   │   ├── 06-interruption-barge-in-and-cancellation.md
-│   │   │   ├── 07-tool-calls-during-live-conversations.md
-│   │   │   ├── 08-fallbacks-human-transfer-and-call-completion.md
-│   │   │   ├── 09-cascaded-versus-native-speech-to-speech-architecture-tradeoffs.md
-│   │   │   ├── 10-turn-ids-event-ordering-and-played-audio-truncation.md
-│   │   │   ├── 11-cancellation-race-and-tool-side-effect-reconciliation.md
-│   │   │   ├── 12-multilingual-code-switching-and-pronunciation-handling.md
+│   │   │   ├── SC01-Voice-Agent-Architectures-Speech-Pipelines-and-Language-Handling/
+│   │   │   │   ├── 01-voice-agent-application-architecture.md
+│   │   │   │   ├── 02-speech-to-text-and-text-to-speech-pipeline-design.md
+│   │   │   │   ├── 03-streaming-audio-and-incremental-transcription.md
+│   │   │   │   ├── 09-cascaded-versus-native-speech-to-speech-architecture-tradeoffs.md
+│   │   │   │   └── 12-multilingual-code-switching-and-pronunciation-handling.md
+│   │   │   ├── SC02-Endpointing-Turn-State-Interruptions-and-Audio-Truncation/
+│   │   │   │   ├── 04-voice-activity-detection-and-endpointing.md
+│   │   │   │   ├── 05-turn-taking-and-conversation-state.md
+│   │   │   │   ├── 06-interruption-barge-in-and-cancellation.md
+│   │   │   │   └── 10-turn-ids-event-ordering-and-played-audio-truncation.md
+│   │   │   ├── SC03-Live-Tool-Effects-Cancellation-Reconciliation-and-Human-Transfer/
+│   │   │   │   ├── 07-tool-calls-during-live-conversations.md
+│   │   │   │   ├── 08-fallbacks-human-transfer-and-call-completion.md
+│   │   │   │   └── 11-cancellation-race-and-tool-side-effect-reconciliation.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-streaming-voice-agent-with-tool-use.md
 │   │   │   │   ├── 02-voice-agent-conversation-state-machine.md
@@ -6798,16 +6871,19 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Voice-Agent-Conversation-Architecture.md
 │   │   ├── 05-Real-Time-Multimodal-Context-and-State-Management/
-│   │   │   ├── 01-audio-text-image-and-video-context-models.md
-│   │   │   ├── 02-time-alignment-and-timestamp-preservation.md
-│   │   │   ├── 03-cross-modal-reference-resolution.md
-│   │   │   ├── 04-session-state-and-context-window-management.md
-│   │   │   ├── 05-streaming-context-updates-and-partial-results.md
-│   │   │   ├── 06-context-compaction-and-recovery-during-live-sessions.md
-│   │   │   ├── 07-multimodal-memory-and-consent-boundaries.md
-│   │   │   ├── 08-late-out-of-order-and-duplicate-media-event-reconciliation.md
-│   │   │   ├── 09-modality-priority-backpressure-and-context-budget-enforcement.md
-│   │   │   ├── 10-consent-revocation-and-derived-context-invalidation.md
+│   │   │   ├── SC01-Multimodal-Context-Time-Alignment-and-Reference-Resolution/
+│   │   │   │   ├── 01-audio-text-image-and-video-context-models.md
+│   │   │   │   ├── 02-time-alignment-and-timestamp-preservation.md
+│   │   │   │   ├── 03-cross-modal-reference-resolution.md
+│   │   │   │   └── 08-late-out-of-order-and-duplicate-media-event-reconciliation.md
+│   │   │   ├── SC02-Session-State-Streaming-Updates-Compaction-and-Context-Budgets/
+│   │   │   │   ├── 04-session-state-and-context-window-management.md
+│   │   │   │   ├── 05-streaming-context-updates-and-partial-results.md
+│   │   │   │   ├── 06-context-compaction-and-recovery-during-live-sessions.md
+│   │   │   │   └── 09-modality-priority-backpressure-and-context-budget-enforcement.md
+│   │   │   ├── SC03-Memory-Consent-and-Derived-Context-Revocation/
+│   │   │   │   ├── 07-multimodal-memory-and-consent-boundaries.md
+│   │   │   │   └── 10-consent-revocation-and-derived-context-invalidation.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-multimodal-session-context-manager.md
 │   │   │   │   ├── 02-cross-modal-reference-resolution-lab.md
@@ -6820,14 +6896,17 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Real-Time-Multimodal-Context-and-State-Management.md
 │   │   ├── 06-Real-Time-Agent-Deployment-Capacity-and-Reliability/
-│   │   │   ├── 01-end-to-end-latency-budget-and-concurrent-session-capacity-model.md
-│   │   │   ├── 02-session-admission-control-queue-bounds-and-overload-fallback.md
-│   │   │   ├── 03-per-stage-timeouts-provider-failover-and-circuit-breaking.md
-│   │   │   ├── 04-session-affinity-draining-and-graceful-deployment.md
-│   │   │   ├── 05-quality-adjusted-cost-per-resolved-call-and-spend-limits.md
-│   │   │   ├── 06-privacy-preserving-session-telemetry-and-slo-alerts.md
-│   │   │   ├── 07-synthetic-load-network-failure-and-recovery-drills.md
-│   │   │   ├── 08-versioned-session-release-canary-and-safe-rollback.md
+│   │   │   ├── SC01-Latency-Capacity-Admission-Control-and-Resilient-Fallback/
+│   │   │   │   ├── 01-end-to-end-latency-budget-and-concurrent-session-capacity-model.md
+│   │   │   │   ├── 02-session-admission-control-queue-bounds-and-overload-fallback.md
+│   │   │   │   └── 03-per-stage-timeouts-provider-failover-and-circuit-breaking.md
+│   │   │   ├── SC02-Session-Lifecycle-Deployment-and-Release-Recovery/
+│   │   │   │   ├── 04-session-affinity-draining-and-graceful-deployment.md
+│   │   │   │   ├── 07-synthetic-load-network-failure-and-recovery-drills.md
+│   │   │   │   └── 08-versioned-session-release-canary-and-safe-rollback.md
+│   │   │   ├── SC03-Quality-Adjusted-Cost-Privacy-Safe-Telemetry-and-SLOs/
+│   │   │   │   ├── 05-quality-adjusted-cost-per-resolved-call-and-spend-limits.md
+│   │   │   │   └── 06-privacy-preserving-session-telemetry-and-slo-alerts.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-load-tested-voice-agent-with-safe-degradation-and-rollback.md
 │   │   │   │   ├── README.md
