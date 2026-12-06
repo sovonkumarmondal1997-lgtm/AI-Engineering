@@ -10,7 +10,7 @@
 
 Use this map to answer four questions: what a tool does, which module introduces it, whether it fits the zero-budget lab, and what trade-offs matter. It intentionally separates hands-on Core tools from Awareness tools so a solo learner can build depth without installing every product named here.
 
-Use [lab-environment-setup.md](lab-environment-setup.md) for installation steps, [local-lab-kind-minikube-and-localstack.md](local-lab-kind-minikube-and-localstack.md) for lab design, [free-tier-cloud-account-and-cost-safety.md](free-tier-cloud-account-and-cost-safety.md) for cloud safeguards, and [learning-plan.md](learning-plan.md) for sequencing. Use [prerequisites-and-exit-criteria.md](prerequisites-and-exit-criteria.md) for the gates.
+Use [lab-environment-setup.md](lab-environment-setup.md) for installation steps, [local-lab-kind-minikube-and-localstack.md](local-lab-kind-minikube-and-localstack.md) for lab design, [free-tier-cloud-account-and-cost-safety.md](../SC03-Cloud-Spend-Sandbox-Safety-and-Cleanup/free-tier-cloud-account-and-cost-safety.md) for cloud safeguards, and [learning-plan.md](learning-plan.md) for sequencing. Use [prerequisites-and-exit-criteria.md](../SC01-Learning-Sequence-Prerequisites-and-Mastery-Gates/prerequisites-and-exit-criteria.md) for the gates.
 
 **Legend**
 
@@ -740,7 +740,7 @@ Installation steps belong in [lab-environment-setup.md](lab-environment-setup.md
 | FinOps and capacity | Local usage metrics and hypothetical unit costs. | Limited relevance. | Provider billing data only if real resources are used. | Never present hypothetical prices as actual spend. |
 | Platform engineering | Templates, validation, and local catalogue. | Not needed. | Hosted portals are optional. | A local golden path demonstrates workflow, not enterprise adoption. |
 
-Use [local-lab-kind-minikube-and-localstack.md](local-lab-kind-minikube-and-localstack.md) for the local lab design and [free-tier-cloud-account-and-cost-safety.md](free-tier-cloud-account-and-cost-safety.md) before any real cloud experiment.
+Use [local-lab-kind-minikube-and-localstack.md](local-lab-kind-minikube-and-localstack.md) for the local lab design and [free-tier-cloud-account-and-cost-safety.md](../SC03-Cloud-Spend-Sandbox-Safety-and-Cleanup/free-tier-cloud-account-and-cost-safety.md) before any real cloud experiment.
 
 ## 9. Tool-selection scenarios
 

@@ -6,7 +6,7 @@
 |---|---|
 | Difficulty | Beginner-to-intermediate; intended as the first hands-on project in Stage 2E |
 | Estimated time | 10–16 focused hours; allow extra time for cluster troubleshooting |
-| Prerequisites | Complete the Gate In skills listed in [prerequisites and exit criteria](../prerequisites-and-exit-criteria.md) |
+| Prerequisites | Complete the Gate In skills listed in [prerequisites and exit criteria](../SC01-Learning-Sequence-Prerequisites-and-Mastery-Gates/prerequisites-and-exit-criteria.md) |
 | Environment | Local kind cluster only; WSL2/Linux; zero-cost |
 | Skills practised | Container build/run, Kubernetes inspection, production-readiness review, probes, resource controls, security context, rollouts, basic operability |
 | Last reviewed | 2026-10-24 |
@@ -73,7 +73,7 @@ A kind cluster is a local test environment, not a production environment.
 - `kubectl top` requires metrics support and may not be available. Treat it as **[VERIFY]**; do not install a paid service to make it work.
 - OOM behaviour, drain behaviour, termination timing, and scheduling outcomes can vary by runtime and cluster setup. Record observed results.
 
-For environment setup and kind image-loading guidance, use [lab environment setup](../lab-environment-setup.md) and [local kind/minikube/LocalStack lab](../local-lab-kind-minikube-and-localstack.md). The cloud account guide is not needed for this project.
+For environment setup and kind image-loading guidance, use [lab environment setup](../SC02-Lab-Environment-Setup-and-Tooling-References/lab-environment-setup.md) and [local kind/minikube/LocalStack lab](../SC02-Lab-Environment-Setup-and-Tooling-References/local-lab-kind-minikube-and-localstack.md). The cloud account guide is not needed for this project.
 
 ## 4. Project layout
 
@@ -435,7 +435,7 @@ spec:
 
 ### 6.6 Build and load the image into kind
 
-Use the method already documented in [local kind/minikube/LocalStack lab](../local-lab-kind-minikube-and-localstack.md). The commands below show the typical kind workflow; confirm the cluster name and current context before running them.
+Use the method already documented in [local kind/minikube/LocalStack lab](../SC02-Lab-Environment-Setup-and-Tooling-References/local-lab-kind-minikube-and-localstack.md). The commands below show the typical kind workflow; confirm the cluster name and current context before running them.
 
 ```bash
 kubectl config current-context
@@ -1640,7 +1640,7 @@ Score each area from 0 to its weight based on the evidence, not on how much YAML
 | 75–89 | Strong | Most findings are tied to reproducible tests and the operational artefacts are practical. |
 | 90–100 | Exemplary | Evidence is precise, risk reasoning is nuanced, and the work is reproducible by another learner. |
 
-The score is capped below **Meets baseline** if any hard fail applies. Do not invent or paraphrase proficiency-level definitions from the roadmap's prerequisite file; use [prerequisites and exit criteria](../prerequisites-and-exit-criteria.md) for the official Stage 2E proficiency expectations. This rubric is specific to this project and does not grant a professional certification or guarantee a job outcome.
+The score is capped below **Meets baseline** if any hard fail applies. Do not invent or paraphrase proficiency-level definitions from the roadmap's prerequisite file; use [prerequisites and exit criteria](../SC01-Learning-Sequence-Prerequisites-and-Mastery-Gates/prerequisites-and-exit-criteria.md) for the official Stage 2E proficiency expectations. This rubric is specific to this project and does not grant a professional certification or guarantee a job outcome.
 
 ## 16. Stretch goals (optional)
 
@@ -1784,7 +1784,7 @@ docker image rm lab-readiness-api:latest lab-readiness-api:prr-01
 - [ ] Evidence and retrospective are committed or backed up.
 - [ ] If the cluster is shared with another local lab, it was not deleted.
 
-For the wider lab reset sequence, see the reset section in [local kind/minikube/LocalStack lab](../local-lab-kind-minikube-and-localstack.md).
+For the wider lab reset sequence, see the reset section in [local kind/minikube/LocalStack lab](../SC02-Lab-Environment-Setup-and-Tooling-References/local-lab-kind-minikube-and-localstack.md).
 
 ## 21. Reference Sources
 

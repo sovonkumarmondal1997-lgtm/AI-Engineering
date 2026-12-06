@@ -86,7 +86,7 @@ Give partial credit for correct diagnosis, safe reasoning, and valid alternative
 
 ## Unit 1 — CI/CD architecture and pipeline design principles
 
-**Target lesson:** [`01-ci-cd-architecture-and-pipeline-design-principles.md`](./01-ci-cd-architecture-and-pipeline-design-principles.md)  
+**Target lesson:** [`01-ci-cd-architecture-and-pipeline-design-principles.md`](SC01-Pipeline-Architecture-and-CI-Platforms/01-ci-cd-architecture-and-pipeline-design-principles.md)  
 **Coverage:** ['CI vs continuous delivery vs deployment', 'DAGs, critical path, fail-fast', 'build once, deploy many, immutable digest']
 
 ### Conceptual short-answer
@@ -583,7 +583,7 @@ The best design is not a single rigid topology; it must satisfy mandatory safety
 
 ## Unit 2 — GitHub Actions: workflows, runners, reusable workflows
 
-**Target lesson:** [`02-github-actions-workflows-runners-and-reusable-workflows.md`](./02-github-actions-workflows-runners-and-reusable-workflows.md)  
+**Target lesson:** [`02-github-actions-workflows-runners-and-reusable-workflows.md`](SC01-Pipeline-Architecture-and-CI-Platforms/02-github-actions-workflows-runners-and-reusable-workflows.md)  
 **Coverage:** ['Reusable workflow vs composite action', 'Least-privilege permissions and full-SHA pinning', 'pull_request vs pull_request_target trust boundary']
 
 ### Conceptual short-answer
@@ -1080,7 +1080,7 @@ The best design is not a single rigid topology; it must satisfy mandatory safety
 
 ## Unit 3 — GitLab CI: stages, jobs, templates
 
-**Target lesson:** [`03-gitlab-ci-stages-jobs-and-templates.md`](./03-gitlab-ci-stages-jobs-and-templates.md)  
+**Target lesson:** [`03-gitlab-ci-stages-jobs-and-templates.md`](SC01-Pipeline-Architecture-and-CI-Platforms/03-gitlab-ci-stages-jobs-and-templates.md)  
 **Coverage:** ['Artifacts vs cache', 'workflow:rules vs job rules', 'Cross-platform mapping and syntax verification']
 
 ### Conceptual short-answer
@@ -1577,7 +1577,7 @@ The best design is not a single rigid topology; it must satisfy mandatory safety
 
 ## Unit 4 — Build caching, parallelism, and pipeline speed
 
-**Target lesson:** [`04-build-caching-parallelism-and-pipeline-speed.md`](./04-build-caching-parallelism-and-pipeline-speed.md)  
+**Target lesson:** [`04-build-caching-parallelism-and-pipeline-speed.md`](SC02-Pipeline-Performance-Testing-and-Observability/04-build-caching-parallelism-and-pipeline-speed.md)  
 **Coverage:** ['Cache key by runtime and lockfile', 'Queue vs execution time; critical path', 'Cold/warm benchmarking and cache trust']
 
 ### Conceptual short-answer
@@ -2074,7 +2074,7 @@ The best design is not a single rigid topology; it must satisfy mandatory safety
 
 ## Unit 5 — Monorepo and path-based pipelines
 
-**Target lesson:** [`05-monorepo-and-path-based-pipelines.md`](./05-monorepo-and-path-based-pipelines.md)  
+**Target lesson:** [`05-monorepo-and-path-based-pipelines.md`](SC02-Pipeline-Performance-Testing-and-Observability/05-monorepo-and-path-based-pipelines.md)  
 **Coverage:** ['Shared-library dependency fan-out', 'Stable required aggregate gate', 'Merge base, shallow clones, force pushes and merge queues']
 
 ### Conceptual short-answer
@@ -2571,7 +2571,7 @@ The best design is not a single rigid topology; it must satisfy mandatory safety
 
 ## Unit 6 — Test stages, quality gates, flaky-test management
 
-**Target lesson:** [`06-test-stages-quality-gates-and-flaky-test-management.md`](./06-test-stages-quality-gates-and-flaky-test-management.md)  
+**Target lesson:** [`06-test-stages-quality-gates-and-flaky-test-management.md`](SC02-Pipeline-Performance-Testing-and-Observability/06-test-stages-quality-gates-and-flaky-test-management.md)  
 **Coverage:** ['pytest/JUnit/coverage gates', 'Data-contract and ML evaluation gates', 'Flake rate, quarantine owner/expiry, retry limits']
 
 ### Conceptual short-answer
@@ -3068,7 +3068,7 @@ The best design is not a single rigid topology; it must satisfy mandatory safety
 
 ## Unit 7 — Artifact repositories and package publishing
 
-**Target lesson:** [`07-artifact-repositories-and-package-publishing.md`](./07-artifact-repositories-and-package-publishing.md)  
+**Target lesson:** [`07-artifact-repositories-and-package-publishing.md`](SC03-Artifact-Lifecycle-Versioning-and-Release-Automation/07-artifact-repositories-and-package-publishing.md)  
 **Coverage:** ['Artifact vs cache vs package vs image', 'Digest/checksum and manifest verification', 'Trusted publication and immutable versions']
 
 ### Conceptual short-answer
@@ -3565,7 +3565,7 @@ The best design is not a single rigid topology; it must satisfy mandatory safety
 
 ## Unit 8 — Semantic versioning, changelogs, release automation
 
-**Target lesson:** [`08-semantic-versioning-changelogs-and-release-automation.md`](./08-semantic-versioning-changelogs-and-release-automation.md)  
+**Target lesson:** [`08-semantic-versioning-changelogs-and-release-automation.md`](SC03-Artifact-Lifecycle-Versioning-and-Release-Automation/08-semantic-versioning-changelogs-and-release-automation.md)  
 **Coverage:** ['SemVer MAJOR/MINOR/PATCH', 'Conventional Commit limits and changelog consistency', 'Idempotent release recovery and partial external state']
 
 ### Conceptual short-answer
@@ -4062,7 +4062,7 @@ The best design is not a single rigid topology; it must satisfy mandatory safety
 
 ## Unit 9 — Environment promotion, approvals, protected branches
 
-**Target lesson:** [`09-environment-promotion-approvals-and-protected-branches.md`](./09-environment-promotion-approvals-and-protected-branches.md)  
+**Target lesson:** [`09-environment-promotion-approvals-and-protected-branches.md`](SC04-Environment-Promotion-Runner-Security-and-Identity/09-environment-promotion-approvals-and-protected-branches.md)  
 **Coverage:** ['Promote same digest through environments', 'Branch/environment rules and separation of duties', 'Bypass auditing, rollback, deployment handoff']
 
 ### Conceptual short-answer
@@ -4559,7 +4559,7 @@ The best design is not a single rigid topology; it must satisfy mandatory safety
 
 ## Unit 10 — Self-hosted runners: scaling and security
 
-**Target lesson:** [`10-self-hosted-runners-scaling-and-security.md`](./10-self-hosted-runners-scaling-and-security.md)  
+**Target lesson:** [`10-self-hosted-runners-scaling-and-security.md`](SC04-Environment-Promotion-Runner-Security-and-Identity/10-self-hosted-runners-scaling-and-security.md)  
 **Coverage:** ['Persistent vs ephemeral lifecycle', 'Public-fork trust boundary, Docker socket and egress', 'Compromise response and queue-driven scaling']
 
 ### Conceptual short-answer
@@ -5056,7 +5056,7 @@ The best design is not a single rigid topology; it must satisfy mandatory safety
 
 ## Unit 11 — Pipeline observability and DORA delivery metrics
 
-**Target lesson:** [`11-pipeline-observability-and-dora-delivery-metrics.md`](./11-pipeline-observability-and-dora-delivery-metrics.md)  
+**Target lesson:** [`11-pipeline-observability-and-dora-delivery-metrics.md`](SC02-Pipeline-Performance-Testing-and-Observability/11-pipeline-observability-and-dora-delivery-metrics.md)  
 **Coverage:** ['DORA metric definitions and anti-gaming', 'Queue/execution duration, flake/retry rate, pipeline SLOs', 'Missing telemetry, correlation IDs, percentiles and coverage']
 
 ### Conceptual short-answer

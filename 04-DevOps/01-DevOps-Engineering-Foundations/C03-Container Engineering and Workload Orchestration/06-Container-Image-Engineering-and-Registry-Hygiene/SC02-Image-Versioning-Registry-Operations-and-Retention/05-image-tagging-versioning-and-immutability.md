@@ -629,7 +629,7 @@ A release record might include:
 
 This is a schema illustration. It intentionally uses placeholders; all three environment entries must contain the same actual digest value if the same artifact is promoted. A digest match proves artifact identity at the recorded object level, not that all environments have equivalent configuration, secrets, data, or runtime behavior.
 
-Why not rebuild? Unit 3, [03-reproducible-and-deterministic-image-builds.md](03-reproducible-and-deterministic-image-builds.md), explains that same source does not automatically imply the same image digest. Timestamps, dependency resolution, build arguments, base image movement, toolchain changes, and nondeterministic steps can change the output. Digest promotion avoids asking a second build to recreate the tested artifact.
+Why not rebuild? Unit 3, [03-reproducible-and-deterministic-image-builds.md](../SC01-Image-Build-Optimization-Reproducibility-and-Portability/03-reproducible-and-deterministic-image-builds.md), explains that same source does not automatically imply the same image digest. Timestamps, dependency resolution, build arguments, base image movement, toolchain changes, and nondeterministic steps can change the output. Digest promotion avoids asking a second build to recreate the tested artifact.
 
 ### 5.5.3 Multi-platform correctness
 
@@ -1548,7 +1548,7 @@ The following are canonical documentation/specification entry points known to th
 
 ### Cross-module boundaries
 
-- Unit 3: [03-reproducible-and-deterministic-image-builds.md](03-reproducible-and-deterministic-image-builds.md) — same source does not guarantee same digest; this unit promotes an already-tested digest.
+- Unit 3: [03-reproducible-and-deterministic-image-builds.md](../SC01-Image-Build-Optimization-Reproducibility-and-Portability/03-reproducible-and-deterministic-image-builds.md) — same source does not guarantee same digest; this unit promotes an already-tested digest.
 - Unit 6: [06-container-registries-mirrors-and-pull-through-caches.md](06-container-registries-mirrors-and-pull-through-caches.md) — registry behavior, authentication, availability, and hosted-registry configuration.
 - Unit 7: [07-registry-retention-garbage-collection-and-access-control.md](07-registry-retention-garbage-collection-and-access-control.md) — retention, deletion, garbage collection, and access controls.
 - M02 — CI/CD workflow enforcement and promotion automation.

@@ -205,7 +205,7 @@ COPY service/ ./service/
 CMD ["python", "-m", "service"]
 ```
 
-The placeholder is intentionally non-executable. Do not invent a digest or paste one from an unrelated platform/object. A useful review process records the human tag, registry/repository, exact digest, source of verification, target platform, date, and reviewer. Update digest pins through a reviewed change with tests and vulnerability checks. Detailed base-image selection belongs to [Unit 2 — Minimal and distroless base images](02-minimal-and-distroless-base-images.md); tag and promotion policy belongs to [Unit 5 — Image tagging, versioning, and immutability](05-image-tagging-versioning-and-immutability.md).
+The placeholder is intentionally non-executable. Do not invent a digest or paste one from an unrelated platform/object. A useful review process records the human tag, registry/repository, exact digest, source of verification, target platform, date, and reviewer. Update digest pins through a reviewed change with tests and vulnerability checks. Detailed base-image selection belongs to [Unit 2 — Minimal and distroless base images](02-minimal-and-distroless-base-images.md); tag and promotion policy belongs to [Unit 5 — Image tagging, versioning, and immutability](../SC02-Image-Versioning-Registry-Operations-and-Retention/05-image-tagging-versioning-and-immutability.md).
 
 #### Lock Python dependencies with hashes
 

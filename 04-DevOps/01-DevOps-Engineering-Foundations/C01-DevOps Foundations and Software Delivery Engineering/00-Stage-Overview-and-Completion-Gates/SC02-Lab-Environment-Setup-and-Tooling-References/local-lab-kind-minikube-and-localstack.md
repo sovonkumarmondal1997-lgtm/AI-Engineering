@@ -11,7 +11,7 @@
 
 ## 1. Purpose, scope, and the "local lab lies" principle
 
-This guide uses kind as the primary local Kubernetes environment, minikube as a secondary alternative, and LocalStack for selected AWS API exercises. It assumes the base tools are already installed; it is not another installation guide. Use the sibling [lab-environment-setup.md](lab-environment-setup.md) for host setup and [production-devops-tooling-map.md](production-devops-tooling-map.md) for tool selection. Use [free-tier-cloud-account-and-cost-safety.md](free-tier-cloud-account-and-cost-safety.md) before any real-cloud exercise. A local lab is excellent for learning manifests, rollout mechanics, image workflows, Terraform state, and repeatable automation. It does not reproduce a production control plane, physical network, cloud IAM engine, multi-AZ topology, quota system, or billing behaviour. A senior operator does not merely know how to run a command; they can state what the experiment did and did not prove. For every exercise, keep a short note called **What this lab hid from me**.
+This guide uses kind as the primary local Kubernetes environment, minikube as a secondary alternative, and LocalStack for selected AWS API exercises. It assumes the base tools are already installed; it is not another installation guide. Use the sibling [lab-environment-setup.md](lab-environment-setup.md) for host setup and [production-devops-tooling-map.md](production-devops-tooling-map.md) for tool selection. Use [free-tier-cloud-account-and-cost-safety.md](../SC03-Cloud-Spend-Sandbox-Safety-and-Cleanup/free-tier-cloud-account-and-cost-safety.md) before any real-cloud exercise. A local lab is excellent for learning manifests, rollout mechanics, image workflows, Terraform state, and repeatable automation. It does not reproduce a production control plane, physical network, cloud IAM engine, multi-AZ topology, quota system, or billing behaviour. A senior operator does not merely know how to run a command; they can state what the experiment did and did not prove. For every exercise, keep a short note called **What this lab hid from me**.
 
 **Core:** kind, Docker, `kubectl`, Git, and a reproducible config directory.  
 **Optional:** minikube, LocalStack, Helm, Terraform/OpenTofu, policy-enforcing CNI, metrics-server, and observability/security tools when a recipe needs them.
@@ -747,7 +747,7 @@ Debug in layers:
 - Every API operation or service in the free/community tier.
 - The operational experience of support plans, AWS outages, or account-level controls.
 
-Use the local emulator for cheap iteration and the [free-tier cloud safety guide](free-tier-cloud-account-and-cost-safety.md) for a real-cloud experiment only when needed. A real free tier can still incur charges if usage exceeds the current free limits or if a resource is not eligible. Verify pricing and delete resources after the exercise.
+Use the local emulator for cheap iteration and the [free-tier cloud safety guide](../SC03-Cloud-Spend-Sandbox-Safety-and-Cleanup/free-tier-cloud-account-and-cost-safety.md) for a real-cloud experiment only when needed. A real free tier can still incur charges if usage exceeds the current free limits or if a resource is not eligible. Verify pricing and delete resources after the exercise.
 
 **Verify**
 - The LocalStack endpoint is explicit in CLI commands and IaC provider configuration.

@@ -14,13 +14,13 @@ This file prepares the base workstation and toolchain used throughout Stage 2E. 
 
 It is **not** the cluster or LocalStack walkthrough, the cloud-account and billing guide, the tool catalogue, or a tutorial for every tool. Use the sibling files for their specific jobs:
 
-- [README.md](README.md) — stage entry point and module map.
+- [README.md](../README.md) — stage entry point and module map.
 - [learning-plan.md](learning-plan.md) — learning order and checkpoints.
-- [prerequisites-and-exit-criteria.md](prerequisites-and-exit-criteria.md) — entry and completion gates.
+- [prerequisites-and-exit-criteria.md](../SC01-Learning-Sequence-Prerequisites-and-Mastery-Gates/prerequisites-and-exit-criteria.md) — entry and completion gates.
 - [production-devops-tooling-map.md](production-devops-tooling-map.md) — tool purpose, alternatives, and trade-offs.
 - [local-lab-kind-minikube-and-localstack.md](local-lab-kind-minikube-and-localstack.md) — local Kubernetes and LocalStack lab setup.
-- [free-tier-cloud-account-and-cost-safety.md](free-tier-cloud-account-and-cost-safety.md) — cloud-account safeguards and cost controls.
-- [Projects/01-production-readiness-baseline.md](Projects/01-production-readiness-baseline.md) — first readiness-audit project.
+- [free-tier-cloud-account-and-cost-safety.md](../SC03-Cloud-Spend-Sandbox-Safety-and-Cleanup/free-tier-cloud-account-and-cost-safety.md) — cloud-account safeguards and cost controls.
+- [Projects/01-production-readiness-baseline.md](../Projects/01-production-readiness-baseline.md) — first readiness-audit project.
 
 **Core** tools are needed for the stage's primary workflows. **Optional/Awareness** tools are installed only when a module needs them or are studied conceptually. This guide avoids pinned versions because upstream releases and supported combinations change.
 
@@ -498,7 +498,7 @@ You do not need cloud credentials to complete the local-only parts of this works
 
 When a later lab genuinely requires AWS access:
 
-- Follow [free-tier-cloud-account-and-cost-safety.md](free-tier-cloud-account-and-cost-safety.md) first.
+- Follow [free-tier-cloud-account-and-cost-safety.md](../SC03-Cloud-Spend-Sandbox-Safety-and-Cleanup/free-tier-cloud-account-and-cost-safety.md) first.
 - Prefer a supported short-lived credential or role-based flow where available.
 - If a named profile is necessary, use a profile name that identifies the lab and environment, not a secret.
 - Never commit `~/.aws`, credential files, tokens, private keys, or screenshots that expose credentials.

@@ -13,7 +13,7 @@
 
 This guide is about avoiding surprise bills, not optimising production cloud spend; Stage 2E uses AWS as its reference provider.
 The free programme, account eligibility, credits, service coverage, limits, and console behaviour can change, so check current terms before creating anything.
-Use local kind/minikube and LocalStack labs whenever they can teach the required mechanics; see [local-lab-kind-minikube-and-localstack.md](local-lab-kind-minikube-and-localstack.md).
+Use local kind/minikube and LocalStack labs whenever they can teach the required mechanics; see [local-lab-kind-minikube-and-localstack.md](../SC02-Lab-Environment-Setup-and-Tooling-References/local-lab-kind-minikube-and-localstack.md).
 Use real cloud only when the lesson depends on real provider behaviour, and follow a written teardown plan.
 A budget is an alerting mechanism, **not a guaranteed spending cap**; billing data can arrive late.
 No control can promise that every charge will be prevented.
@@ -42,7 +42,7 @@ The default is local-only. “Real cloud optional” means use it only if the le
 
 | Module | Default recommendation | Cost risk | Reason and local alternative |
 |---|---|---|---|
-| M01 — Container images | Local only | Low | Build/load/scan images locally; use the local registry pattern in [local-lab-kind-minikube-and-localstack.md](local-lab-kind-minikube-and-localstack.md). |
+| M01 — Container images | Local only | Low | Build/load/scan images locally; use the local registry pattern in [local-lab-kind-minikube-and-localstack.md](../SC02-Lab-Environment-Setup-and-Tooling-References/local-lab-kind-minikube-and-localstack.md). |
 | M02 — CI/CD | Local only | Low | Practise pipeline logic and local deployment first; cloud runners and registry auth can be conceptual. |
 | M03 — Kubernetes operations | Local only | High if managed cluster used | Use kind/minikube; managed control planes and worker resources may incur charges. If needed, time-box the exercise. |
 | M04 — Networking | Local first; real cloud optional | High | kind plus a policy-enforcing CNI teaches selected mechanics; VPC routes, cloud load balancers, and security-group behaviour need provider testing. |
@@ -112,7 +112,7 @@ Do not create a broad administrator access key merely because it makes a tutoria
 The exact AWS identity service names, recommended account setup flow, and temporary-credential configuration should be checked against current AWS IAM and identity documentation. `[VERIFY]`
 
 Never put credentials in source files, Docker images, Kubernetes manifests, Terraform code, shell commands that may be recorded, notebooks, screenshots, or chat transcripts.
-For local LocalStack exercises, use the dummy values and explicit endpoint pattern from [local-lab-kind-minikube-and-localstack.md](local-lab-kind-minikube-and-localstack.md), not real AWS credentials.
+For local LocalStack exercises, use the dummy values and explicit endpoint pattern from [local-lab-kind-minikube-and-localstack.md](../SC02-Lab-Environment-Setup-and-Tooling-References/local-lab-kind-minikube-and-localstack.md), not real AWS credentials.
 
 ### 4.4 Enable billing visibility and contact details
 
@@ -293,7 +293,7 @@ Before `destroy`, inspect the current directory, workspace/state, account identi
 Do not assume that IaC owns resources created manually or resources created by a managed service as dependencies.
 Do not run `apply` or `destroy` from an unknown directory or while the active account/profile is uncertain.
 
-For LocalStack, follow the explicit endpoint and dummy-credential safeguards in [local-lab-kind-minikube-and-localstack.md](local-lab-kind-minikube-and-localstack.md). A real-cloud provider configuration must be treated as a separate, deliberate exercise.
+For LocalStack, follow the explicit endpoint and dummy-credential safeguards in [local-lab-kind-minikube-and-localstack.md](../SC02-Lab-Environment-Setup-and-Tooling-References/local-lab-kind-minikube-and-localstack.md). A real-cloud provider configuration must be treated as a separate, deliberate exercise.
 
 ### 7.4 Verify nothing remains
 

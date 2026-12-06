@@ -72,7 +72,7 @@ Use the free-lab principle throughout: prefer local clusters and local services.
 - **Practical baseline:** aim for 4 CPU cores, 8 GB RAM available to the environment, and 30 GB free disk for a minimal lab; more is helpful when running observability and multiple clusters together. These are planning targets, not guarantees that every stack will fit.
 - **WSL2 notes:** keep repositories in a filesystem location appropriate for your workflow; verify Docker/container-engine integration and resource limits; restart or stop local clusters when not in use.
 - **Free-tier readiness:** use local kind/minikube and LocalStack first. Cloud free tiers can change and may require payment details. Set budgets/alerts where available, avoid creating managed clusters for this stage, and inspect all resources before and after each lab.
-- **Remediation hint:** read [free-tier-cloud-account-and-cost-safety.md](free-tier-cloud-account-and-cost-safety.md) and [lab-environment-setup.md](lab-environment-setup.md).
+- **Remediation hint:** read [free-tier-cloud-account-and-cost-safety.md](../SC03-Cloud-Spend-Sandbox-Safety-and-Cleanup/free-tier-cloud-account-and-cost-safety.md) and [lab-environment-setup.md](../SC02-Lab-Environment-Setup-and-Tooling-References/lab-environment-setup.md).
 
 ## 4. Self-assessment diagnostic
 
@@ -379,7 +379,7 @@ Complete every criterion in each module. An artifact is evidence only when anoth
 - [ ] A backup restore has been tested and verified.
 - [ ] A deliberate failure/incident exercise and blameless postmortem are complete.
 - [ ] Secrets and credentials are absent from committed evidence.
-- [ ] Project 01 production-readiness baseline audit is complete: [Projects/01-production-readiness-baseline.md](Projects/01-production-readiness-baseline.md).
+- [ ] Project 01 production-readiness baseline audit is complete: [Projects/01-production-readiness-baseline.md](../Projects/01-production-readiness-baseline.md).
 - [ ] Every temporary namespace, cluster, container, volume, local service, and cloud resource has been inventoried.
 - [ ] Full teardown is complete and verified.
 - [ ] Cloud billing/resource consoles have been checked and spend confirmed as $0 for the labs, where cloud was used.
