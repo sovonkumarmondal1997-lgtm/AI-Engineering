@@ -6,31 +6,36 @@
 │   ├── 01-Basic Mathematics Prerequisite/
 │   │   ├── C01-Prerequisite Orientation and Readiness/
 │   │   │   └── 00-Prerequisite-Overview/
+│   │   │       ├── SC01-Learning-Plan-Prerequisites-and-Stage-Connections/
+│   │   │       │   ├── how-4a-connects-to-4b-and-4c.md
+│   │   │       │   ├── learning-plan.md
+│   │   │       │   └── ordered-prerequisites-and-dependency-map.md
+│   │   │       ├── SC02-Mastery-Readiness-and-Source-References/
+│   │   │       │   ├── core-conditional-elective-and-revisit-matrix.md
+│   │   │       │   ├── readiness-checklist-and-self-assessment.md
+│   │   │       │   ├── source-and-chapter-register.md
+│   │   │       │   └── stage-exit-assessment-and-remediation.md
 │   │   │       ├── PROMPT-Prerequisite-Overview.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-prerequisite-math-workbook-and-readiness-check.md
 │   │   │       │   ├── README.md
 │   │   │       │   └── stage-capstone-acceptance-and-evidence.md
-│   │   │       ├── README.md
-│   │   │       ├── core-conditional-elective-and-revisit-matrix.md
-│   │   │       ├── how-4a-connects-to-4b-and-4c.md
-│   │   │       ├── learning-plan.md
-│   │   │       ├── ordered-prerequisites-and-dependency-map.md
-│   │   │       ├── readiness-checklist-and-self-assessment.md
-│   │   │       ├── source-and-chapter-register.md
-│   │   │       └── stage-exit-assessment-and-remediation.md
+│   │   │       └── README.md
 │   │   ├── C02-Arithmetic and Mathematical Literacy/
 │   │   │   ├── 01-Number-Systems-and-Arithmetic-Essentials/
-│   │   │   │   ├── 01-number-types-and-the-number-line.md
-│   │   │   │   ├── 02-whole-number-and-integer-arithmetic-four-operations-and-division-by-zero.md
-│   │   │   │   ├── 03-sets-set-notation-and-venn-diagrams.md
-│   │   │   │   ├── 04-set-union-intersection-complement-and-subsets.md
-│   │   │   │   ├── 05-negative-numbers-and-absolute-value.md
-│   │   │   │   ├── 06-place-value-decimals-and-rounding.md
-│   │   │   │   ├── 07-order-of-operations.md
-│   │   │   │   ├── 08-factors-multiples-primes-and-gcd-lcm-essentials.md
-│   │   │   │   ├── 09-estimation-mental-math-and-sanity-checks.md
-│   │   │   │   ├── 10-units-conversions-and-dimensional-consistency.md
+│   │   │   │   ├── SC01-Number-Representation-and-Arithmetic/
+│   │   │   │   │   ├── 01-number-types-and-the-number-line.md
+│   │   │   │   │   ├── 02-whole-number-and-integer-arithmetic-four-operations-and-division-by-zero.md
+│   │   │   │   │   ├── 05-negative-numbers-and-absolute-value.md
+│   │   │   │   │   ├── 06-place-value-decimals-and-rounding.md
+│   │   │   │   │   └── 07-order-of-operations.md
+│   │   │   │   ├── SC02-Sets-and-Set-Operations/
+│   │   │   │   │   ├── 03-sets-set-notation-and-venn-diagrams.md
+│   │   │   │   │   └── 04-set-union-intersection-complement-and-subsets.md
+│   │   │   │   ├── SC03-Divisibility-Estimation-and-Measurement/
+│   │   │   │   │   ├── 08-factors-multiples-primes-and-gcd-lcm-essentials.md
+│   │   │   │   │   ├── 09-estimation-mental-math-and-sanity-checks.md
+│   │   │   │   │   └── 10-units-conversions-and-dimensional-consistency.md
 │   │   │   │   ├── PROMPT-Number-Systems-and-Arithmetic-Essentials.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-number-system-explorer-in-python.md
@@ -42,17 +47,20 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 02-Fractions-Ratios-and-Percentages/
-│   │   │   │   ├── 01-fractions-meaning-equivalence-and-simplifying.md
-│   │   │   │   ├── 02-comparing-and-ordering-fractions.md
-│   │   │   │   ├── 03-fraction-arithmetic.md
-│   │   │   │   ├── 04-decimal-arithmetic-and-conversion-with-repeating-decimals.md
-│   │   │   │   ├── 05-converting-between-fractions-decimals-and-percentages.md
-│   │   │   │   ├── 06-ratios-simplifying-and-equivalent-ratios.md
-│   │   │   │   ├── 07-rates-and-unit-rates.md
-│   │   │   │   ├── 08-direct-and-inverse-proportion.md
-│   │   │   │   ├── 09-percentages-of-quantities-increase-decrease-and-reverse.md
-│   │   │   │   ├── 10-percentage-points-versus-percentage-change.md
-│   │   │   │   ├── 11-weighted-averages.md
+│   │   │   │   ├── SC01-Fractions-Decimals-and-Equivalent-Representations/
+│   │   │   │   │   ├── 01-fractions-meaning-equivalence-and-simplifying.md
+│   │   │   │   │   ├── 02-comparing-and-ordering-fractions.md
+│   │   │   │   │   ├── 03-fraction-arithmetic.md
+│   │   │   │   │   ├── 04-decimal-arithmetic-and-conversion-with-repeating-decimals.md
+│   │   │   │   │   └── 05-converting-between-fractions-decimals-and-percentages.md
+│   │   │   │   ├── SC02-Ratios-Rates-and-Proportionality/
+│   │   │   │   │   ├── 06-ratios-simplifying-and-equivalent-ratios.md
+│   │   │   │   │   ├── 07-rates-and-unit-rates.md
+│   │   │   │   │   └── 08-direct-and-inverse-proportion.md
+│   │   │   │   ├── SC03-Percentage-Change-and-Weighted-Averages/
+│   │   │   │   │   ├── 09-percentages-of-quantities-increase-decrease-and-reverse.md
+│   │   │   │   │   ├── 10-percentage-points-versus-percentage-change.md
+│   │   │   │   │   └── 11-weighted-averages.md
 │   │   │   │   ├── PROMPT-Fractions-Ratios-and-Percentages.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-percentage-and-ratio-calculator.md
@@ -64,15 +72,18 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 03-Mathematical-Notation-Reasoning-and-Math-in-Code/
-│   │   │       ├── 01-symbols-for-equality-approximation-and-inequality.md
-│   │   │       ├── 02-greek-letters-in-mathematics.md
-│   │   │       ├── 03-subscripts-superscripts-and-indices.md
-│   │   │       ├── 04-reading-formulas-left-to-right-assumptions-and-conditions.md
-│   │   │       ├── 05-basic-logic-if-then-counterexamples-and-necessary-vs-sufficient.md
-│   │   │       ├── 06-quantifiers-for-all-there-exists-and-direct-proof-intuition.md
-│   │   │       ├── 07-problem-solving-strategy-and-verifying-answers.md
-│   │   │       ├── 08-reading-research-style-mathematics.md
-│   │   │       ├── 09-translating-formulas-into-python-and-numpy.md
+│   │   │       ├── SC01-Mathematical-Symbols-Indices-and-Formula-Reading/
+│   │   │       │   ├── 01-symbols-for-equality-approximation-and-inequality.md
+│   │   │       │   ├── 02-greek-letters-in-mathematics.md
+│   │   │       │   ├── 03-subscripts-superscripts-and-indices.md
+│   │   │       │   └── 04-reading-formulas-left-to-right-assumptions-and-conditions.md
+│   │   │       ├── SC02-Logic-Quantifiers-and-Proof-Intuition/
+│   │   │       │   ├── 05-basic-logic-if-then-counterexamples-and-necessary-vs-sufficient.md
+│   │   │       │   └── 06-quantifiers-for-all-there-exists-and-direct-proof-intuition.md
+│   │   │       ├── SC03-Problem-Solving-Research-Reading-and-Code-Translation/
+│   │   │       │   ├── 07-problem-solving-strategy-and-verifying-answers.md
+│   │   │       │   ├── 08-reading-research-style-mathematics.md
+│   │   │       │   └── 09-translating-formulas-into-python-and-numpy.md
 │   │   │       ├── PROMPT-Mathematical-Notation-Reasoning-and-Math-in-Code.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-formula-to-python-translation-workbook.md
@@ -85,14 +96,17 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C03-Algebra, Functions and Mathematical Modeling/
 │   │   │   ├── 04-Exponents-Roots-and-Growth/
-│   │   │   │   ├── 01-powers-bases-exponents-squares-and-cubes.md
-│   │   │   │   ├── 02-exponent-laws.md
-│   │   │   │   ├── 03-zero-and-negative-exponents.md
-│   │   │   │   ├── 04-fractional-exponents-roots-and-radicals.md
-│   │   │   │   ├── 05-scientific-notation-and-orders-of-magnitude.md
-│   │   │   │   ├── 06-compound-growth-and-decay-linear-versus-exponential.md
-│   │   │   │   ├── 07-the-constant-e-and-continuous-growth.md
-│   │   │   │   ├── 08-powers-of-two-and-binary-scale.md
+│   │   │   │   ├── SC01-Powers-Exponent-Laws-and-Roots/
+│   │   │   │   │   ├── 01-powers-bases-exponents-squares-and-cubes.md
+│   │   │   │   │   ├── 02-exponent-laws.md
+│   │   │   │   │   ├── 03-zero-and-negative-exponents.md
+│   │   │   │   │   └── 04-fractional-exponents-roots-and-radicals.md
+│   │   │   │   ├── SC02-Magnitude-Notation-and-Binary-Scale/
+│   │   │   │   │   ├── 05-scientific-notation-and-orders-of-magnitude.md
+│   │   │   │   │   └── 08-powers-of-two-and-binary-scale.md
+│   │   │   │   ├── SC03-Growth-Decay-and-Natural-Exponential/
+│   │   │   │   │   ├── 06-compound-growth-and-decay-linear-versus-exponential.md
+│   │   │   │   │   └── 07-the-constant-e-and-continuous-growth.md
 │   │   │   │   ├── PROMPT-Exponents-Roots-and-Growth.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-exponential-growth-and-scale-visualizer.md
@@ -104,16 +118,18 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 05-Algebra-Foundations/
-│   │   │   │   ├── 01-variables-constants-coefficients-terms-and-expressions.md
-│   │   │   │   ├── 02-translating-words-into-expressions.md
-│   │   │   │   ├── 03-like-terms-simplifying-and-the-distributive-property.md
-│   │   │   │   ├── 04-expanding-brackets-and-algebraic-identities.md
-│   │   │   │   ├── 05-factorization-fundamentals.md
-│   │   │   │   ├── 06-substitution-and-evaluating-formulas.md
-│   │   │   │   ├── 07-rearranging-formulas.md
-│   │   │   │   ├── 08-algebraic-fractions.md
-│   │   │   │   ├── 09-polynomials-and-basic-terminology.md
-│   │   │   │   ├── 10-common-algebra-mistakes.md
+│   │   │   │   ├── SC01-Expressions-Translation-and-Evaluation/
+│   │   │   │   │   ├── 01-variables-constants-coefficients-terms-and-expressions.md
+│   │   │   │   │   ├── 02-translating-words-into-expressions.md
+│   │   │   │   │   └── 06-substitution-and-evaluating-formulas.md
+│   │   │   │   ├── SC02-Algebraic-Manipulation-Identities-and-Factorization/
+│   │   │   │   │   ├── 03-like-terms-simplifying-and-the-distributive-property.md
+│   │   │   │   │   ├── 04-expanding-brackets-and-algebraic-identities.md
+│   │   │   │   │   ├── 05-factorization-fundamentals.md
+│   │   │   │   │   ├── 07-rearranging-formulas.md
+│   │   │   │   │   ├── 08-algebraic-fractions.md
+│   │   │   │   │   ├── 09-polynomials-and-basic-terminology.md
+│   │   │   │   │   └── 10-common-algebra-mistakes.md
 │   │   │   │   ├── PROMPT-Algebra-Foundations.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-symbolic-algebra-checker-with-sympy.md
@@ -125,21 +141,25 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 06-Equations-Inequalities-and-Systems/
-│   │   │   │   ├── 01-equations-and-the-balance-principle.md
-│   │   │   │   ├── 02-solving-linear-equations.md
-│   │   │   │   ├── 03-linear-equations-with-brackets-fractions-and-variables-on-both-sides.md
-│   │   │   │   ├── 04-translating-word-problems-into-equations.md
-│   │   │   │   ├── 05-factoring-trinomials-and-solving-quadratics-by-factoring.md
-│   │   │   │   ├── 06-completing-the-square.md
-│   │   │   │   ├── 07-the-quadratic-formula-and-the-discriminant.md
-│   │   │   │   ├── 08-solving-linear-inequalities.md
-│   │   │   │   ├── 09-compound-inequalities-solution-sets-and-interval-notation.md
-│   │   │   │   ├── 10-absolute-value-equations-and-inequalities.md
-│   │   │   │   ├── 11-systems-of-linear-equations-by-substitution.md
-│   │   │   │   ├── 12-systems-of-linear-equations-by-elimination.md
-│   │   │   │   ├── 13-special-cases-no-solution-and-infinitely-many-solutions.md
-│   │   │   │   ├── 14-three-variable-systems-and-the-bridge-to-matrices.md
-│   │   │   │   ├── 15-checking-solutions-and-extraneous-results.md
+│   │   │   │   ├── SC01-Linear-Equations-and-Word-Problems/
+│   │   │   │   │   ├── 01-equations-and-the-balance-principle.md
+│   │   │   │   │   ├── 02-solving-linear-equations.md
+│   │   │   │   │   ├── 03-linear-equations-with-brackets-fractions-and-variables-on-both-sides.md
+│   │   │   │   │   └── 04-translating-word-problems-into-equations.md
+│   │   │   │   ├── SC02-Quadratic-Equations-and-Discriminants/
+│   │   │   │   │   ├── 05-factoring-trinomials-and-solving-quadratics-by-factoring.md
+│   │   │   │   │   ├── 06-completing-the-square.md
+│   │   │   │   │   └── 07-the-quadratic-formula-and-the-discriminant.md
+│   │   │   │   ├── SC03-Inequalities-Intervals-and-Absolute-Value/
+│   │   │   │   │   ├── 08-solving-linear-inequalities.md
+│   │   │   │   │   ├── 09-compound-inequalities-solution-sets-and-interval-notation.md
+│   │   │   │   │   └── 10-absolute-value-equations-and-inequalities.md
+│   │   │   │   ├── SC04-Linear-Systems-and-Solution-Verification/
+│   │   │   │   │   ├── 11-systems-of-linear-equations-by-substitution.md
+│   │   │   │   │   ├── 12-systems-of-linear-equations-by-elimination.md
+│   │   │   │   │   ├── 13-special-cases-no-solution-and-infinitely-many-solutions.md
+│   │   │   │   │   ├── 14-three-variable-systems-and-the-bridge-to-matrices.md
+│   │   │   │   │   └── 15-checking-solutions-and-extraneous-results.md
 │   │   │   │   ├── PROMPT-Equations-Inequalities-and-Systems.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-equation-and-system-solver-toolkit.md
@@ -151,21 +171,25 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 07-Functions-and-Graphs/
-│   │   │   │   ├── 01-cartesian-plane-plotting-and-reading-coordinates.md
-│   │   │   │   ├── 02-what-a-function-is-and-function-notation.md
-│   │   │   │   ├── 03-domain-and-range.md
-│   │   │   │   ├── 04-variables-parameters-and-independent-versus-dependent.md
-│   │   │   │   ├── 05-evaluating-and-piecewise-functions.md
-│   │   │   │   ├── 06-linear-functions-slope-intercepts-and-line-equations.md
-│   │   │   │   ├── 07-intersection-of-lines-and-the-geometry-of-linear-systems.md
-│   │   │   │   ├── 08-quadratic-functions-and-parabolas.md
-│   │   │   │   ├── 09-polynomial-functions-and-end-behavior.md
-│   │   │   │   ├── 10-rational-functions-restrictions-and-asymptote-intuition.md
-│   │   │   │   ├── 11-function-composition.md
-│   │   │   │   ├── 12-inverse-functions.md
-│   │   │   │   ├── 13-increasing-decreasing-extrema-and-curvature-intuition.md
-│   │   │   │   ├── 14-transformations-and-how-parameters-change-graphs.md
-│   │   │   │   ├── 15-reading-graph-scales-and-avoiding-misleading-charts.md
+│   │   │   │   ├── SC01-Coordinates-Function-Notation-Domain-and-Range/
+│   │   │   │   │   ├── 01-cartesian-plane-plotting-and-reading-coordinates.md
+│   │   │   │   │   ├── 02-what-a-function-is-and-function-notation.md
+│   │   │   │   │   ├── 03-domain-and-range.md
+│   │   │   │   │   ├── 04-variables-parameters-and-independent-versus-dependent.md
+│   │   │   │   │   └── 05-evaluating-and-piecewise-functions.md
+│   │   │   │   ├── SC02-Linear-Quadratic-Polynomial-and-Rational-Graphs/
+│   │   │   │   │   ├── 06-linear-functions-slope-intercepts-and-line-equations.md
+│   │   │   │   │   ├── 07-intersection-of-lines-and-the-geometry-of-linear-systems.md
+│   │   │   │   │   ├── 08-quadratic-functions-and-parabolas.md
+│   │   │   │   │   ├── 09-polynomial-functions-and-end-behavior.md
+│   │   │   │   │   └── 10-rational-functions-restrictions-and-asymptote-intuition.md
+│   │   │   │   ├── SC03-Composition-Inverses-and-Graph-Transformations/
+│   │   │   │   │   ├── 11-function-composition.md
+│   │   │   │   │   ├── 12-inverse-functions.md
+│   │   │   │   │   ├── 13-increasing-decreasing-extrema-and-curvature-intuition.md
+│   │   │   │   │   └── 14-transformations-and-how-parameters-change-graphs.md
+│   │   │   │   ├── SC04-Graph-Scale-and-Interpretation/
+│   │   │   │   │   └── 15-reading-graph-scales-and-avoiding-misleading-charts.md
 │   │   │   │   ├── PROMPT-Functions-and-Graphs.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-function-domain-composition-and-graph-plotter.md
@@ -177,16 +201,19 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 08-Logarithms/
-│   │   │       ├── 01-what-logarithms-mean-and-the-exponent-log-relationship.md
-│   │   │       ├── 02-common-and-natural-logarithms-and-evaluating-them.md
-│   │   │       ├── 03-logarithm-rules.md
-│   │   │       ├── 04-change-of-base.md
-│   │   │       ├── 05-solving-exponential-equations.md
-│   │   │       ├── 06-solving-logarithmic-equations.md
-│   │   │       ├── 07-logarithmic-scales.md
-│   │   │       ├── 08-why-logarithms-matter-in-machine-learning.md
-│   │   │       ├── 09-exponential-and-logarithmic-functions-and-graphs.md
-│   │   │       ├── 10-activation-shapes-sigmoid-tanh-and-relu.md
+│   │   │       ├── SC01-Logarithm-Definitions-Rules-and-Base-Conversion/
+│   │   │       │   ├── 01-what-logarithms-mean-and-the-exponent-log-relationship.md
+│   │   │       │   ├── 02-common-and-natural-logarithms-and-evaluating-them.md
+│   │   │       │   ├── 03-logarithm-rules.md
+│   │   │       │   └── 04-change-of-base.md
+│   │   │       ├── SC02-Exponential-and-Logarithmic-Equations/
+│   │   │       │   ├── 05-solving-exponential-equations.md
+│   │   │       │   └── 06-solving-logarithmic-equations.md
+│   │   │       ├── SC03-Graph-Scales-and-ML-Activation-Connections/
+│   │   │       │   ├── 07-logarithmic-scales.md
+│   │   │       │   ├── 08-why-logarithms-matter-in-machine-learning.md
+│   │   │       │   ├── 09-exponential-and-logarithmic-functions-and-graphs.md
+│   │   │       │   └── 10-activation-shapes-sigmoid-tanh-and-relu.md
 │   │   │       ├── PROMPT-Logarithms.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-logarithm-scale-and-log-likelihood-demo.md
@@ -200,14 +227,17 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C04-Geometry, Trigonometry and Vector Foundations/
 │   │   │   ├── 09-Geometry-and-Trigonometry/
-│   │   │   │   ├── 01-points-lines-angles-parallel-and-perpendicular.md
-│   │   │   │   ├── 02-triangles-and-the-pythagorean-theorem.md
-│   │   │   │   ├── 03-distance-midpoint-and-circles-in-the-plane.md
-│   │   │   │   ├── 04-degrees-and-radians.md
-│   │   │   │   ├── 05-right-triangle-trigonometry.md
-│   │   │   │   ├── 06-unit-circle-and-basic-trigonometric-identities.md
-│   │   │   │   ├── 07-periodic-functions-and-sine-cosine-graphs.md
-│   │   │   │   ├── 08-sine-cosine-phase-shift-frequency-and-amplitude.md
+│   │   │   │   ├── SC01-Plane-Geometry-and-Distance/
+│   │   │   │   │   ├── 01-points-lines-angles-parallel-and-perpendicular.md
+│   │   │   │   │   ├── 02-triangles-and-the-pythagorean-theorem.md
+│   │   │   │   │   └── 03-distance-midpoint-and-circles-in-the-plane.md
+│   │   │   │   ├── SC02-Angle-Measurement-and-Trigonometric-Foundations/
+│   │   │   │   │   ├── 04-degrees-and-radians.md
+│   │   │   │   │   ├── 05-right-triangle-trigonometry.md
+│   │   │   │   │   └── 06-unit-circle-and-basic-trigonometric-identities.md
+│   │   │   │   ├── SC03-Periodic-Functions-and-Wave-Parameters/
+│   │   │   │   │   ├── 07-periodic-functions-and-sine-cosine-graphs.md
+│   │   │   │   │   └── 08-sine-cosine-phase-shift-frequency-and-amplitude.md
 │   │   │   │   ├── PROMPT-Geometry-and-Trigonometry.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-trigonometry-and-unit-circle-visualizer.md
@@ -219,11 +249,13 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 10-Vectors-as-Arrows-and-Data-Points/
-│   │   │       ├── 01-scalars-vectors-and-points-versus-vectors.md
-│   │   │       ├── 02-vector-addition-subtraction-and-scaling-in-2d-and-3d.md
-│   │   │       ├── 03-vector-length-and-unit-vectors.md
-│   │   │       ├── 04-direction-angle-and-perpendicularity-intuition.md
-│   │   │       ├── 05-data-points-as-lists-of-numbers.md
+│   │   │       ├── SC01-Vector-Representation-and-Operations/
+│   │   │       │   ├── 01-scalars-vectors-and-points-versus-vectors.md
+│   │   │       │   ├── 02-vector-addition-subtraction-and-scaling-in-2d-and-3d.md
+│   │   │       │   └── 05-data-points-as-lists-of-numbers.md
+│   │   │       ├── SC02-Vector-Magnitude-Direction-and-Geometry/
+│   │   │       │   ├── 03-vector-length-and-unit-vectors.md
+│   │   │       │   └── 04-direction-angle-and-perpendicularity-intuition.md
 │   │   │       ├── PROMPT-Vectors-as-Arrows-and-Data-Points.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-vector-arrows-and-angle-explorer.md
@@ -236,15 +268,18 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C05-Sequences, Series and Discrete Mathematics/
 │   │   │   ├── 11-Sequences-Series-and-Summation/
-│   │   │   │   ├── 01-sequences-terms-indices-and-explicit-formulas.md
-│   │   │   │   ├── 02-arithmetic-sequences.md
-│   │   │   │   ├── 03-geometric-sequences.md
-│   │   │   │   ├── 04-recursive-definitions-and-recurrence-relations.md
-│   │   │   │   ├── 05-summation-and-product-notation.md
-│   │   │   │   ├── 06-finite-sums-and-series-formulas.md
-│   │   │   │   ├── 07-infinite-sequences-and-the-idea-of-convergence.md
-│   │   │   │   ├── 08-infinite-geometric-series.md
-│   │   │   │   ├── 09-finite-vs-infinite-sums-and-convergence-counterexamples.md
+│   │   │   │   ├── SC01-Sequence-Definitions-and-Recurrences/
+│   │   │   │   │   ├── 01-sequences-terms-indices-and-explicit-formulas.md
+│   │   │   │   │   ├── 02-arithmetic-sequences.md
+│   │   │   │   │   ├── 03-geometric-sequences.md
+│   │   │   │   │   └── 04-recursive-definitions-and-recurrence-relations.md
+│   │   │   │   ├── SC02-Finite-Summation-and-Products/
+│   │   │   │   │   ├── 05-summation-and-product-notation.md
+│   │   │   │   │   └── 06-finite-sums-and-series-formulas.md
+│   │   │   │   ├── SC03-Infinite-Sequences-Series-and-Convergence/
+│   │   │   │   │   ├── 07-infinite-sequences-and-the-idea-of-convergence.md
+│   │   │   │   │   ├── 08-infinite-geometric-series.md
+│   │   │   │   │   └── 09-finite-vs-infinite-sums-and-convergence-counterexamples.md
 │   │   │   │   ├── PROMPT-Sequences-Series-and-Summation.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-sequence-and-series-explorer.md
@@ -256,12 +291,14 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 12-Counting-and-Combinatorics/
-│   │   │       ├── 01-the-counting-principle.md
-│   │   │       ├── 02-factorials-and-permutations.md
-│   │   │       ├── 03-combinations-and-binomial-coefficients.md
-│   │   │       ├── 04-pascals-triangle-and-the-binomial-theorem.md
-│   │   │       ├── 05-inclusion-exclusion.md
-│   │   │       ├── 06-counting-with-restrictions-and-combinatorial-explosion.md
+│   │   │       ├── SC01-Counting-Principles-Permutations-and-Combinations/
+│   │   │       │   ├── 01-the-counting-principle.md
+│   │   │       │   ├── 02-factorials-and-permutations.md
+│   │   │       │   └── 03-combinations-and-binomial-coefficients.md
+│   │   │       ├── SC02-Binomial-Identities-Inclusion-Exclusion-and-Constraints/
+│   │   │       │   ├── 04-pascals-triangle-and-the-binomial-theorem.md
+│   │   │       │   ├── 05-inclusion-exclusion.md
+│   │   │       │   └── 06-counting-with-restrictions-and-combinatorial-explosion.md
 │   │   │       ├── PROMPT-Counting-and-Combinatorics.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-counting-and-combinatorics-calculator.md
@@ -274,11 +311,13 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C06-Statistics and Probability Foundations/
 │   │   │   ├── 13-Data-Collection-Sampling-and-Statistical-Reasoning/
-│   │   │   │   ├── 01-observations-variables-measurement-scales-and-units.md
-│   │   │   │   ├── 02-populations-samples-parameters-and-statistics.md
-│   │   │   │   ├── 03-random-stratified-cluster-and-systematic-sampling-intuition.md
-│   │   │   │   ├── 04-selection-nonresponse-measurement-bias-and-representativeness.md
-│   │   │   │   ├── 05-observational-studies-vs-randomized-experiments-and-confounding.md
+│   │   │   │   ├── SC01-Measurement-Populations-and-Samples/
+│   │   │   │   │   ├── 01-observations-variables-measurement-scales-and-units.md
+│   │   │   │   │   └── 02-populations-samples-parameters-and-statistics.md
+│   │   │   │   ├── SC02-Sampling-Bias-and-Study-Design/
+│   │   │   │   │   ├── 03-random-stratified-cluster-and-systematic-sampling-intuition.md
+│   │   │   │   │   ├── 04-selection-nonresponse-measurement-bias-and-representativeness.md
+│   │   │   │   │   └── 05-observational-studies-vs-randomized-experiments-and-confounding.md
 │   │   │   │   ├── PROMPT-Data-Collection-Sampling-and-Statistical-Reasoning.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-sampling-bias-and-study-design-workbook.md
@@ -290,17 +329,20 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 14-Descriptive-Statistics-Basics/
-│   │   │   │   ├── 01-types-of-data.md
-│   │   │   │   ├── 02-frequency-tables-relative-frequencies-and-distribution-shapes.md
-│   │   │   │   ├── 03-mean-median-and-mode.md
-│   │   │   │   ├── 04-range-variance-and-standard-deviation-of-data.md
-│   │   │   │   ├── 05-sample-vs-population-variance-and-why-n-minus-one.md
-│   │   │   │   ├── 06-quartiles-percentiles-iqr-and-outliers.md
-│   │   │   │   ├── 07-histograms-box-plots-and-scatter-plots.md
-│   │   │   │   ├── 08-skewness-and-robust-summaries-intuition.md
-│   │   │   │   ├── 09-scatterplots-association-and-correlation-intuition.md
-│   │   │   │   ├── 10-z-scores-and-standardization.md
-│   │   │   │   ├── 11-population-sample-and-common-data-pitfalls.md
+│   │   │   │   ├── SC01-Data-Types-Distributions-and-Visual-Summaries/
+│   │   │   │   │   ├── 01-types-of-data.md
+│   │   │   │   │   ├── 02-frequency-tables-relative-frequencies-and-distribution-shapes.md
+│   │   │   │   │   └── 07-histograms-box-plots-and-scatter-plots.md
+│   │   │   │   ├── SC02-Central-Tendency-Dispersion-and-Robust-Statistics/
+│   │   │   │   │   ├── 03-mean-median-and-mode.md
+│   │   │   │   │   ├── 04-range-variance-and-standard-deviation-of-data.md
+│   │   │   │   │   ├── 05-sample-vs-population-variance-and-why-n-minus-one.md
+│   │   │   │   │   ├── 06-quartiles-percentiles-iqr-and-outliers.md
+│   │   │   │   │   └── 08-skewness-and-robust-summaries-intuition.md
+│   │   │   │   ├── SC03-Association-Standardization-and-Data-Pitfalls/
+│   │   │   │   │   ├── 09-scatterplots-association-and-correlation-intuition.md
+│   │   │   │   │   ├── 10-z-scores-and-standardization.md
+│   │   │   │   │   └── 11-population-sample-and-common-data-pitfalls.md
 │   │   │   │   ├── PROMPT-Descriptive-Statistics-Basics.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-descriptive-statistics-from-scratch.md
@@ -312,15 +354,18 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 15-Elementary-Probability-and-Randomness/
-│   │   │       ├── 01-random-experiments-outcomes-sample-spaces-and-events.md
-│   │   │       ├── 02-probability-as-long-run-frequency-and-model-based-probability.md
-│   │   │       ├── 03-complement-union-intersection-and-addition-rules.md
-│   │   │       ├── 04-conditional-probability-using-two-way-tables-and-tree-diagrams.md
-│   │   │       ├── 05-independence-vs-mutual-exclusivity-and-base-rates.md
-│   │   │       ├── 06-bayes-rule-with-natural-frequencies.md
-│   │   │       ├── 07-random-variables-and-expected-value-by-weighted-average.md
-│   │   │       ├── 08-empirical-simulation-and-sampling-variation-intuition.md
-│   │   │       ├── 09-sample-to-population-inference-uncertainty-and-confidence-interval-intuition.md
+│   │   │       ├── SC01-Random-Experiments-Events-and-Probability-Rules/
+│   │   │       │   ├── 01-random-experiments-outcomes-sample-spaces-and-events.md
+│   │   │       │   ├── 02-probability-as-long-run-frequency-and-model-based-probability.md
+│   │   │       │   └── 03-complement-union-intersection-and-addition-rules.md
+│   │   │       ├── SC02-Conditional-Probability-Independence-and-Bayes/
+│   │   │       │   ├── 04-conditional-probability-using-two-way-tables-and-tree-diagrams.md
+│   │   │       │   ├── 05-independence-vs-mutual-exclusivity-and-base-rates.md
+│   │   │       │   └── 06-bayes-rule-with-natural-frequencies.md
+│   │   │       ├── SC03-Random-Variables-Simulation-and-Inference-Intuition/
+│   │   │       │   ├── 07-random-variables-and-expected-value-by-weighted-average.md
+│   │   │       │   ├── 08-empirical-simulation-and-sampling-variation-intuition.md
+│   │   │       │   └── 09-sample-to-population-inference-uncertainty-and-confidence-interval-intuition.md
 │   │   │       ├── PROMPT-Elementary-Probability-and-Randomness.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-conditional-probability-and-bayes-simulation.md
@@ -333,12 +378,15 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C07-Pre-Calculus and Calculus Readiness/
 │   │   │   └── 16-Limits-and-Rates-of-Change-Bridge/
-│   │   │       ├── 01-average-rate-of-change-and-secant-lines.md
-│   │   │       ├── 02-instantaneous-rate-of-change-and-tangent-slope-intuition.md
-│   │   │       ├── 03-limits-of-functions-numerically-and-graphically.md
-│   │   │       ├── 04-limit-laws-and-continuity-intuition.md
-│   │   │       ├── 05-limits-at-infinity-and-asymptotes.md
-│   │   │       ├── 06-accumulation-and-area-under-a-curve-intuition.md
+│   │   │       ├── SC01-Rates-of-Change-and-Tangent-Intuition/
+│   │   │       │   ├── 01-average-rate-of-change-and-secant-lines.md
+│   │   │       │   └── 02-instantaneous-rate-of-change-and-tangent-slope-intuition.md
+│   │   │       ├── SC02-Limits-Continuity-and-Asymptotes/
+│   │   │       │   ├── 03-limits-of-functions-numerically-and-graphically.md
+│   │   │       │   ├── 04-limit-laws-and-continuity-intuition.md
+│   │   │       │   └── 05-limits-at-infinity-and-asymptotes.md
+│   │   │       ├── SC03-Accumulation-and-Area/
+│   │   │       │   └── 06-accumulation-and-area-under-a-curve-intuition.md
 │   │   │       ├── PROMPT-Limits-and-Rates-of-Change-Bridge.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-secant-to-tangent-limit-visualizer.md
@@ -351,9 +399,11 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C08-Optional Mathematical Extensions/
 │   │   │   └── 17-Complex-Numbers-Optional/
-│   │   │       ├── 01-imaginary-unit-and-complex-arithmetic.md
-│   │   │       ├── 02-complex-plane-modulus-and-conjugate.md
-│   │   │       ├── 03-polar-form-and-eulers-formula-introduction.md
+│   │   │       ├── SC01-Complex-Arithmetic-and-Plane-Geometry/
+│   │   │       │   ├── 01-imaginary-unit-and-complex-arithmetic.md
+│   │   │       │   └── 02-complex-plane-modulus-and-conjugate.md
+│   │   │       ├── SC02-Polar-Representation-and-Euler-Formula/
+│   │   │       │   └── 03-polar-form-and-eulers-formula-introduction.md
 │   │   │       ├── PROMPT-Complex-Numbers-Optional.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-complex-plane-visualizer.md
@@ -368,28 +418,33 @@
 │   ├── 02-Mathematics for Machine Learning/
 │   │   ├── C01-Mathematical Orientation and Learning Readiness/
 │   │   │   └── 00-Stage-4-Overview/
+│   │   │       ├── SC01-Learning-Plan-Prerequisites-and-Stage-Connections/
+│   │   │       │   ├── how-4b-connects-to-4a-and-4c.md
+│   │   │       │   ├── learning-plan.md
+│   │   │       │   └── ordered-prerequisites-and-dependency-map.md
+│   │   │       ├── SC02-Mastery-Readiness-and-Source-References/
+│   │   │       │   ├── core-conditional-elective-and-revisit-matrix.md
+│   │   │       │   ├── source-and-chapter-register.md
+│   │   │       │   └── stage-exit-assessment-and-remediation.md
 │   │   │       ├── PROMPT-Overview.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-math-for-ml-notebook-library.md
 │   │   │       │   ├── README.md
 │   │   │       │   └── stage-capstone-acceptance-and-evidence.md
-│   │   │       ├── README.md
-│   │   │       ├── core-conditional-elective-and-revisit-matrix.md
-│   │   │       ├── how-4b-connects-to-4a-and-4c.md
-│   │   │       ├── learning-plan.md
-│   │   │       ├── ordered-prerequisites-and-dependency-map.md
-│   │   │       ├── source-and-chapter-register.md
-│   │   │       └── stage-exit-assessment-and-remediation.md
+│   │   │       └── README.md
 │   │   ├── C02-Numerical Computing and Mathematical Verification/
 │   │   │   └── 01-Numerical-Computing-and-Mathematical-Verification/
-│   │   │       ├── 01-arrays-shapes-axes-dtypes-and-indexing-for-math.md
-│   │   │       ├── 02-elementwise-operations-reductions-and-shape-assertions.md
-│   │   │       ├── 03-seeded-random-generators-and-reproducible-experiments.md
-│   │   │       ├── 04-floating-point-arithmetic-and-numerical-error.md
-│   │   │       ├── 05-absolute-relative-error-tolerances-and-allclose.md
-│   │   │       ├── 06-finite-precision-roundoff-cancellation-overflow-and-underflow.md
-│   │   │       ├── 07-stable-log1p-expm1-and-log-domain-computation.md
-│   │   │       ├── 08-verification-with-hand-calculation-invariants-and-library-oracles.md
+│   │   │       ├── SC01-Array-Computation-and-Reproducibility/
+│   │   │       │   ├── 01-arrays-shapes-axes-dtypes-and-indexing-for-math.md
+│   │   │       │   ├── 02-elementwise-operations-reductions-and-shape-assertions.md
+│   │   │       │   └── 03-seeded-random-generators-and-reproducible-experiments.md
+│   │   │       ├── SC02-Floating-Point-Error-and-Stable-Computation/
+│   │   │       │   ├── 04-floating-point-arithmetic-and-numerical-error.md
+│   │   │       │   ├── 05-absolute-relative-error-tolerances-and-allclose.md
+│   │   │       │   ├── 06-finite-precision-roundoff-cancellation-overflow-and-underflow.md
+│   │   │       │   └── 07-stable-log1p-expm1-and-log-domain-computation.md
+│   │   │       ├── SC03-Mathematical-Verification-and-Library-Oracles/
+│   │   │       │   └── 08-verification-with-hand-calculation-invariants-and-library-oracles.md
 │   │   │       ├── PROMPT-Numerical-Computing-and-Mathematical-Verification.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-math-array-and-floating-point-failure-lab.md
@@ -402,12 +457,14 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C03-Linear Algebra and Analytic Geometry/
 │   │   │   ├── 02-Vectors-Dot-Product-and-Norms/
-│   │   │   │   ├── 01-vectors-in-n-dimensions-and-numpy-arrays.md
-│   │   │   │   ├── 02-dot-product-and-its-geometric-meaning.md
-│   │   │   │   ├── 03-projection-onto-a-vector.md
-│   │   │   │   ├── 04-norms-l1-l2-and-infinity-and-distance.md
-│   │   │   │   ├── 05-inner-product-properties-cauchy-schwarz-and-triangle-inequality.md
-│   │   │   │   ├── 06-linear-combinations-span-and-linear-independence.md
+│   │   │   │   ├── SC01-Vector-Representation-and-Inner-Product-Geometry/
+│   │   │   │   │   ├── 01-vectors-in-n-dimensions-and-numpy-arrays.md
+│   │   │   │   │   ├── 02-dot-product-and-its-geometric-meaning.md
+│   │   │   │   │   └── 03-projection-onto-a-vector.md
+│   │   │   │   ├── SC02-Norms-Inequalities-and-Linear-Independence/
+│   │   │   │   │   ├── 04-norms-l1-l2-and-infinity-and-distance.md
+│   │   │   │   │   ├── 05-inner-product-properties-cauchy-schwarz-and-triangle-inequality.md
+│   │   │   │   │   └── 06-linear-combinations-span-and-linear-independence.md
 │   │   │   │   ├── PROMPT-Vectors-Dot-Product-and-Norms.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-vector-operations-library-in-numpy.md
@@ -420,17 +477,20 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 03-Matrices-and-Linear-Transformations/
-│   │   │   │   ├── 01-matrices-as-data-tables-and-linear-maps.md
-│   │   │   │   ├── 02-matrix-vector-and-matrix-matrix-multiplication.md
-│   │   │   │   ├── 03-transpose-identity-and-special-matrices.md
-│   │   │   │   ├── 04-outer-product-hadamard-product-and-trace.md
-│   │   │   │   ├── 05-matrix-shapes-broadcasting-and-batching.md
-│   │   │   │   ├── 06-linear-transformations-rotation-scaling-and-shear.md
-│   │   │   │   ├── 07-solving-ax-equals-b-and-gaussian-elimination.md
-│   │   │   │   ├── 08-determinants-and-invertibility.md
-│   │   │   │   ├── 09-matrix-inverse-and-when-it-fails.md
-│   │   │   │   ├── 10-rank-and-column-space-intuition.md
-│   │   │   │   ├── 11-affine-maps-and-bias-terms.md
+│   │   │   │   ├── SC01-Matrix-Representation-Products-and-Shape-Semantics/
+│   │   │   │   │   ├── 01-matrices-as-data-tables-and-linear-maps.md
+│   │   │   │   │   ├── 02-matrix-vector-and-matrix-matrix-multiplication.md
+│   │   │   │   │   ├── 03-transpose-identity-and-special-matrices.md
+│   │   │   │   │   ├── 04-outer-product-hadamard-product-and-trace.md
+│   │   │   │   │   └── 05-matrix-shapes-broadcasting-and-batching.md
+│   │   │   │   ├── SC02-Linear-and-Affine-Transformations/
+│   │   │   │   │   ├── 06-linear-transformations-rotation-scaling-and-shear.md
+│   │   │   │   │   └── 11-affine-maps-and-bias-terms.md
+│   │   │   │   ├── SC03-Linear-Systems-Invertibility-and-Rank/
+│   │   │   │   │   ├── 07-solving-ax-equals-b-and-gaussian-elimination.md
+│   │   │   │   │   ├── 08-determinants-and-invertibility.md
+│   │   │   │   │   ├── 09-matrix-inverse-and-when-it-fails.md
+│   │   │   │   │   └── 10-rank-and-column-space-intuition.md
 │   │   │   │   ├── PROMPT-Matrices-and-Linear-Transformations.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-matrix-operations-from-scratch.md
@@ -444,12 +504,15 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 04-Vector-Spaces-Orthogonality-and-Least-Squares/
-│   │   │   │   ├── 01-vector-spaces-subspaces-basis-and-change-of-basis.md
-│   │   │   │   ├── 02-four-fundamental-subspaces-and-the-rank-nullity-theorem.md
-│   │   │   │   ├── 03-orthogonality-orthonormal-bases-and-gram-schmidt.md
-│   │   │   │   ├── 04-orthogonal-projections-onto-subspaces-and-the-geometry-of-least-squares.md
-│   │   │   │   ├── 05-lu-qr-and-cholesky-decompositions.md
-│   │   │   │   ├── 06-least-squares-via-qr-and-rank-deficient-systems.md
+│   │   │   │   ├── SC01-Vector-Spaces-Bases-and-Fundamental-Subspaces/
+│   │   │   │   │   ├── 01-vector-spaces-subspaces-basis-and-change-of-basis.md
+│   │   │   │   │   └── 02-four-fundamental-subspaces-and-the-rank-nullity-theorem.md
+│   │   │   │   ├── SC02-Orthogonality-Projections-and-Least-Squares-Geometry/
+│   │   │   │   │   ├── 03-orthogonality-orthonormal-bases-and-gram-schmidt.md
+│   │   │   │   │   └── 04-orthogonal-projections-onto-subspaces-and-the-geometry-of-least-squares.md
+│   │   │   │   ├── SC03-Factorizations-and-Stable-Least-Squares/
+│   │   │   │   │   ├── 05-lu-qr-and-cholesky-decompositions.md
+│   │   │   │   │   └── 06-least-squares-via-qr-and-rank-deficient-systems.md
 │   │   │   │   ├── PROMPT-Vector-Spaces-Orthogonality-and-Least-Squares.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-gram-schmidt-qr-and-cholesky-from-scratch.md
@@ -462,15 +525,18 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 05-Eigenvalues-SVD-and-Low-Rank-Structure/
-│   │   │   │   ├── 01-eigenvalues-and-eigenvectors.md
-│   │   │   │   ├── 02-eigendecomposition-and-matrix-powers.md
-│   │   │   │   ├── 03-the-spectral-theorem-for-symmetric-matrices.md
-│   │   │   │   ├── 04-positive-definite-and-positive-semidefinite-matrices.md
-│   │   │   │   ├── 05-singular-value-decomposition-intuition-and-computation.md
-│   │   │   │   ├── 06-low-rank-approximation.md
-│   │   │   │   ├── 07-pseudoinverse-and-minimum-norm-solution-intuition.md
-│   │   │   │   ├── 08-condition-numbers-residuals-and-why-solve-not-invert.md
-│   │   │   │   ├── 09-matrix-norms-frobenius-and-spectral.md
+│   │   │   │   ├── SC01-Eigenstructure-Spectral-Theorem-and-Definiteness/
+│   │   │   │   │   ├── 01-eigenvalues-and-eigenvectors.md
+│   │   │   │   │   ├── 02-eigendecomposition-and-matrix-powers.md
+│   │   │   │   │   ├── 03-the-spectral-theorem-for-symmetric-matrices.md
+│   │   │   │   │   └── 04-positive-definite-and-positive-semidefinite-matrices.md
+│   │   │   │   ├── SC02-SVD-Low-Rank-Approximation-and-Pseudoinverse/
+│   │   │   │   │   ├── 05-singular-value-decomposition-intuition-and-computation.md
+│   │   │   │   │   ├── 06-low-rank-approximation.md
+│   │   │   │   │   └── 07-pseudoinverse-and-minimum-norm-solution-intuition.md
+│   │   │   │   ├── SC03-Conditioning-Residuals-and-Matrix-Norms/
+│   │   │   │   │   ├── 08-condition-numbers-residuals-and-why-solve-not-invert.md
+│   │   │   │   │   └── 09-matrix-norms-frobenius-and-spectral.md
 │   │   │   │   ├── PROMPT-Eigenvalues-SVD-and-Low-Rank-Structure.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-eigenvalue-power-iteration.md
@@ -483,10 +549,12 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 06-Similarity-Distance-and-Embedding-Geometry/
-│   │   │       ├── 01-cosine-similarity.md
-│   │   │       ├── 02-euclidean-versus-cosine-versus-dot-product-similarity.md
-│   │   │       ├── 03-metric-axioms-minkowski-distance-and-feature-scaling.md
-│   │   │       ├── 04-high-dimensional-geometry-and-the-curse-of-dimensionality.md
+│   │   │       ├── SC01-Similarity-Metrics-and-Feature-Scaling/
+│   │   │       │   ├── 01-cosine-similarity.md
+│   │   │       │   ├── 02-euclidean-versus-cosine-versus-dot-product-similarity.md
+│   │   │       │   └── 03-metric-axioms-minkowski-distance-and-feature-scaling.md
+│   │   │       ├── SC02-High-Dimensional-Geometry/
+│   │   │       │   └── 04-high-dimensional-geometry-and-the-curse-of-dimensionality.md
 │   │   │       ├── PROMPT-Similarity-Distance-and-Embedding-Geometry.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-word-vector-similarity-explorer.md
@@ -500,17 +568,20 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C04-Differential, Integral and Multivariable Calculus/
 │   │   │   ├── 07-Derivatives-and-Single-Variable-Optimization/
-│   │   │   │   ├── 01-the-derivative-from-limits-slope-of-a-curve.md
-│   │   │   │   ├── 02-continuity-differentiability-and-one-sided-derivatives.md
-│   │   │   │   ├── 03-derivative-rules.md
-│   │   │   │   ├── 04-derivatives-of-exponential-logarithmic-and-trigonometric-functions.md
-│   │   │   │   ├── 05-the-chain-rule.md
-│   │   │   │   ├── 06-implicit-differentiation-and-derivatives-of-inverse-functions.md
-│   │   │   │   ├── 07-derivatives-of-sigmoid-tanh-and-relu.md
-│   │   │   │   ├── 08-second-derivatives-and-curvature.md
-│   │   │   │   ├── 09-first-order-taylor-linearization-and-local-quadratic-approximation.md
-│   │   │   │   ├── 10-finding-minima-and-maxima.md
-│   │   │   │   ├── 11-numerical-versus-analytical-derivatives-and-gradient-checking.md
+│   │   │   │   ├── SC01-Derivative-Definitions-Rules-and-Chain-Rule/
+│   │   │   │   │   ├── 01-the-derivative-from-limits-slope-of-a-curve.md
+│   │   │   │   │   ├── 02-continuity-differentiability-and-one-sided-derivatives.md
+│   │   │   │   │   ├── 03-derivative-rules.md
+│   │   │   │   │   ├── 04-derivatives-of-exponential-logarithmic-and-trigonometric-functions.md
+│   │   │   │   │   ├── 05-the-chain-rule.md
+│   │   │   │   │   └── 06-implicit-differentiation-and-derivatives-of-inverse-functions.md
+│   │   │   │   ├── SC02-Activation-Derivatives-Curvature-and-Local-Approximation/
+│   │   │   │   │   ├── 07-derivatives-of-sigmoid-tanh-and-relu.md
+│   │   │   │   │   ├── 08-second-derivatives-and-curvature.md
+│   │   │   │   │   └── 09-first-order-taylor-linearization-and-local-quadratic-approximation.md
+│   │   │   │   ├── SC03-Extrema-and-Numerical-Gradient-Verification/
+│   │   │   │   │   ├── 10-finding-minima-and-maxima.md
+│   │   │   │   │   └── 11-numerical-versus-analytical-derivatives-and-gradient-checking.md
 │   │   │   │   ├── PROMPT-Derivatives-and-Single-Variable-Optimization.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-symbolic-and-numerical-derivative-comparison.md
@@ -523,14 +594,17 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 08-Integral-Calculus/
-│   │   │   │   ├── 01-antiderivatives-and-the-indefinite-integral.md
-│   │   │   │   ├── 02-definite-integrals-and-the-fundamental-theorem-of-calculus.md
-│   │   │   │   ├── 03-integration-by-substitution-and-by-parts.md
-│   │   │   │   ├── 04-improper-integrals.md
-│   │   │   │   ├── 05-numerical-integration-riemann-sums-and-the-trapezoid-rule.md
-│   │   │   │   ├── 06-double-integrals-introduction.md
-│   │   │   │   ├── 07-iterated-integrals-fubini-conditions-and-regions.md
-│   │   │   │   ├── 08-jacobian-determinant-and-change-of-variables-intuition.md
+│   │   │   │   ├── SC01-Single-Variable-Integration-and-Fundamental-Theorem/
+│   │   │   │   │   ├── 01-antiderivatives-and-the-indefinite-integral.md
+│   │   │   │   │   ├── 02-definite-integrals-and-the-fundamental-theorem-of-calculus.md
+│   │   │   │   │   ├── 03-integration-by-substitution-and-by-parts.md
+│   │   │   │   │   └── 04-improper-integrals.md
+│   │   │   │   ├── SC02-Numerical-Integration/
+│   │   │   │   │   └── 05-numerical-integration-riemann-sums-and-the-trapezoid-rule.md
+│   │   │   │   ├── SC03-Multivariable-Integration-and-Change-of-Variables/
+│   │   │   │   │   ├── 06-double-integrals-introduction.md
+│   │   │   │   │   ├── 07-iterated-integrals-fubini-conditions-and-regions.md
+│   │   │   │   │   └── 08-jacobian-determinant-and-change-of-variables-intuition.md
 │   │   │   │   ├── PROMPT-Integral-Calculus.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-numerical-integration-toolkit.md
@@ -543,12 +617,15 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 09-Multivariable-Calculus-and-Gradients/
-│   │   │       ├── 01-functions-of-several-variables-and-level-sets.md
-│   │   │       ├── 02-partial-derivatives.md
-│   │   │       ├── 03-gradients-and-the-direction-of-steepest-ascent.md
-│   │   │       ├── 04-directional-derivatives-total-derivative-and-multivariable-chain-rule.md
-│   │   │       ├── 05-jacobian-and-hessian-introduction-with-shape-conventions.md
-│   │   │       ├── 06-computational-graphs-and-backpropagation-by-hand.md
+│   │   │       ├── SC01-Multivariable-Functions-Partial-Derivatives-and-Gradients/
+│   │   │       │   ├── 01-functions-of-several-variables-and-level-sets.md
+│   │   │       │   ├── 02-partial-derivatives.md
+│   │   │       │   └── 03-gradients-and-the-direction-of-steepest-ascent.md
+│   │   │       ├── SC02-Total-Derivatives-Chain-Rule-and-Matrix-Derivatives/
+│   │   │       │   ├── 04-directional-derivatives-total-derivative-and-multivariable-chain-rule.md
+│   │   │       │   └── 05-jacobian-and-hessian-introduction-with-shape-conventions.md
+│   │   │       ├── SC03-Computational-Graphs-and-Backpropagation/
+│   │   │       │   └── 06-computational-graphs-and-backpropagation-by-hand.md
 │   │   │       ├── PROMPT-Multivariable-Calculus-and-Gradients.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-gradient-field-and-contour-plotter.md
@@ -562,15 +639,18 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C05-Probability Theory and Statistical Distributions/
 │   │   │   ├── 10-Probability-Fundamentals/
-│   │   │   │   ├── 01-sample-spaces-events-and-probability-axioms.md
-│   │   │   │   ├── 02-conditional-probability-and-the-multiplication-rule.md
-│   │   │   │   ├── 03-law-of-total-probability-and-bayes-theorem.md
-│   │   │   │   ├── 04-independence.md
-│   │   │   │   ├── 05-random-variables-discrete-and-continuous.md
-│   │   │   │   ├── 06-pmf-pdf-and-cdf.md
-│   │   │   │   ├── 07-expectation-and-variance.md
-│   │   │   │   ├── 08-linearity-of-expectation-moments-and-variance-of-sums.md
-│   │   │   │   ├── 09-covariance-and-correlation.md
+│   │   │   │   ├── SC01-Probability-Axioms-Conditioning-and-Independence/
+│   │   │   │   │   ├── 01-sample-spaces-events-and-probability-axioms.md
+│   │   │   │   │   ├── 02-conditional-probability-and-the-multiplication-rule.md
+│   │   │   │   │   ├── 03-law-of-total-probability-and-bayes-theorem.md
+│   │   │   │   │   └── 04-independence.md
+│   │   │   │   ├── SC02-Random-Variables-and-Distribution-Functions/
+│   │   │   │   │   ├── 05-random-variables-discrete-and-continuous.md
+│   │   │   │   │   └── 06-pmf-pdf-and-cdf.md
+│   │   │   │   ├── SC03-Expectations-Moments-Variance-and-Association/
+│   │   │   │   │   ├── 07-expectation-and-variance.md
+│   │   │   │   │   ├── 08-linearity-of-expectation-moments-and-variance-of-sums.md
+│   │   │   │   │   └── 09-covariance-and-correlation.md
 │   │   │   │   ├── PROMPT-Probability-Fundamentals.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-probability-simulations.md
@@ -583,14 +663,17 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 11-Common-Distributions/
-│   │   │   │   ├── 01-bernoulli-and-binomial.md
-│   │   │   │   ├── 02-categorical-multinomial-and-softmax.md
-│   │   │   │   ├── 03-poisson-distribution.md
-│   │   │   │   ├── 04-uniform-and-exponential-distributions.md
-│   │   │   │   ├── 05-normal-distribution.md
-│   │   │   │   ├── 06-geometric-and-negative-binomial-distributions.md
-│   │   │   │   ├── 07-student-t-chi-square-and-f-distributions-for-inference.md
-│   │   │   │   ├── 08-beta-and-dirichlet-distributions-in-outline.md
+│   │   │   │   ├── SC01-Discrete-Distributions-and-Count-Models/
+│   │   │   │   │   ├── 01-bernoulli-and-binomial.md
+│   │   │   │   │   ├── 02-categorical-multinomial-and-softmax.md
+│   │   │   │   │   ├── 03-poisson-distribution.md
+│   │   │   │   │   └── 06-geometric-and-negative-binomial-distributions.md
+│   │   │   │   ├── SC02-Continuous-Distributions-and-Waiting-Time-Models/
+│   │   │   │   │   ├── 04-uniform-and-exponential-distributions.md
+│   │   │   │   │   └── 05-normal-distribution.md
+│   │   │   │   ├── SC03-Inference-and-Prior-Distributions/
+│   │   │   │   │   ├── 07-student-t-chi-square-and-f-distributions-for-inference.md
+│   │   │   │   │   └── 08-beta-and-dirichlet-distributions-in-outline.md
 │   │   │   │   ├── PROMPT-Common-Distributions.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-distribution-gallery-and-fitting.md
@@ -603,15 +686,18 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 12-Joint-Probability-and-Multivariate-Distributions/
-│   │   │   │   ├── 01-joint-distributions-and-marginalization.md
-│   │   │   │   ├── 02-conditional-distributions-and-conditional-independence.md
-│   │   │   │   ├── 03-covariance-matrices.md
-│   │   │   │   ├── 04-correlation-matrices-and-covariance-as-psd.md
-│   │   │   │   ├── 05-the-multivariate-gaussian-distribution.md
-│   │   │   │   ├── 06-conditional-expectation.md
-│   │   │   │   ├── 07-law-of-total-expectation-and-law-of-total-variance.md
-│   │   │   │   ├── 08-change-of-variables-for-random-variables.md
-│   │   │   │   ├── 09-random-vector-affine-transformations-and-gaussian-conditioning.md
+│   │   │   │   ├── SC01-Joint-Marginal-and-Conditional-Distributions/
+│   │   │   │   │   ├── 01-joint-distributions-and-marginalization.md
+│   │   │   │   │   ├── 02-conditional-distributions-and-conditional-independence.md
+│   │   │   │   │   ├── 06-conditional-expectation.md
+│   │   │   │   │   └── 07-law-of-total-expectation-and-law-of-total-variance.md
+│   │   │   │   ├── SC02-Covariance-Structure-and-Multivariate-Gaussian/
+│   │   │   │   │   ├── 03-covariance-matrices.md
+│   │   │   │   │   ├── 04-correlation-matrices-and-covariance-as-psd.md
+│   │   │   │   │   └── 05-the-multivariate-gaussian-distribution.md
+│   │   │   │   ├── SC03-Random-Variable-Transformations-and-Gaussian-Conditioning/
+│   │   │   │   │   ├── 08-change-of-variables-for-random-variables.md
+│   │   │   │   │   └── 09-random-vector-affine-transformations-and-gaussian-conditioning.md
 │   │   │   │   ├── PROMPT-Joint-Probability-and-Multivariate-Distributions.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-multivariate-gaussian-explorer.md
@@ -624,13 +710,15 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 13-Sampling-and-Limit-Theorems/
-│   │   │       ├── 01-random-sampling-and-inverse-transform-sampling.md
-│   │   │       ├── 02-iid-assumptions-sampling-with-and-without-replacement.md
-│   │   │       ├── 03-monte-carlo-estimates-and-standard-error-intuition.md
-│   │   │       ├── 04-law-of-large-numbers.md
-│   │   │       ├── 05-central-limit-theorem.md
-│   │   │       ├── 06-lln-and-clt-assumptions-and-when-they-fail.md
-│   │   │       ├── 07-sampling-distributions-and-standard-error.md
+│   │   │       ├── SC01-Sampling-Assumptions-and-Simulation/
+│   │   │       │   ├── 01-random-sampling-and-inverse-transform-sampling.md
+│   │   │       │   ├── 02-iid-assumptions-sampling-with-and-without-replacement.md
+│   │   │       │   └── 03-monte-carlo-estimates-and-standard-error-intuition.md
+│   │   │       ├── SC02-Limit-Theorems-Assumptions-and-Sampling-Uncertainty/
+│   │   │       │   ├── 04-law-of-large-numbers.md
+│   │   │       │   ├── 05-central-limit-theorem.md
+│   │   │       │   ├── 06-lln-and-clt-assumptions-and-when-they-fail.md
+│   │   │       │   └── 07-sampling-distributions-and-standard-error.md
 │   │   │       ├── PROMPT-Sampling-and-Limit-Theorems.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-sampling-from-a-next-token-distribution.md
@@ -644,17 +732,21 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C06-Statistical Inference, Estimation and Decision Theory/
 │   │   │   ├── 14-Inferential-Statistics-for-Experiments-and-Evals/
-│   │   │   │   ├── 01-confidence-intervals.md
-│   │   │   │   ├── 02-bootstrap-resampling.md
-│   │   │   │   ├── 03-hypothesis-testing-and-p-values.md
-│   │   │   │   ├── 04-type-i-type-ii-errors-and-null-distribution.md
-│   │   │   │   ├── 05-multiple-testing-and-false-discovery-rate-intuition.md
-│   │   │   │   ├── 06-t-tests-and-paired-tests-for-model-comparison.md
-│   │   │   │   ├── 07-tests-for-proportions-and-ab-testing.md
-│   │   │   │   ├── 08-chi-square-tests-and-nonparametric-permutation-tests.md
-│   │   │   │   ├── 09-paired-vs-independent-and-clustered-observations.md
-│   │   │   │   ├── 10-effect-size-sample-size-and-statistical-power.md
-│   │   │   │   ├── 11-correlation-versus-causation-confounding-and-sampling-bias.md
+│   │   │   │   ├── SC01-Interval-Estimation-and-Resampling/
+│   │   │   │   │   ├── 01-confidence-intervals.md
+│   │   │   │   │   └── 02-bootstrap-resampling.md
+│   │   │   │   ├── SC02-Hypothesis-Testing-Errors-and-Multiple-Comparisons/
+│   │   │   │   │   ├── 03-hypothesis-testing-and-p-values.md
+│   │   │   │   │   ├── 04-type-i-type-ii-errors-and-null-distribution.md
+│   │   │   │   │   └── 05-multiple-testing-and-false-discovery-rate-intuition.md
+│   │   │   │   ├── SC03-Comparative-Tests-and-Observation-Dependence/
+│   │   │   │   │   ├── 06-t-tests-and-paired-tests-for-model-comparison.md
+│   │   │   │   │   ├── 07-tests-for-proportions-and-ab-testing.md
+│   │   │   │   │   ├── 08-chi-square-tests-and-nonparametric-permutation-tests.md
+│   │   │   │   │   └── 09-paired-vs-independent-and-clustered-observations.md
+│   │   │   │   ├── SC04-Power-Effect-Size-and-Causal-Interpretation/
+│   │   │   │   │   ├── 10-effect-size-sample-size-and-statistical-power.md
+│   │   │   │   │   └── 11-correlation-versus-causation-confounding-and-sampling-bias.md
 │   │   │   │   ├── PROMPT-Inferential-Statistics-for-Experiments-and-Evals.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-is-prompt-b-really-better.md
@@ -668,14 +760,17 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 15-Likelihood-Estimation-and-Statistical-Decision-Foundations/
-│   │   │       ├── 01-likelihood-and-log-likelihood.md
-│   │   │       ├── 02-maximum-likelihood-estimation.md
-│   │   │       ├── 03-method-of-moments-and-identifiability.md
-│   │   │       ├── 04-properties-of-estimators-bias-variance-and-consistency.md
-│   │   │       ├── 05-maximum-a-posteriori-estimation-and-priors-as-regularization.md
-│   │   │       ├── 06-empirical-risk-expected-risk-and-generalization.md
-│   │   │       ├── 07-train-validation-test-generalization-and-data-leakage-mathematical-intuition.md
-│   │   │       ├── 08-bayes-decision-rule-expected-loss-and-bias-variance-decomposition.md
+│   │   │       ├── SC01-Likelihood-Parameter-Estimation-and-Estimator-Properties/
+│   │   │       │   ├── 01-likelihood-and-log-likelihood.md
+│   │   │       │   ├── 02-maximum-likelihood-estimation.md
+│   │   │       │   ├── 03-method-of-moments-and-identifiability.md
+│   │   │       │   └── 04-properties-of-estimators-bias-variance-and-consistency.md
+│   │   │       ├── SC02-MAP-Priors-and-Statistical-Decision-Theory/
+│   │   │       │   ├── 05-maximum-a-posteriori-estimation-and-priors-as-regularization.md
+│   │   │       │   └── 08-bayes-decision-rule-expected-loss-and-bias-variance-decomposition.md
+│   │   │       ├── SC03-Risk-Generalization-and-Evaluation-Integrity/
+│   │   │       │   ├── 06-empirical-risk-expected-risk-and-generalization.md
+│   │   │       │   └── 07-train-validation-test-generalization-and-data-leakage-mathematical-intuition.md
 │   │   │       ├── PROMPT-Likelihood-Estimation-and-Statistical-Decision-Foundations.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-mle-and-map-estimation-lab.md
@@ -689,13 +784,16 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C07-Information Theory for Machine Learning/
 │   │   │   └── 16-Information-Theory-for-ML/
-│   │   │       ├── 01-information-and-surprise.md
-│   │   │       ├── 02-entropy.md
-│   │   │       ├── 03-cross-entropy-as-a-loss.md
-│   │   │       ├── 04-bernoulli-and-categorical-negative-log-likelihood-equivalence.md
-│   │   │       ├── 05-numerical-stability-logsumexp-and-stable-softmax.md
-│   │   │       ├── 06-kl-divergence.md
-│   │   │       ├── 07-perplexity.md
+│   │   │       ├── SC01-Information-Entropy-and-Divergence/
+│   │   │       │   ├── 01-information-and-surprise.md
+│   │   │       │   ├── 02-entropy.md
+│   │   │       │   └── 06-kl-divergence.md
+│   │   │       ├── SC02-Cross-Entropy-Likelihood-and-Perplexity/
+│   │   │       │   ├── 03-cross-entropy-as-a-loss.md
+│   │   │       │   ├── 04-bernoulli-and-categorical-negative-log-likelihood-equivalence.md
+│   │   │       │   └── 07-perplexity.md
+│   │   │       ├── SC03-Stable-Log-Domain-Computation/
+│   │   │       │   └── 05-numerical-stability-logsumexp-and-stable-softmax.md
 │   │   │       ├── PROMPT-Information-Theory-for-ML.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-compute-perplexity-of-text.md
@@ -709,14 +807,17 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C08-Mathematical Optimization/
 │   │   │   └── 17-Optimization-Fundamentals/
-│   │   │       ├── 01-loss-functions-mse-mae-and-huber.md
-│   │   │       ├── 02-objective-vs-loss-regularization-and-empirical-risk.md
-│   │   │       ├── 03-gradient-descent.md
-│   │   │       ├── 04-convexity-smoothness-and-subgradient-intuition.md
-│   │   │       ├── 05-learning-rate-and-convergence.md
-│   │   │       ├── 06-gradient-descent-stopping-criteria-and-feature-conditioning.md
-│   │   │       ├── 07-stochastic-and-mini-batch-gradient-descent.md
-│   │   │       ├── 08-momentum-rmsprop-and-adam-intuition.md
+│   │   │       ├── SC01-Loss-Objectives-Convexity-and-Regularization/
+│   │   │       │   ├── 01-loss-functions-mse-mae-and-huber.md
+│   │   │       │   ├── 02-objective-vs-loss-regularization-and-empirical-risk.md
+│   │   │       │   └── 04-convexity-smoothness-and-subgradient-intuition.md
+│   │   │       ├── SC02-Gradient-Descent-Convergence-and-Conditioning/
+│   │   │       │   ├── 03-gradient-descent.md
+│   │   │       │   ├── 05-learning-rate-and-convergence.md
+│   │   │       │   └── 06-gradient-descent-stopping-criteria-and-feature-conditioning.md
+│   │   │       ├── SC03-Stochastic-Optimization-and-Adaptive-Updates/
+│   │   │       │   ├── 07-stochastic-and-mini-batch-gradient-descent.md
+│   │   │       │   └── 08-momentum-rmsprop-and-adam-intuition.md
 │   │   │       ├── PROMPT-Optimization-Fundamentals.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-gradient-descent-visualizer.md
@@ -730,14 +831,17 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C09-Applied Mathematics for Machine Learning Algorithms/
 │   │   │   ├── 18-Linear-Models-Mathematics/
-│   │   │   │   ├── 01-linear-regression-design-matrix-and-residuals.md
-│   │   │   │   ├── 02-the-normal-equation-and-closed-form-solution.md
-│   │   │   │   ├── 03-normal-equations-rank-assumptions-and-qr-svd-instead-of-explicit-inverse.md
-│   │   │   │   ├── 04-gradient-descent-versus-closed-form-for-linear-regression.md
-│   │   │   │   ├── 05-logistic-regression-sigmoid-and-log-loss-gradient.md
-│   │   │   │   ├── 06-multiclass-softmax-regression-and-cross-entropy-gradient-intuition.md
-│   │   │   │   ├── 07-ridge-and-lasso-regularization-mathematics.md
-│   │   │   │   ├── 08-l1-subgradients-l2-gradient-and-elastic-net-intuition.md
+│   │   │   │   ├── SC01-Linear-Regression-Formulation-and-Solution-Methods/
+│   │   │   │   │   ├── 01-linear-regression-design-matrix-and-residuals.md
+│   │   │   │   │   ├── 02-the-normal-equation-and-closed-form-solution.md
+│   │   │   │   │   ├── 03-normal-equations-rank-assumptions-and-qr-svd-instead-of-explicit-inverse.md
+│   │   │   │   │   └── 04-gradient-descent-versus-closed-form-for-linear-regression.md
+│   │   │   │   ├── SC02-Logistic-and-Softmax-Regression/
+│   │   │   │   │   ├── 05-logistic-regression-sigmoid-and-log-loss-gradient.md
+│   │   │   │   │   └── 06-multiclass-softmax-regression-and-cross-entropy-gradient-intuition.md
+│   │   │   │   ├── SC03-Regularization-and-Penalty-Gradients/
+│   │   │   │   │   ├── 07-ridge-and-lasso-regularization-mathematics.md
+│   │   │   │   │   └── 08-l1-subgradients-l2-gradient-and-elastic-net-intuition.md
 │   │   │   │   ├── PROMPT-Linear-Models-Mathematics.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-linear-regression-from-scratch-in-numpy.md
@@ -751,13 +855,16 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 19-Mathematical-Bridges-to-Classical-ML/
-│   │   │       ├── 01-pca-centering-covariance-eigenvectors-and-explained-variance.md
-│   │   │       ├── 02-knn-metric-choice-and-neighborhood-geometry.md
-│   │   │       ├── 03-naive-bayes-factorization-and-log-domain-prediction.md
-│   │   │       ├── 04-k-means-objective-centroid-update-and-local-optima.md
-│   │   │       ├── 05-decision-tree-impurity-information-gain-and-split-objectives.md
-│   │   │       ├── 06-svm-margin-hinge-loss-and-primal-geometry.md
-│   │   │       ├── 07-kernel-similarity-and-positive-semidefinite-gram-matrix-intuition.md
+│   │   │       ├── SC01-Dimensionality-Reduction-and-Neighborhood-Geometry/
+│   │   │       │   ├── 01-pca-centering-covariance-eigenvectors-and-explained-variance.md
+│   │   │       │   └── 02-knn-metric-choice-and-neighborhood-geometry.md
+│   │   │       ├── SC02-Probabilistic-Prediction-and-Clustering-Objectives/
+│   │   │       │   ├── 03-naive-bayes-factorization-and-log-domain-prediction.md
+│   │   │       │   └── 04-k-means-objective-centroid-update-and-local-optima.md
+│   │   │       ├── SC03-Tree-Splits-Margins-and-Kernel-Methods/
+│   │   │       │   ├── 05-decision-tree-impurity-information-gain-and-split-objectives.md
+│   │   │       │   ├── 06-svm-margin-hinge-loss-and-primal-geometry.md
+│   │   │       │   └── 07-kernel-similarity-and-positive-semidefinite-gram-matrix-intuition.md
 │   │   │       ├── PROMPT-Mathematical-Bridges-to-Classical-ML.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-classical-ml-objectives-and-pca-workbook.md
@@ -772,25 +879,29 @@
 │   ├── 03-Advanced Mathematics for Machine Learning & Deep Learning/
 │   │   ├── C01-Advanced Mathematical Orientation and Research Readiness/
 │   │   │   └── 00-Stage-4C-Overview/
+│   │   │       ├── SC01-Learning-Plan-Prerequisites-and-Stage-Connections/
+│   │   │       │   ├── how-4c-connects-to-4b-and-the-ml-stages.md
+│   │   │       │   ├── learning-plan.md
+│   │   │       │   └── ordered-prerequisites-and-dependency-map.md
+│   │   │       ├── SC02-Mastery-Readiness-and-Source-References/
+│   │   │       │   ├── core-conditional-elective-and-revisit-matrix.md
+│   │   │       │   ├── source-and-chapter-register.md
+│   │   │       │   └── stage-exit-assessment-and-remediation.md
 │   │   │       ├── PROMPT-Overview.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-deep-learning-math-derivation-notebook.md
 │   │   │       │   ├── README.md
 │   │   │       │   └── stage-capstone-acceptance-and-evidence.md
-│   │   │       ├── README.md
-│   │   │       ├── core-conditional-elective-and-revisit-matrix.md
-│   │   │       ├── how-4c-connects-to-4b-and-the-ml-stages.md
-│   │   │       ├── learning-plan.md
-│   │   │       ├── ordered-prerequisites-and-dependency-map.md
-│   │   │       ├── source-and-chapter-register.md
-│   │   │       └── stage-exit-assessment-and-remediation.md
+│   │   │       └── README.md
 │   │   ├── C02-Advanced Linear Algebra and Matrix Calculus/
 │   │   │   ├── 01-Advanced-Linear-Algebra/
-│   │   │   │   ├── 01-svd-derivation-pseudoinverse-and-the-eckart-young-theorem.md
-│   │   │   │   ├── 02-advanced-conditioning-stable-factorizations-and-randomized-svd-intuition.md
-│   │   │   │   ├── 03-pca-mathematical-derivation.md
-│   │   │   │   ├── 04-tensors-index-notation-and-einsum.md
-│   │   │   │   ├── 05-tensor-contractions-batched-matmul-and-index-shape-derivations.md
+│   │   │   │   ├── SC01-Matrix-Factorizations-Conditioning-and-PCA-Derivation/
+│   │   │   │   │   ├── 01-svd-derivation-pseudoinverse-and-the-eckart-young-theorem.md
+│   │   │   │   │   ├── 02-advanced-conditioning-stable-factorizations-and-randomized-svd-intuition.md
+│   │   │   │   │   └── 03-pca-mathematical-derivation.md
+│   │   │   │   ├── SC02-Tensor-Notation-Contractions-and-Shape-Derivations/
+│   │   │   │   │   ├── 04-tensors-index-notation-and-einsum.md
+│   │   │   │   │   └── 05-tensor-contractions-batched-matmul-and-index-shape-derivations.md
 │   │   │   │   ├── PROMPT-Advanced-Linear-Algebra.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-pca-from-scratch-with-svd.md
@@ -803,15 +914,17 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 02-Multivariable-and-Matrix-Calculus/
-│   │   │       ├── 01-the-multivariable-chain-rule.md
-│   │   │       ├── 02-directional-derivatives-and-gradient-geometry.md
-│   │   │       ├── 03-jacobian-matrices.md
-│   │   │       ├── 04-hessian-matrices-and-second-order-derivatives.md
-│   │   │       ├── 05-taylor-series-and-multivariate-taylor-approximation.md
-│   │   │       ├── 06-matrix-calculus-identities.md
-│   │   │       ├── 07-gradient-of-quadratic-forms-traces-and-log-determinants.md
-│   │   │       ├── 08-hessian-vector-products-and-implicit-differentiation.md
-│   │   │       ├── 09-vectorization-and-kronecker-products-optional.md
+│   │   │       ├── SC01-Multivariable-Derivatives-and-Taylor-Approximation/
+│   │   │       │   ├── 01-the-multivariable-chain-rule.md
+│   │   │       │   ├── 02-directional-derivatives-and-gradient-geometry.md
+│   │   │       │   ├── 03-jacobian-matrices.md
+│   │   │       │   ├── 04-hessian-matrices-and-second-order-derivatives.md
+│   │   │       │   └── 05-taylor-series-and-multivariate-taylor-approximation.md
+│   │   │       ├── SC02-Matrix-Derivative-Identities-and-Higher-Order-Methods/
+│   │   │       │   ├── 06-matrix-calculus-identities.md
+│   │   │       │   ├── 07-gradient-of-quadratic-forms-traces-and-log-determinants.md
+│   │   │       │   ├── 08-hessian-vector-products-and-implicit-differentiation.md
+│   │   │       │   └── 09-vectorization-and-kronecker-products-optional.md
 │   │   │       ├── PROMPT-Multivariable-and-Matrix-Calculus.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-jacobian-and-hessian-numerical-lab.md
@@ -825,21 +938,26 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C03-Advanced Mathematical Optimization and Training Theory/
 │   │   │   └── 03-Optimization-Theory-and-Training-Algorithms/
-│   │   │       ├── 01-convex-sets-and-convex-functions.md
-│   │   │       ├── 02-strong-convexity-lipschitz-gradients-and-smoothness.md
-│   │   │       ├── 03-first-and-second-order-optimality-conditions.md
-│   │   │       ├── 04-constrained-optimization-and-lagrange-multipliers.md
-│   │   │       ├── 05-kkt-conditions-and-duality-introduction.md
-│   │   │       ├── 06-constraint-qualifications-and-svm-dual-kernel-trick.md
-│   │   │       ├── 07-convergence-rates-of-gradient-descent.md
-│   │   │       ├── 08-conditioning-and-ill-conditioned-problems.md
-│   │   │       ├── 09-newtons-method-and-quasi-newton-lbfgs.md
-│   │   │       ├── 10-proximal-methods-and-coordinate-descent.md
-│   │   │       ├── 11-saddle-points-and-non-convex-landscapes.md
-│   │   │       ├── 12-stochastic-optimization-theory-and-gradient-noise.md
-│   │   │       ├── 13-gradient-clipping-and-variance-reduction-intuition.md
-│   │   │       ├── 14-optimizers-in-full-nesterov-rmsprop-adam-and-adamw.md
-│   │   │       ├── 15-learning-rate-schedules-warmup-and-decay.md
+│   │   │       ├── SC01-Convexity-Smoothness-and-Optimality/
+│   │   │       │   ├── 01-convex-sets-and-convex-functions.md
+│   │   │       │   ├── 02-strong-convexity-lipschitz-gradients-and-smoothness.md
+│   │   │       │   └── 03-first-and-second-order-optimality-conditions.md
+│   │   │       ├── SC02-Constrained-Optimization-Duality-and-KKT/
+│   │   │       │   ├── 04-constrained-optimization-and-lagrange-multipliers.md
+│   │   │       │   ├── 05-kkt-conditions-and-duality-introduction.md
+│   │   │       │   └── 06-constraint-qualifications-and-svm-dual-kernel-trick.md
+│   │   │       ├── SC03-Deterministic-Algorithms-Convergence-and-Conditioning/
+│   │   │       │   ├── 07-convergence-rates-of-gradient-descent.md
+│   │   │       │   ├── 08-conditioning-and-ill-conditioned-problems.md
+│   │   │       │   ├── 09-newtons-method-and-quasi-newton-lbfgs.md
+│   │   │       │   └── 10-proximal-methods-and-coordinate-descent.md
+│   │   │       ├── SC04-Nonconvexity-Stochastic-Optimization-and-Gradient-Control/
+│   │   │       │   ├── 11-saddle-points-and-non-convex-landscapes.md
+│   │   │       │   ├── 12-stochastic-optimization-theory-and-gradient-noise.md
+│   │   │       │   └── 13-gradient-clipping-and-variance-reduction-intuition.md
+│   │   │       ├── SC05-Momentum-Adaptive-Optimizers-and-Learning-Rate-Schedules/
+│   │   │       │   ├── 14-optimizers-in-full-nesterov-rmsprop-adam-and-adamw.md
+│   │   │       │   └── 15-learning-rate-schedules-warmup-and-decay.md
 │   │   │       ├── PROMPT-Optimization-Theory-and-Training-Algorithms.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-convex-versus-non-convex-landscape-explorer.md
@@ -854,13 +972,16 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C04-Advanced Probability, Statistical Inference and Information Theory/
 │   │   │   ├── 04-Advanced-Probability/
-│   │   │   │   ├── 01-conditional-expectation-tower-property-and-jensen-inequality.md
-│   │   │   │   ├── 02-concentration-inequalities-markov-chebyshev-and-hoeffding.md
-│   │   │   │   ├── 03-markov-chains-and-stationary-distributions.md
-│   │   │   │   ├── 04-markov-property-transition-kernels-and-ergodicity-conditions.md
-│   │   │   │   ├── 05-monte-carlo-estimation-and-importance-sampling.md
-│   │   │   │   ├── 06-mcmc-metropolis-hastings-and-gibbs-sampling.md
-│   │   │   │   ├── 07-mcmc-mixing-effective-sample-size-and-diagnostics.md
+│   │   │   │   ├── SC01-Conditional-Expectation-and-Concentration/
+│   │   │   │   │   ├── 01-conditional-expectation-tower-property-and-jensen-inequality.md
+│   │   │   │   │   └── 02-concentration-inequalities-markov-chebyshev-and-hoeffding.md
+│   │   │   │   ├── SC02-Markov-Chains-Stationarity-and-Ergodicity/
+│   │   │   │   │   ├── 03-markov-chains-and-stationary-distributions.md
+│   │   │   │   │   └── 04-markov-property-transition-kernels-and-ergodicity-conditions.md
+│   │   │   │   ├── SC03-Monte-Carlo-MCMC-and-Sampling-Diagnostics/
+│   │   │   │   │   ├── 05-monte-carlo-estimation-and-importance-sampling.md
+│   │   │   │   │   ├── 06-mcmc-metropolis-hastings-and-gibbs-sampling.md
+│   │   │   │   │   └── 07-mcmc-mixing-effective-sample-size-and-diagnostics.md
 │   │   │   │   ├── PROMPT-Advanced-Probability.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-monte-carlo-and-importance-sampling-lab.md
@@ -873,14 +994,17 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 05-Statistical-Estimation-and-Bayesian-Inference/
-│   │   │   │   ├── 01-fisher-information-and-the-cramer-rao-bound.md
-│   │   │   │   ├── 02-bayesian-inference-posteriors-and-conjugate-priors.md
-│   │   │   │   ├── 03-posterior-predictive-distributions-and-credible-vs-confidence-intervals.md
-│   │   │   │   ├── 04-uncertainty-quantification-aleatoric-epistemic-and-calibration.md
-│   │   │   │   ├── 05-proper-scoring-rules-brier-log-score-and-calibration-error.md
-│   │   │   │   ├── 06-the-exponential-family-and-generalized-linear-models.md
-│   │   │   │   ├── 07-expectation-maximization-and-gaussian-mixture-models.md
-│   │   │   │   ├── 08-em-jensen-lower-bound-and-monotonicity-conditions.md
+│   │   │   │   ├── SC01-Estimation-Bounds-Bayesian-Posteriors-and-Prediction/
+│   │   │   │   │   ├── 01-fisher-information-and-the-cramer-rao-bound.md
+│   │   │   │   │   ├── 02-bayesian-inference-posteriors-and-conjugate-priors.md
+│   │   │   │   │   └── 03-posterior-predictive-distributions-and-credible-vs-confidence-intervals.md
+│   │   │   │   ├── SC02-Predictive-Uncertainty-and-Calibration/
+│   │   │   │   │   ├── 04-uncertainty-quantification-aleatoric-epistemic-and-calibration.md
+│   │   │   │   │   └── 05-proper-scoring-rules-brier-log-score-and-calibration-error.md
+│   │   │   │   ├── SC03-Exponential-Family-GLMs-and-Latent-Variable-Estimation/
+│   │   │   │   │   ├── 06-the-exponential-family-and-generalized-linear-models.md
+│   │   │   │   │   ├── 07-expectation-maximization-and-gaussian-mixture-models.md
+│   │   │   │   │   └── 08-em-jensen-lower-bound-and-monotonicity-conditions.md
 │   │   │   │   ├── PROMPT-Statistical-Estimation-and-Bayesian-Inference.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-bayesian-coin-and-conjugate-update-demo.md
@@ -893,12 +1017,14 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 06-Advanced-Information-Theory/
-│   │   │       ├── 01-joint-and-conditional-entropy.md
-│   │   │       ├── 02-mutual-information.md
-│   │   │       ├── 03-chain-rules-for-entropy-and-mutual-information.md
-│   │   │       ├── 04-properties-of-cross-entropy-and-kl-divergence.md
-│   │   │       ├── 05-jensen-shannon-divergence-and-other-divergences.md
-│   │   │       ├── 06-differential-entropy-and-the-maximum-entropy-principle-optional.md
+│   │   │       ├── SC01-Joint-Conditional-Entropy-and-Mutual-Information/
+│   │   │       │   ├── 01-joint-and-conditional-entropy.md
+│   │   │       │   ├── 02-mutual-information.md
+│   │   │       │   └── 03-chain-rules-for-entropy-and-mutual-information.md
+│   │   │       ├── SC02-Divergences-and-Continuous-Entropy/
+│   │   │       │   ├── 04-properties-of-cross-entropy-and-kl-divergence.md
+│   │   │       │   ├── 05-jensen-shannon-divergence-and-other-divergences.md
+│   │   │       │   └── 06-differential-entropy-and-the-maximum-entropy-principle-optional.md
 │   │   │       ├── PROMPT-Advanced-Information-Theory.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-mutual-information-and-divergence-calculator.md
@@ -911,20 +1037,24 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C05-Mathematics of Deep Learning and Neural Network Architectures/
 │   │   │   ├── 07-Mathematics-of-Deep-Learning-Training/
-│   │   │   │   ├── 01-affine-layers-composition-and-universal-approximation-intuition.md
-│   │   │   │   ├── 02-vector-jacobian-and-jacobian-vector-products.md
-│   │   │   │   ├── 03-reverse-mode-automatic-differentiation.md
-│   │   │   │   ├── 04-forward-mode-automatic-differentiation.md
-│   │   │   │   ├── 05-backpropagation-through-layers-in-matrix-form.md
-│   │   │   │   ├── 06-residual-connections-and-gradient-highways.md
-│   │   │   │   ├── 07-softmax-and-cross-entropy-gradients.md
-│   │   │   │   ├── 08-modern-activations-gelu-silu-and-gradient-flow.md
-│   │   │   │   ├── 09-vanishing-and-exploding-gradients.md
-│   │   │   │   ├── 10-gradient-clipping-norms-and-gradient-accumulation.md
-│   │   │   │   ├── 11-weight-initialization-xavier-and-he.md
-│   │   │   │   ├── 12-normalization-mathematics-batchnorm-layernorm-and-rmsnorm.md
-│   │   │   │   ├── 13-regularization-mathematics-dropout-and-label-smoothing.md
-│   │   │   │   ├── 14-mixed-precision-loss-scaling-and-quantization-error.md
+│   │   │   │   ├── SC01-Neural-Layer-Composition-and-Automatic-Differentiation/
+│   │   │   │   │   ├── 01-affine-layers-composition-and-universal-approximation-intuition.md
+│   │   │   │   │   ├── 02-vector-jacobian-and-jacobian-vector-products.md
+│   │   │   │   │   ├── 03-reverse-mode-automatic-differentiation.md
+│   │   │   │   │   ├── 04-forward-mode-automatic-differentiation.md
+│   │   │   │   │   └── 05-backpropagation-through-layers-in-matrix-form.md
+│   │   │   │   ├── SC02-Activation-Residual-and-Loss-Gradient-Mechanics/
+│   │   │   │   │   ├── 06-residual-connections-and-gradient-highways.md
+│   │   │   │   │   ├── 07-softmax-and-cross-entropy-gradients.md
+│   │   │   │   │   ├── 08-modern-activations-gelu-silu-and-gradient-flow.md
+│   │   │   │   │   └── 09-vanishing-and-exploding-gradients.md
+│   │   │   │   ├── SC03-Gradient-Stability-Initialization-and-Normalization/
+│   │   │   │   │   ├── 10-gradient-clipping-norms-and-gradient-accumulation.md
+│   │   │   │   │   ├── 11-weight-initialization-xavier-and-he.md
+│   │   │   │   │   └── 12-normalization-mathematics-batchnorm-layernorm-and-rmsnorm.md
+│   │   │   │   ├── SC04-Regularization-and-Numerical-Precision/
+│   │   │   │   │   ├── 13-regularization-mathematics-dropout-and-label-smoothing.md
+│   │   │   │   │   └── 14-mixed-precision-loss-scaling-and-quantization-error.md
 │   │   │   │   ├── PROMPT-Mathematics-of-Deep-Learning-Training.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-mini-autograd-engine.md
@@ -938,13 +1068,16 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   ├── 08-Mathematics-of-Convolutional-and-Recurrent-Models/
-│   │   │   │   ├── 01-convolution-versus-cross-correlation-and-output-shapes.md
-│   │   │   │   ├── 02-discrete-convolution-padding-stride-dilation-and-channel-sums.md
-│   │   │   │   ├── 03-discrete-fourier-transform-complex-exponentials-and-frequency-bins.md
-│   │   │   │   ├── 04-fourier-transform-and-the-convolution-theorem.md
-│   │   │   │   ├── 05-pooling-receptive-fields-and-backpropagation-through-convolution.md
-│   │   │   │   ├── 06-recurrent-networks-and-backpropagation-through-time.md
-│   │   │   │   ├── 07-lstm-and-gru-gating-mathematics.md
+│   │   │   │   ├── SC01-Discrete-Convolution-Shape-and-Receptive-Fields/
+│   │   │   │   │   ├── 01-convolution-versus-cross-correlation-and-output-shapes.md
+│   │   │   │   │   ├── 02-discrete-convolution-padding-stride-dilation-and-channel-sums.md
+│   │   │   │   │   └── 05-pooling-receptive-fields-and-backpropagation-through-convolution.md
+│   │   │   │   ├── SC02-Fourier-Analysis-and-Convolution-Theorem/
+│   │   │   │   │   ├── 03-discrete-fourier-transform-complex-exponentials-and-frequency-bins.md
+│   │   │   │   │   └── 04-fourier-transform-and-the-convolution-theorem.md
+│   │   │   │   ├── SC03-Recurrent-Dynamics-BPTT-and-Gating/
+│   │   │   │   │   ├── 06-recurrent-networks-and-backpropagation-through-time.md
+│   │   │   │   │   └── 07-lstm-and-gru-gating-mathematics.md
 │   │   │   │   ├── PROMPT-Mathematics-of-Convolutional-and-Recurrent-Models.md
 │   │   │   │   ├── Projects/
 │   │   │   │   │   ├── 01-convolution-from-scratch-and-fft-check.md
@@ -957,17 +1090,21 @@
 │   │   │   │   ├── module-prerequisites-and-learning-objectives.md
 │   │   │   │   └── practice-questions.md
 │   │   │   └── 09-Mathematics-of-Transformers-and-Representations/
-│   │   │       ├── 01-scaled-dot-product-attention-as-matrix-operations.md
-│   │   │       ├── 02-multi-head-attention-and-masking.md
-│   │   │       ├── 03-attention-derivatives-and-quadratic-compute-memory-scaling.md
-│   │   │       ├── 04-positional-encodings-sinusoidal-and-rotary-rope.md
-│   │   │       ├── 05-softmax-temperature-and-sampling-distributions.md
-│   │   │       ├── 06-top-k-top-p-sampling-and-temperature-limits.md
-│   │   │       ├── 07-geometry-of-learned-representations-and-anisotropy.md
-│   │   │       ├── 08-contrastive-objectives-infonce-and-normalized-embeddings.md
-│   │   │       ├── 09-lora-and-low-rank-weight-updates.md
-│   │   │       ├── 10-random-projections-and-the-johnson-lindenstrauss-lemma.md
-│   │   │       ├── 11-singular-value-spectra-of-weight-matrices.md
+│   │   │       ├── SC01-Attention-Masking-Derivatives-and-Positional-Geometry/
+│   │   │       │   ├── 01-scaled-dot-product-attention-as-matrix-operations.md
+│   │   │       │   ├── 02-multi-head-attention-and-masking.md
+│   │   │       │   ├── 03-attention-derivatives-and-quadratic-compute-memory-scaling.md
+│   │   │       │   └── 04-positional-encodings-sinusoidal-and-rotary-rope.md
+│   │   │       ├── SC02-Sampling-Distributions-and-Decoding/
+│   │   │       │   ├── 05-softmax-temperature-and-sampling-distributions.md
+│   │   │       │   └── 06-top-k-top-p-sampling-and-temperature-limits.md
+│   │   │       ├── SC03-Representation-Geometry-and-Contrastive-Objectives/
+│   │   │       │   ├── 07-geometry-of-learned-representations-and-anisotropy.md
+│   │   │       │   └── 08-contrastive-objectives-infonce-and-normalized-embeddings.md
+│   │   │       ├── SC04-Low-Rank-Adaptation-Random-Projections-and-Spectral-Analysis/
+│   │   │       │   ├── 09-lora-and-low-rank-weight-updates.md
+│   │   │       │   ├── 10-random-projections-and-the-johnson-lindenstrauss-lemma.md
+│   │   │       │   └── 11-singular-value-spectra-of-weight-matrices.md
 │   │   │       ├── PROMPT-Mathematics-of-Transformers-and-Representations.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-attention-from-scratch-in-numpy.md
@@ -982,15 +1119,18 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C06-Mathematics of Generative and Probabilistic Models/
 │   │   │   └── 10-Mathematics-of-Generative-and-Latent-Variable-Models/
-│   │   │       ├── 01-latent-variable-models-and-marginal-likelihood.md
-│   │   │       ├── 02-autoregressive-factorization-and-sequence-likelihood.md
-│   │   │       ├── 03-variational-inference-and-the-elbo.md
-│   │   │       ├── 04-the-reparameterization-trick-and-the-vae-objective.md
-│   │   │       ├── 05-normalizing-flows-invertible-maps-and-log-jacobian-determinants.md
-│   │   │       ├── 06-gans-and-adversarial-objectives.md
-│   │   │       ├── 07-diffusion-models-forward-process-and-noise-prediction.md
-│   │   │       ├── 08-reverse-diffusion-score-matching-and-denoising-objective.md
-│   │   │       ├── 09-optional-ode-sde-and-euler-maruyama-intuition.md
+│   │   │       ├── SC01-Latent-Variables-Autoregressive-Likelihood-and-Variational-Inference/
+│   │   │       │   ├── 01-latent-variable-models-and-marginal-likelihood.md
+│   │   │       │   ├── 02-autoregressive-factorization-and-sequence-likelihood.md
+│   │   │       │   ├── 03-variational-inference-and-the-elbo.md
+│   │   │       │   └── 04-the-reparameterization-trick-and-the-vae-objective.md
+│   │   │       ├── SC02-Invertible-Models-and-Adversarial-Objectives/
+│   │   │       │   ├── 05-normalizing-flows-invertible-maps-and-log-jacobian-determinants.md
+│   │   │       │   └── 06-gans-and-adversarial-objectives.md
+│   │   │       ├── SC03-Diffusion-Score-Matching-and-Continuous-Time-Dynamics/
+│   │   │       │   ├── 07-diffusion-models-forward-process-and-noise-prediction.md
+│   │   │       │   ├── 08-reverse-diffusion-score-matching-and-denoising-objective.md
+│   │   │       │   └── 09-optional-ode-sde-and-euler-maruyama-intuition.md
 │   │   │       ├── PROMPT-Mathematics-of-Generative-and-Latent-Variable-Models.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-vae-elbo-on-a-toy-dataset.md
@@ -1004,12 +1144,14 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C07-Sequential Decision Theory and Reinforcement Learning Mathematics/
 │   │   │   └── 11-Sequential-Decisions-and-Reinforcement-Learning-Mathematics/
-│   │   │       ├── 01-markov-decision-processes-states-actions-rewards-and-transitions.md
-│   │   │       ├── 02-discounted-return-state-action-values-and-bellman-equations.md
-│   │   │       ├── 03-bellman-expectation-vs-optimality-and-contraction-intuition.md
-│   │   │       ├── 04-policy-gradient-log-derivative-trick-and-reinforce.md
-│   │   │       ├── 05-advantages-baselines-importance-ratios-and-ppo-intuition.md
-│   │   │       ├── 06-preference-objectives-reward-models-and-dpo-math-intuition.md
+│   │   │       ├── SC01-MDPs-Value-Functions-and-Bellman-Equations/
+│   │   │       │   ├── 01-markov-decision-processes-states-actions-rewards-and-transitions.md
+│   │   │       │   ├── 02-discounted-return-state-action-values-and-bellman-equations.md
+│   │   │       │   └── 03-bellman-expectation-vs-optimality-and-contraction-intuition.md
+│   │   │       ├── SC02-Policy-Gradients-Advantage-Estimation-and-Preference-Objectives/
+│   │   │       │   ├── 04-policy-gradient-log-derivative-trick-and-reinforce.md
+│   │   │       │   ├── 05-advantages-baselines-importance-ratios-and-ppo-intuition.md
+│   │   │       │   └── 06-preference-objectives-reward-models-and-dpo-math-intuition.md
 │   │   │       ├── PROMPT-Sequential-Decisions-and-Reinforcement-Learning-Mathematics.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-tiny-mdp-and-preference-loss-workbook.md
@@ -1022,11 +1164,13 @@
 │   │   │       └── practice-questions.md
 │   │   ├── C08-Statistical Learning Theory and Advanced Mathematical Research/
 │   │   │   └── 12-Statistical-Learning-Theory-and-Research-Depth/
-│   │   │       ├── 01-hypothesis-classes-empirical-risk-and-uniform-convergence-intuition.md
-│   │   │       ├── 02-generalization-bounds-hoeffding-union-bound-and-pac-intuition.md
-│   │   │       ├── 03-vc-dimension-and-rademacher-complexity-optional.md
-│   │   │       ├── 04-high-dimensional-concentration-and-random-matrix-intuition-optional.md
-│   │   │       ├── 05-measure-theory-real-analysis-and-functional-analysis-awareness-optional.md
+│   │   │       ├── SC01-Empirical-Risk-Generalization-and-Complexity-Bounds/
+│   │   │       │   ├── 01-hypothesis-classes-empirical-risk-and-uniform-convergence-intuition.md
+│   │   │       │   ├── 02-generalization-bounds-hoeffding-union-bound-and-pac-intuition.md
+│   │   │       │   └── 03-vc-dimension-and-rademacher-complexity-optional.md
+│   │   │       ├── SC02-High-Dimensional-Probability-and-Advanced-Analysis-Optional/
+│   │   │       │   ├── 04-high-dimensional-concentration-and-random-matrix-intuition-optional.md
+│   │   │       │   └── 05-measure-theory-real-analysis-and-functional-analysis-awareness-optional.md
 │   │   │       ├── PROMPT-Statistical-Learning-Theory-and-Research-Depth.md
 │   │   │       ├── Projects/
 │   │   │       │   ├── 01-generalization-bound-and-assumption-experiment.md
