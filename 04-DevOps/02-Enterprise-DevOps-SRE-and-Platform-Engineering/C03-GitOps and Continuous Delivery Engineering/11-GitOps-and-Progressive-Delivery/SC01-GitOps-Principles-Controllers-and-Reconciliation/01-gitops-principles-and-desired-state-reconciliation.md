@@ -6,7 +6,7 @@
 **Last reviewed:** 2026-10-28 (authored against the supplied curriculum; live official documentation was not consulted in this generation) | **Tool baseline assumed:** Kubernetes API concepts and `kind`; exact versions intentionally not pinned. `[VERIFY]` all current OpenGitOps wording, Kubernetes CLI/API compatibility, and controller-specific behavior before using a real installation.  
 **Footprint:** Controller-free labs: approximately 1 CPU, 256–512 MiB RAM, under 100 MiB working files plus the local cluster if used. `kind` plus a small application: plan for 2 CPU, 2–3 GiB RAM, and 3–6 GiB disk. A minimal Argo CD lab can exceed 2 GiB RAM and several GiB disk; on an 8 GB machine, do not run it alongside Flux, a service mesh, full Prometheus/Grafana, or other heavy stacks. These are planning estimates, not measured results.
 
-> **Scope and safety.** This is Unit 1 of M08. It teaches the operating model, a small local demonstration, and the guarantees and limits of reconciliation. Argo CD installation and policy detail belong to [Unit 2](02-argo-cd-applications-projects-and-sync-policies.md); Flux mechanics belong to [Unit 3](03-flux-controllers-and-kustomize-helm-reconciliation.md); repository promotion, secrets, drift, migrations, and audit evidence are developed in [Units 4](04-repository-layout-and-multi-environment-promotion.md), [5](05-configuration-and-secret-reference-management.md), [6](06-deployment-drift-detection-and-reconciliation.md), [11](11-database-and-data-platform-migration-safety.md), and [13](13-release-evidence-and-audit-trails.md). All destructive examples below are for disposable local resources only.
+> **Scope and safety.** This is Unit 1 of M08. It teaches the operating model, a small local demonstration, and the guarantees and limits of reconciliation. Argo CD installation and policy detail belong to [Unit 2](02-argo-cd-applications-projects-and-sync-policies.md); Flux mechanics belong to [Unit 3](03-flux-controllers-and-kustomize-helm-reconciliation.md); repository promotion, secrets, drift, migrations, and audit evidence are developed in [Units 4](../SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/04-repository-layout-and-multi-environment-promotion.md), [5](../SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/05-configuration-and-secret-reference-management.md), [6](06-deployment-drift-detection-and-reconciliation.md), [11](../SC04-Compatible-Releases-Data-Migration-and-Recovery/11-database-and-data-platform-migration-safety.md), and [13](../SC05-Release-Evidence-and-Auditability/13-release-evidence-and-audit-trails.md). All destructive examples below are for disposable local resources only.
 
 ## Contents
 
@@ -558,7 +558,7 @@ Usually inappropriate:
 - High-frequency controller status written back into the desired-state repository.
 - Unreviewed production edits or credentials used to bypass controls.
 
-Secret-management and encryption patterns belong to [Unit 5](05-configuration-and-secret-reference-management.md) and M09. Supply-chain verification and admission enforcement belong to M12.
+Secret-management and encryption patterns belong to [Unit 5](../SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/05-configuration-and-secret-reference-management.md) and M09. Supply-chain verification and admission enforcement belong to M12.
 
 ### Application repository versus configuration repository
 
@@ -593,7 +593,7 @@ A Git revert creates a new commit that reverses a prior commit’s changes. It d
 | A config reference to a previous chart/version | Data written in the new schema or files changed by a job |
 | A bad declarative setting | A compromised credential, leaked secret, or malicious Git history; those need incident response |
 
-For stateful systems, design forward/backward compatibility and recovery before the release. See [Unit 11](11-database-and-data-platform-migration-safety.md) and [Unit 12](12-backward-compatible-pipeline-and-api-releases.md).
+For stateful systems, design forward/backward compatibility and recovery before the release. See [Unit 11](../SC04-Compatible-Releases-Data-Migration-and-Recovery/11-database-and-data-platform-migration-safety.md) and [Unit 12](../SC04-Compatible-Releases-Data-Migration-and-Recovery/12-backward-compatible-pipeline-and-api-releases.md).
 
 ### Pattern catalogue
 

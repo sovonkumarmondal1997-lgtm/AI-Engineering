@@ -1988,12 +1988,12 @@ This lesson provides complete representative file examples, a dependency-free pa
 
 Use these exact M16 sibling filenames when the repository is laid out as confirmed by the roadmap:
 
-- [Unit 2 — Golden paths, templates, and paved roads](02-golden-paths-templates-and-paved-roads.md)
+- [Unit 2 — Golden paths, templates, and paved roads](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/02-golden-paths-templates-and-paved-roads.md)
 - [Unit 4 — Developer portals and Backstage service catalog](04-developer-portals-and-backstage-service-catalog.md)
 - [Unit 6 — Platform APIs with Crossplane compositions](06-platform-apis-with-crossplane-compositions.md)
-- [Unit 7 — Multi-tenancy, isolation, and tenant onboarding](07-multi-tenancy-isolation-and-tenant-onboarding.md)
-- [Unit 8 — Platform SLOs, adoption metrics, and developer experience](08-platform-slos-adoption-metrics-and-developer-experience.md)
-- [Unit 9 — Platform governance, deprecation, and versioning](09-platform-governance-deprecation-and-versioning.md)
+- [Unit 7 — Multi-tenancy, isolation, and tenant onboarding](../SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/07-multi-tenancy-isolation-and-tenant-onboarding.md)
+- [Unit 8 — Platform SLOs, adoption metrics, and developer experience](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/08-platform-slos-adoption-metrics-and-developer-experience.md)
+- [Unit 9 — Platform governance, deprecation, and versioning](../SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/09-platform-governance-deprecation-and-versioning.md)
 
 M01/M02/M06/M08/M09/M10/M11/M12/M13/M15 provide the underlying mechanisms; refer to their modules rather than inventing relative paths not verified in the supplied M16 tree.
 

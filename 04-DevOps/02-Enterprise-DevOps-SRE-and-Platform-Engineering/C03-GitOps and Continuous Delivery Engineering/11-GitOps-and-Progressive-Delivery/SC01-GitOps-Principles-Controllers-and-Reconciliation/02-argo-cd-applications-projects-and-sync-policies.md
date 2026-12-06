@@ -729,7 +729,7 @@ spec:
               echo "pre-sync marker passed"
 ```
 
-This is an ordering demo only; it does not connect to a database. A real migration needs a dedicated immutable image, credentials, idempotency, migration ledger, compatibility checks, timeout/locking strategy, backup/PITR, and recovery procedure. See [Unit 11 — Database and data-platform migration safety](11-database-and-data-platform-migration-safety.md).
+This is an ordering demo only; it does not connect to a database. A real migration needs a dedicated immutable image, credentials, idempotency, migration ledger, compatibility checks, timeout/locking strategy, backup/PITR, and recovery procedure. See [Unit 11 — Database and data-platform migration safety](../SC04-Compatible-Releases-Data-Migration-and-Recovery/11-database-and-data-platform-migration-safety.md).
 
 To test failure, change the marker command in a separate commit to exit non-zero, sync, and capture Job logs, events, and Application operation state. Do not blindly retry if a hook may have changed external state.
 
@@ -959,7 +959,7 @@ A common starting point—not a universal standard—is automated sync in dev/st
 
 #### 2.5.8 Notifications and audit
 
-Notifications are useful alerts, not automatically durable evidence. Configure notification triggers and sinks using the selected release docs. A local HTTP receiver or log sink can demonstrate delivery without external services. Test whether records survive controller restart and whether they contain commit, Application, result, and timestamp. See [Unit 13 — Release evidence and audit trails](13-release-evidence-and-audit-trails.md).
+Notifications are useful alerts, not automatically durable evidence. Configure notification triggers and sinks using the selected release docs. A local HTTP receiver or log sink can demonstrate delivery without external services. Test whether records survive controller restart and whether they contain commit, Application, result, and timestamp. See [Unit 13 — Release evidence and audit trails](../SC05-Release-Evidence-and-Auditability/13-release-evidence-and-audit-trails.md).
 
 ### 2.6 Level 4 — Expert
 
@@ -1640,12 +1640,12 @@ Preserve source revision, generated-app inventory, owner references, finalizers,
 
 - Unit 1 — [GitOps principles and desired-state reconciliation](01-gitops-principles-and-desired-state-reconciliation.md): operating model, desired/live state, reconciliation, and push/pull boundary.
 - Unit 3 — [Flux controllers and Kustomize/Helm reconciliation](03-flux-controllers-and-kustomize-helm-reconciliation.md): Flux-specific mechanics; never run Argo CD and Flux as competing owners in the same lab cluster.
-- Unit 4 — [Repository layout and multi-environment promotion](04-repository-layout-and-multi-environment-promotion.md): repo structure, promotion, and approval workflow.
-- Unit 5 — [Configuration and secret reference management](05-configuration-and-secret-reference-management.md): secret references, encryption, rotation, and controller access.
+- Unit 4 — [Repository layout and multi-environment promotion](../SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/04-repository-layout-and-multi-environment-promotion.md): repo structure, promotion, and approval workflow.
+- Unit 5 — [Configuration and secret reference management](../SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/05-configuration-and-secret-reference-management.md): secret references, encryption, rotation, and controller access.
 - Unit 6 — [Deployment drift detection and reconciliation](06-deployment-drift-detection-and-reconciliation.md): drift classification, field ownership, and ignore rules.
-- Unit 11 — [Database and data-platform migration safety](11-database-and-data-platform-migration-safety.md): migration compatibility, locking, recovery, and rollback limits.
-- Unit 13 — [Release evidence and audit trails](13-release-evidence-and-audit-trails.md): durable evidence, event export, and audit queries.
-- [M08 project index](Projects/README.md) and [GitOps-controlled data-service release capstone](Projects/01-gitops-controlled-data-service-release.md): integrate this unit without duplicating the whole capstone.
+- Unit 11 — [Database and data-platform migration safety](../SC04-Compatible-Releases-Data-Migration-and-Recovery/11-database-and-data-platform-migration-safety.md): migration compatibility, locking, recovery, and rollback limits.
+- Unit 13 — [Release evidence and audit trails](../SC05-Release-Evidence-and-Auditability/13-release-evidence-and-audit-trails.md): durable evidence, event export, and audit queries.
+- [M08 project index](../Projects/README.md) and [GitOps-controlled data-service release capstone](../Projects/01-gitops-controlled-data-service-release.md): integrate this unit without duplicating the whole capstone.
 
 Stage boundaries: M01 owns image creation/digest/provenance; M02 owns CI tests and CI-to-Git handoff; M03 owns Kubernetes RBAC/PSS/probes; M04 owns NetworkPolicy; M05 owns stateful workloads/backups; M06 owns Helm/Kustomize rendering; M07 owns IaC boundaries; M09 owns deep secrets/identity; M10 owns SLO/error-budget policy; M11 owns full observability; M12 owns supply-chain/admission enforcement; M13 owns disaster recovery; M14 owns fleet/multi-cluster GitOps; M16 owns platform golden paths.
 

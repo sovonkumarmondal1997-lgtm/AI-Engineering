@@ -73,7 +73,7 @@ Before proceeding, confirm that you can:
 5. Use Git diffs, a shell, `kubectl`, and Python 3.
 6. Read JSON/YAML and reason about absent fields versus explicit `null`.
 
-If any item is missing, review the relevant M03–M10 unit before enabling enforcement. Revisit [Unit 8](08-admission-controls-and-deployment-policy-enforcement.md) for the architecture and rollout model, [Unit 4](04-image-signing-and-deployment-verification.md) for signatures, [Unit 10](10-slsa-framework-and-build-provenance-levels.md) for provenance, and [Unit 9](09-security-auditing-and-vulnerability-remediation-workflows.md) for audit/remediation.
+If any item is missing, review the relevant M03–M10 unit before enabling enforcement. Revisit [Unit 8](08-admission-controls-and-deployment-policy-enforcement.md) for the architecture and rollout model, [Unit 4](../SC02-Build-Integrity-SBOM-Provenance-and-Attestation/04-image-signing-and-deployment-verification.md) for signatures, [Unit 10](../SC02-Build-Integrity-SBOM-Provenance-and-Attestation/10-slsa-framework-and-build-provenance-levels.md) for provenance, and [Unit 9](../SC01-Threat-Modelling-Vulnerability-Discovery-and-Remediation/09-security-auditing-and-vulnerability-remediation-workflows.md) for audit/remediation.
 
 ### What policy-as-code does—and does not do
 
@@ -1898,15 +1898,15 @@ Verify ConstraintTemplate API, Rego dialect, enforcement actions, audit status, 
 **Cosign and Sigstore**
 - Sigstore documentation: https://docs.sigstore.dev/
 - Cosign documentation: https://docs.sigstore.dev/cosign/overview/
-- Related module: [04-image-signing-and-deployment-verification.md](04-image-signing-and-deployment-verification.md)
-- Related module: [10-slsa-framework-and-build-provenance-levels.md](10-slsa-framework-and-build-provenance-levels.md)
+- Related module: [04-image-signing-and-deployment-verification.md](../SC02-Build-Integrity-SBOM-Provenance-and-Attestation/04-image-signing-and-deployment-verification.md)
+- Related module: [10-slsa-framework-and-build-provenance-levels.md](../SC02-Build-Integrity-SBOM-Provenance-and-Attestation/10-slsa-framework-and-build-provenance-levels.md)
 
 **Related roadmap modules**
 - [08-admission-controls-and-deployment-policy-enforcement.md](08-admission-controls-and-deployment-policy-enforcement.md)
-- [09-security-auditing-and-vulnerability-remediation-workflows.md](09-security-auditing-and-vulnerability-remediation-workflows.md)
-- [12-runtime-threat-detection-with-falco.md](12-runtime-threat-detection-with-falco.md)
-- [practice-questions.md](practice-questions.md)
-- [Projects/README.md](Projects/README.md)
+- [09-security-auditing-and-vulnerability-remediation-workflows.md](../SC01-Threat-Modelling-Vulnerability-Discovery-and-Remediation/09-security-auditing-and-vulnerability-remediation-workflows.md)
+- [12-runtime-threat-detection-with-falco.md](../SC03-Workload-Identity-and-Runtime-Protection/12-runtime-threat-detection-with-falco.md)
+- [practice-questions.md](../practice-questions.md)
+- [Projects/README.md](../Projects/README.md)
 
 The current source tree may not contain every linked sibling under the same canonical directory. Verify actual paths before relying on them; do not infer that a missing link exists.
 

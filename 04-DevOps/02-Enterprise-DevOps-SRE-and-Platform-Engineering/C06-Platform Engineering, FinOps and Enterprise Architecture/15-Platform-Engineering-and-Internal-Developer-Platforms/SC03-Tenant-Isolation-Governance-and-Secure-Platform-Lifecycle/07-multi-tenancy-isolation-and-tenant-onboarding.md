@@ -22,10 +22,10 @@ This unit combines controls from M03, M04, M05, M07, M08, M09, M10, M11, M12, M1
 
 The M16 boundaries are deliberate:
 
-- [Unit 3](03-self-service-infrastructure-and-environment-provisioning.md) owns the general self-service request/provisioning workflow.
-- [Unit 4](04-developer-portals-and-backstage-service-catalog.md) owns portal and catalog foundations. This unit consumes the catalog's owner and team projections; it does not rebuild the portal.
-- [Unit 6](06-platform-apis-with-crossplane-compositions.md) owns Crossplane platform API design and composition. This unit defines the tenant contract and isolation requirements that `DataEnvironment` and related APIs must satisfy.
-- [Unit 8](08-platform-slos-adoption-metrics-and-developer-experience.md) owns full platform SLO/adoption/DX measurement. This unit defines tenant-specific signals and operational use.
+- [Unit 3](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/03-self-service-infrastructure-and-environment-provisioning.md) owns the general self-service request/provisioning workflow.
+- [Unit 4](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/04-developer-portals-and-backstage-service-catalog.md) owns portal and catalog foundations. This unit consumes the catalog's owner and team projections; it does not rebuild the portal.
+- [Unit 6](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/06-platform-apis-with-crossplane-compositions.md) owns Crossplane platform API design and composition. This unit defines the tenant contract and isolation requirements that `DataEnvironment` and related APIs must satisfy.
+- [Unit 8](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/08-platform-slos-adoption-metrics-and-developer-experience.md) owns full platform SLO/adoption/DX measurement. This unit defines tenant-specific signals and operational use.
 - [Unit 9](09-platform-governance-deprecation-and-versioning.md) owns broad governance and deprecation. This unit versions the tenant baseline only as required for safe tenancy operations.
 
 The M16 repository tree confirms this target as Unit 7. M07 Unit 12 is `12-crossplane-and-kubernetes-native-infrastructure.md` under `07-Advanced-Infrastructure-as-Code-and-Cloud-Operations/`; Unit 6 already refers to that exact path. The earlier Crossplane lesson is a prerequisite reference, not a reason to repeat Crossplane fundamentals here.
@@ -1851,7 +1851,7 @@ Unit 8 defines the complete platform SLO/adoption/DX system. Here, define tenant
 | Restore objective | Tenant restore achieved within tier RTO/RPO | Restore tests meeting objective / restore tests | Backup/restore evidence | SRE + Data Owner | Targets must be set by business need, not invented here. |
 | Support responsiveness | Time to first meaningful response | Requests responded within target / eligible requests | Support system; monthly | Tenant Success | Use support tier and working-hour policy. |
 
-Targets are `[ILLUSTRATIVE]` until agreed from real service needs. Do not create individual developer rankings. Use aggregate team/platform views, privacy minimization, and transparent data collection. See [Unit 8](08-platform-slos-adoption-metrics-and-developer-experience.md) for full metric design.
+Targets are `[ILLUSTRATIVE]` until agreed from real service needs. Do not create individual developer rankings. Use aggregate team/platform views, privacy minimization, and transparent data collection. See [Unit 8](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/08-platform-slos-adoption-metrics-and-developer-experience.md) for full metric design.
 
 ### 13.2 Tenant-facing status and support contract
 
@@ -2996,10 +2996,10 @@ Before treating any tenant baseline as production-ready, a qualified platform/se
 
 M16 sibling links (the exact filenames are confirmed in the roadmap):
 
-- [Unit 3 — Self-Service Infrastructure and Environment Provisioning](03-self-service-infrastructure-and-environment-provisioning.md)
-- [Unit 4 — Developer Portals and the Backstage Service Catalog](04-developer-portals-and-backstage-service-catalog.md)
-- [Unit 6 — Platform APIs with Crossplane Compositions](06-platform-apis-with-crossplane-compositions.md)
-- [Unit 8 — Platform SLOs, Adoption Metrics, and Developer Experience](08-platform-slos-adoption-metrics-and-developer-experience.md)
+- [Unit 3 — Self-Service Infrastructure and Environment Provisioning](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/03-self-service-infrastructure-and-environment-provisioning.md)
+- [Unit 4 — Developer Portals and the Backstage Service Catalog](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/04-developer-portals-and-backstage-service-catalog.md)
+- [Unit 6 — Platform APIs with Crossplane Compositions](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/06-platform-apis-with-crossplane-compositions.md)
+- [Unit 8 — Platform SLOs, Adoption Metrics, and Developer Experience](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/08-platform-slos-adoption-metrics-and-developer-experience.md)
 - [Unit 9 — Platform Governance, Deprecation, and Versioning](09-platform-governance-deprecation-and-versioning.md)
 
 Earlier module references by module/unit identity (no unverified relative paths are invented): M03 namespaces/RBAC/quotas/PSS; M04 NetworkPolicy/mesh identity/ingress; M05 storage and database operators; M07 cloud account boundaries, IaC, decommissioning and Crossplane Unit 12; M08 GitOps and progressive delivery; M09 secrets/identity/rotation; M10 SRE/incident management/SLOs; M11 observability; M12 threat modeling/policy/runtime/supply chain; M13 backup/restore; M14 fleet/cells/migration/observability; M15 quotas/priorities/FinOps/GPU economics.

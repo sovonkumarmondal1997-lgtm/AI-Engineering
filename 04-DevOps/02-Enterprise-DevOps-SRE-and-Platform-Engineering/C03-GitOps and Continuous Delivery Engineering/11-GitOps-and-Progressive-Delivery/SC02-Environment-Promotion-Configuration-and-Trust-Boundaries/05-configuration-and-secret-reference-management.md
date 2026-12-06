@@ -568,7 +568,7 @@ Updating an API object and making an application use its new value are different
 
 Safe non-secret change example: change `LOG_LEVEL` from `INFO` to `DEBUG` in the dev ConfigMap, render/diff, and reconcile. For a production secret change, rotate at the authoritative source, update the encrypted representation/reference, ensure reconciliation completes, confirm the application reloads, and test authentication. Avoid rollout loops by ensuring a checksum is deterministic, excludes volatile fields, and changes only when intended configuration changes. Never copy plaintext secret values into diffs, annotations, labels, or GitOps UI output.
 
-See M06 Units 5–6 for Kustomize overlays, Helm values, `secretGenerator`, and packaging. See [Unit 6 — Deployment drift detection and reconciliation](06-deployment-drift-detection-and-reconciliation.md) for deeper drift behavior.
+See M06 Units 5–6 for Kustomize overlays, Helm values, `secretGenerator`, and packaging. See [Unit 6 — Deployment drift detection and reconciliation](../SC01-GitOps-Principles-Controllers-and-Reconciliation/06-deployment-drift-detection-and-reconciliation.md) for deeper drift behavior.
 
 ## 5.11 Prevent plaintext commits: developer hooks, CI, and policy
 

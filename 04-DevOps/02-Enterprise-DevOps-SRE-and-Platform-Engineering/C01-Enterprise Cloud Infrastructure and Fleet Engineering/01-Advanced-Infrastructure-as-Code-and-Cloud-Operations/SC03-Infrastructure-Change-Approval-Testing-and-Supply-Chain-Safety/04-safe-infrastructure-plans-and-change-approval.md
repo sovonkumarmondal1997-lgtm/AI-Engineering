@@ -1497,11 +1497,11 @@ Confidence describes the stability of the general claim, not whether this exact 
 
 Retain these relative links only if the files exist at the same unit-directory level in the actual repository; paths are `[VERIFY: confirm repository path]` until checked.
 
-- [Unit 1 — Terraform state, backends, locking, and recovery](01-terraform-state-backends-locking-and-recovery.md) — state and lock foundations.
-- [Unit 2 — Terraform modules and environment reuse](02-terraform-modules-and-environment-reuse.md) — modules, environment layouts, stable addresses.
-- [Unit 3 — State migration, import, and drift detection](03-state-migration-import-and-drift-detection.md) — address moves, import, drift, ownership transitions.
-- [Unit 6 — Policy as code for infrastructure guardrails](06-policy-as-code-for-infrastructure-guardrails.md) — deeper policy implementation/testing.
-- [Unit 7 — Cloud quotas, service limits, and resource governance](07-cloud-quotas-service-limits-and-resource-governance.md) — quota preflight.
+- [Unit 1 — Terraform state, backends, locking, and recovery](../SC01-State-Backends-Migration-and-Recovery/01-terraform-state-backends-locking-and-recovery.md) — state and lock foundations.
+- [Unit 2 — Terraform modules and environment reuse](../SC02-Reusable-Modules-Configuration-and-Infrastructure-Tooling/02-terraform-modules-and-environment-reuse.md) — modules, environment layouts, stable addresses.
+- [Unit 3 — State migration, import, and drift detection](../SC01-State-Backends-Migration-and-Recovery/03-state-migration-import-and-drift-detection.md) — address moves, import, drift, ownership transitions.
+- [Unit 6 — Policy as code for infrastructure guardrails](../SC04-Cloud-Boundaries-Policy-Quotas-and-Resource-Lifecycle/06-policy-as-code-for-infrastructure-guardrails.md) — deeper policy implementation/testing.
+- [Unit 7 — Cloud quotas, service limits, and resource governance](../SC04-Cloud-Boundaries-Policy-Quotas-and-Resource-Lifecycle/07-cloud-quotas-service-limits-and-resource-governance.md) — quota preflight.
 
 M02 owns general CI/CD foundations. M09 owns identity/secrets, M10 SRE/incident handling, M12 supply chain, M13 backup/DR, M15 FinOps, and M16 platform engineering/governance. This unit integrates those concerns into plan/change approval but does not replace their full lessons.
 

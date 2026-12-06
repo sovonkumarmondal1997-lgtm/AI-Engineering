@@ -14,19 +14,19 @@ This bank assesses the 13-unit M08 curriculum from beginner foundations (L1) thr
 
 | Unit | Title | Main outcome |
 |---|---|---|
-| 1 | GitOps principles and desired-state reconciliation | Distinguish desired state from live state and explain a reconciliation loop. [Lesson](<01-gitops-principles-and-desired-state-reconciliation.md>) |
-| 2 | Argo CD: applications, projects, and sync policies | Trace an application from source revision through render, diff, sync, and live state. [Lesson](<02-argo-cd-applications-projects-and-sync-policies.md>) |
-| 3 | Flux controllers and Kustomize/Helm reconciliation | Identify Flux source, Kustomize, Helm, and notification-controller responsibilities. [Lesson](<03-flux-controllers-and-kustomize-helm-reconciliation.md>) |
-| 4 | Repository layout and multi-environment promotion | Compare repository and environment promotion patterns. [Lesson](<04-repository-layout-and-multi-environment-promotion.md>) |
-| 5 | Configuration and secret reference management | Distinguish configuration values from secret material and secret references. [Lesson](<05-configuration-and-secret-reference-management.md>) |
-| 6 | Deployment drift detection and reconciliation | Distinguish unauthorized drift from expected mutation/defaulting. [Lesson](<06-deployment-drift-detection-and-reconciliation.md>) |
-| 7 | Progressive delivery: canary and blue-green releases | Choose delivery strategies based on traffic, state, and recovery constraints. [Lesson](<07-progressive-delivery-with-canary-and-blue-green-releases.md>) |
-| 8 | Argo Rollouts, Flagger, and traffic-based analysis | Distinguish rollout-controller roles from Kubernetes Deployment mechanics. [Lesson](<08-argo-rollouts-flagger-and-traffic-based-analysis.md>) |
-| 9 | Release health analysis and automated abort | Evaluate rollout health using infrastructure and business SLIs. [Lesson](<09-release-health-analysis-and-automated-abort.md>) |
-| 10 | Feature flags and dark launches | Separate deployment state from feature exposure. [Lesson](<10-feature-flags-and-dark-launches.md>) |
-| 11 | Database and data-platform migration safety | Sequence schema and application changes for compatibility. [Lesson](<11-database-and-data-platform-migration-safety.md>) |
-| 12 | Backward-compatible pipeline and API releases | Classify backward/forward/breaking and semantic changes. [Lesson](<12-backward-compatible-pipeline-and-api-releases.md>) |
-| 13 | Release evidence and audit trails | Distinguish audit trail, release evidence, observability, provenance, and attestation. [Lesson](<13-release-evidence-and-audit-trails.md>) |
+| 1 | GitOps principles and desired-state reconciliation | Distinguish desired state from live state and explain a reconciliation loop. [Lesson](<SC01-GitOps-Principles-Controllers-and-Reconciliation/01-gitops-principles-and-desired-state-reconciliation.md>) |
+| 2 | Argo CD: applications, projects, and sync policies | Trace an application from source revision through render, diff, sync, and live state. [Lesson](<SC01-GitOps-Principles-Controllers-and-Reconciliation/02-argo-cd-applications-projects-and-sync-policies.md>) |
+| 3 | Flux controllers and Kustomize/Helm reconciliation | Identify Flux source, Kustomize, Helm, and notification-controller responsibilities. [Lesson](<SC01-GitOps-Principles-Controllers-and-Reconciliation/03-flux-controllers-and-kustomize-helm-reconciliation.md>) |
+| 4 | Repository layout and multi-environment promotion | Compare repository and environment promotion patterns. [Lesson](<SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/04-repository-layout-and-multi-environment-promotion.md>) |
+| 5 | Configuration and secret reference management | Distinguish configuration values from secret material and secret references. [Lesson](<SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/05-configuration-and-secret-reference-management.md>) |
+| 6 | Deployment drift detection and reconciliation | Distinguish unauthorized drift from expected mutation/defaulting. [Lesson](<SC01-GitOps-Principles-Controllers-and-Reconciliation/06-deployment-drift-detection-and-reconciliation.md>) |
+| 7 | Progressive delivery: canary and blue-green releases | Choose delivery strategies based on traffic, state, and recovery constraints. [Lesson](<SC03-Progressive-Delivery-Traffic-Analysis-and-Feature-Flags/07-progressive-delivery-with-canary-and-blue-green-releases.md>) |
+| 8 | Argo Rollouts, Flagger, and traffic-based analysis | Distinguish rollout-controller roles from Kubernetes Deployment mechanics. [Lesson](<SC03-Progressive-Delivery-Traffic-Analysis-and-Feature-Flags/08-argo-rollouts-flagger-and-traffic-based-analysis.md>) |
+| 9 | Release health analysis and automated abort | Evaluate rollout health using infrastructure and business SLIs. [Lesson](<SC03-Progressive-Delivery-Traffic-Analysis-and-Feature-Flags/09-release-health-analysis-and-automated-abort.md>) |
+| 10 | Feature flags and dark launches | Separate deployment state from feature exposure. [Lesson](<SC03-Progressive-Delivery-Traffic-Analysis-and-Feature-Flags/10-feature-flags-and-dark-launches.md>) |
+| 11 | Database and data-platform migration safety | Sequence schema and application changes for compatibility. [Lesson](<SC04-Compatible-Releases-Data-Migration-and-Recovery/11-database-and-data-platform-migration-safety.md>) |
+| 12 | Backward-compatible pipeline and API releases | Classify backward/forward/breaking and semantic changes. [Lesson](<SC04-Compatible-Releases-Data-Migration-and-Recovery/12-backward-compatible-pipeline-and-api-releases.md>) |
+| 13 | Release evidence and audit trails | Distinguish audit trail, release evidence, observability, provenance, and attestation. [Lesson](<SC05-Release-Evidence-and-Auditability/13-release-evidence-and-audit-trails.md>) |
 
 ## Assessment rules, IDs, levels, and scoring
 
@@ -10622,19 +10622,19 @@ Record the number correct and percent for each unit. For each unit, use 12 core 
 
 | Unit | Core IDs | Score / 12 | % | Weak objective(s) | Remediation |
 |---|---|---:|---:|---|---|
-| 1 — GitOps principles and desired-state reconciliation | U01-Q01–Q12 |  |  |  | Revisit [Unit 1 lesson](<01-gitops-principles-and-desired-state-reconciliation.md>) and repeat the relevant lab/check. |
-| 2 — Argo CD: applications, projects, and sync policies | U02-Q01–Q12 |  |  |  | Revisit [Unit 2 lesson](<02-argo-cd-applications-projects-and-sync-policies.md>) and repeat the relevant lab/check. |
-| 3 — Flux controllers and Kustomize/Helm reconciliation | U03-Q01–Q12 |  |  |  | Revisit [Unit 3 lesson](<03-flux-controllers-and-kustomize-helm-reconciliation.md>) and repeat the relevant lab/check. |
-| 4 — Repository layout and multi-environment promotion | U04-Q01–Q12 |  |  |  | Revisit [Unit 4 lesson](<04-repository-layout-and-multi-environment-promotion.md>) and repeat the relevant lab/check. |
-| 5 — Configuration and secret reference management | U05-Q01–Q12 |  |  |  | Revisit [Unit 5 lesson](<05-configuration-and-secret-reference-management.md>) and repeat the relevant lab/check. |
-| 6 — Deployment drift detection and reconciliation | U06-Q01–Q12 |  |  |  | Revisit [Unit 6 lesson](<06-deployment-drift-detection-and-reconciliation.md>) and repeat the relevant lab/check. |
-| 7 — Progressive delivery: canary and blue-green releases | U07-Q01–Q12 |  |  |  | Revisit [Unit 7 lesson](<07-progressive-delivery-with-canary-and-blue-green-releases.md>) and repeat the relevant lab/check. |
-| 8 — Argo Rollouts, Flagger, and traffic-based analysis | U08-Q01–Q12 |  |  |  | Revisit [Unit 8 lesson](<08-argo-rollouts-flagger-and-traffic-based-analysis.md>) and repeat the relevant lab/check. |
-| 9 — Release health analysis and automated abort | U09-Q01–Q12 |  |  |  | Revisit [Unit 9 lesson](<09-release-health-analysis-and-automated-abort.md>) and repeat the relevant lab/check. |
-| 10 — Feature flags and dark launches | U10-Q01–Q12 |  |  |  | Revisit [Unit 10 lesson](<10-feature-flags-and-dark-launches.md>) and repeat the relevant lab/check. |
-| 11 — Database and data-platform migration safety | U11-Q01–Q12 |  |  |  | Revisit [Unit 11 lesson](<11-database-and-data-platform-migration-safety.md>) and repeat the relevant lab/check. |
-| 12 — Backward-compatible pipeline and API releases | U12-Q01–Q12 |  |  |  | Revisit [Unit 12 lesson](<12-backward-compatible-pipeline-and-api-releases.md>) and repeat the relevant lab/check. |
-| 13 — Release evidence and audit trails | U13-Q01–Q12 |  |  |  | Revisit [Unit 13 lesson](<13-release-evidence-and-audit-trails.md>) and repeat the relevant lab/check. |
+| 1 — GitOps principles and desired-state reconciliation | U01-Q01–Q12 |  |  |  | Revisit [Unit 1 lesson](<SC01-GitOps-Principles-Controllers-and-Reconciliation/01-gitops-principles-and-desired-state-reconciliation.md>) and repeat the relevant lab/check. |
+| 2 — Argo CD: applications, projects, and sync policies | U02-Q01–Q12 |  |  |  | Revisit [Unit 2 lesson](<SC01-GitOps-Principles-Controllers-and-Reconciliation/02-argo-cd-applications-projects-and-sync-policies.md>) and repeat the relevant lab/check. |
+| 3 — Flux controllers and Kustomize/Helm reconciliation | U03-Q01–Q12 |  |  |  | Revisit [Unit 3 lesson](<SC01-GitOps-Principles-Controllers-and-Reconciliation/03-flux-controllers-and-kustomize-helm-reconciliation.md>) and repeat the relevant lab/check. |
+| 4 — Repository layout and multi-environment promotion | U04-Q01–Q12 |  |  |  | Revisit [Unit 4 lesson](<SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/04-repository-layout-and-multi-environment-promotion.md>) and repeat the relevant lab/check. |
+| 5 — Configuration and secret reference management | U05-Q01–Q12 |  |  |  | Revisit [Unit 5 lesson](<SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/05-configuration-and-secret-reference-management.md>) and repeat the relevant lab/check. |
+| 6 — Deployment drift detection and reconciliation | U06-Q01–Q12 |  |  |  | Revisit [Unit 6 lesson](<SC01-GitOps-Principles-Controllers-and-Reconciliation/06-deployment-drift-detection-and-reconciliation.md>) and repeat the relevant lab/check. |
+| 7 — Progressive delivery: canary and blue-green releases | U07-Q01–Q12 |  |  |  | Revisit [Unit 7 lesson](<SC03-Progressive-Delivery-Traffic-Analysis-and-Feature-Flags/07-progressive-delivery-with-canary-and-blue-green-releases.md>) and repeat the relevant lab/check. |
+| 8 — Argo Rollouts, Flagger, and traffic-based analysis | U08-Q01–Q12 |  |  |  | Revisit [Unit 8 lesson](<SC03-Progressive-Delivery-Traffic-Analysis-and-Feature-Flags/08-argo-rollouts-flagger-and-traffic-based-analysis.md>) and repeat the relevant lab/check. |
+| 9 — Release health analysis and automated abort | U09-Q01–Q12 |  |  |  | Revisit [Unit 9 lesson](<SC03-Progressive-Delivery-Traffic-Analysis-and-Feature-Flags/09-release-health-analysis-and-automated-abort.md>) and repeat the relevant lab/check. |
+| 10 — Feature flags and dark launches | U10-Q01–Q12 |  |  |  | Revisit [Unit 10 lesson](<SC03-Progressive-Delivery-Traffic-Analysis-and-Feature-Flags/10-feature-flags-and-dark-launches.md>) and repeat the relevant lab/check. |
+| 11 — Database and data-platform migration safety | U11-Q01–Q12 |  |  |  | Revisit [Unit 11 lesson](<SC04-Compatible-Releases-Data-Migration-and-Recovery/11-database-and-data-platform-migration-safety.md>) and repeat the relevant lab/check. |
+| 12 — Backward-compatible pipeline and API releases | U12-Q01–Q12 |  |  |  | Revisit [Unit 12 lesson](<SC04-Compatible-Releases-Data-Migration-and-Recovery/12-backward-compatible-pipeline-and-api-releases.md>) and repeat the relevant lab/check. |
+| 13 — Release evidence and audit trails | U13-Q01–Q12 |  |  |  | Revisit [Unit 13 lesson](<SC05-Release-Evidence-and-Auditability/13-release-evidence-and-audit-trails.md>) and repeat the relevant lab/check. |
 
 **Objective-to-question mapping:** each unit’s Q01–Q03 test its listed objectives in order; Q04–Q06 test the unit’s three MCQ objectives; Q07–Q08 test output interpretation; Q09–Q10 test manifest/config review; Q11 tests incident reasoning; Q12 tests design. Cross-unit mapping is explicit in each XINT prompt; DESIGN prompts map to the topics in their headings.
 

@@ -33,15 +33,15 @@ The planning machine is approximately 4 CPU, 8 GB RAM and 30 GB disk. It is not 
 
 | Unit | Topic | Lesson |
 |---:|---|---|
-| 1 | Platform engineering principles and platform as a product | [01-platform-engineering-principles-and-platform-as-a-product.md](01-platform-engineering-principles-and-platform-as-a-product.md) |
-| 2 | Golden paths, templates, and paved roads | [02-golden-paths-templates-and-paved-roads.md](02-golden-paths-templates-and-paved-roads.md) |
-| 3 | Self-service infrastructure and environment provisioning | [03-self-service-infrastructure-and-environment-provisioning.md](03-self-service-infrastructure-and-environment-provisioning.md) |
-| 4 | Developer portals and the Backstage service catalog | [04-developer-portals-and-backstage-service-catalog.md](04-developer-portals-and-backstage-service-catalog.md) |
-| 5 | Scaffolding and software templates | [05-scaffolding-and-software-templates.md](05-scaffolding-and-software-templates.md) |
-| 6 | Platform APIs with Crossplane compositions | [06-platform-apis-with-crossplane-compositions.md](06-platform-apis-with-crossplane-compositions.md) |
-| 7 | Multi-tenancy, isolation, and tenant onboarding | [07-multi-tenancy-isolation-and-tenant-onboarding.md](07-multi-tenancy-isolation-and-tenant-onboarding.md) |
-| 8 | Platform SLOs, adoption metrics, and developer experience | [08-platform-slos-adoption-metrics-and-developer-experience.md](08-platform-slos-adoption-metrics-and-developer-experience.md) |
-| 9 | Platform governance, deprecation, and versioning | [09-platform-governance-deprecation-and-versioning.md](09-platform-governance-deprecation-and-versioning.md) |
+| 1 | Platform engineering principles and platform as a product | [01-platform-engineering-principles-and-platform-as-a-product.md](SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/01-platform-engineering-principles-and-platform-as-a-product.md) |
+| 2 | Golden paths, templates, and paved roads | [02-golden-paths-templates-and-paved-roads.md](SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/02-golden-paths-templates-and-paved-roads.md) |
+| 3 | Self-service infrastructure and environment provisioning | [03-self-service-infrastructure-and-environment-provisioning.md](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/03-self-service-infrastructure-and-environment-provisioning.md) |
+| 4 | Developer portals and the Backstage service catalog | [04-developer-portals-and-backstage-service-catalog.md](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/04-developer-portals-and-backstage-service-catalog.md) |
+| 5 | Scaffolding and software templates | [05-scaffolding-and-software-templates.md](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/05-scaffolding-and-software-templates.md) |
+| 6 | Platform APIs with Crossplane compositions | [06-platform-apis-with-crossplane-compositions.md](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/06-platform-apis-with-crossplane-compositions.md) |
+| 7 | Multi-tenancy, isolation, and tenant onboarding | [07-multi-tenancy-isolation-and-tenant-onboarding.md](SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/07-multi-tenancy-isolation-and-tenant-onboarding.md) |
+| 8 | Platform SLOs, adoption metrics, and developer experience | [08-platform-slos-adoption-metrics-and-developer-experience.md](SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/08-platform-slos-adoption-metrics-and-developer-experience.md) |
+| 9 | Platform governance, deprecation, and versioning | [09-platform-governance-deprecation-and-versioning.md](SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/09-platform-governance-deprecation-and-versioning.md) |
 | Capstone context | Self-Service Data and ML Platform Portal | [Projects/01-self-service-data-and-ml-platform-portal.md](Projects/01-self-service-data-and-ml-platform-portal.md) |
 
 The capstone is an integration context, not a tenth teaching unit. The roadmap places the M16 capstone under `Projects/`; M17 remains the separate Production DevOps Integrated Capstone.
@@ -103,7 +103,7 @@ Each unit below has the exact 14-question distribution specified in the prompt.
 
 ## Unit 1 — Platform engineering principles and platform as a product
 
-**Lesson:** [`01-platform-engineering-principles-and-platform-as-a-product.md`](01-platform-engineering-principles-and-platform-as-a-product.md)  
+**Lesson:** [`01-platform-engineering-principles-and-platform-as-a-product.md`](SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/01-platform-engineering-principles-and-platform-as-a-product.md)  
 **Coverage:** definitions and boundaries; platform-as-product; manual baseline; synthetic discovery; personas/JTBD; problem statements and prioritization; TVP/MVP; build/adopt/buy; platform team and support; capability map; interfaces and escape hatches; cognitive load; platform economics; maturity, trust, ethics and anti-patterns
 
 ### U01-Q01 — Short Answer
@@ -495,7 +495,7 @@ Score 0–2 each: user/problem evidence, thin scope/non-goals, M01–M15 reuse, 
 
 ## Unit 2 — Golden paths, templates, and paved roads
 
-**Lesson:** [`02-golden-paths-templates-and-paved-roads.md`](02-golden-paths-templates-and-paved-roads.md)  
+**Lesson:** [`02-golden-paths-templates-and-paved-roads.md`](SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/02-golden-paths-templates-and-paved-roads.md)  
 **Coverage:** golden path versus cage; template versus journey; service archetypes; shared and specific layers; default-option-escape; secure defaults; conformance; policy/validation; negative tests; actionable errors; template ownership; canary and blast radius
 
 ### U02-Q01 — Short Answer
@@ -887,7 +887,7 @@ Score 0–2 each: shared core, archetype variation, policy tests, escape/support
 
 ## Unit 3 — Self-service infrastructure and environment provisioning
 
-**Lesson:** [`03-self-service-infrastructure-and-environment-provisioning.md`](03-self-service-infrastructure-and-environment-provisioning.md)  
+**Lesson:** [`03-self-service-infrastructure-and-environment-provisioning.md`](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/03-self-service-infrastructure-and-environment-provisioning.md)  
 **Coverage:** developer request journey; canonical request; multiple front doors; entitlement registry; schema and policy layers; GitOps; data services; secret references; TTL; idempotency/reconciliation; status and usable readiness; cost/capacity; deprovisioning
 
 ### U03-Q01 — Short Answer
@@ -1279,7 +1279,7 @@ Score 0–2 each: schema/identity, entitlement, layers, reconciliation/status, d
 
 ## Unit 4 — Developer portals and the Backstage service catalog
 
-**Lesson:** [`04-developer-portals-and-backstage-service-catalog.md`](04-developer-portals-and-backstage-service-catalog.md)  
+**Lesson:** [`04-developer-portals-and-backstage-service-catalog.md`](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/04-developer-portals-and-backstage-service-catalog.md)  
 **Coverage:** portal vs platform vs catalog; catalog-as-code; entity and ownership relationships; linter; thin portal; Backstage preflight; ingestion and trust; plugins/authn/authz; scorecards/showback; fallback and portal SLOs
 
 ### U04-Q01 — Short Answer
@@ -1671,7 +1671,7 @@ Score 0–2 each: requirements, resource-fit, catalog trust, security, fallback,
 
 ## Unit 5 — Scaffolding and software templates
 
-**Lesson:** [`05-scaffolding-and-software-templates.md`](05-scaffolding-and-software-templates.md)  
+**Lesson:** [`05-scaffolding-and-software-templates.md`](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/05-scaffolding-and-software-templates.md)  
 **Coverage:** template lifecycle; Copier primary and Cookiecutter comparison; parameters/derived values; trusted execution; generated files; platform/team ownership; tests/mutation; provenance; update campaigns; conflicts; bot safety; versioning/deprecation
 
 ### U05-Q01 — Short Answer
@@ -2063,7 +2063,7 @@ Score 0–2 each: template contract, security, provenance, test strategy, update
 
 ## Unit 6 — Platform APIs with Crossplane compositions
 
-**Lesson:** [`06-platform-apis-with-crossplane-compositions.md`](06-platform-apis-with-crossplane-compositions.md)  
+**Lesson:** [`06-platform-apis-with-crossplane-compositions.md`](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/06-platform-apis-with-crossplane-compositions.md)  
 **Coverage:** platform API contract; reconciliation vs pipeline; API abstractions; DataEnvironment/PostgresDatabase/ObjectBucket/ModelEndpoint; schema/defaults/CEL; Crossplane v2/version verification; composition and function boundaries; controller RBAC; status/readiness; testing; deletion; rollout and alternatives
 
 ### U06-Q01 — Short Answer
@@ -2455,7 +2455,7 @@ Score 0–2 each: user contract, options/decision, security, lifecycle/deletion,
 
 ## Unit 7 — Multi-tenancy, isolation, and tenant onboarding
 
-**Lesson:** [`07-multi-tenancy-isolation-and-tenant-onboarding.md`](07-multi-tenancy-isolation-and-tenant-onboarding.md)  
+**Lesson:** [`07-multi-tenancy-isolation-and-tenant-onboarding.md`](SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/07-multi-tenancy-isolation-and-tenant-onboarding.md)  
 **Coverage:** tenant identity and trust tiers; soft/hard tenancy; threat model; layered isolation; identity/RBAC; network/compute/storage/secrets; onboarding gates; offboarding/retention/orphans; delegated admin; noisy neighbors; canary assurance
 
 ### U07-Q01 — Short Answer
@@ -2847,7 +2847,7 @@ Score 0–2 each: threat model, tier choice, layered controls, onboarding/offboa
 
 ## Unit 8 — Platform SLOs, adoption metrics, and developer experience
 
-**Lesson:** [`08-platform-slos-adoption-metrics-and-developer-experience.md`](08-platform-slos-adoption-metrics-and-developer-experience.md)  
+**Lesson:** [`08-platform-slos-adoption-metrics-and-developer-experience.md`](SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/08-platform-slos-adoption-metrics-and-developer-experience.md)  
 **Coverage:** platform SLIs/SLOs/error budget; usable developer journey; adoption denominator and definitions; synthetic dataset/data quality; DORA segmentation/confounders; surveys/interviews/usability; privacy; Goodhart; cost/ROI uncertainty; decision dashboards
 
 ### U08-Q01 — Short Answer
@@ -3239,7 +3239,7 @@ Score 0–2 each: outcome framing, definitions, data quality, privacy, research,
 
 ## Unit 9 — Platform governance, deprecation, and versioning
 
-**Lesson:** [`09-platform-governance-deprecation-and-versioning.md`](09-platform-governance-deprecation-and-versioning.md)  
+**Lesson:** [`09-platform-governance-deprecation-and-versioning.md`](SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/09-platform-governance-deprecation-and-versioning.md)  
 **Coverage:** artifact inventory and ownership; compatibility semantics; SemVer limits; compatibility matrix; RFC/ADR and decision rights; release manifests/rings/rollback; policy impact; deprecation; exceptions; EOL; docs/dependencies; API lifecycle; data/ML governance; portability/sunset
 
 ### U09-Q01 — Short Answer
@@ -5870,15 +5870,15 @@ Do not infer L4 competence from a high L1 score. A learner can know terminology 
 
 | Missed concept / recurring mistake | Revisit | Required remediation evidence |
 |---|---|---|
-| Portal = platform; platform engineering = renamed ops queue; no user/job evidence | [Unit 1](01-platform-engineering-principles-and-platform-as-a-product.md) | One-page user/job/problem statement, manual-baseline record, capability map and explicit non-goals. |
-| Treating golden path as mandatory; template = full path; no negative tests | [Unit 2](02-golden-paths-templates-and-paved-roads.md) | Default→source→reason→test register, supported escape policy and planted unsafe-default test. |
-| Confusing schema, entitlement, admission, quota and controller failures; accepted = ready | [Unit 3](03-self-service-infrastructure-and-environment-provisioning.md) | Rejection-layer decision table, canonical request fixture, usable-readiness probe and safe cleanup evidence. |
-| Catalog string treated as truth; authn confused with authz; Backstage required on 8 GB | [Unit 4](04-developer-portals-and-backstage-service-catalog.md) | Catalog linter output, owner/freshness report, static fallback and portal preflight decision. |
-| Generation confused with updates; untrusted tasks; bot overwrites local changes | [Unit 5](05-scaffolding-and-software-templates.md) | Template provenance record, parameter negative tests, update preview, conflict resolution and bot permission review. |
-| Provider-shaped API; secrets in spec/status; no deletion/rollout safety | [Unit 6](06-platform-apis-with-crossplane-compositions.md) | API contract, schema/render test, status contract, RBAC negative test and destructive-impact report. |
-| Namespace called hard boundary; missing positive tests; unsafe offboarding | [Unit 7](07-multi-tenancy-isolation-and-tenant-onboarding.md) | Tenant threat model, per-pair isolation matrix, allowed/denied test evidence and offboarding/orphan report. |
-| API uptime used as developer SLO; denominator drift; causal claims from correlation | [Unit 8](08-platform-slos-adoption-metrics-and-developer-experience.md) | Metric contract, data-quality tests, cohort/confounder note, privacy scan and usable-journey SLO. |
-| SemVer treated as proof; exception has no expiry; policy enforcement rolled out globally | [Unit 9](09-platform-governance-deprecation-and-versioning.md) | Compatibility matrix, breaking-change classification, policy impact report, deprecation record and staged release plan. |
+| Portal = platform; platform engineering = renamed ops queue; no user/job evidence | [Unit 1](SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/01-platform-engineering-principles-and-platform-as-a-product.md) | One-page user/job/problem statement, manual-baseline record, capability map and explicit non-goals. |
+| Treating golden path as mandatory; template = full path; no negative tests | [Unit 2](SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/02-golden-paths-templates-and-paved-roads.md) | Default→source→reason→test register, supported escape policy and planted unsafe-default test. |
+| Confusing schema, entitlement, admission, quota and controller failures; accepted = ready | [Unit 3](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/03-self-service-infrastructure-and-environment-provisioning.md) | Rejection-layer decision table, canonical request fixture, usable-readiness probe and safe cleanup evidence. |
+| Catalog string treated as truth; authn confused with authz; Backstage required on 8 GB | [Unit 4](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/04-developer-portals-and-backstage-service-catalog.md) | Catalog linter output, owner/freshness report, static fallback and portal preflight decision. |
+| Generation confused with updates; untrusted tasks; bot overwrites local changes | [Unit 5](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/05-scaffolding-and-software-templates.md) | Template provenance record, parameter negative tests, update preview, conflict resolution and bot permission review. |
+| Provider-shaped API; secrets in spec/status; no deletion/rollout safety | [Unit 6](SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/06-platform-apis-with-crossplane-compositions.md) | API contract, schema/render test, status contract, RBAC negative test and destructive-impact report. |
+| Namespace called hard boundary; missing positive tests; unsafe offboarding | [Unit 7](SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/07-multi-tenancy-isolation-and-tenant-onboarding.md) | Tenant threat model, per-pair isolation matrix, allowed/denied test evidence and offboarding/orphan report. |
+| API uptime used as developer SLO; denominator drift; causal claims from correlation | [Unit 8](SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/08-platform-slos-adoption-metrics-and-developer-experience.md) | Metric contract, data-quality tests, cohort/confounder note, privacy scan and usable-journey SLO. |
+| SemVer treated as proof; exception has no expiry; policy enforcement rolled out globally | [Unit 9](SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/09-platform-governance-deprecation-and-versioning.md) | Compatibility matrix, breaking-change classification, policy impact report, deprecation record and staged release plan. |
 
 ### Retake plan
 

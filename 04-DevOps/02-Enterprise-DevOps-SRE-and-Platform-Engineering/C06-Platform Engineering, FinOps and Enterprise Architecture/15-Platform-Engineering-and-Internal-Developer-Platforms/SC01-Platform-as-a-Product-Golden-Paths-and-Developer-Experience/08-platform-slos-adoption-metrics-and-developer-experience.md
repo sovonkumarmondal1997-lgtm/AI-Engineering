@@ -64,12 +64,12 @@ Confirmed sibling links:
 
 - [`01-platform-engineering-principles-and-platform-as-a-product.md`](01-platform-engineering-principles-and-platform-as-a-product.md)
 - [`02-golden-paths-templates-and-paved-roads.md`](02-golden-paths-templates-and-paved-roads.md)
-- [`03-self-service-infrastructure-and-environment-provisioning.md`](03-self-service-infrastructure-and-environment-provisioning.md)
-- [`04-developer-portals-and-backstage-service-catalog.md`](04-developer-portals-and-backstage-service-catalog.md)
-- [`05-scaffolding-and-software-templates.md`](05-scaffolding-and-software-templates.md)
-- [`06-platform-apis-with-crossplane-compositions.md`](06-platform-apis-with-crossplane-compositions.md)
-- [`07-multi-tenancy-isolation-and-tenant-onboarding.md`](07-multi-tenancy-isolation-and-tenant-onboarding.md)
-- [`09-platform-governance-deprecation-and-versioning.md`](09-platform-governance-deprecation-and-versioning.md)
+- [`03-self-service-infrastructure-and-environment-provisioning.md`](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/03-self-service-infrastructure-and-environment-provisioning.md)
+- [`04-developer-portals-and-backstage-service-catalog.md`](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/04-developer-portals-and-backstage-service-catalog.md)
+- [`05-scaffolding-and-software-templates.md`](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/05-scaffolding-and-software-templates.md)
+- [`06-platform-apis-with-crossplane-compositions.md`](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/06-platform-apis-with-crossplane-compositions.md)
+- [`07-multi-tenancy-isolation-and-tenant-onboarding.md`](../SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/07-multi-tenancy-isolation-and-tenant-onboarding.md)
+- [`09-platform-governance-deprecation-and-versioning.md`](../SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/09-platform-governance-deprecation-and-versioning.md)
 
 **Repository-path note:** the roadmap confirms these M16 filenames/order. Root-relative M10/M11/M15 paths were not all confirmed in the attached roadmap excerpt, so this lesson does not invent them.
 

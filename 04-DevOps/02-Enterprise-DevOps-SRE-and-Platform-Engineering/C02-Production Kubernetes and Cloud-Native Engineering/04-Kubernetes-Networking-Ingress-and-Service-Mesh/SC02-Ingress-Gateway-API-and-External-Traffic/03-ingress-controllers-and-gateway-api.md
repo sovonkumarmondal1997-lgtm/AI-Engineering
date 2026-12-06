@@ -973,7 +973,7 @@ Size replicas, requests/limits, connection capacity, and log volume from load te
 | Excessive controller permissions | Least-privilege service account/RBAC; restrict Secret access and config writes | `kubectl auth can-i --as=<subject> get secrets -A`; inspect RoleBindings/ClusterRoleBindings and service account |
 | Misplaced belief that ingress is authorization | Application authentication/authorization; NetworkPolicy where supported | Attempt an unauthenticated application request and verify application policy; test NetworkPolicy separately in Unit 5 |
 
-Ingress routing is not by itself application authentication, authorization, WAF, DDoS protection, or NetworkPolicy. NetworkPolicy enforcement depends on the CNI and policy implementation. TLS termination and certificate lifecycle are covered in [Unit 6](06-tls-termination-and-certificate-lifecycle-with-cert-manager.md); mTLS and service-to-service identity are covered in [Units 7–8](07-service-mesh-fundamentals-istio-and-linkerd.md).
+Ingress routing is not by itself application authentication, authorization, WAF, DDoS protection, or NetworkPolicy. NetworkPolicy enforcement depends on the CNI and policy implementation. TLS termination and certificate lifecycle are covered in [Unit 6](../SC04-TLS-Service-Mesh-and-Traffic-Resilience/06-tls-termination-and-certificate-lifecycle-with-cert-manager.md); mTLS and service-to-service identity are covered in [Units 7–8](../SC04-TLS-Service-Mesh-and-Traffic-Resilience/07-service-mesh-fundamentals-istio-and-linkerd.md).
 
 ## 3.9 Production checklist
 

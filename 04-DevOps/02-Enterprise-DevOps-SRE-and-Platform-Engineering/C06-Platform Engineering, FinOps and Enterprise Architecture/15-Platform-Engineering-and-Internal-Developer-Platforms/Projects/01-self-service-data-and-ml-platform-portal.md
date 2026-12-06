@@ -128,15 +128,15 @@ The capstone consumes these mechanisms. It does not reproduce their full lessons
 
 | M16 unit | Capability consumed | Capstone proof |
 |---|---|---|
-| [Unit 1 — Platform as a Product](../01-platform-engineering-principles-and-platform-as-a-product.md) | Product vision, personas, journey map, manual baseline, capability boundaries, roadmap and PRD | Product artifacts and measured local baseline |
-| [Unit 2 — Golden Paths](../02-golden-paths-templates-and-paved-roads.md) | Supported archetypes, default register, escape hatches and conformance | Three archetype paths and validation suite |
-| [Unit 3 — Self-Service Provisioning](../03-self-service-infrastructure-and-environment-provisioning.md) | Canonical request, entitlement registry, approval, GitOps, readiness, TTL and safe deprovision | One request contract across front doors |
-| [Unit 4 — Portal and Catalog](../04-developer-portals-and-backstage-service-catalog.md) | Catalog entity conventions, ownership projection, relationships, thin portal and Backstage boundary | Eight or more valid entities and portal fallback |
-| [Unit 5 — Scaffolding](../05-scaffolding-and-software-templates.md) | Copier templates, `.copier-answers.yml`, generated-file ownership, updates, migration and bot safety | Three templates and five-repository update campaign |
-| [Unit 6 — Crossplane Platform APIs](../06-platform-apis-with-crossplane-compositions.md) | `platform.example.org` API family, schemas, composition safety, GitOps ownership and lifecycle | API contract tests, render tests and deletion-risk gate |
-| [Unit 7 — Tenancy and Isolation](../07-multi-tenancy-isolation-and-tenant-onboarding.md) | Trust tiers, tenant identity, layered controls, onboarding/offboarding and negative tests | Isolation suite with at least 25 cases |
-| [Unit 8 — SLOs, Adoption and DX](../08-platform-slos-adoption-metrics-and-developer-experience.md) | Platform SLOs, journey probes, synthetic KPIs, DORA caution, privacy and review pack | Reproducible synthetic metrics and local `n=1` timing |
-| [Unit 9 — Governance](../09-platform-governance-deprecation-and-versioning.md) | Inventory, compatibility, RFC/ADR, release, exception expiry, deprecation and rollback | Two RFCs, compatibility gates and deprecation simulation |
+| [Unit 1 — Platform as a Product](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/01-platform-engineering-principles-and-platform-as-a-product.md) | Product vision, personas, journey map, manual baseline, capability boundaries, roadmap and PRD | Product artifacts and measured local baseline |
+| [Unit 2 — Golden Paths](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/02-golden-paths-templates-and-paved-roads.md) | Supported archetypes, default register, escape hatches and conformance | Three archetype paths and validation suite |
+| [Unit 3 — Self-Service Provisioning](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/03-self-service-infrastructure-and-environment-provisioning.md) | Canonical request, entitlement registry, approval, GitOps, readiness, TTL and safe deprovision | One request contract across front doors |
+| [Unit 4 — Portal and Catalog](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/04-developer-portals-and-backstage-service-catalog.md) | Catalog entity conventions, ownership projection, relationships, thin portal and Backstage boundary | Eight or more valid entities and portal fallback |
+| [Unit 5 — Scaffolding](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/05-scaffolding-and-software-templates.md) | Copier templates, `.copier-answers.yml`, generated-file ownership, updates, migration and bot safety | Three templates and five-repository update campaign |
+| [Unit 6 — Crossplane Platform APIs](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/06-platform-apis-with-crossplane-compositions.md) | `platform.example.org` API family, schemas, composition safety, GitOps ownership and lifecycle | API contract tests, render tests and deletion-risk gate |
+| [Unit 7 — Tenancy and Isolation](../SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/07-multi-tenancy-isolation-and-tenant-onboarding.md) | Trust tiers, tenant identity, layered controls, onboarding/offboarding and negative tests | Isolation suite with at least 25 cases |
+| [Unit 8 — SLOs, Adoption and DX](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/08-platform-slos-adoption-metrics-and-developer-experience.md) | Platform SLOs, journey probes, synthetic KPIs, DORA caution, privacy and review pack | Reproducible synthetic metrics and local `n=1` timing |
+| [Unit 9 — Governance](../SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/09-platform-governance-deprecation-and-versioning.md) | Inventory, compatibility, RFC/ADR, release, exception expiry, deprecation and rollback | Two RFCs, compatibility gates and deprecation simulation |
 
 The capstone is an integration exercise. Link to the relevant unit for implementation details owned by that unit instead of duplicating the entire lesson.
 
@@ -1889,15 +1889,15 @@ M01–M15 are reused as platform defaults/integrations. Consult original modules
 ### 25.3 Confirmed relative links
 
 From this `Projects/` directory:
-- [M16 Unit 1](../01-platform-engineering-principles-and-platform-as-a-product.md)
-- [M16 Unit 2](../02-golden-paths-templates-and-paved-roads.md)
-- [M16 Unit 3](../03-self-service-infrastructure-and-environment-provisioning.md)
-- [M16 Unit 4](../04-developer-portals-and-backstage-service-catalog.md)
-- [M16 Unit 5](../05-scaffolding-and-software-templates.md)
-- [M16 Unit 6](../06-platform-apis-with-crossplane-compositions.md)
-- [M16 Unit 7](../07-multi-tenancy-isolation-and-tenant-onboarding.md)
-- [M16 Unit 8](../08-platform-slos-adoption-metrics-and-developer-experience.md)
-- [M16 Unit 9](../09-platform-governance-deprecation-and-versioning.md)
+- [M16 Unit 1](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/01-platform-engineering-principles-and-platform-as-a-product.md)
+- [M16 Unit 2](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/02-golden-paths-templates-and-paved-roads.md)
+- [M16 Unit 3](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/03-self-service-infrastructure-and-environment-provisioning.md)
+- [M16 Unit 4](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/04-developer-portals-and-backstage-service-catalog.md)
+- [M16 Unit 5](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/05-scaffolding-and-software-templates.md)
+- [M16 Unit 6](../SC02-Self-Service-Provisioning-Portals-and-Platform-APIs/06-platform-apis-with-crossplane-compositions.md)
+- [M16 Unit 7](../SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/07-multi-tenancy-isolation-and-tenant-onboarding.md)
+- [M16 Unit 8](../SC01-Platform-as-a-Product-Golden-Paths-and-Developer-Experience/08-platform-slos-adoption-metrics-and-developer-experience.md)
+- [M16 Unit 9](../SC03-Tenant-Isolation-Governance-and-Secure-Platform-Lifecycle/09-platform-governance-deprecation-and-versioning.md)
 - [M16 practice questions](../practice-questions.md)
 - [M16 module README](../README.md)
 - [M16 Projects README](README.md)

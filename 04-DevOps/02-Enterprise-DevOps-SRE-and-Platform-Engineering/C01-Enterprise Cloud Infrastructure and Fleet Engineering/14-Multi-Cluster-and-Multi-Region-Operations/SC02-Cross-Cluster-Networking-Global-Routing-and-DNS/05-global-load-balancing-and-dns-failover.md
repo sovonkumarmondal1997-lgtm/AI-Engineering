@@ -86,21 +86,21 @@ modules here.
 
 Sibling paths named by the supplied prompt (confirm they exist in the
 repository before relying on them): - [Unit 1 --- Multi-cluster
-topologies](01-multi-cluster-topologies-and-when-to-split-clusters.md) -
+topologies](../SC01-Fleet-Topology-Cluster-Lifecycle-and-GitOps/01-multi-cluster-topologies-and-when-to-split-clusters.md) -
 [Unit 2 --- Fleet management and Cluster
-API](02-fleet-management-and-cluster-lifecycle-with-cluster-api.md) -
+API](../SC01-Fleet-Topology-Cluster-Lifecycle-and-GitOps/02-fleet-management-and-cluster-lifecycle-with-cluster-api.md) -
 [Unit 3 --- Multi-cluster
-GitOps](03-multi-cluster-gitops-and-config-propagation.md) - [Unit 4 ---
+GitOps](../SC01-Fleet-Topology-Cluster-Lifecycle-and-GitOps/03-multi-cluster-gitops-and-config-propagation.md) - [Unit 4 ---
 Cross-cluster
 discovery/routing](04-cross-cluster-service-discovery-and-traffic-routing.md) -
 [Unit 6 --- Regional
-designs](06-active-active-vs-active-passive-regional-designs.md) - [Unit
+designs](../SC03-Regional-Availability-Replication-and-Failover/06-active-active-vs-active-passive-regional-designs.md) - [Unit
 7 ---
-Replication/consistency](07-data-replication-and-consistency-across-regions.md) -
+Replication/consistency](../SC03-Regional-Availability-Replication-and-Failover/07-data-replication-and-consistency-across-regions.md) -
 [Unit 8 --- Observability/policy
-governance](08-multi-cluster-observability-and-policy-governance.md) -
-[Practice questions](practice-questions.md) - [Two-region failover
-project](Projects/01-two-region-failover-for-a-data-platform.md)
+governance](../SC04-Fleet-Observability-Governance-and-Trust-Boundaries/08-multi-cluster-observability-and-policy-governance.md) -
+[Practice questions](../practice-questions.md) - [Two-region failover
+project](../Projects/01-two-region-failover-for-a-data-platform.md)
 
 **Critical fidelity limit:** two `kind` clusters on one laptop share
 host power, kernel, storage, CPU, and often networking. This lab

@@ -45,18 +45,18 @@ Question-specific rates override this card. No rate is a provider price.
 ## Unit map
 
 | Unit | Question IDs | Source file |
-| 1. Platform capacity forecasting and headroom | U01-Q01–Q14 | [01-platform-capacity-forecasting-and-headroom.md](01-platform-capacity-forecasting-and-headroom.md) |
-| 2. Workload priorities, quotas, and resource contention | U02-Q01–Q14 | [02-workload-priorities-quotas-and-resource-contention.md](02-workload-priorities-quotas-and-resource-contention.md) |
-| 3. Cloud budget alerts and spending guardrails | U03-Q01–Q14 | [03-cloud-budget-alerts-and-spending-guardrails.md](03-cloud-budget-alerts-and-spending-guardrails.md) |
-| 4. Cost allocation by team, project, and workload | U04-Q01–Q14 | [04-cost-allocation-by-team-project-and-workload.md](04-cost-allocation-by-team-project-and-workload.md) |
-| 5. Idle resource detection and automated cleanup | U05-Q01–Q14 | [05-idle-resource-detection-and-automated-cleanup.md](05-idle-resource-detection-and-automated-cleanup.md) |
-| 6. Cost, reliability, and performance trade-offs | U06-Q01–Q14 | [06-cost-reliability-and-performance-tradeoffs.md](06-cost-reliability-and-performance-tradeoffs.md) |
-| 7. Capacity and cost review for production releases | U07-Q01–Q14 | [07-capacity-and-cost-review-for-production-releases.md](07-capacity-and-cost-review-for-production-releases.md) |
-| 8. Spot and preemptible instances for data workloads | U08-Q01–Q14 | [08-spot-and-preemptible-instances-for-data-workloads.md](08-spot-and-preemptible-instances-for-data-workloads.md) |
-| 9. Karpenter and Cluster Autoscaler node provisioning | U09-Q01–Q14 | [09-karpenter-and-cluster-autoscaler-node-provisioning.md](09-karpenter-and-cluster-autoscaler-node-provisioning.md) |
-| 10. Event-driven autoscaling with KEDA | U10-Q01–Q14 | [10-event-driven-autoscaling-with-keda.md](10-event-driven-autoscaling-with-keda.md) |
-| 11. Kubernetes cost visibility with OpenCost | U11-Q01–Q14 | [11-kubernetes-cost-visibility-with-opencost.md](11-kubernetes-cost-visibility-with-opencost.md) |
-| 12. GPU scheduling, sharing, and ML workload economics | U12-Q01–Q14 | [12-gpu-scheduling-sharing-and-ml-workload-economics.md](12-gpu-scheduling-sharing-and-ml-workload-economics.md) |
+| 1. Platform capacity forecasting and headroom | U01-Q01–Q14 | [01-platform-capacity-forecasting-and-headroom.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/01-platform-capacity-forecasting-and-headroom.md) |
+| 2. Workload priorities, quotas, and resource contention | U02-Q01–Q14 | [02-workload-priorities-quotas-and-resource-contention.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/02-workload-priorities-quotas-and-resource-contention.md) |
+| 3. Cloud budget alerts and spending guardrails | U03-Q01–Q14 | [03-cloud-budget-alerts-and-spending-guardrails.md](SC02-Budget-Guardrails-Cost-Allocation-and-Reconciliation/03-cloud-budget-alerts-and-spending-guardrails.md) |
+| 4. Cost allocation by team, project, and workload | U04-Q01–Q14 | [04-cost-allocation-by-team-project-and-workload.md](SC02-Budget-Guardrails-Cost-Allocation-and-Reconciliation/04-cost-allocation-by-team-project-and-workload.md) |
+| 5. Idle resource detection and automated cleanup | U05-Q01–Q14 | [05-idle-resource-detection-and-automated-cleanup.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/05-idle-resource-detection-and-automated-cleanup.md) |
+| 6. Cost, reliability, and performance trade-offs | U06-Q01–Q14 | [06-cost-reliability-and-performance-tradeoffs.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/06-cost-reliability-and-performance-tradeoffs.md) |
+| 7. Capacity and cost review for production releases | U07-Q01–Q14 | [07-capacity-and-cost-review-for-production-releases.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/07-capacity-and-cost-review-for-production-releases.md) |
+| 8. Spot and preemptible instances for data workloads | U08-Q01–Q14 | [08-spot-and-preemptible-instances-for-data-workloads.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/08-spot-and-preemptible-instances-for-data-workloads.md) |
+| 9. Karpenter and Cluster Autoscaler node provisioning | U09-Q01–Q14 | [09-karpenter-and-cluster-autoscaler-node-provisioning.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/09-karpenter-and-cluster-autoscaler-node-provisioning.md) |
+| 10. Event-driven autoscaling with KEDA | U10-Q01–Q14 | [10-event-driven-autoscaling-with-keda.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/10-event-driven-autoscaling-with-keda.md) |
+| 11. Kubernetes cost visibility with OpenCost | U11-Q01–Q14 | [11-kubernetes-cost-visibility-with-opencost.md](SC02-Budget-Guardrails-Cost-Allocation-and-Reconciliation/11-kubernetes-cost-visibility-with-opencost.md) |
+| 12. GPU scheduling, sharing, and ML workload economics | U12-Q01–Q14 | [12-gpu-scheduling-sharing-and-ml-workload-economics.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/12-gpu-scheduling-sharing-and-ml-workload-economics.md) |
 | Cross-unit | X01–X42 | Integrated scenarios |
 
 ## Unit-specific questions
@@ -64,7 +64,7 @@ Question-specific rates override this card. No rate is a provider price.
 
 ### Unit 1 — Platform capacity forecasting and headroom
 
-**Source alignment:** [01-platform-capacity-forecasting-and-headroom.md](01-platform-capacity-forecasting-and-headroom.md).
+**Source alignment:** [01-platform-capacity-forecasting-and-headroom.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/01-platform-capacity-forecasting-and-headroom.md).
 
 #### U01-Q01 — Conceptual short-answer
 - **Unit(s):** 1 | **Level:** L1 | **Objective:** assess demand, capacity and allocatable resources | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -210,7 +210,7 @@ rollback: none
 
 ### Unit 2 — Workload priorities, quotas, and resource contention
 
-**Source alignment:** [02-workload-priorities-quotas-and-resource-contention.md](02-workload-priorities-quotas-and-resource-contention.md).
+**Source alignment:** [02-workload-priorities-quotas-and-resource-contention.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/02-workload-priorities-quotas-and-resource-contention.md).
 
 #### U02-Q01 — Conceptual short-answer
 - **Unit(s):** 2 | **Level:** L1 | **Objective:** assess workload classes and priorities | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -356,7 +356,7 @@ rollback: none
 
 ### Unit 3 — Cloud budget alerts and spending guardrails
 
-**Source alignment:** [03-cloud-budget-alerts-and-spending-guardrails.md](03-cloud-budget-alerts-and-spending-guardrails.md).
+**Source alignment:** [03-cloud-budget-alerts-and-spending-guardrails.md](SC02-Budget-Guardrails-Cost-Allocation-and-Reconciliation/03-cloud-budget-alerts-and-spending-guardrails.md).
 
 #### U03-Q01 — Conceptual short-answer
 - **Unit(s):** 3 | **Level:** L1 | **Objective:** assess budget versus cap | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -502,7 +502,7 @@ rollback: none
 
 ### Unit 4 — Cost allocation by team, project, and workload
 
-**Source alignment:** [04-cost-allocation-by-team-project-and-workload.md](04-cost-allocation-by-team-project-and-workload.md).
+**Source alignment:** [04-cost-allocation-by-team-project-and-workload.md](SC02-Budget-Guardrails-Cost-Allocation-and-Reconciliation/04-cost-allocation-by-team-project-and-workload.md).
 
 #### U04-Q01 — Conceptual short-answer
 - **Unit(s):** 4 | **Level:** L1 | **Objective:** assess ownership registry and labels | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -648,7 +648,7 @@ rollback: none
 
 ### Unit 5 — Idle resource detection and automated cleanup
 
-**Source alignment:** [05-idle-resource-detection-and-automated-cleanup.md](05-idle-resource-detection-and-automated-cleanup.md).
+**Source alignment:** [05-idle-resource-detection-and-automated-cleanup.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/05-idle-resource-detection-and-automated-cleanup.md).
 
 #### U05-Q01 — Conceptual short-answer
 - **Unit(s):** 5 | **Level:** L1 | **Objective:** assess idle versus underutilized | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -794,7 +794,7 @@ rollback: none
 
 ### Unit 6 — Cost, reliability, and performance trade-offs
 
-**Source alignment:** [06-cost-reliability-and-performance-tradeoffs.md](06-cost-reliability-and-performance-tradeoffs.md).
+**Source alignment:** [06-cost-reliability-and-performance-tradeoffs.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/06-cost-reliability-and-performance-tradeoffs.md).
 
 #### U06-Q01 — Conceptual short-answer
 - **Unit(s):** 6 | **Level:** L1 | **Objective:** assess cost/reliability/performance trade-offs | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -940,7 +940,7 @@ rollback: none
 
 ### Unit 7 — Capacity and cost review for production releases
 
-**Source alignment:** [07-capacity-and-cost-review-for-production-releases.md](07-capacity-and-cost-review-for-production-releases.md).
+**Source alignment:** [07-capacity-and-cost-review-for-production-releases.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/07-capacity-and-cost-review-for-production-releases.md).
 
 #### U07-Q01 — Conceptual short-answer
 - **Unit(s):** 7 | **Level:** L1 | **Objective:** assess release resource deltas | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -1086,7 +1086,7 @@ rollback: none
 
 ### Unit 8 — Spot and preemptible instances for data workloads
 
-**Source alignment:** [08-spot-and-preemptible-instances-for-data-workloads.md](08-spot-and-preemptible-instances-for-data-workloads.md).
+**Source alignment:** [08-spot-and-preemptible-instances-for-data-workloads.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/08-spot-and-preemptible-instances-for-data-workloads.md).
 
 #### U08-Q01 — Conceptual short-answer
 - **Unit(s):** 8 | **Level:** L1 | **Objective:** assess spot/preemptible capacity | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -1232,7 +1232,7 @@ rollback: none
 
 ### Unit 9 — Karpenter and Cluster Autoscaler node provisioning
 
-**Source alignment:** [09-karpenter-and-cluster-autoscaler-node-provisioning.md](09-karpenter-and-cluster-autoscaler-node-provisioning.md).
+**Source alignment:** [09-karpenter-and-cluster-autoscaler-node-provisioning.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/09-karpenter-and-cluster-autoscaler-node-provisioning.md).
 
 #### U09-Q01 — Conceptual short-answer
 - **Unit(s):** 9 | **Level:** L1 | **Objective:** assess pod autoscaling versus node provisioning | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -1378,7 +1378,7 @@ rollback: none
 
 ### Unit 10 — Event-driven autoscaling with KEDA
 
-**Source alignment:** [10-event-driven-autoscaling-with-keda.md](10-event-driven-autoscaling-with-keda.md).
+**Source alignment:** [10-event-driven-autoscaling-with-keda.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/10-event-driven-autoscaling-with-keda.md).
 
 #### U10-Q01 — Conceptual short-answer
 - **Unit(s):** 10 | **Level:** L1 | **Objective:** assess event-driven versus CPU scaling | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -1524,7 +1524,7 @@ rollback: none
 
 ### Unit 11 — Kubernetes cost visibility with OpenCost
 
-**Source alignment:** [11-kubernetes-cost-visibility-with-opencost.md](11-kubernetes-cost-visibility-with-opencost.md).
+**Source alignment:** [11-kubernetes-cost-visibility-with-opencost.md](SC02-Budget-Guardrails-Cost-Allocation-and-Reconciliation/11-kubernetes-cost-visibility-with-opencost.md).
 
 #### U11-Q01 — Conceptual short-answer
 - **Unit(s):** 11 | **Level:** L1 | **Objective:** assess OpenCost allocation pipeline | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -1670,7 +1670,7 @@ rollback: none
 
 ### Unit 12 — GPU scheduling, sharing, and ML workload economics
 
-**Source alignment:** [12-gpu-scheduling-sharing-and-ml-workload-economics.md](12-gpu-scheduling-sharing-and-ml-workload-economics.md).
+**Source alignment:** [12-gpu-scheduling-sharing-and-ml-workload-economics.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/12-gpu-scheduling-sharing-and-ml-workload-economics.md).
 
 #### U12-Q01 — Conceptual short-answer
 - **Unit(s):** 12 | **Level:** L1 | **Objective:** assess GPU workload classes | **Time:** 5 minutes `[ILLUSTRATIVE]`
@@ -2273,18 +2273,18 @@ rollback: none
 ## Remediation matrix
 
 | Weak group | Revisit | Remediation |
-| U01-Q01–Q14 | [01-platform-capacity-forecasting-and-headroom.md](01-platform-capacity-forecasting-and-headroom.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U02-Q01–Q14 | [02-workload-priorities-quotas-and-resource-contention.md](02-workload-priorities-quotas-and-resource-contention.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U03-Q01–Q14 | [03-cloud-budget-alerts-and-spending-guardrails.md](03-cloud-budget-alerts-and-spending-guardrails.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U04-Q01–Q14 | [04-cost-allocation-by-team-project-and-workload.md](04-cost-allocation-by-team-project-and-workload.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U05-Q01–Q14 | [05-idle-resource-detection-and-automated-cleanup.md](05-idle-resource-detection-and-automated-cleanup.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U06-Q01–Q14 | [06-cost-reliability-and-performance-tradeoffs.md](06-cost-reliability-and-performance-tradeoffs.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U07-Q01–Q14 | [07-capacity-and-cost-review-for-production-releases.md](07-capacity-and-cost-review-for-production-releases.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U08-Q01–Q14 | [08-spot-and-preemptible-instances-for-data-workloads.md](08-spot-and-preemptible-instances-for-data-workloads.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U09-Q01–Q14 | [09-karpenter-and-cluster-autoscaler-node-provisioning.md](09-karpenter-and-cluster-autoscaler-node-provisioning.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U10-Q01–Q14 | [10-event-driven-autoscaling-with-keda.md](10-event-driven-autoscaling-with-keda.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U11-Q01–Q14 | [11-kubernetes-cost-visibility-with-opencost.md](11-kubernetes-cost-visibility-with-opencost.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
-| U12-Q01–Q14 | [12-gpu-scheduling-sharing-and-ml-workload-economics.md](12-gpu-scheduling-sharing-and-ml-workload-economics.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U01-Q01–Q14 | [01-platform-capacity-forecasting-and-headroom.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/01-platform-capacity-forecasting-and-headroom.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U02-Q01–Q14 | [02-workload-priorities-quotas-and-resource-contention.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/02-workload-priorities-quotas-and-resource-contention.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U03-Q01–Q14 | [03-cloud-budget-alerts-and-spending-guardrails.md](SC02-Budget-Guardrails-Cost-Allocation-and-Reconciliation/03-cloud-budget-alerts-and-spending-guardrails.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U04-Q01–Q14 | [04-cost-allocation-by-team-project-and-workload.md](SC02-Budget-Guardrails-Cost-Allocation-and-Reconciliation/04-cost-allocation-by-team-project-and-workload.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U05-Q01–Q14 | [05-idle-resource-detection-and-automated-cleanup.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/05-idle-resource-detection-and-automated-cleanup.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U06-Q01–Q14 | [06-cost-reliability-and-performance-tradeoffs.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/06-cost-reliability-and-performance-tradeoffs.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U07-Q01–Q14 | [07-capacity-and-cost-review-for-production-releases.md](SC01-Capacity-Forecasting-Contention-and-Release-Tradeoffs/07-capacity-and-cost-review-for-production-releases.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U08-Q01–Q14 | [08-spot-and-preemptible-instances-for-data-workloads.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/08-spot-and-preemptible-instances-for-data-workloads.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U09-Q01–Q14 | [09-karpenter-and-cluster-autoscaler-node-provisioning.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/09-karpenter-and-cluster-autoscaler-node-provisioning.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U10-Q01–Q14 | [10-event-driven-autoscaling-with-keda.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/10-event-driven-autoscaling-with-keda.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U11-Q01–Q14 | [11-kubernetes-cost-visibility-with-opencost.md](SC02-Budget-Guardrails-Cost-Allocation-and-Reconciliation/11-kubernetes-cost-visibility-with-opencost.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
+| U12-Q01–Q14 | [12-gpu-scheduling-sharing-and-ml-workload-economics.md](SC03-Resource-Efficiency-Elasticity-and-Compute-Economics/12-gpu-scheduling-sharing-and-ml-workload-economics.md) | Rework the core model, redo one calculation/artifact lab, then explain a failure mode with evidence. |
 | X01, X08, X22, X33 | Units 1, 2, 7, 9 | Rebuild demand-to-node math and diagnose Pending pods. |
 | X03, X04, X27, X37 | Units 3, 4, 11 | Reconcile synthetic usage/allocation and identify freshness/coverage gaps. |
 | X05, X16, X35, X39 | Units 5, 6, 11 | Re-run false-positive cleanup and reliability guardrail review. |

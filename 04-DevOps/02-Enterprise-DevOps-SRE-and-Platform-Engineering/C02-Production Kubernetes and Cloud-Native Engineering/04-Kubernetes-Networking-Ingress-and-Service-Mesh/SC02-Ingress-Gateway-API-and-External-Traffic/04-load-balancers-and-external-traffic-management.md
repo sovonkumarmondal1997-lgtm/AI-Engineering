@@ -121,7 +121,7 @@ A Service's address status is control-plane evidence. Test reachability separate
 - **L7:** understands application protocol messages, such as HTTP host/path and headers. It may terminate TLS and create an upstream connection.
 - **Kubernetes Service:** distributes traffic to Service endpoints according to the cluster's networking implementation; it is not the same thing as an HTTP Ingress/Gateway route.
 - **Ingress/Gateway API:** declares application-layer routes and requires a controller implementation; see [Unit 3](03-ingress-controllers-and-gateway-api.md).
-- **Service VIP and Pod networking:** see [Unit 1](01-kubernetes-networking-model-cni-and-pod-networking.md) and [Unit 2](02-services-kube-proxy-and-cluster-dns.md).
+- **Service VIP and Pod networking:** see [Unit 1](../SC01-Pod-Networking-Service-Discovery-and-CNI/01-kubernetes-networking-model-cni-and-pod-networking.md) and [Unit 2](../SC01-Pod-Networking-Service-Discovery-and-CNI/02-services-kube-proxy-and-cluster-dns.md).
 
 ### First safe inspection lab — Lab A
 
@@ -583,7 +583,7 @@ Kernel conntrack tools/counters may not be installed or accessible in WSL2. If u
 
 External DNS systems such as external-dns can reconcile DNS records from cluster resources or other sources, depending on configured providers and ownership policies. They require explicit credentials/permissions and careful ownership boundaries. This lesson does not install external-dns or create public records. Verify supported source types, provider, ownership registry, TXT/record policy, TTL, and cleanup behavior in the official docs before use.
 
-DNS-based failover is not instantaneous: resolvers, applications, and clients may cache answers, and TTL is not a universal hard cutoff for all client behavior. Global/regional load balancing and multi-cluster routing belong mainly to [M14 — Multi-cluster Networking](../../). Do not promise that changing a DNS record immediately moves all active connections.
+DNS-based failover is not instantaneous: resolvers, applications, and clients may cache answers, and TTL is not a universal hard cutoff for all client behavior. Global/regional load balancing and multi-cluster routing belong mainly to [M14 — Multi-cluster Networking](../../../). Do not promise that changing a DNS record immediately moves all active connections.
 
 ### Timeout ladder, keep-alive, and connection draining
 
@@ -695,7 +695,7 @@ Capacity planning should consider concurrent connections, connection churn, expe
 | Sensitive packet capture | Capture only lab-owned traffic, limit scope, protect and delete capture files | Review command interface/filter and file permissions; redact before sharing |
 | False belief that LB secures app | Application authn/authz, TLS, NetworkPolicy, WAF where required, and threat review | Test unauthenticated application behavior; verify Unit 5 policy and Unit 6 TLS separately |
 
-A load balancer does **not** inherently provide application authentication, authorization, complete WAF/DDoS protection, encryption by itself, or zero-trust segmentation. Link network segmentation to [Unit 5](05-network-policies-and-zero-trust-segmentation.md) and TLS/certificate lifecycle to [Unit 6](06-tls-termination-and-certificate-lifecycle-with-cert-manager.md). Use only approved, lab-scoped traffic tests; never probe external networks not owned by the learner.
+A load balancer does **not** inherently provide application authentication, authorization, complete WAF/DDoS protection, encryption by itself, or zero-trust segmentation. Link network segmentation to [Unit 5](../SC03-Network-Policy-Trust-Segmentation-and-Enforcement/05-network-policies-and-zero-trust-segmentation.md) and TLS/certificate lifecycle to [Unit 6](../SC04-TLS-Service-Mesh-and-Traffic-Resilience/06-tls-termination-and-certificate-lifecycle-with-cert-manager.md). Use only approved, lab-scoped traffic tests; never probe external networks not owned by the learner.
 
 ## 4.9 Production checklist
 
@@ -913,7 +913,7 @@ The lesson was authored without live browsing or live cluster execution in this 
     Socket-state inspection; it does not prove provider-side NAT health.
 11. **Google SRE Book** — https://sre.google/sre-book/table-of-contents/  
     SLI/SLO, monitoring, incident response, and reliability concepts; use the relevant chapter for a deeper study.
-12. **M04 cross-module lessons:** [Unit 1](01-kubernetes-networking-model-cni-and-pod-networking.md), [Unit 2](02-services-kube-proxy-and-cluster-dns.md), [Unit 3](03-ingress-controllers-and-gateway-api.md), [Unit 5](05-network-policies-and-zero-trust-segmentation.md), [Unit 6](06-tls-termination-and-certificate-lifecycle-with-cert-manager.md), [Unit 7](07-service-mesh-fundamentals-istio-and-linkerd.md), [Unit 8](08-mtls-traffic-shifting-retries-and-circuit-breaking.md), and [Unit 10](10-network-troubleshooting-dns-latency-and-packet-loss.md).
+12. **M04 cross-module lessons:** [Unit 1](../SC01-Pod-Networking-Service-Discovery-and-CNI/01-kubernetes-networking-model-cni-and-pod-networking.md), [Unit 2](../SC01-Pod-Networking-Service-Discovery-and-CNI/02-services-kube-proxy-and-cluster-dns.md), [Unit 3](03-ingress-controllers-and-gateway-api.md), [Unit 5](../SC03-Network-Policy-Trust-Segmentation-and-Enforcement/05-network-policies-and-zero-trust-segmentation.md), [Unit 6](../SC04-TLS-Service-Mesh-and-Traffic-Resilience/06-tls-termination-and-certificate-lifecycle-with-cert-manager.md), [Unit 7](../SC04-TLS-Service-Mesh-and-Traffic-Resilience/07-service-mesh-fundamentals-istio-and-linkerd.md), [Unit 8](../SC04-TLS-Service-Mesh-and-Traffic-Resilience/08-mtls-traffic-shifting-retries-and-circuit-breaking.md), and [Unit 10](../SC05-Network-Diagnostics-and-Troubleshooting/10-network-troubleshooting-dns-latency-and-packet-loss.md).
 
 ### Verification table
 

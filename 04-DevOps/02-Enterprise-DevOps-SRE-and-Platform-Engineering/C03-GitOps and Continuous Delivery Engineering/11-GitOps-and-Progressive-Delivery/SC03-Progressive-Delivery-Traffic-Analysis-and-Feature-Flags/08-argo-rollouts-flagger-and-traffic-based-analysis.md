@@ -55,10 +55,10 @@ The roadmap snapshot available during authoring identifies the following M08 seq
 
 - Unit 1 — GitOps principles and desired-state reconciliation (`01-gitops-principles-and-desired-state-reconciliation.md`): desired state and control-loop foundations. The file was not present in the current M08 working folder listing; verify its location before linking.
 - Unit 2 — Argo CD Applications, Projects, and sync policies (`02-argo-cd-applications-projects-and-sync-policies.md`): Argo CD sync behavior; this unit does not re-teach it. The file was not present in the current M08 working folder listing; verify its location before linking.
-- [Unit 3 — Flux controllers and Kustomize/Helm reconciliation](03-flux-controllers-and-kustomize-helm-reconciliation.md): Flux operational model and ownership.
-- [Unit 4 — Repository layout and multi-environment promotion](04-repository-layout-and-multi-environment-promotion.md): environment promotion conventions.
-- [Unit 5 — Configuration and secret reference management](05-configuration-and-secret-reference-management.md): configuration and secret references; do not put credentials in manifests.
-- [Unit 6 — Deployment drift detection and reconciliation](06-deployment-drift-detection-and-reconciliation.md): field ownership, drift, and break-glass.
+- [Unit 3 — Flux controllers and Kustomize/Helm reconciliation](../SC01-GitOps-Principles-Controllers-and-Reconciliation/03-flux-controllers-and-kustomize-helm-reconciliation.md): Flux operational model and ownership.
+- [Unit 4 — Repository layout and multi-environment promotion](../SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/04-repository-layout-and-multi-environment-promotion.md): environment promotion conventions.
+- [Unit 5 — Configuration and secret reference management](../SC02-Environment-Promotion-Configuration-and-Trust-Boundaries/05-configuration-and-secret-reference-management.md): configuration and secret references; do not put credentials in manifests.
+- [Unit 6 — Deployment drift detection and reconciliation](../SC01-GitOps-Principles-Controllers-and-Reconciliation/06-deployment-drift-detection-and-reconciliation.md): field ownership, drift, and break-glass.
 - [Unit 7 — Progressive delivery with canary and blue-green releases](07-progressive-delivery-with-canary-and-blue-green-releases.md): plain Kubernetes strategies and traffic measurement.
 - `09-release-health-analysis-and-automated-abort.md`: deeper release-health policy and automated-abort design, if present.
 - `10-feature-flags-and-dark-launches.md`, `11-database-and-data-platform-migration-safety.md`, `12-backward-compatible-pipeline-and-api-releases.md`, and `13-release-evidence-and-audit-trails.md`: feature flags, data compatibility, contracts, and evidence. Confirm exact paths in the checkout.

@@ -166,7 +166,7 @@ scrape_configs:
 
 - **Prometheus pull:** Prometheus initiates HTTP scrapes. It supports direct reachability checks but requires discovery and reachable endpoints.
 - **OTLP push:** SDKs/exporters send telemetry to a Collector/backend. Queues, retries, and back-pressure become important.
-- **Short-lived jobs:** may finish before a scrape. A durable pull endpoint, textfile collector, Pushgateway, or purpose-built exporter may fit depending on semantics. Pushgateway is not the default for every batch job. See M10 Unit 2 and [Unit 11](11-scheduled-job-freshness-and-deadline-monitoring.md).
+- **Short-lived jobs:** may finish before a scrape. A durable pull endpoint, textfile collector, Pushgateway, or purpose-built exporter may fit depending on semantics. Pushgateway is not the default for every batch job. See M10 Unit 2 and [Unit 11](../SC03-Service-Correlation-Alert-Quality-and-Job-Health/11-scheduled-job-freshness-and-deadline-monitoring.md).
 
 #### PromQL data types and selectors
 
@@ -548,7 +548,7 @@ If the source label is absent, the rule may remove every target. Inspect discove
 | Pushgateway | Short-lived service-level job publishes bounded final state. | Per-run unique grouping keys or using it as an event store. |
 | Purpose-built exporter/controller metadata | Freshness, duration, and last-success are naturally durable. | Adds another service to operate. |
 
-Prefer bounded metrics such as `batch_last_success_timestamp_seconds`, `batch_records_processed_total`, and `batch_run_duration_seconds` with stable `job_name`/`env` labels. Unique run IDs belong in logs or run metadata, not labels. See M10 Unit 2 and [Unit 11](11-scheduled-job-freshness-and-deadline-monitoring.md).
+Prefer bounded metrics such as `batch_last_success_timestamp_seconds`, `batch_records_processed_total`, and `batch_run_duration_seconds` with stable `job_name`/`env` labels. Unique run IDs belong in logs or run metadata, not labels. See M10 Unit 2 and [Unit 11](../SC03-Service-Correlation-Alert-Quality-and-Job-Health/11-scheduled-job-freshness-and-deadline-monitoring.md).
 
 ### 2.5 Labs and exercises
 

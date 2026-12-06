@@ -1081,14 +1081,14 @@ The local code and arithmetic are authoring artifacts. The code tests were run i
 
 #### Cross-module handoffs
 
-- [Unit 1 — Recovery Time and Recovery Point Objectives](01-recovery-time-and-recovery-point-objectives.md): RTO/RPO and protection tiers.
-- [Unit 2 — Backup Scope, Retention, and Immutability](02-backup-scope-retention-and-immutability.md): raw data protection and retention.
+- [Unit 1 — Recovery Time and Recovery Point Objectives](../SC01-Recovery-Objectives-Backup-Policy-and-Regional-Strategies/01-recovery-time-and-recovery-point-objectives.md): RTO/RPO and protection tiers.
+- [Unit 2 — Backup Scope, Retention, and Immutability](../SC01-Recovery-Objectives-Backup-Policy-and-Regional-Strategies/02-backup-scope-retention-and-immutability.md): raw data protection and retention.
 - [Unit 3 — Restoring Platform Metadata and Configuration](03-restoring-platform-metadata-and-configuration.md): platform recovery order and trust dependencies.
 - [Unit 5 — Recovering Model Artifacts and Registry Metadata](05-recovering-model-artifacts-and-registry-metadata.md): model artifact/registry recovery.
-- [Unit 6 — Regional Failure and Dependency Outage Strategies](06-regional-failure-and-dependency-outage-strategies.md): regional failover strategy.
-- [Unit 7 — Restore Drills and Recovery Evidence](07-restore-drills-and-recovery-evidence.md): drill evidence/governance.
-- [Unit 8 — Failure Injection and Resilience Exercises](08-failure-injection-and-resilience-exercises.md): failure injection program.
-- [Unit 10 — Chaos Engineering with Litmus and Chaos Mesh](10-chaos-engineering-with-litmus-and-chaos-mesh.md): chaos tooling.
+- [Unit 6 — Regional Failure and Dependency Outage Strategies](../SC01-Recovery-Objectives-Backup-Policy-and-Regional-Strategies/06-regional-failure-and-dependency-outage-strategies.md): regional failover strategy.
+- [Unit 7 — Restore Drills and Recovery Evidence](../SC03-Restore-Verification-Failure-Injection-and-Chaos-Safety/07-restore-drills-and-recovery-evidence.md): drill evidence/governance.
+- [Unit 8 — Failure Injection and Resilience Exercises](../SC03-Restore-Verification-Failure-Injection-and-Chaos-Safety/08-failure-injection-and-resilience-exercises.md): failure injection program.
+- [Unit 10 — Chaos Engineering with Litmus and Chaos Mesh](../SC03-Restore-Verification-Failure-Injection-and-Chaos-Safety/10-chaos-engineering-with-litmus-and-chaos-mesh.md): chaos tooling.
 - M05: database/PITR and local object storage. M07: infrastructure state/lifecycle. M08: GitOps/data contracts. M09: secret references/key custody. M10: incident roles/catch-up/runbooks. M11: observability/freshness/lineage/saturation. M12: signed artifacts/provenance.
 
 #### Roadmap coverage and self-audit
