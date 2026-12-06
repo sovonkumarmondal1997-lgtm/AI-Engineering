@@ -189,7 +189,7 @@ modelling_lab/
 
 ## 6. Phase A — Modelling Foundations (Basics)
 
-### Topic 01 — [Normalization and denormalization](01-normalization-and-denormalization.md)
+### Topic 01 — [Normalization and denormalization](SC01-Relational-and-Dimensional-Modelling-Fundamentals/01-normalization-and-denormalization.md)
 
 **Why it comes first:** Almost every source you ingest is a normalised
 operational database. You must be able to read it, reason about it, and
@@ -247,7 +247,7 @@ deletes and status columns in source systems.
 
 ## 7. Phase B — The Dimensional Core (Basics → Intermediate)
 
-### Topic 02 — [Dimensional modelling: facts and dimensions](02-dimensional-modelling-facts-and-dimensions.md)
+### Topic 02 — [Dimensional modelling: facts and dimensions](SC01-Relational-and-Dimensional-Modelling-Fundamentals/02-dimensional-modelling-facts-and-dimensions.md)
 
 **Why here:** Dimensional modelling (Kimball) is the most widely used
 approach for analytics and BI. Its vocabulary — facts, dimensions, grain,
@@ -307,7 +307,7 @@ business processes.
 
 ---
 
-### Topic 03 — [Star and snowflake schemas](03-star-and-snowflake-schemas.md)
+### Topic 03 — [Star and snowflake schemas](SC01-Relational-and-Dimensional-Modelling-Fundamentals/03-star-and-snowflake-schemas.md)
 
 **Why here:** Facts and dimensions can be arranged in different shapes.
 The shape affects query simplicity, performance, and how BI tools see the
@@ -360,7 +360,7 @@ at a common grain.
 
 ---
 
-### Topic 04 — [Grain, natural keys, and surrogate keys](04-grain-natural-keys-and-surrogate-keys.md)
+### Topic 04 — [Grain, natural keys, and surrogate keys](SC01-Relational-and-Dimensional-Modelling-Fundamentals/04-grain-natural-keys-and-surrogate-keys.md)
 
 **Why here:** You have used grain and keys informally. This topic makes
 them rigorous — because almost every modelling bug is a grain bug or a key
@@ -419,7 +419,7 @@ that source ids never change or collide.
 
 ## 8. Phase C — Modelling Change Over Time (Intermediate → Advanced)
 
-### Topic 05 — [Slowly changing dimension types](05-slowly-changing-dimension-types.md)
+### Topic 05 — [Slowly changing dimension types](SC02-Fact-Dimension-Lifecycle-and-Historical-Changes/05-slowly-changing-dimension-types.md)
 
 **Why here:** Dimension attributes change: customers move, products change
 category, employees change department. How you store that change decides
@@ -480,7 +480,7 @@ not agreeing the policy with business users.
 
 ## 9. Phase D — Alternative Modelling Paradigms (Advanced)
 
-### Topic 06 — [Data Vault: hubs, links, and satellites](06-data-vault-hubs-links-and-satellites.md)
+### Topic 06 — [Data Vault: hubs, links, and satellites](SC03-Alternative-Models-Event-Data-and-Schema-Review/06-data-vault-hubs-links-and-satellites.md)
 
 **Why here:** Dimensional models are built for consumers. When a company
 integrates many changing source systems and needs full auditability, a
@@ -538,7 +538,7 @@ directly to BI users.
 
 ---
 
-### Topic 07 — [One big table and wide denormalized models](07-one-big-table-and-wide-denormalized-models.md)
+### Topic 07 — [One big table and wide denormalized models](SC03-Alternative-Models-Event-Data-and-Schema-Review/07-one-big-table-and-wide-denormalized-models.md)
 
 **Why here:** At the consumption end, many teams flatten stars into single
 wide tables for dashboards, analysts, and ML. Modern columnar engines make
@@ -595,7 +595,7 @@ silently mixing "as was" and "as is" attributes.
 
 ## 10. Phase E — Modelling Behavioural Data (Advanced)
 
-### Topic 08 — [Modelling event and clickstream data](08-modelling-event-and-clickstream-data.md)
+### Topic 08 — [Modelling event and clickstream data](SC03-Alternative-Models-Event-Data-and-Schema-Review/08-modelling-event-and-clickstream-data.md)
 
 **Why last:** Event data — clicks, page views, app actions, IoT signals —
 is usually the largest data in a company, and it combines every idea from

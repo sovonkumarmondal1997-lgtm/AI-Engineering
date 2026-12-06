@@ -171,7 +171,7 @@ per topic for any small files you mount into containers.
 
 ## 6. Phase A — Running Containers (Basics)
 
-### Topic 01 — [Containers, images, and registries (for users)](01-containers-images-and-registries-for-users.md)
+### Topic 01 — [Containers, images, and registries (for users)](SC01-Container-Fundamentals-and-Local-Platform-Setup/01-containers-images-and-registries-for-users.md)
 
 **Why it comes first:** Every later command pulls an image and starts a
 container from it. Knowing exactly what you are running — and for which
@@ -229,7 +229,7 @@ running unknown images from untrusted publishers.
 
 ---
 
-### Topic 02 — [Running databases and services in containers](02-running-databases-and-services-in-containers.md)
+### Topic 02 — [Running databases and services in containers](SC01-Container-Fundamentals-and-Local-Platform-Setup/02-running-databases-and-services-in-containers.md)
 
 **Why here:** Data engineering labs are mostly **stateful services**:
 databases, object stores, brokers. Each has its own start-up behaviour,
@@ -288,7 +288,7 @@ ports; using a different major database version than production.
 
 ## 7. Phase B — Connecting and Persisting (Basics → Intermediate)
 
-### Topic 03 — [Ports, networks, and service discovery](03-ports-networks-and-service-discovery.md)
+### Topic 03 — [Ports, networks, and service discovery](SC02-Service-Networking-Persistence-and-Configuration/03-ports-networks-and-service-discovery.md)
 
 **Why here:** "Connection refused" is the most common problem in container
 labs. It almost always comes from confusing *where* `localhost` is and
@@ -344,7 +344,7 @@ Kafka settings without understanding advertised listeners.
 
 ---
 
-### Topic 04 — [Volumes, bind mounts, and data persistence](04-volumes-bind-mounts-and-data-persistence.md)
+### Topic 04 — [Volumes, bind mounts, and data persistence](SC02-Service-Networking-Persistence-and-Configuration/04-volumes-bind-mounts-and-data-persistence.md)
 
 **Why here:** A container's writable layer disappears with the container.
 Your lab databases, lake files, and Kafka logs must survive restarts — and
@@ -401,7 +401,7 @@ volume keeps old settings and passwords.
 
 ---
 
-### Topic 05 — [Environment variables and configuration for containers](05-environment-variables-and-configuration-for-containers.md)
+### Topic 05 — [Environment variables and configuration for containers](SC02-Service-Networking-Persistence-and-Configuration/05-environment-variables-and-configuration-for-containers.md)
 
 **Why here:** Every service image is configured through environment
 variables and files. Doing this carelessly leaks passwords into shell
@@ -456,7 +456,7 @@ wondering why nothing happens; reusing real passwords in labs.
 
 ## 8. Phase C — Operating Stacks (Intermediate)
 
-### Topic 06 — [Logs, exec, and troubleshooting containers](06-logs-exec-and-troubleshooting-containers.md)
+### Topic 06 — [Logs, exec, and troubleshooting containers](SC04-Troubleshooting-Resource-Budgets-and-Cleanup/06-logs-exec-and-troubleshooting-containers.md)
 
 **Why here:** Containers fail — they exit immediately, restart in loops,
 run out of memory, or cannot connect. A methodical approach turns hours of
@@ -513,7 +513,7 @@ instead of fixing the mounted source; ignoring warnings at start-up.
 
 ---
 
-### Topic 07 — [Using Docker Compose stacks](07-using-docker-compose-stacks.md)
+### Topic 07 — [Using Docker Compose stacks](SC03-Compose-Orchestration-and-Service-Readiness/07-using-docker-compose-stacks.md)
 
 **Why here:** Every later Stage 2 module ships a `docker-compose.yml` with
 several services. You must be able to operate those stacks confidently —
@@ -579,7 +579,7 @@ it; confusing the project `.env` file with container environment files.
 
 ## 9. Phase D — Keeping Your Machine Healthy (Intermediate → Advanced)
 
-### Topic 08 — [Resource limits and laptop capacity](08-resource-limits-and-laptop-capacity.md)
+### Topic 08 — [Resource limits and laptop capacity](SC04-Troubleshooting-Resource-Budgets-and-Cleanup/08-resource-limits-and-laptop-capacity.md)
 
 **Why here:** Later Stage 2 stacks (Kafka, Spark, Airflow, Flink, a
 catalog, monitoring) can exceed a laptop's memory. You need to measure,
@@ -632,7 +632,7 @@ background for days.
 
 ---
 
-### Topic 09 — [Cleanup, disk usage, and housekeeping](09-cleanup-disk-usage-and-housekeeping.md)
+### Topic 09 — [Cleanup, disk usage, and housekeeping](SC04-Troubleshooting-Resource-Budgets-and-Cleanup/09-cleanup-disk-usage-and-housekeeping.md)
 
 **Why here:** Images, stopped containers, volumes, build caches, and logs
 silently consume tens of gigabytes. Cleaning up carelessly deletes lab data;
@@ -685,7 +685,7 @@ unlimited container logs.
 
 ---
 
-### Topic 10 — [Docker Desktop, WSL2, and platform differences](10-docker-desktop-wsl2-and-platform-differences.md)
+### Topic 10 — [Docker Desktop, WSL2, and platform differences](SC01-Container-Fundamentals-and-Local-Platform-Setup/10-docker-desktop-wsl2-and-platform-differences.md)
 
 **Why last:** Everything so far works on every platform — but with
 differences in performance, networking, file permissions, memory limits,

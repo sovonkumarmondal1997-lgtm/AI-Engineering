@@ -5,107 +5,131 @@
 ├── 01-Data-Engineering-Foundations/
 │   ├── C01-Data Engineering and Operational Environment Foundations/
 │   │   ├── 00-Stage-Overview-and-Completion-Gates/
-│   │   │   ├── README.md
-│   │   │   ├── core-elective-and-revisit-depth-matrix.md
-│   │   │   ├── learning-sequence-and-prerequisites.md
-│   │   │   ├── legacy-path-and-cross-roadmap-handoff-map.md
-│   │   │   ├── sandbox-budget-and-cleanup-policy.md
-│   │   │   ├── stage-completion-and-evidence-rubric.md
-│   │   │   └── tool-version-and-source-register.md
+│   │   │   ├── SC01-Learning-Sequence-Prerequisites-and-Cross-Roadmap-Handoffs/
+│   │   │   │   ├── core-elective-and-revisit-depth-matrix.md
+│   │   │   │   ├── learning-sequence-and-prerequisites.md
+│   │   │   │   └── legacy-path-and-cross-roadmap-handoff-map.md
+│   │   │   ├── SC02-Lab-Safety-Source-Verification-and-Completion-Evidence/
+│   │   │   │   ├── sandbox-budget-and-cleanup-policy.md
+│   │   │   │   ├── stage-completion-and-evidence-rubric.md
+│   │   │   │   └── tool-version-and-source-register.md
+│   │   │   └── README.md
 │   │   ├── 01-Data-Engineering-Foundations-and-Pipeline-Thinking/
-│   │   │   ├── 01-what-data-engineers-build.md
-│   │   │   ├── 02-data-lifecycle-from-sources-to-consumers.md
-│   │   │   ├── 03-batch-micro-batch-and-streaming.md
-│   │   │   ├── 04-etl-elt-and-reverse-etl.md
-│   │   │   ├── 05-oltp-vs-olap-workloads.md
-│   │   │   ├── 06-warehouse-lake-and-lakehouse-architectures.md
-│   │   │   ├── 07-medallion-bronze-silver-gold-layers.md
-│   │   │   ├── 08-slas-freshness-latency-and-data-consumers.md
-│   │   │   ├── 09-source-to-consumer-requirements-data-contract-and-success-metrics.md
-│   │   │   ├── 10-data-engineering-vs-analytics-engineering-platform-engineering-and-ml-ai-data-engineering.md
+│   │   │   ├── SC01-Data-Engineering-Roles-Lifecycle-and-Boundaries/
+│   │   │   │   ├── 01-what-data-engineers-build.md
+│   │   │   │   ├── 02-data-lifecycle-from-sources-to-consumers.md
+│   │   │   │   └── 10-data-engineering-vs-analytics-engineering-platform-engineering-and-ml-ai-data-engineering.md
+│   │   │   ├── SC02-Processing-Modes-and-Integration-Patterns/
+│   │   │   │   ├── 03-batch-micro-batch-and-streaming.md
+│   │   │   │   └── 04-etl-elt-and-reverse-etl.md
+│   │   │   ├── SC03-Workload-Types-and-Analytical-Architectures/
+│   │   │   │   ├── 05-oltp-vs-olap-workloads.md
+│   │   │   │   ├── 06-warehouse-lake-and-lakehouse-architectures.md
+│   │   │   │   └── 07-medallion-bronze-silver-gold-layers.md
+│   │   │   ├── SC04-Consumer-Requirements-Contracts-and-Service-Metrics/
+│   │   │   │   ├── 08-slas-freshness-latency-and-data-consumers.md
+│   │   │   │   └── 09-source-to-consumer-requirements-data-contract-and-success-metrics.md
 │   │   │   ├── README.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Data-Engineering-Foundations-and-Pipeline-Thinking.md
 │   │   ├── 02-Docker-Essentials-for-Data-Labs/
-│   │   │   ├── 01-containers-images-and-registries-for-users.md
-│   │   │   ├── 02-running-databases-and-services-in-containers.md
-│   │   │   ├── 03-ports-networks-and-service-discovery.md
-│   │   │   ├── 04-volumes-bind-mounts-and-data-persistence.md
-│   │   │   ├── 05-environment-variables-and-configuration-for-containers.md
-│   │   │   ├── 06-logs-exec-and-troubleshooting-containers.md
-│   │   │   ├── 07-using-docker-compose-stacks.md
-│   │   │   ├── 08-resource-limits-and-laptop-capacity.md
-│   │   │   ├── 09-cleanup-disk-usage-and-housekeeping.md
-│   │   │   ├── 10-docker-desktop-wsl2-and-platform-differences.md
-│   │   │   ├── 11-compose-healthchecks-dependency-readiness-and-pinned-image-versions.md
-│   │   │   ├── 12-local-resource-budget-and-service-by-service-lab-profiles.md
+│   │   │   ├── SC01-Container-Fundamentals-and-Local-Platform-Setup/
+│   │   │   │   ├── 01-containers-images-and-registries-for-users.md
+│   │   │   │   ├── 02-running-databases-and-services-in-containers.md
+│   │   │   │   └── 10-docker-desktop-wsl2-and-platform-differences.md
+│   │   │   ├── SC02-Service-Networking-Persistence-and-Configuration/
+│   │   │   │   ├── 03-ports-networks-and-service-discovery.md
+│   │   │   │   ├── 04-volumes-bind-mounts-and-data-persistence.md
+│   │   │   │   └── 05-environment-variables-and-configuration-for-containers.md
+│   │   │   ├── SC03-Compose-Orchestration-and-Service-Readiness/
+│   │   │   │   ├── 07-using-docker-compose-stacks.md
+│   │   │   │   └── 11-compose-healthchecks-dependency-readiness-and-pinned-image-versions.md
+│   │   │   ├── SC04-Troubleshooting-Resource-Budgets-and-Cleanup/
+│   │   │   │   ├── 06-logs-exec-and-troubleshooting-containers.md
+│   │   │   │   ├── 08-resource-limits-and-laptop-capacity.md
+│   │   │   │   ├── 09-cleanup-disk-usage-and-housekeeping.md
+│   │   │   │   └── 12-local-resource-budget-and-service-by-service-lab-profiles.md
 │   │   │   ├── README.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Docker-Essentials-for-Data-Labs.md
 │   │   └── 03-Linux-and-Shell-for-Data-Servers/
-│   │       ├── 01-remote-servers-ssh-config-keys-and-jump-hosts.md
-│   │       ├── 02-ssh-tunnels-and-port-forwarding-for-data-tools.md
-│   │       ├── 03-tmux-and-long-running-sessions.md
-│   │       ├── 04-file-transfer-at-scale-scp-rsync-and-rclone.md
-│   │       ├── 05-systemd-services-timers-and-journalctl.md
-│   │       ├── 06-server-resource-monitoring-cpu-memory-disk-and-io.md
-│   │       ├── 07-disk-space-inodes-and-large-file-management.md
-│   │       ├── 08-command-line-data-tools-jq-csvkit-miller-and-duckdb-cli.md
-│   │       ├── 09-log-investigation-on-servers.md
-│   │       ├── 10-users-sudo-packages-and-server-hygiene.md
+│   │       ├── SC01-Secure-Remote-Access-Sessions-and-File-Transfers/
+│   │       │   ├── 01-remote-servers-ssh-config-keys-and-jump-hosts.md
+│   │       │   ├── 02-ssh-tunnels-and-port-forwarding-for-data-tools.md
+│   │       │   ├── 03-tmux-and-long-running-sessions.md
+│   │       │   └── 04-file-transfer-at-scale-scp-rsync-and-rclone.md
+│   │       ├── SC02-Service-Management-Logging-and-Server-Hygiene/
+│   │       │   ├── 05-systemd-services-timers-and-journalctl.md
+│   │       │   ├── 09-log-investigation-on-servers.md
+│   │       │   └── 10-users-sudo-packages-and-server-hygiene.md
+│   │       ├── SC03-Resource-Monitoring-Storage-and-Command-Line-Data-Tools/
+│   │       │   ├── 06-server-resource-monitoring-cpu-memory-disk-and-io.md
+│   │       │   ├── 07-disk-space-inodes-and-large-file-management.md
+│   │       │   └── 08-command-line-data-tools-jq-csvkit-miller-and-duckdb-cli.md
 │   │       ├── README.md
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Linux-and-Shell-for-Data-Servers.md
 │   ├── C02-SQL, Database Connectivity and Data Modelling/
 │   │   ├── 04-SQL-for-Data-Engineers/
-│   │   │   ├── 01-select-filter-sort-and-null-semantics.md
-│   │   │   ├── 02-joins-and-join-explosion.md
-│   │   │   ├── 03-aggregation-group-by-and-having.md
-│   │   │   ├── 04-subqueries-and-ctes.md
-│   │   │   ├── 05-window-functions-ranking-running-totals-and-lag-lead.md
-│   │   │   ├── 06-set-operations-and-deduplication-patterns.md
-│   │   │   ├── 07-ddl-constraints-and-column-data-types.md
-│   │   │   ├── 08-indexes-and-reading-explain-plans.md
-│   │   │   ├── 09-transactions-isolation-levels-and-locking.md
-│   │   │   ├── 10-merge-upsert-and-scd-implementation-in-sql.md
-│   │   │   ├── 11-insert-update-delete-and-safe-dml-transactions.md
-│   │   │   ├── 12-case-coalesce-cast-date-time-zone-and-three-valued-logic.md
-│   │   │   ├── 13-query-correctness-null-duplicates-and-grain-test-fixtures.md
-│   │   │   ├── 14-postgres-explain-analyze-buffer-metrics-and-index-selection.md
+│   │   │   ├── SC01-SQL-Query-Fundamentals-and-Expression-Semantics/
+│   │   │   │   ├── 01-select-filter-sort-and-null-semantics.md
+│   │   │   │   └── 12-case-coalesce-cast-date-time-zone-and-three-valued-logic.md
+│   │   │   ├── SC02-Joins-Aggregation-Analytical-Patterns-and-Query-Correctness/
+│   │   │   │   ├── 02-joins-and-join-explosion.md
+│   │   │   │   ├── 03-aggregation-group-by-and-having.md
+│   │   │   │   ├── 04-subqueries-and-ctes.md
+│   │   │   │   ├── 05-window-functions-ranking-running-totals-and-lag-lead.md
+│   │   │   │   ├── 06-set-operations-and-deduplication-patterns.md
+│   │   │   │   └── 13-query-correctness-null-duplicates-and-grain-test-fixtures.md
+│   │   │   ├── SC03-Schema-Constraints-and-Transactional-Data-Modification/
+│   │   │   │   ├── 07-ddl-constraints-and-column-data-types.md
+│   │   │   │   ├── 09-transactions-isolation-levels-and-locking.md
+│   │   │   │   ├── 10-merge-upsert-and-scd-implementation-in-sql.md
+│   │   │   │   └── 11-insert-update-delete-and-safe-dml-transactions.md
+│   │   │   ├── SC04-Indexes-Execution-Plans-and-Performance-Diagnostics/
+│   │   │   │   ├── 08-indexes-and-reading-explain-plans.md
+│   │   │   │   └── 14-postgres-explain-analyze-buffer-metrics-and-index-selection.md
 │   │   │   ├── README.md
 │   │   │   ├── interview-practice.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-SQL-for-Data-Engineers.md
 │   │   ├── 05-Python-Database-Connectivity/
-│   │   │   ├── 01-db-api-pep-249-connections-and-cursors.md
-│   │   │   ├── 02-postgresql-from-python-with-psycopg.md
-│   │   │   ├── 03-parameterized-queries-and-sql-injection.md
-│   │   │   ├── 04-transaction-control-from-python.md
-│   │   │   ├── 05-connection-pooling.md
-│   │   │   ├── 06-sqlalchemy-core-engine-and-metadata.md
-│   │   │   ├── 07-sqlalchemy-orm-when-to-use-and-avoid.md
-│   │   │   ├── 08-schema-migrations-with-alembic.md
-│   │   │   ├── 09-bulk-loading-with-copy-and-executemany.md
-│   │   │   ├── 10-server-side-cursors-and-streaming-large-results.md
+│   │   │   ├── SC01-Database-API-Connections-and-Secure-Queries/
+│   │   │   │   ├── 01-db-api-pep-249-connections-and-cursors.md
+│   │   │   │   ├── 02-postgresql-from-python-with-psycopg.md
+│   │   │   │   └── 03-parameterized-queries-and-sql-injection.md
+│   │   │   ├── SC02-Transactions-Connection-Pools-and-Lifecycle/
+│   │   │   │   ├── 04-transaction-control-from-python.md
+│   │   │   │   └── 05-connection-pooling.md
+│   │   │   ├── SC03-SQLAlchemy-Abstractions-and-Schema-Migrations/
+│   │   │   │   ├── 06-sqlalchemy-core-engine-and-metadata.md
+│   │   │   │   ├── 07-sqlalchemy-orm-when-to-use-and-avoid.md
+│   │   │   │   └── 08-schema-migrations-with-alembic.md
+│   │   │   ├── SC04-Bulk-Loading-and-Streaming-Results/
+│   │   │   │   ├── 09-bulk-loading-with-copy-and-executemany.md
+│   │   │   │   └── 10-server-side-cursors-and-streaming-large-results.md
 │   │   │   ├── README.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Python-Database-Connectivity.md
 │   │   └── 06-Data-Modelling-for-Analytics/
-│   │       ├── 01-normalization-and-denormalization.md
-│   │       ├── 02-dimensional-modelling-facts-and-dimensions.md
-│   │       ├── 03-star-and-snowflake-schemas.md
-│   │       ├── 04-grain-natural-keys-and-surrogate-keys.md
-│   │       ├── 05-slowly-changing-dimension-types.md
-│   │       ├── 06-data-vault-hubs-links-and-satellites.md
-│   │       ├── 07-one-big-table-and-wide-denormalized-models.md
-│   │       ├── 08-modelling-event-and-clickstream-data.md
-│   │       ├── 09-fact-table-types-conformed-dimensions-and-late-arriving-dimensions.md
-│   │       ├── 10-data-mapping-data-dictionary-and-schema-review.md
+│   │       ├── SC01-Relational-and-Dimensional-Modelling-Fundamentals/
+│   │       │   ├── 01-normalization-and-denormalization.md
+│   │       │   ├── 02-dimensional-modelling-facts-and-dimensions.md
+│   │       │   ├── 03-star-and-snowflake-schemas.md
+│   │       │   └── 04-grain-natural-keys-and-surrogate-keys.md
+│   │       ├── SC02-Fact-Dimension-Lifecycle-and-Historical-Changes/
+│   │       │   ├── 05-slowly-changing-dimension-types.md
+│   │       │   └── 09-fact-table-types-conformed-dimensions-and-late-arriving-dimensions.md
+│   │       ├── SC03-Alternative-Models-Event-Data-and-Schema-Review/
+│   │       │   ├── 06-data-vault-hubs-links-and-satellites.md
+│   │       │   ├── 07-one-big-table-and-wide-denormalized-models.md
+│   │       │   ├── 08-modelling-event-and-clickstream-data.md
+│   │       │   └── 10-data-mapping-data-dictionary-and-schema-review.md
 │   │       ├── README.md
 │   │       ├── interview-practice.md
 │   │       ├── practice-lab-and-acceptance-evidence.md
@@ -113,61 +137,75 @@
 │   │       └── roadmap-Data-Modelling-for-Analytics.md
 │   ├── C03-Data Processing, Storage Formats and Analytical Engines/
 │   │   ├── 07-Numerical-Computing-with-NumPy/
-│   │   │   ├── 01-ndarray-dtypes-and-memory-layout.md
-│   │   │   ├── 02-vectorization-and-broadcasting.md
-│   │   │   ├── 03-indexing-boolean-masks-and-fancy-indexing.md
-│   │   │   ├── 04-aggregations-and-axis-semantics.md
-│   │   │   ├── 05-nan-missing-values-and-sentinels.md
-│   │   │   ├── 06-views-copies-and-memory-efficiency.md
+│   │   │   ├── SC01-Array-Representation-Indexing-and-Memory-Semantics/
+│   │   │   │   ├── 01-ndarray-dtypes-and-memory-layout.md
+│   │   │   │   ├── 03-indexing-boolean-masks-and-fancy-indexing.md
+│   │   │   │   └── 06-views-copies-and-memory-efficiency.md
+│   │   │   ├── SC02-Vectorized-Computation-Broadcasting-and-Axis-Reductions/
+│   │   │   │   ├── 02-vectorization-and-broadcasting.md
+│   │   │   │   ├── 04-aggregations-and-axis-semantics.md
+│   │   │   │   └── 05-nan-missing-values-and-sentinels.md
 │   │   │   ├── README.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Numerical-Computing-with-NumPy.md
 │   │   ├── 08-DataFrames-with-pandas/
-│   │   │   ├── 01-series-dataframe-and-index.md
-│   │   │   ├── 02-reading-and-writing-data-sources.md
-│   │   │   ├── 03-selection-with-loc-iloc-and-query.md
-│   │   │   ├── 04-dtypes-nullable-types-and-categoricals.md
-│   │   │   ├── 05-cleaning-missing-duplicates-and-outliers.md
-│   │   │   ├── 06-groupby-aggregate-transform-and-apply.md
-│   │   │   ├── 07-merge-join-concat-and-join-cardinality.md
-│   │   │   ├── 08-reshaping-pivot-melt-stack-and-unstack.md
-│   │   │   ├── 09-time-series-resampling-and-rolling-windows.md
-│   │   │   ├── 10-string-and-datetime-accessors.md
-│   │   │   ├── 11-method-chaining-and-pipe.md
-│   │   │   ├── 12-copy-on-write-and-chained-assignment-pitfalls.md
-│   │   │   ├── 13-chunked-processing-and-memory-reduction.md
+│   │   │   ├── SC01-DataFrame-Foundations-IO-Indexing-and-Types/
+│   │   │   │   ├── 01-series-dataframe-and-index.md
+│   │   │   │   ├── 02-reading-and-writing-data-sources.md
+│   │   │   │   ├── 03-selection-with-loc-iloc-and-query.md
+│   │   │   │   └── 04-dtypes-nullable-types-and-categoricals.md
+│   │   │   ├── SC02-Data-Cleaning-and-Text-Datetime-Operations/
+│   │   │   │   ├── 05-cleaning-missing-duplicates-and-outliers.md
+│   │   │   │   └── 10-string-and-datetime-accessors.md
+│   │   │   ├── SC03-Grouping-Joins-and-Reshaping/
+│   │   │   │   ├── 06-groupby-aggregate-transform-and-apply.md
+│   │   │   │   ├── 07-merge-join-concat-and-join-cardinality.md
+│   │   │   │   └── 08-reshaping-pivot-melt-stack-and-unstack.md
+│   │   │   ├── SC04-Time-Series-and-Method-Chaining/
+│   │   │   │   ├── 09-time-series-resampling-and-rolling-windows.md
+│   │   │   │   └── 11-method-chaining-and-pipe.md
+│   │   │   ├── SC05-Copy-Semantics-and-Memory-Efficient-Processing/
+│   │   │   │   ├── 12-copy-on-write-and-chained-assignment-pitfalls.md
+│   │   │   │   └── 13-chunked-processing-and-memory-reduction.md
 │   │   │   ├── README.md
 │   │   │   ├── interview-practice.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-DataFrames-with-pandas.md
 │   │   ├── 09-Data-Formats-Compression-and-File-Layout/
-│   │   │   ├── 01-row-oriented-vs-columnar-storage.md
-│   │   │   ├── 02-parquet-internals-row-groups-pages-and-statistics.md
-│   │   │   ├── 03-reading-and-writing-parquet-with-pyarrow.md
-│   │   │   ├── 04-avro-files-and-row-oriented-formats.md
-│   │   │   ├── 05-orc-and-format-selection-tradeoffs.md
-│   │   │   ├── 06-nested-semi-structured-data-flatten-and-explode.md
-│   │   │   ├── 07-compression-codecs-snappy-gzip-zstd-lz4.md
-│   │   │   ├── 08-partitioning-and-hive-style-directory-layouts.md
-│   │   │   ├── 09-small-files-problem-and-target-file-sizing.md
-│   │   │   ├── 10-excel-xml-and-fixed-width-legacy-formats.md
-│   │   │   ├── 11-jsonl-schema-inference-corrupt-files-and-format-validation.md
-│   │   │   ├── 12-partition-pruning-statistics-and-parquet-schema-compatibility.md
+│   │   │   ├── SC01-Storage-Models-and-File-Format-Selection/
+│   │   │   │   ├── 01-row-oriented-vs-columnar-storage.md
+│   │   │   │   ├── 04-avro-files-and-row-oriented-formats.md
+│   │   │   │   ├── 05-orc-and-format-selection-tradeoffs.md
+│   │   │   │   └── 10-excel-xml-and-fixed-width-legacy-formats.md
+│   │   │   ├── SC02-Parquet-Internals-and-Columnar-IO/
+│   │   │   │   ├── 02-parquet-internals-row-groups-pages-and-statistics.md
+│   │   │   │   └── 03-reading-and-writing-parquet-with-pyarrow.md
+│   │   │   ├── SC03-Nested-Data-Schema-Inference-and-Format-Validation/
+│   │   │   │   ├── 06-nested-semi-structured-data-flatten-and-explode.md
+│   │   │   │   └── 11-jsonl-schema-inference-corrupt-files-and-format-validation.md
+│   │   │   ├── SC04-Compression-Partitioning-File-Sizing-and-Pruning/
+│   │   │   │   ├── 07-compression-codecs-snappy-gzip-zstd-lz4.md
+│   │   │   │   ├── 08-partitioning-and-hive-style-directory-layouts.md
+│   │   │   │   ├── 09-small-files-problem-and-target-file-sizing.md
+│   │   │   │   └── 12-partition-pruning-statistics-and-parquet-schema-compatibility.md
 │   │   │   ├── README.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Data-Formats-Compression-and-File-Layout.md
 │   │   └── 10-Columnar-Engines-Arrow-Polars-and-DuckDB/
-│   │       ├── 01-apache-arrow-columnar-memory-model.md
-│   │       ├── 02-polars-expressions-and-contexts.md
-│   │       ├── 03-polars-lazy-api-and-query-optimization.md
-│   │       ├── 04-polars-streaming-for-larger-than-memory-data.md
-│   │       ├── 05-duckdb-in-process-analytics.md
-│   │       ├── 06-querying-files-and-object-storage-with-duckdb.md
-│   │       ├── 07-zero-copy-interop-between-pandas-polars-duckdb-and-arrow.md
-│   │       ├── 08-choosing-a-dataframe-engine.md
+│   │       ├── SC01-Columnar-Memory-and-Interoperability/
+│   │       │   ├── 01-apache-arrow-columnar-memory-model.md
+│   │       │   └── 07-zero-copy-interop-between-pandas-polars-duckdb-and-arrow.md
+│   │       ├── SC02-Polars-Expressions-Lazy-Execution-and-Streaming/
+│   │       │   ├── 02-polars-expressions-and-contexts.md
+│   │       │   ├── 03-polars-lazy-api-and-query-optimization.md
+│   │       │   └── 04-polars-streaming-for-larger-than-memory-data.md
+│   │       ├── SC03-DuckDB-Analytics-External-Data-Access-and-Engine-Selection/
+│   │       │   ├── 05-duckdb-in-process-analytics.md
+│   │       │   ├── 06-querying-files-and-object-storage-with-duckdb.md
+│   │       │   └── 08-choosing-a-dataframe-engine.md
 │   │       ├── 09-mini-project.md
 │   │       ├── README.md
 │   │       ├── practice-lab-and-acceptance-evidence.md
@@ -175,49 +213,58 @@
 │   │       └── roadmap-Columnar-Engines-Arrow-Polars-and-DuckDB.md
 │   ├── C04-Data Ingestion, Transformation and Pipeline Engineering/
 │   │   ├── 11-Data-Ingestion-and-Extraction-Patterns/
-│   │   │   ├── 01-http-fundamentals-for-data-extraction.md
-│   │   │   ├── 02-httpx-and-requests-sessions-and-timeouts.md
-│   │   │   ├── 03-api-authentication-keys-oauth2-and-token-refresh.md
-│   │   │   ├── 04-pagination-offset-cursor-and-keyset.md
-│   │   │   ├── 05-rate-limits-http-429-and-retry-after.md
-│   │   │   ├── 06-full-vs-incremental-extraction-and-watermarks.md
-│   │   │   ├── 07-change-data-capture-concepts.md
-│   │   │   ├── 08-webhooks-and-push-based-ingestion.md
-│   │   │   ├── 09-html-parsing-and-responsible-scraping.md
-│   │   │   ├── 10-sftp-and-file-drop-ingestion.md
-│   │   │   ├── 11-ingestion-frameworks-dlt-and-managed-connectors.md
-│   │   │   ├── 12-source-to-target-reconciliation-and-extraction-checkpoint-contract.md
-│   │   │   ├── 13-api-pagination-consistency-and-safe-retry-with-idempotency.md
+│   │   │   ├── SC01-HTTP-Clients-Authentication-and-API-Reliability/
+│   │   │   │   ├── 01-http-fundamentals-for-data-extraction.md
+│   │   │   │   ├── 02-httpx-and-requests-sessions-and-timeouts.md
+│   │   │   │   ├── 03-api-authentication-keys-oauth2-and-token-refresh.md
+│   │   │   │   ├── 04-pagination-offset-cursor-and-keyset.md
+│   │   │   │   ├── 05-rate-limits-http-429-and-retry-after.md
+│   │   │   │   └── 13-api-pagination-consistency-and-safe-retry-with-idempotency.md
+│   │   │   ├── SC02-Incremental-Extraction-CDC-and-Checkpoint-Reconciliation/
+│   │   │   │   ├── 06-full-vs-incremental-extraction-and-watermarks.md
+│   │   │   │   ├── 07-change-data-capture-concepts.md
+│   │   │   │   └── 12-source-to-target-reconciliation-and-extraction-checkpoint-contract.md
+│   │   │   ├── SC03-Push-File-Web-and-Framework-Based-Ingestion/
+│   │   │   │   ├── 08-webhooks-and-push-based-ingestion.md
+│   │   │   │   ├── 09-html-parsing-and-responsible-scraping.md
+│   │   │   │   ├── 10-sftp-and-file-drop-ingestion.md
+│   │   │   │   └── 11-ingestion-frameworks-dlt-and-managed-connectors.md
 │   │   │   ├── README.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Data-Ingestion-and-Extraction-Patterns.md
 │   │   ├── 12-Concurrency-and-Parallelism-in-Practice/
-│   │   │   ├── 01-threading-and-threadpoolexecutor.md
-│   │   │   ├── 02-multiprocessing-and-processpoolexecutor.md
-│   │   │   ├── 03-asyncio-event-loop-coroutines-and-tasks.md
-│   │   │   ├── 04-taskgroups-cancellation-and-timeouts.md
-│   │   │   ├── 05-async-http-extraction-with-httpx.md
-│   │   │   ├── 06-semaphores-and-bounded-concurrency.md
-│   │   │   ├── 07-queues-and-producer-consumer-pipelines.md
-│   │   │   ├── 08-race-conditions-locks-and-thread-safety.md
-│   │   │   ├── 09-gil-free-threaded-python-and-choosing-a-model.md
+│   │   │   ├── SC01-Thread-Process-and-Runtime-Concurrency-Models/
+│   │   │   │   ├── 01-threading-and-threadpoolexecutor.md
+│   │   │   │   ├── 02-multiprocessing-and-processpoolexecutor.md
+│   │   │   │   └── 09-gil-free-threaded-python-and-choosing-a-model.md
+│   │   │   ├── SC02-Async-Execution-Cancellation-and-HTTP-Extraction/
+│   │   │   │   ├── 03-asyncio-event-loop-coroutines-and-tasks.md
+│   │   │   │   ├── 04-taskgroups-cancellation-and-timeouts.md
+│   │   │   │   └── 05-async-http-extraction-with-httpx.md
+│   │   │   ├── SC03-Bounded-Concurrency-Queues-and-Thread-Safety/
+│   │   │   │   ├── 06-semaphores-and-bounded-concurrency.md
+│   │   │   │   ├── 07-queues-and-producer-consumer-pipelines.md
+│   │   │   │   └── 08-race-conditions-locks-and-thread-safety.md
 │   │   │   ├── README.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Concurrency-and-Parallelism-in-Practice.md
 │   │   └── 15-Transformation-Patterns-and-Pipeline-Design/
-│   │       ├── 01-structuring-extract-transform-load-code.md
-│   │       ├── 02-deduplication-and-merge-based-loads.md
-│   │       ├── 03-incremental-processing-and-backfills.md
-│   │       ├── 04-late-arriving-data-and-reprocessing-windows.md
-│   │       ├── 05-hashing-for-surrogate-keys-and-change-detection.md
-│   │       ├── 06-lookups-enrichment-and-reference-data.md
-│   │       ├── 07-metadata-and-config-driven-pipelines.md
-│   │       ├── 08-checkpoints-pipeline-state-and-resumability.md
-│   │       ├── 09-dbt-fundamentals-models-tests-and-python-models.md
-│   │       ├── 10-atomic-publish-and-transactional-load-boundaries.md
-│   │       ├── 11-incremental-rebuild-equivalence-and-deletion-handling.md
+│   │       ├── SC01-ETL-Code-Structure-Enrichment-Configuration-and-dbt/
+│   │       │   ├── 01-structuring-extract-transform-load-code.md
+│   │       │   ├── 06-lookups-enrichment-and-reference-data.md
+│   │       │   ├── 07-metadata-and-config-driven-pipelines.md
+│   │       │   └── 09-dbt-fundamentals-models-tests-and-python-models.md
+│   │       ├── SC02-Deduplication-Change-Detection-and-Transactional-Loads/
+│   │       │   ├── 02-deduplication-and-merge-based-loads.md
+│   │       │   ├── 05-hashing-for-surrogate-keys-and-change-detection.md
+│   │       │   └── 10-atomic-publish-and-transactional-load-boundaries.md
+│   │       ├── SC03-Incremental-Processing-Backfills-and-Recovery/
+│   │       │   ├── 03-incremental-processing-and-backfills.md
+│   │       │   ├── 04-late-arriving-data-and-reprocessing-windows.md
+│   │       │   ├── 08-checkpoints-pipeline-state-and-resumability.md
+│   │       │   └── 11-incremental-rebuild-equivalence-and-deletion-handling.md
 │   │       ├── README.md
 │   │       ├── interview-practice.md
 │   │       ├── practice-lab-and-acceptance-evidence.md
@@ -225,44 +272,54 @@
 │   │       └── roadmap-Transformation-Patterns-and-Pipeline-Design.md
 │   ├── C05-Data Quality, Contracts and Pipeline Testing/
 │   │   ├── 13-Data-Validation-Contracts-and-Quality/
-│   │   │   ├── 01-data-quality-dimensions.md
-│   │   │   ├── 02-pydantic-models-validators-and-serialization.md
-│   │   │   ├── 03-dataframe-schema-validation-with-pandera.md
-│   │   │   ├── 04-declarative-checks-with-great-expectations-and-soda.md
-│   │   │   ├── 05-data-contracts-and-producer-ownership.md
-│   │   │   ├── 06-schema-evolution-and-compatibility-rules.md
-│   │   │   ├── 07-quarantine-dead-letter-and-bad-record-handling.md
-│   │   │   ├── 08-volume-freshness-and-distribution-anomaly-checks.md
-│   │   │   ├── 09-reconciliation-and-row-count-audits.md
-│   │   │   ├── 10-contract-versioning-breaking-change-ci-and-consumer-approval.md
-│   │   │   ├── 11-quality-rule-severity-ownership-and-quarantine-release.md
+│   │   │   ├── SC01-Quality-Dimensions-and-Validation-Frameworks/
+│   │   │   │   ├── 01-data-quality-dimensions.md
+│   │   │   │   ├── 02-pydantic-models-validators-and-serialization.md
+│   │   │   │   ├── 03-dataframe-schema-validation-with-pandera.md
+│   │   │   │   └── 04-declarative-checks-with-great-expectations-and-soda.md
+│   │   │   ├── SC02-Data-Contracts-Schema-Evolution-and-Change-Governance/
+│   │   │   │   ├── 05-data-contracts-and-producer-ownership.md
+│   │   │   │   ├── 06-schema-evolution-and-compatibility-rules.md
+│   │   │   │   └── 10-contract-versioning-breaking-change-ci-and-consumer-approval.md
+│   │   │   ├── SC03-Bad-Record-Handling-Quality-Severity-and-Release/
+│   │   │   │   ├── 07-quarantine-dead-letter-and-bad-record-handling.md
+│   │   │   │   └── 11-quality-rule-severity-ownership-and-quarantine-release.md
+│   │   │   ├── SC04-Anomaly-Detection-Reconciliation-and-Audits/
+│   │   │   │   ├── 08-volume-freshness-and-distribution-anomaly-checks.md
+│   │   │   │   └── 09-reconciliation-and-row-count-audits.md
 │   │   │   ├── README.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Data-Validation-Contracts-and-Quality.md
 │   │   └── 14-Testing-Data-Pipelines/
-│   │       ├── 01-testing-transformations-with-fixture-dataframes.md
-│   │       ├── 02-dataframe-equality-and-tolerance-assertions.md
-│   │       ├── 03-integration-tests-with-testcontainers.md
-│   │       ├── 04-property-based-testing-with-hypothesis.md
-│   │       ├── 05-synthetic-and-sampled-test-data.md
-│   │       ├── 06-schema-and-contract-regression-tests.md
-│   │       ├── 07-end-to-end-pipeline-smoke-tests.md
+│   │       ├── SC01-Transformation-Tests-Fixtures-and-DataFrame-Assertions/
+│   │       │   ├── 01-testing-transformations-with-fixture-dataframes.md
+│   │       │   └── 02-dataframe-equality-and-tolerance-assertions.md
+│   │       ├── SC02-Property-Based-Testing-and-Test-Data-Design/
+│   │       │   ├── 04-property-based-testing-with-hypothesis.md
+│   │       │   └── 05-synthetic-and-sampled-test-data.md
+│   │       ├── SC03-Integration-Contract-and-End-to-End-Regression-Tests/
+│   │       │   ├── 03-integration-tests-with-testcontainers.md
+│   │       │   ├── 06-schema-and-contract-regression-tests.md
+│   │       │   └── 07-end-to-end-pipeline-smoke-tests.md
 │   │       ├── README.md
 │   │       ├── practice-lab-and-acceptance-evidence.md
 │   │       ├── practice-questions.md
 │   │       └── roadmap-Testing-Data-Pipelines.md
 │   ├── C06-Analytics Engineering Foundations and Integrated Assessment/
 │   │   ├── 16-Analytics-Foundations-for-Data-Engineers/
-│   │   │   ├── 01-descriptive-statistics-and-distributions-at-scale.md
-│   │   │   ├── 02-sampling-and-approximate-algorithms-hyperloglog-and-sketches.md
-│   │   │   ├── 03-hypothesis-testing-and-confidence-intervals.md
-│   │   │   ├── 04-ab-testing-and-experiment-data-pipelines.md
-│   │   │   ├── 05-cohort-funnel-and-retention-analysis.md
-│   │   │   ├── 06-time-series-analysis-and-forecasting-basics.md
-│   │   │   ├── 07-bi-tools-and-dashboard-design-metabase-superset-tableau.md
-│   │   │   ├── 08-data-visualization-with-matplotlib-plotly-and-altair.md
-│   │   │   ├── 09-data-storytelling-and-stakeholder-communication.md
+│   │   │   ├── SC01-Statistics-Sampling-and-Approximate-Algorithms/
+│   │   │   │   ├── 01-descriptive-statistics-and-distributions-at-scale.md
+│   │   │   │   ├── 02-sampling-and-approximate-algorithms-hyperloglog-and-sketches.md
+│   │   │   │   └── 03-hypothesis-testing-and-confidence-intervals.md
+│   │   │   ├── SC02-Experimentation-Behavioral-and-Time-Series-Analytics/
+│   │   │   │   ├── 04-ab-testing-and-experiment-data-pipelines.md
+│   │   │   │   ├── 05-cohort-funnel-and-retention-analysis.md
+│   │   │   │   └── 06-time-series-analysis-and-forecasting-basics.md
+│   │   │   ├── SC03-BI-Visualization-and-Stakeholder-Communication/
+│   │   │   │   ├── 07-bi-tools-and-dashboard-design-metabase-superset-tableau.md
+│   │   │   │   ├── 08-data-visualization-with-matplotlib-plotly-and-altair.md
+│   │   │   │   └── 09-data-storytelling-and-stakeholder-communication.md
 │   │   │   ├── README.md
 │   │   │   ├── practice-lab-and-acceptance-evidence.md
 │   │   │   ├── practice-questions.md
@@ -1341,7 +1398,6 @@
 │   │       ├── runbook-and-recovery-drill.md
 │   │       └── security-privacy-and-cost-review.md
 │   └── README.md
-├── Data_Engineering_&_Architecture.md
 ├── README.md
 ├── cross-roadmap-prerequisite-and-role-matrix.md
 ├── curriculum-change-and-legacy-path-register.md

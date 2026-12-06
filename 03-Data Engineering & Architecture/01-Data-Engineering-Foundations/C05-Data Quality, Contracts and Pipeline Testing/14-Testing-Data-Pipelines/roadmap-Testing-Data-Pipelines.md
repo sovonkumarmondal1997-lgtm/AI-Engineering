@@ -196,7 +196,7 @@ tests/
 
 ## 6. Phase A — Unit-Level Data Tests (Basics → Intermediate)
 
-### Topic 01 — [Testing transformations with fixture DataFrames](01-testing-transformations-with-fixture-dataframes.md)
+### Topic 01 — [Testing transformations with fixture DataFrames](SC01-Transformation-Tests-Fixtures-and-DataFrame-Assertions/01-testing-transformations-with-fixture-dataframes.md)
 
 **Why it comes first:** Most business logic in data pipelines lives in
 transformations. Tested with tiny, readable DataFrames, it can be checked
@@ -255,7 +255,7 @@ tests that pass only on the author's time zone.
 
 ---
 
-### Topic 02 — [DataFrame equality and tolerance assertions](02-dataframe-equality-and-tolerance-assertions.md)
+### Topic 02 — [DataFrame equality and tolerance assertions](SC01-Transformation-Tests-Fixtures-and-DataFrame-Assertions/02-dataframe-equality-and-tolerance-assertions.md)
 
 **Why here:** A test is only as good as its comparison. DataFrame equality
 is full of traps: row order, column order, dtypes, NaN vs null, float
@@ -318,7 +318,7 @@ accepting snapshot updates without reading them.
 
 ## 7. Phase B — Tests Against Real Services (Intermediate)
 
-### Topic 03 — [Integration tests with Testcontainers](03-integration-tests-with-testcontainers.md)
+### Topic 03 — [Integration tests with Testcontainers](SC03-Integration-Contract-and-End-to-End-Regression-Tests/03-integration-tests-with-testcontainers.md)
 
 **Why here:** Mocks prove your code calls a database; they do not prove
 the SQL works, the `COPY` format is right, or the Kafka consumer commits
@@ -383,7 +383,7 @@ instead of readiness checks.
 
 ## 8. Phase C — Better Test Inputs (Intermediate → Advanced)
 
-### Topic 04 — [Property-based testing with Hypothesis](04-property-based-testing-with-hypothesis.md)
+### Topic 04 — [Property-based testing with Hypothesis](SC02-Property-Based-Testing-and-Test-Data-Design/04-property-based-testing-with-hypothesis.md)
 
 **Why here:** Example tests check the cases you thought of. Property-based
 tests generate hundreds of inputs you did not think of and check
@@ -444,7 +444,7 @@ ignoring a shrunk failure because "real data never looks like that".
 
 ---
 
-### Topic 05 — [Synthetic and sampled test data](05-synthetic-and-sampled-test-data.md)
+### Topic 05 — [Synthetic and sampled test data](SC02-Property-Based-Testing-and-Test-Data-Design/05-synthetic-and-sampled-test-data.md)
 
 **Why here:** Unit fixtures are tiny; integration, end-to-end, and
 performance tests need **realistic** data — but real production data
@@ -506,7 +506,7 @@ and CI logs.
 
 ## 9. Phase D — System-Level Protection (Advanced)
 
-### Topic 06 — [Schema and contract regression tests](06-schema-and-contract-regression-tests.md)
+### Topic 06 — [Schema and contract regression tests](SC03-Integration-Contract-and-End-to-End-Regression-Tests/06-schema-and-contract-regression-tests.md)
 
 **Why here:** The most expensive data bugs are changes that are valid for
 the producer but break someone downstream: a renamed column, a changed
@@ -566,7 +566,7 @@ regression tests with no owner.
 
 ---
 
-### Topic 07 — [End-to-end pipeline smoke tests](07-end-to-end-pipeline-smoke-tests.md)
+### Topic 07 — [End-to-end pipeline smoke tests](SC03-Integration-Contract-and-End-to-End-Regression-Tests/07-end-to-end-pipeline-smoke-tests.md)
 
 **Why last:** Every component can pass its tests while the whole pipeline
 still fails — a wrong configuration, a missing permission, a DAG wired to

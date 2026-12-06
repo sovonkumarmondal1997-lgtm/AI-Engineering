@@ -193,7 +193,7 @@ pandas_lab/
 
 ## 6. Phase A — Core Objects and I/O (Basics)
 
-### Topic 01 — [Series, DataFrame, and Index](01-series-dataframe-and-index.md)
+### Topic 01 — [Series, DataFrame, and Index](SC01-DataFrame-Foundations-IO-Indexing-and-Types/01-series-dataframe-and-index.md)
 
 **Why it comes first:** Every pandas behaviour that surprises people —
 misaligned arithmetic, unexpected NaN, duplicate labels, slow lookups —
@@ -244,7 +244,7 @@ index into output files.
 
 ---
 
-### Topic 02 — [Reading and writing data sources](02-reading-and-writing-data-sources.md)
+### Topic 02 — [Reading and writing data sources](SC01-DataFrame-Foundations-IO-Indexing-and-Types/02-reading-and-writing-data-sources.md)
 
 **Why here:** Every pipeline starts with a read and ends with a write. Most
 data-type bugs are born at read time.
@@ -307,7 +307,7 @@ silently; leaving half-written output files after a crash.
 
 ## 7. Phase B — Selecting and Typing Data (Basics → Intermediate)
 
-### Topic 03 — [Selection with loc, iloc, and query](03-selection-with-loc-iloc-and-query.md)
+### Topic 03 — [Selection with loc, iloc, and query](SC01-DataFrame-Foundations-IO-Indexing-and-Types/03-selection-with-loc-iloc-and-query.md)
 
 **Why here:** Every transformation starts by selecting the right rows and
 columns. Getting selection precise prevents most assignment bugs later.
@@ -361,7 +361,7 @@ parentheses around conditions; `iloc` with labels; assuming the index is
 
 ---
 
-### Topic 04 — [dtypes, nullable types, and categoricals](04-dtypes-nullable-types-and-categoricals.md)
+### Topic 04 — [dtypes, nullable types, and categoricals](SC01-DataFrame-Foundations-IO-Indexing-and-Types/04-dtypes-nullable-types-and-categoricals.md)
 
 **Why here:** Once you can select data, you must make sure every column has
 the **right type**. Wrong types cause wrong joins, wrong sorts, wrong sums,
@@ -421,7 +421,7 @@ what was coerced; naive timestamps mixed with aware ones.
 
 ## 8. Phase C — Cleaning and Transforming (Intermediate)
 
-### Topic 05 — [Cleaning: missing values, duplicates, and outliers](05-cleaning-missing-duplicates-and-outliers.md)
+### Topic 05 — [Cleaning: missing values, duplicates, and outliers](SC02-Data-Cleaning-and-Text-Datetime-Operations/05-cleaning-missing-duplicates-and-outliers.md)
 
 **Why here:** With correct selection and types, you can clean data the way
 the silver layer requires — deliberately and traceably.
@@ -476,7 +476,7 @@ business key; forgetting to sort before `keep="last"`; filling with 0 where
 
 ---
 
-### Topic 06 — [groupby: aggregate, transform, and apply](06-groupby-aggregate-transform-and-apply.md)
+### Topic 06 — [groupby: aggregate, transform, and apply](SC03-Grouping-Joins-and-Reshaping/06-groupby-aggregate-transform-and-apply.md)
 
 **Why here:** Most gold tables are aggregations. `groupby` is the pandas
 equivalent of SQL `GROUP BY` plus window functions.
@@ -530,7 +530,7 @@ producing `MultiIndex` columns nobody can read.
 
 ---
 
-### Topic 07 — [merge, join, concat, and join cardinality](07-merge-join-concat-and-join-cardinality.md)
+### Topic 07 — [merge, join, concat, and join cardinality](SC03-Grouping-Joins-and-Reshaping/07-merge-join-concat-and-join-cardinality.md)
 
 **Why here:** Joins are the most dangerous operation in data engineering. A
 wrong join silently duplicates revenue or drops customers.
@@ -588,7 +588,7 @@ tables; `outer` joins that hide data problems.
 
 ---
 
-### Topic 08 — [Reshaping: pivot, melt, stack, and unstack](08-reshaping-pivot-melt-stack-and-unstack.md)
+### Topic 08 — [Reshaping: pivot, melt, stack, and unstack](SC03-Grouping-Joins-and-Reshaping/08-reshaping-pivot-melt-stack-and-unstack.md)
 
 **Why here:** Sources and consumers disagree about shape. APIs and
 spreadsheets deliver wide data; pipelines want long (tidy) data; reports
@@ -641,7 +641,7 @@ columns in output files.
 
 ## 9. Phase D — Time and Text (Intermediate → Advanced)
 
-### Topic 09 — [Time series: resampling and rolling windows](09-time-series-resampling-and-rolling-windows.md)
+### Topic 09 — [Time series: resampling and rolling windows](SC04-Time-Series-and-Method-Chaining/09-time-series-resampling-and-rolling-windows.md)
 
 **Why here:** Almost every dataset a data engineer handles is time-stamped:
 events, orders, logs, metrics, sensor readings.
@@ -695,7 +695,7 @@ local time without saying which zone.
 
 ---
 
-### Topic 10 — [String and datetime accessors](10-string-and-datetime-accessors.md)
+### Topic 10 — [String and datetime accessors](SC02-Data-Cleaning-and-Text-Datetime-Operations/10-string-and-datetime-accessors.md)
 
 **Why here:** Real data arrives as messy text: names, codes, addresses,
 free-text fields, and timestamps in strings. Accessors clean it without
@@ -750,7 +750,7 @@ early in the pipeline.
 
 ## 10. Phase E — Production-Grade pandas (Advanced)
 
-### Topic 11 — [Method chaining and pipe](11-method-chaining-and-pipe.md)
+### Topic 11 — [Method chaining and pipe](SC04-Time-Series-and-Method-Chaining/11-method-chaining-and-pipe.md)
 
 **Why here:** You now know the operations. This topic is about writing them
 as a readable, testable pipeline instead of a long script of mutations.
@@ -799,7 +799,7 @@ wrong variable.
 
 ---
 
-### Topic 12 — [Copy-on-Write and chained-assignment pitfalls](12-copy-on-write-and-chained-assignment-pitfalls.md)
+### Topic 12 — [Copy-on-Write and chained-assignment pitfalls](SC05-Copy-Semantics-and-Memory-Efficient-Processing/12-copy-on-write-and-chained-assignment-pitfalls.md)
 
 **Why here:** After writing a lot of pandas, you are ready to understand
 exactly when a change to one object does or does not affect another — and
@@ -851,7 +851,7 @@ warnings"; mutating arrays returned by `to_numpy()`.
 
 ---
 
-### Topic 13 — [Chunked processing and memory reduction](13-chunked-processing-and-memory-reduction.md)
+### Topic 13 — [Chunked processing and memory reduction](SC05-Copy-Semantics-and-Memory-Efficient-Processing/13-chunked-processing-and-memory-reduction.md)
 
 **Why last:** It combines dtypes (04), I/O (02), groupby (06), and
 Copy-on-Write (12) to answer the production question: *what do I do when

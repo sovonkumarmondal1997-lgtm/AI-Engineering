@@ -184,7 +184,7 @@ columnar_lab/
 
 ## 6. Phase A — The Columnar Foundation (Basics)
 
-### Topic 01 — [Apache Arrow columnar memory model](01-apache-arrow-columnar-memory-model.md)
+### Topic 01 — [Apache Arrow columnar memory model](SC01-Columnar-Memory-and-Interoperability/01-apache-arrow-columnar-memory-model.md)
 
 **Why it comes first:** Arrow is the memory format underneath Polars, a
 common exchange format for DuckDB, the optional backend for pandas, and the
@@ -252,7 +252,7 @@ unsafe casts in production code.
 
 ## 7. Phase B — Polars (Basics → Advanced)
 
-### Topic 02 — [Polars expressions and contexts](02-polars-expressions-and-contexts.md)
+### Topic 02 — [Polars expressions and contexts](SC02-Polars-Expressions-Lazy-Execution-and-Streaming/02-polars-expressions-and-contexts.md)
 
 **Why here:** Polars is the DataFrame library built on Arrow-style memory.
 Its expression API is different from pandas, and learning to *think in
@@ -315,7 +315,7 @@ not guaranteed after `group_by`.
 
 ---
 
-### Topic 03 — [Polars lazy API and query optimization](03-polars-lazy-api-and-query-optimization.md)
+### Topic 03 — [Polars lazy API and query optimization](SC02-Polars-Expressions-Lazy-Execution-and-Streaming/03-polars-lazy-api-and-query-optimization.md)
 
 **Why here:** The eager API runs each step immediately. The lazy API lets
 Polars see the whole query and optimize it — the idea behind every serious
@@ -374,7 +374,7 @@ functions.
 
 ---
 
-### Topic 04 — [Polars streaming for larger-than-memory data](04-polars-streaming-for-larger-than-memory-data.md)
+### Topic 04 — [Polars streaming for larger-than-memory data](SC02-Polars-Expressions-Lazy-Execution-and-Streaming/04-polars-streaming-for-larger-than-memory-data.md)
 
 **Why here:** The lazy API gives Polars the whole plan; the streaming
 engine uses it to process data in batches, so the full dataset never needs
@@ -435,7 +435,7 @@ files; global sorts on data far larger than memory.
 
 ## 8. Phase C — DuckDB (Intermediate → Advanced)
 
-### Topic 05 — [DuckDB in-process analytics](05-duckdb-in-process-analytics.md)
+### Topic 05 — [DuckDB in-process analytics](SC03-DuckDB-Analytics-External-Data-Access-and-Engine-Selection/05-duckdb-in-process-analytics.md)
 
 **Why here:** After seeing optimization in a DataFrame engine, you learn
 the same ideas in SQL. DuckDB is the easiest way to run fast analytical SQL
@@ -496,7 +496,7 @@ into pandas when the next step could stay in SQL.
 
 ---
 
-### Topic 06 — [Querying files and object storage with DuckDB](06-querying-files-and-object-storage-with-duckdb.md)
+### Topic 06 — [Querying files and object storage with DuckDB](SC03-DuckDB-Analytics-External-Data-Access-and-Engine-Selection/06-querying-files-and-object-storage-with-duckdb.md)
 
 **Why here:** Much of a data lake is Parquet, CSV, and JSON files on object
 storage. DuckDB can query them in place — no loading step, no cluster.
@@ -556,7 +556,7 @@ datasets because a filter could not be pushed down.
 
 ## 9. Phase D — Integration and Decisions (Advanced)
 
-### Topic 07 — [Zero-copy interop between pandas, Polars, DuckDB, and Arrow](07-zero-copy-interop-between-pandas-polars-duckdb-and-arrow.md)
+### Topic 07 — [Zero-copy interop between pandas, Polars, DuckDB, and Arrow](SC01-Columnar-Memory-and-Interoperability/07-zero-copy-interop-between-pandas-polars-duckdb-and-arrow.md)
 
 **Why here:** Real pipelines mix engines: DuckDB for SQL-heavy steps,
 Polars for complex transformations, pandas for a library that only accepts
@@ -615,7 +615,7 @@ result just to call one function.
 
 ---
 
-### Topic 08 — [Choosing a DataFrame engine](08-choosing-a-dataframe-engine.md)
+### Topic 08 — [Choosing a DataFrame engine](SC03-DuckDB-Analytics-External-Data-Access-and-Engine-Selection/08-choosing-a-dataframe-engine.md)
 
 **Why last:** Every earlier topic gave you hands-on evidence. This topic
 turns it into a repeatable decision process — the kind of judgment expected

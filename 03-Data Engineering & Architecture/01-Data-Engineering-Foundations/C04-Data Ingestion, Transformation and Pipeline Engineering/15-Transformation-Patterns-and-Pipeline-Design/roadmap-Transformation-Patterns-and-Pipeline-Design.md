@@ -202,7 +202,7 @@ transform_lab/
 
 ## 6. Phase A — Pipeline Structure (Basics)
 
-### Topic 01 — [Structuring extract–transform–load code](01-structuring-extract-transform-load-code.md)
+### Topic 01 — [Structuring extract–transform–load code](SC01-ETL-Code-Structure-Enrichment-Configuration-and-dbt/01-structuring-extract-transform-load-code.md)
 
 **Why it comes first:** Every other pattern depends on a clean shape:
 transformations that are pure and deterministic, I/O kept at the edges, and
@@ -264,7 +264,7 @@ one script that does everything and cannot be tested.
 
 ## 7. Phase B — Loading Correctly Over Time (Intermediate → Advanced)
 
-### Topic 02 — [Deduplication and merge-based loads](02-deduplication-and-merge-based-loads.md)
+### Topic 02 — [Deduplication and merge-based loads](SC02-Deduplication-Change-Detection-and-Transactional-Loads/02-deduplication-and-merge-based-loads.md)
 
 **Why here:** Duplicates are normal in data engineering — at-least-once
 delivery, retries, overlapping lookback windows, CDC replays. The load
@@ -324,7 +324,7 @@ merges that scan the whole target every run.
 
 ---
 
-### Topic 03 — [Incremental processing and backfills](03-incremental-processing-and-backfills.md)
+### Topic 03 — [Incremental processing and backfills](SC03-Incremental-Processing-Backfills-and-Recovery/03-incremental-processing-and-backfills.md)
 
 **Why here:** Rebuilding every table from scratch every run stops working
 as data grows. Incremental transformations process only what changed —
@@ -385,7 +385,7 @@ logic version produced which partition.
 
 ---
 
-### Topic 04 — [Late-arriving data and reprocessing windows](04-late-arriving-data-and-reprocessing-windows.md)
+### Topic 04 — [Late-arriving data and reprocessing windows](SC03-Incremental-Processing-Backfills-and-Recovery/04-late-arriving-data-and-reprocessing-windows.md)
 
 **Why here:** Incremental pipelines assume data for a day arrives on that
 day. It does not. Mobile events arrive days later, partners resend
@@ -448,7 +448,7 @@ dropping facts whose dimension has not arrived yet.
 
 ## 8. Phase C — Transformation Building Blocks (Intermediate)
 
-### Topic 05 — [Hashing for surrogate keys and change detection](05-hashing-for-surrogate-keys-and-change-detection.md)
+### Topic 05 — [Hashing for surrogate keys and change detection](SC02-Deduplication-Change-Detection-and-Transactional-Loads/05-hashing-for-surrogate-keys-and-change-detection.md)
 
 **Why here:** Merges, SCD Type 2, Data Vault, and deduplication all need
 stable keys and a cheap way to ask "did this row change?". Hashing provides
@@ -508,7 +508,7 @@ engines.
 
 ---
 
-### Topic 06 — [Lookups, enrichment, and reference data](06-lookups-enrichment-and-reference-data.md)
+### Topic 06 — [Lookups, enrichment, and reference data](SC01-ETL-Code-Structure-Enrichment-Configuration-and-dbt/06-lookups-enrichment-and-reference-data.md)
 
 **Why here:** Almost every silver and gold table is enriched: codes turned
 into labels, amounts converted to one currency, IPs mapped to countries,
@@ -568,7 +568,7 @@ in "small" lookup tables; reference data edited by hand with no history.
 
 ## 9. Phase D — Pipeline Engineering at Scale (Advanced)
 
-### Topic 07 — [Metadata- and config-driven pipelines](07-metadata-and-config-driven-pipelines.md)
+### Topic 07 — [Metadata- and config-driven pipelines](SC01-ETL-Code-Structure-Enrichment-Configuration-and-dbt/07-metadata-and-config-driven-pipelines.md)
 
 **Why here:** A company rarely has five pipelines; it has hundreds of
 similar ones. Writing each by hand does not scale. Describing datasets as
@@ -627,7 +627,7 @@ a config will do.
 
 ---
 
-### Topic 08 — [Checkpoints, pipeline state, and resumability](08-checkpoints-pipeline-state-and-resumability.md)
+### Topic 08 — [Checkpoints, pipeline state, and resumability](SC03-Incremental-Processing-Backfills-and-Recovery/08-checkpoints-pipeline-state-and-resumability.md)
 
 **Why here:** Multi-step pipelines fail in the middle. Without explicit
 state, a retry either repeats expensive work or, worse, skips work that
@@ -689,7 +689,7 @@ which partitions are stale after a backfill.
 
 ## 10. Phase E — Transformation Tooling (Intermediate → Advanced)
 
-### Topic 09 — [dbt fundamentals: models, tests, and Python models](09-dbt-fundamentals-models-tests-and-python-models.md)
+### Topic 09 — [dbt fundamentals: models, tests, and Python models](SC01-ETL-Code-Structure-Enrichment-Configuration-and-dbt/09-dbt-fundamentals-models-tests-and-python-models.md)
 
 **Why last:** dbt is the most widely used tool for SQL transformations in
 warehouses and lakehouses. It implements many patterns from this module —

@@ -182,7 +182,7 @@ db_lab/
 
 ## 6. Phase A — The Driver Layer (Basics)
 
-### Topic 01 — [DB-API (PEP 249): connections and cursors](01-db-api-pep-249-connections-and-cursors.md)
+### Topic 01 — [DB-API (PEP 249): connections and cursors](SC01-Database-API-Connections-and-Secure-Queries/01-db-api-pep-249-connections-and-cursors.md)
 
 **Why it comes first:** Almost every Python database driver — sqlite3,
 psycopg, DuckDB, Snowflake, MySQL, Oracle — follows PEP 249. Learn the
@@ -236,7 +236,7 @@ swallowing database errors.
 
 ---
 
-### Topic 02 — [PostgreSQL from Python with psycopg](02-postgresql-from-python-with-psycopg.md)
+### Topic 02 — [PostgreSQL from Python with psycopg](SC01-Database-API-Connections-and-Secure-Queries/02-postgresql-from-python-with-psycopg.md)
 
 **Why here:** PostgreSQL is the most common OLTP source and a common
 metadata store in data platforms. **psycopg 3** is its modern Python
@@ -297,7 +297,7 @@ timeouts (a stuck query blocks a pipeline forever); relying on
 
 ## 7. Phase B — Correct and Safe Queries (Basics → Intermediate)
 
-### Topic 03 — [Parameterized queries and SQL injection](03-parameterized-queries-and-sql-injection.md)
+### Topic 03 — [Parameterized queries and SQL injection](SC01-Database-API-Connections-and-Secure-Queries/03-parameterized-queries-and-sql-injection.md)
 
 **Why here:** Before you write a single production query from Python, you
 must know how to pass values safely. SQL injection is still one of the most
@@ -356,7 +356,7 @@ then falling back to string formatting.
 
 ---
 
-### Topic 04 — [Transaction control from Python](04-transaction-control-from-python.md)
+### Topic 04 — [Transaction control from Python](SC02-Transactions-Connection-Pools-and-Lifecycle/04-transaction-control-from-python.md)
 
 **Why here:** Module 2.6 taught transactions in SQL. From Python, the risk
 is different: transactions opened implicitly by the driver and left open
@@ -420,7 +420,7 @@ simple `SELECT`.
 
 ## 8. Phase C — Connections in Production (Intermediate)
 
-### Topic 05 — [Connection pooling](05-connection-pooling.md)
+### Topic 05 — [Connection pooling](SC02-Transactions-Connection-Pools-and-Lifecycle/05-connection-pooling.md)
 
 **Why here:** Opening a PostgreSQL connection is expensive (a new server
 process, authentication, TLS). Services and parallel pipelines must reuse
@@ -478,7 +478,7 @@ a transaction-mode pooler.
 
 ## 9. Phase D — Abstraction Layers (Intermediate → Advanced)
 
-### Topic 06 — [SQLAlchemy Core: engine and metadata](06-sqlalchemy-core-engine-and-metadata.md)
+### Topic 06 — [SQLAlchemy Core: engine and metadata](SC03-SQLAlchemy-Abstractions-and-Schema-Migrations/06-sqlalchemy-core-engine-and-metadata.md)
 
 **Why here:** SQLAlchemy is the standard database toolkit in Python. Core
 is its SQL layer — used by pandas `read_sql` / `to_sql`, Alembic, Airflow,
@@ -537,7 +537,7 @@ everywhere.
 
 ---
 
-### Topic 07 — [SQLAlchemy ORM: when to use and avoid](07-sqlalchemy-orm-when-to-use-and-avoid.md)
+### Topic 07 — [SQLAlchemy ORM: when to use and avoid](SC03-SQLAlchemy-Abstractions-and-Schema-Migrations/07-sqlalchemy-orm-when-to-use-and-avoid.md)
 
 **Why here:** You will meet the ORM in application codebases and internal
 tools. A data engineer must know how it works, where it shines, and why it
@@ -594,7 +594,7 @@ schema for external data.
 
 ---
 
-### Topic 08 — [Schema migrations with Alembic](08-schema-migrations-with-alembic.md)
+### Topic 08 — [Schema migrations with Alembic](SC03-SQLAlchemy-Abstractions-and-Schema-Migrations/08-schema-migrations-with-alembic.md)
 
 **Why here:** Tables change over time. Alembic records every change as a
 versioned migration script, so every environment (local, CI, staging,
@@ -653,7 +653,7 @@ migrations; migrations without lock timeouts.
 
 ## 10. Phase E — Moving Large Data (Advanced)
 
-### Topic 09 — [Bulk loading with COPY and executemany](09-bulk-loading-with-copy-and-executemany.md)
+### Topic 09 — [Bulk loading with COPY and executemany](SC04-Bulk-Loading-and-Streaming-Results/09-bulk-loading-with-copy-and-executemany.md)
 
 **Why here:** Loading data is a data engineer's core job. The difference
 between the slowest and fastest loading method is often **100× or more**.
@@ -711,7 +711,7 @@ validation; keeping indexes during huge initial loads.
 
 ---
 
-### Topic 10 — [Server-side cursors and streaming large results](10-server-side-cursors-and-streaming-large-results.md)
+### Topic 10 — [Server-side cursors and streaming large results](SC04-Bulk-Loading-and-Streaming-Results/10-server-side-cursors-and-streaming-large-results.md)
 
 **Why last:** Extraction is the other half of data movement. Extracting a
 large table naively loads it all into memory; this topic teaches you to

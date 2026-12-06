@@ -190,7 +190,7 @@ concurrency_lab/
 
 ## 6. Phase A — Threads and Processes (Basics → Intermediate)
 
-### Topic 01 — [threading and ThreadPoolExecutor](01-threading-and-threadpoolexecutor.md)
+### Topic 01 — [threading and ThreadPoolExecutor](SC01-Thread-Process-and-Runtime-Concurrency-Models/01-threading-and-threadpoolexecutor.md)
 
 **Why it comes first:** Threads are the smallest change that speeds up
 I/O-bound code — downloading files, calling APIs, running queries — and
@@ -247,7 +247,7 @@ unbounded numbers of tasks.
 
 ---
 
-### Topic 02 — [multiprocessing and ProcessPoolExecutor](02-multiprocessing-and-processpoolexecutor.md)
+### Topic 02 — [multiprocessing and ProcessPoolExecutor](SC01-Thread-Process-and-Runtime-Concurrency-Models/02-multiprocessing-and-processpoolexecutor.md)
 
 **Why here:** Threads do not speed up pure-Python CPU work in the standard
 (GIL) build. Processes do — at the cost of start-up time, data copying, and
@@ -306,7 +306,7 @@ running processes on top of libraries that already use every core.
 
 ## 7. Phase B — asyncio (Intermediate → Advanced)
 
-### Topic 03 — [asyncio: event loop, coroutines, and tasks](03-asyncio-event-loop-coroutines-and-tasks.md)
+### Topic 03 — [asyncio: event loop, coroutines, and tasks](SC02-Async-Execution-Cancellation-and-HTTP-Extraction/03-asyncio-event-loop-coroutines-and-tasks.md)
 
 **Why here:** For thousands of concurrent I/O operations (API calls,
 downloads), threads become heavy. asyncio runs them all on one thread with
@@ -363,7 +363,7 @@ work.
 
 ---
 
-### Topic 04 — [TaskGroups, cancellation, and timeouts](04-taskgroups-cancellation-and-timeouts.md)
+### Topic 04 — [TaskGroups, cancellation, and timeouts](SC02-Async-Execution-Cancellation-and-HTTP-Extraction/04-taskgroups-cancellation-and-timeouts.md)
 
 **Why here:** Loose tasks leak, hide exceptions, and keep running after a
 failure. Structured concurrency makes async programs predictable: every
@@ -419,7 +419,7 @@ stops the work behind it.
 
 ---
 
-### Topic 05 — [Async HTTP extraction with httpx](05-async-http-extraction-with-httpx.md)
+### Topic 05 — [Async HTTP extraction with httpx](SC02-Async-Execution-Cancellation-and-HTTP-Extraction/05-async-http-extraction-with-httpx.md)
 
 **Why here:** This is the most common real use of asyncio in data
 engineering: extracting from APIs at high throughput. You combine Module
@@ -478,7 +478,7 @@ parallelising dependent cursor pages.
 
 ## 8. Phase C — Coordination and Correctness (Intermediate → Advanced)
 
-### Topic 06 — [Semaphores and bounded concurrency](06-semaphores-and-bounded-concurrency.md)
+### Topic 06 — [Semaphores and bounded concurrency](SC03-Bounded-Concurrency-Queues-and-Thread-Safety/06-semaphores-and-bounded-concurrency.md)
 
 **Why here:** Unbounded concurrency is the most common production mistake:
 10,000 tasks start at once, open 10,000 connections, and take down the
@@ -532,7 +532,7 @@ disagree between layers.
 
 ---
 
-### Topic 07 — [Queues and producer–consumer pipelines](07-queues-and-producer-consumer-pipelines.md)
+### Topic 07 — [Queues and producer–consumer pipelines](SC03-Bounded-Concurrency-Queues-and-Thread-Safety/07-queues-and-producer-consumer-pipelines.md)
 
 **Why here:** Real pipelines have stages that run at different speeds:
 extraction is network-bound, parsing is CPU-bound, and loading is
@@ -593,7 +593,7 @@ a consumer crash that leaves the producer blocked forever.
 
 ---
 
-### Topic 08 — [Race conditions, locks, and thread safety](08-race-conditions-locks-and-thread-safety.md)
+### Topic 08 — [Race conditions, locks, and thread safety](SC03-Bounded-Concurrency-Queues-and-Thread-Safety/08-race-conditions-locks-and-thread-safety.md)
 
 **Why here:** Once several threads or tasks share anything — a counter, a
 dict, a file, a token — the order of operations stops being predictable.
@@ -654,7 +654,7 @@ Python locks.
 
 ## 9. Phase D — Choosing a Model (Advanced)
 
-### Topic 09 — [The GIL, free-threaded Python, and choosing a model](09-gil-free-threaded-python-and-choosing-a-model.md)
+### Topic 09 — [The GIL, free-threaded Python, and choosing a model](SC01-Thread-Process-and-Runtime-Concurrency-Models/09-gil-free-threaded-python-and-choosing-a-model.md)
 
 **Why last:** With hands-on experience of threads, processes, and asyncio,
 you can now understand the GIL precisely, evaluate Python's newer options,

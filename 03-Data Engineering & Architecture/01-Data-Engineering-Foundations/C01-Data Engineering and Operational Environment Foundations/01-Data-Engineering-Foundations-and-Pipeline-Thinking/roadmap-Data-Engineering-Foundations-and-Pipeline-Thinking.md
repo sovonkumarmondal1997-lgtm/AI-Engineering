@@ -161,7 +161,7 @@ It becomes your mini-project input at the end.
 
 ## 6. Phase A — The Big Picture (Basics)
 
-### Topic 01 — [What Data Engineers Build](01-what-data-engineers-build.md)
+### Topic 01 — [What Data Engineers Build](SC01-Data-Engineering-Roles-Lifecycle-and-Boundaries/01-what-data-engineers-build.md)
 
 **Why it comes first:** You need to know the job before you learn its
 tools. This topic sets the vocabulary used in every later file.
@@ -206,7 +206,7 @@ treating pipelines as one-off scripts instead of maintained products.
 
 ---
 
-### Topic 02 — [Data Lifecycle from Sources to Consumers](02-data-lifecycle-from-sources-to-consumers.md)
+### Topic 02 — [Data Lifecycle from Sources to Consumers](SC01-Data-Engineering-Roles-Lifecycle-and-Boundaries/02-data-lifecycle-from-sources-to-consumers.md)
 
 **Why it comes next:** Once you know what a data engineer builds, you need
 the end-to-end path every dataset follows. Topics 03–08 each zoom into one
@@ -266,7 +266,7 @@ designing a pipeline without asking who the consumer is.
 
 ## 7. Phase B — How Data Moves (Basics → Intermediate)
 
-### Topic 03 — [Batch, Micro-Batch, and Streaming](03-batch-micro-batch-and-streaming.md)
+### Topic 03 — [Batch, Micro-Batch, and Streaming](SC02-Processing-Modes-and-Integration-Patterns/03-batch-micro-batch-and-streaming.md)
 
 **Why here:** The lifecycle tells you *what* hops exist; this topic decides
 *how often* data moves across them. Freshness (Topic 08) depends entirely
@@ -321,7 +321,7 @@ the operational cost of always-on systems.
 
 ---
 
-### Topic 04 — [ETL, ELT, and Reverse ETL](04-etl-elt-and-reverse-etl.md)
+### Topic 04 — [ETL, ELT, and Reverse ETL](SC02-Processing-Modes-and-Integration-Patterns/04-etl-elt-and-reverse-etl.md)
 
 **Why here:** Now that you know *when* data moves, decide *where* the
 transformation happens — before loading, after loading, or back out to
@@ -377,7 +377,7 @@ reverse ETL as harmless "just a sync".
 
 ## 8. Phase C — Where Data Lives (Intermediate → Advanced)
 
-### Topic 05 — [OLTP vs OLAP Workloads](05-oltp-vs-olap-workloads.md)
+### Topic 05 — [OLTP vs OLAP Workloads](SC03-Workload-Types-and-Analytical-Architectures/05-oltp-vs-olap-workloads.md)
 
 **Why here:** You know data moves from sources to analytical systems. This
 topic explains *why* the two sides are different systems at all, which is
@@ -430,7 +430,7 @@ calling any database a "data warehouse".
 
 ---
 
-### Topic 06 — [Warehouse, Lake, and Lakehouse Architectures](06-warehouse-lake-and-lakehouse-architectures.md)
+### Topic 06 — [Warehouse, Lake, and Lakehouse Architectures](SC03-Workload-Types-and-Analytical-Architectures/06-warehouse-lake-and-lakehouse-architectures.md)
 
 **Why here:** Once you understand OLAP workloads, you can compare the three
 main platform designs that serve them.
@@ -487,7 +487,7 @@ name"; picking an architecture by brand instead of by requirement.
 
 ---
 
-### Topic 07 — [Medallion Bronze, Silver, Gold Layers](07-medallion-bronze-silver-gold-layers.md)
+### Topic 07 — [Medallion Bronze, Silver, Gold Layers](SC03-Workload-Types-and-Analytical-Architectures/07-medallion-bronze-silver-gold-layers.md)
 
 **Why here:** Topic 06 picks the platform; this topic organises data
 *inside* it. It is the most directly practical topic in the module.
@@ -545,7 +545,7 @@ consumes; skipping silver and joining raw data directly into gold.
 
 ## 9. Phase D — What "Good" Means (Advanced)
 
-### Topic 08 — [SLAs, Freshness, Latency, and Data Consumers](08-slas-freshness-latency-and-data-consumers.md)
+### Topic 08 — [SLAs, Freshness, Latency, and Data Consumers](SC04-Consumer-Requirements-Contracts-and-Service-Metrics/08-slas-freshness-latency-and-data-consumers.md)
 
 **Why last:** This topic ties everything together. It turns an
 architecture into a set of promises to real consumers, and tells you when

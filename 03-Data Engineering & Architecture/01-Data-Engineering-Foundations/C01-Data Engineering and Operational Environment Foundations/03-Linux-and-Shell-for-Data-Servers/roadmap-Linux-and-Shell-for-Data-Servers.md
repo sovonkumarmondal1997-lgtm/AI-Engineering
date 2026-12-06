@@ -174,7 +174,7 @@ scripts, and runbook notes — this becomes your personal server toolkit.
 
 ## 6. Phase A — Reaching Servers (Basics → Intermediate)
 
-### Topic 01 — [Remote servers: SSH config, keys, and jump hosts](01-remote-servers-ssh-config-keys-and-jump-hosts.md)
+### Topic 01 — [Remote servers: SSH config, keys, and jump hosts](SC01-Secure-Remote-Access-Sessions-and-File-Transfers/01-remote-servers-ssh-config-keys-and-jump-hosts.md)
 
 **Why it comes first:** Data servers usually sit in private networks behind
 a bastion. Typing long SSH commands with IPs and key paths is error-prone;
@@ -228,7 +228,7 @@ forever.
 
 ---
 
-### Topic 02 — [SSH tunnels and port forwarding for data tools](02-ssh-tunnels-and-port-forwarding-for-data-tools.md)
+### Topic 02 — [SSH tunnels and port forwarding for data tools](SC01-Secure-Remote-Access-Sessions-and-File-Transfers/02-ssh-tunnels-and-port-forwarding-for-data-tools.md)
 
 **Why here:** Airflow, Spark, Grafana, MinIO consoles, and databases on
 private servers are (correctly) not exposed to the internet. Tunnels let
@@ -283,7 +283,7 @@ production integrations on personal tunnels.
 
 ---
 
-### Topic 03 — [tmux and long-running sessions](03-tmux-and-long-running-sessions.md)
+### Topic 03 — [tmux and long-running sessions](SC01-Secure-Remote-Access-Sessions-and-File-Transfers/03-tmux-and-long-running-sessions.md)
 
 **Why here:** Backfills, large copies, and data investigations can take
 hours. A dropped Wi-Fi connection must not kill them.
@@ -335,7 +335,7 @@ resources.
 
 ## 7. Phase B — Moving Data and Running Services (Intermediate)
 
-### Topic 04 — [File transfer at scale: scp, rsync, and rclone](04-file-transfer-at-scale-scp-rsync-and-rclone.md)
+### Topic 04 — [File transfer at scale: scp, rsync, and rclone](SC01-Secure-Remote-Access-Sessions-and-File-Transfers/04-file-transfer-at-scale-scp-rsync-and-rclone.md)
 
 **Why here:** Data engineers move large files constantly — partner drops,
 exports, backups, lake prefixes. Transfers must be resumable, verifiable,
@@ -389,7 +389,7 @@ slash; unverified transfers; saturating a shared network link.
 
 ---
 
-### Topic 05 — [systemd services, timers, and journalctl](05-systemd-services-timers-and-journalctl.md)
+### Topic 05 — [systemd services, timers, and journalctl](SC02-Service-Management-Logging-and-Server-Hygiene/05-systemd-services-timers-and-journalctl.md)
 
 **Why here:** On a single server, systemd is how you run long-lived
 services (an API, a consumer, an agent) and scheduled jobs reliably —
@@ -451,7 +451,7 @@ without `Persistent=true` for jobs that must not be skipped.
 
 ## 8. Phase C — Diagnosing Servers (Intermediate → Advanced)
 
-### Topic 06 — [Server resource monitoring: CPU, memory, disk, and I/O](06-server-resource-monitoring-cpu-memory-disk-and-io.md)
+### Topic 06 — [Server resource monitoring: CPU, memory, disk, and I/O](SC03-Resource-Monitoring-Storage-and-Command-Line-Data-Tools/06-server-resource-monitoring-cpu-memory-disk-and-io.md)
 
 **Why here:** "The job is slow" or "the server is stuck" is the start of
 many incidents. You need to tell quickly whether the problem is CPU,
@@ -508,7 +508,7 @@ of measuring.
 
 ---
 
-### Topic 07 — [Disk space, inodes, and large-file management](07-disk-space-inodes-and-large-file-management.md)
+### Topic 07 — [Disk space, inodes, and large-file management](SC03-Resource-Monitoring-Storage-and-Command-Line-Data-Tools/07-disk-space-inodes-and-large-file-management.md)
 
 **Why here:** Full disks are among the most common causes of failed data
 jobs — from logs, temporary files, spills, caches, or millions of tiny
@@ -564,7 +564,7 @@ server from booting; decompressing huge files just to look at them.
 
 ---
 
-### Topic 08 — [Command-line data tools: jq, csvkit, Miller, and DuckDB CLI](08-command-line-data-tools-jq-csvkit-miller-and-duckdb-cli.md)
+### Topic 08 — [Command-line data tools: jq, csvkit, Miller, and DuckDB CLI](SC03-Resource-Monitoring-Storage-and-Command-Line-Data-Tools/08-command-line-data-tools-jq-csvkit-miller-and-duckdb-cli.md)
 
 **Why here:** On a server — during an incident, while checking a partner
 file, or before writing any Python — the fastest way to inspect data is
@@ -619,7 +619,7 @@ huge files into memory when streaming is available.
 
 ---
 
-### Topic 09 — [Log investigation on servers](09-log-investigation-on-servers.md)
+### Topic 09 — [Log investigation on servers](SC02-Service-Management-Logging-and-Server-Hygiene/09-log-investigation-on-servers.md)
 
 **Why here:** When something goes wrong on a server, the answer is usually
 in a log — application logs, service logs, or the kernel log. The skill is
@@ -676,7 +676,7 @@ current file; mixing time zones in a timeline.
 
 ## 9. Phase D — Keeping Servers Safe (Advanced)
 
-### Topic 10 — [Users, sudo, packages, and server hygiene](10-users-sudo-packages-and-server-hygiene.md)
+### Topic 10 — [Users, sudo, packages, and server hygiene](SC02-Service-Management-Logging-and-Server-Hygiene/10-users-sudo-packages-and-server-hygiene.md)
 
 **Why last:** Every earlier topic created accounts, services, keys, and
 files on servers. This topic makes sure those servers stay secure,

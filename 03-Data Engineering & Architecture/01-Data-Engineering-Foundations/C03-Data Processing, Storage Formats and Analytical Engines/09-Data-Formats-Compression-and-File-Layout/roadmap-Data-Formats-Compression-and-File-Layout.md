@@ -181,7 +181,7 @@ formats_lab/
 
 ## 6. Phase A — Storage Layouts (Basics)
 
-### Topic 01 — [Row-oriented vs columnar storage](01-row-oriented-vs-columnar-storage.md)
+### Topic 01 — [Row-oriented vs columnar storage](SC01-Storage-Models-and-File-Format-Selection/01-row-oriented-vs-columnar-storage.md)
 
 **Why it comes first:** Every format decision in this module starts with
 one question: does the workload read *whole rows* or *a few columns across
@@ -237,7 +237,7 @@ compression; forgetting that text formats lose types.
 
 ## 7. Phase B — Parquet in Depth (Intermediate → Advanced)
 
-### Topic 02 — [Parquet internals: row groups, pages, and statistics](02-parquet-internals-row-groups-pages-and-statistics.md)
+### Topic 02 — [Parquet internals: row groups, pages, and statistics](SC02-Parquet-Internals-and-Columnar-IO/02-parquet-internals-row-groups-pages-and-statistics.md)
 
 **Why here:** Parquet is the default file format of modern data lakes and
 lakehouses. Every pushdown you saw in Module 2.4 depends on its internal
@@ -302,7 +302,7 @@ as exact.
 
 ---
 
-### Topic 03 — [Reading and writing Parquet with PyArrow](03-reading-and-writing-parquet-with-pyarrow.md)
+### Topic 03 — [Reading and writing Parquet with PyArrow](SC02-Parquet-Internals-and-Columnar-IO/03-reading-and-writing-parquet-with-pyarrow.md)
 
 **Why here:** Knowing the internals, you can now control every one of them
 from Python — the reference implementation that pandas, Polars, and many
@@ -366,7 +366,7 @@ commit.
 
 ## 8. Phase C — Other Formats and Data Shapes (Intermediate)
 
-### Topic 04 — [Avro files and row-oriented formats](04-avro-files-and-row-oriented-formats.md)
+### Topic 04 — [Avro files and row-oriented formats](SC01-Storage-Models-and-File-Format-Selection/04-avro-files-and-row-oriented-formats.md)
 
 **Why here:** After mastering the columnar default, you learn the most
 important row-oriented binary format — the one used heavily in ingestion,
@@ -420,7 +420,7 @@ order for nullable defaults (`null` must come first when the default is
 
 ---
 
-### Topic 05 — [ORC and format selection trade-offs](05-orc-and-format-selection-tradeoffs.md)
+### Topic 05 — [ORC and format selection trade-offs](SC01-Storage-Models-and-File-Format-Selection/05-orc-and-format-selection-tradeoffs.md)
 
 **Why here:** With Parquet and Avro understood, ORC completes the set of
 big-data formats, and you can finally compare them all and choose.
@@ -469,7 +469,7 @@ read.
 
 ---
 
-### Topic 06 — [Nested, semi-structured data: flatten and explode](06-nested-semi-structured-data-flatten-and-explode.md)
+### Topic 06 — [Nested, semi-structured data: flatten and explode](SC03-Nested-Data-Schema-Inference-and-Format-Validation/06-nested-semi-structured-data-flatten-and-explode.md)
 
 **Why here:** APIs, event streams, and document databases deliver nested
 JSON. You must decide how to store and reshape it, and every choice changes
@@ -530,7 +530,7 @@ sparse keys into mostly-null columns.
 
 ## 9. Phase D — Physical Optimization (Intermediate → Advanced)
 
-### Topic 07 — [Compression codecs: Snappy, gzip, Zstandard, LZ4](07-compression-codecs-snappy-gzip-zstd-lz4.md)
+### Topic 07 — [Compression codecs: Snappy, gzip, Zstandard, LZ4](SC04-Compression-Partitioning-File-Sizing-and-Pruning/07-compression-codecs-snappy-gzip-zstd-lz4.md)
 
 **Why here:** Compression is the first physical knob. It trades CPU time for
 fewer bytes stored and moved — and on cloud object storage, bytes are money
@@ -587,7 +587,7 @@ compressed data.
 
 ---
 
-### Topic 08 — [Partitioning and Hive-style directory layouts](08-partitioning-and-hive-style-directory-layouts.md)
+### Topic 08 — [Partitioning and Hive-style directory layouts](SC04-Compression-Partitioning-File-Sizing-and-Pruning/08-partitioning-and-hive-style-directory-layouts.md)
 
 **Why here:** Compression shrinks bytes inside files; partitioning decides
 which files a query opens at all.
@@ -645,7 +645,7 @@ timestamp) instead of the partition column, so pruning never happens.
 
 ---
 
-### Topic 09 — [The small-files problem and target file sizing](09-small-files-problem-and-target-file-sizing.md)
+### Topic 09 — [The small-files problem and target file sizing](SC04-Compression-Partitioning-File-Sizing-and-Pruning/09-small-files-problem-and-target-file-sizing.md)
 
 **Why here:** Partitioning and frequent writes easily create thousands of
 tiny files. This topic teaches you to see, prevent, and fix the most common
@@ -704,7 +704,7 @@ per partition regardless of volume.
 
 ## 10. Phase E — Real-World Ingestion (Intermediate → Advanced)
 
-### Topic 10 — [Excel, XML, and fixed-width legacy formats](10-excel-xml-and-fixed-width-legacy-formats.md)
+### Topic 10 — [Excel, XML, and fixed-width legacy formats](SC01-Storage-Models-and-File-Format-Selection/10-excel-xml-and-fixed-width-legacy-formats.md)
 
 **Why last:** Many enterprises still send data as spreadsheets, XML feeds,
 and mainframe fixed-width files. Your job is to turn them into the

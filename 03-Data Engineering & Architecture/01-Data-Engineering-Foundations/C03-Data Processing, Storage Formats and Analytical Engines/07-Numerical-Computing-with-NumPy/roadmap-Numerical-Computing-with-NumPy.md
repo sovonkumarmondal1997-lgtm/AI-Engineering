@@ -159,7 +159,7 @@ Keep a single `numpy_lab/` `uv` project for every exercise, with
 
 ## 6. Phase A — The Array Itself (Basics)
 
-### Topic 01 — [ndarray, dtypes, and memory layout](01-ndarray-dtypes-and-memory-layout.md)
+### Topic 01 — [ndarray, dtypes, and memory layout](SC01-Array-Representation-Indexing-and-Memory-Semantics/01-ndarray-dtypes-and-memory-layout.md)
 
 **Why it comes first:** Every later topic — broadcasting, views, NaN rules,
 memory efficiency — is a consequence of how an array is laid out in memory.
@@ -224,7 +224,7 @@ ignoring silent integer overflow; storing timestamps as strings; using
 
 ## 7. Phase B — Computing and Selecting (Basics → Intermediate)
 
-### Topic 02 — [Vectorization and broadcasting](02-vectorization-and-broadcasting.md)
+### Topic 02 — [Vectorization and broadcasting](SC02-Vectorized-Computation-Broadcasting-and-Axis-Reductions/02-vectorization-and-broadcasting.md)
 
 **Why here:** Once you know what an array is, you learn how to compute on
 it without Python loops — the reason NumPy exists.
@@ -281,7 +281,7 @@ fast.
 
 ---
 
-### Topic 03 — [Indexing, boolean masks, and fancy indexing](03-indexing-boolean-masks-and-fancy-indexing.md)
+### Topic 03 — [Indexing, boolean masks, and fancy indexing](SC01-Array-Representation-Indexing-and-Memory-Semantics/03-indexing-boolean-masks-and-fancy-indexing.md)
 
 **Why here:** Computation is half of data work; the other half is
 *selecting* the right rows — filtering, lookups, reordering, and sampling.
@@ -341,7 +341,7 @@ Given arrays `order_id`, `customer_id`, `updated_at`, `status_code`,
 
 ## 8. Phase C — Summarising Real, Dirty Data (Intermediate → Advanced)
 
-### Topic 04 — [Aggregations and axis semantics](04-aggregations-and-axis-semantics.md)
+### Topic 04 — [Aggregations and axis semantics](SC02-Vectorized-Computation-Broadcasting-and-Axis-Reductions/04-aggregations-and-axis-semantics.md)
 
 **Why here:** Data engineers produce aggregates — daily totals, percentiles,
 per-group counts. Getting the axis wrong is one of the most common silent
@@ -402,7 +402,7 @@ count.
 
 ---
 
-### Topic 05 — [NaN, missing values, and sentinels](05-nan-missing-values-and-sentinels.md)
+### Topic 05 — [NaN, missing values, and sentinels](SC02-Vectorized-Computation-Broadcasting-and-Axis-Reductions/05-nan-missing-values-and-sentinels.md)
 
 **Why here:** Real data is never complete. You must know how NumPy
 represents "missing" before pandas and Arrow add their own (different)
@@ -466,7 +466,7 @@ did; losing large integer ids to float conversion.
 
 ## 9. Phase D — Memory and Performance (Advanced)
 
-### Topic 06 — [Views, copies, and memory efficiency](06-views-copies-and-memory-efficiency.md)
+### Topic 06 — [Views, copies, and memory efficiency](SC01-Array-Representation-Indexing-and-Memory-Semantics/06-views-copies-and-memory-efficiency.md)
 
 **Why last:** Every earlier topic created views or copies. This topic
 turns those scattered facts into a system for writing NumPy code that fits

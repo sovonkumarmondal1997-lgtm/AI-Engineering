@@ -207,7 +207,7 @@ ingestion_lab/
 
 ## 6. Phase A — HTTP Foundations (Basics)
 
-### Topic 01 — [HTTP fundamentals for data extraction](01-http-fundamentals-for-data-extraction.md)
+### Topic 01 — [HTTP fundamentals for data extraction](SC01-HTTP-Clients-Authentication-and-API-Reliability/01-http-fundamentals-for-data-extraction.md)
 
 **Why it comes first:** Most external data arrives over HTTP. When an
 extraction fails, the answer is almost always in a status code or a header
@@ -267,7 +267,7 @@ errors inside a `200`).
 
 ---
 
-### Topic 02 — [httpx and requests: sessions and timeouts](02-httpx-and-requests-sessions-and-timeouts.md)
+### Topic 02 — [httpx and requests: sessions and timeouts](SC01-HTTP-Clients-Authentication-and-API-Reliability/02-httpx-and-requests-sessions-and-timeouts.md)
 
 **Why here:** Now you write the client. `requests` is everywhere in
 existing code; `httpx` is the modern choice with a very similar API, HTTP/2,
@@ -325,7 +325,7 @@ handling errors.
 
 ## 7. Phase B — Extracting from APIs Correctly (Intermediate)
 
-### Topic 03 — [API authentication: keys, OAuth2, and token refresh](03-api-authentication-keys-oauth2-and-token-refresh.md)
+### Topic 03 — [API authentication: keys, OAuth2, and token refresh](SC01-HTTP-Clients-Authentication-and-API-Reliability/03-api-authentication-keys-oauth2-and-token-refresh.md)
 
 **Why here:** Nearly every useful API requires authentication, and expired
 or leaked credentials are among the most common causes of failed or unsafe
@@ -382,7 +382,7 @@ committed to Git.
 
 ---
 
-### Topic 04 — [Pagination: offset, cursor, and keyset](04-pagination-offset-cursor-and-keyset.md)
+### Topic 04 — [Pagination: offset, cursor, and keyset](SC01-HTTP-Clients-Authentication-and-API-Reliability/04-pagination-offset-cursor-and-keyset.md)
 
 **Why here:** APIs return data in pages. An extractor that stops one page
 early, or repeats a page, silently produces incomplete or duplicated data.
@@ -439,7 +439,7 @@ into business logic; no guard against infinite loops.
 
 ---
 
-### Topic 05 — [Rate limits, HTTP 429, and Retry-After](05-rate-limits-http-429-and-retry-after.md)
+### Topic 05 — [Rate limits, HTTP 429, and Retry-After](SC01-HTTP-Clients-Authentication-and-API-Reliability/05-rate-limits-http-429-and-retry-after.md)
 
 **Why here:** Paging through large datasets quickly hits rate limits. A
 good extractor is fast **and** polite; a bad one gets throttled, banned, or
@@ -500,7 +500,7 @@ hide outages; several jobs sharing one API key without coordination.
 
 ## 8. Phase C — Extraction Strategies (Intermediate → Advanced)
 
-### Topic 06 — [Full vs incremental extraction and watermarks](06-full-vs-incremental-extraction-and-watermarks.md)
+### Topic 06 — [Full vs incremental extraction and watermarks](SC02-Incremental-Extraction-CDC-and-Checkpoint-Reconciliation/06-full-vs-incremental-extraction-and-watermarks.md)
 
 **Why here:** You can now extract anything from an API. The next question
 is **what** to extract on each run: everything, or only what changed. This
@@ -563,7 +563,7 @@ that lose same-timestamp records; forgetting deletes.
 
 ---
 
-### Topic 07 — [Change data capture concepts](07-change-data-capture-concepts.md)
+### Topic 07 — [Change data capture concepts](SC02-Incremental-Extraction-CDC-and-Checkpoint-Reconciliation/07-change-data-capture-concepts.md)
 
 **Why here:** Timestamp-based incremental extraction misses deletes,
 intermediate changes, and badly behaved `updated_at` columns. Change data
@@ -628,7 +628,7 @@ handling schema changes and deletes.
 
 ## 9. Phase D — Other Ingestion Channels (Intermediate → Advanced)
 
-### Topic 08 — [Webhooks and push-based ingestion](08-webhooks-and-push-based-ingestion.md)
+### Topic 08 — [Webhooks and push-based ingestion](SC03-Push-File-Web-and-Framework-Based-Ingestion/08-webhooks-and-push-based-ingestion.md)
 
 **Why here:** Some sources push data to you instead of waiting to be
 polled. Push delivers data fast, but brings its own reliability and
@@ -689,7 +689,7 @@ of the raw body; trusting webhooks as the only source of truth.
 
 ---
 
-### Topic 09 — [HTML parsing and responsible scraping](09-html-parsing-and-responsible-scraping.md)
+### Topic 09 — [HTML parsing and responsible scraping](SC03-Push-File-Web-and-Framework-Based-Ingestion/09-html-parsing-and-responsible-scraping.md)
 
 **Why here:** Sometimes the only source is a web page. Scraping is the
 most fragile and most legally sensitive ingestion method, so it comes after
@@ -743,7 +743,7 @@ empty fields after a site redesign.
 
 ---
 
-### Topic 10 — [SFTP and file-drop ingestion](10-sftp-and-file-drop-ingestion.md)
+### Topic 10 — [SFTP and file-drop ingestion](SC03-Push-File-Web-and-Framework-Based-Ingestion/10-sftp-and-file-drop-ingestion.md)
 
 **Why here:** Banks, retailers, logistics firms, and government partners
 still exchange data as files on SFTP servers and shared storage. File
@@ -807,7 +807,7 @@ duplicates; deleting partner files you were not allowed to delete.
 
 ## 10. Phase E — Build vs Buy (Advanced)
 
-### Topic 11 — [Ingestion frameworks: dlt and managed connectors](11-ingestion-frameworks-dlt-and-managed-connectors.md)
+### Topic 11 — [Ingestion frameworks: dlt and managed connectors](SC03-Push-File-Web-and-Framework-Based-Ingestion/11-ingestion-frameworks-dlt-and-managed-connectors.md)
 
 **Why last:** You have now built authentication, pagination, rate
 limiting, incremental state, schema handling, and idempotent loading by

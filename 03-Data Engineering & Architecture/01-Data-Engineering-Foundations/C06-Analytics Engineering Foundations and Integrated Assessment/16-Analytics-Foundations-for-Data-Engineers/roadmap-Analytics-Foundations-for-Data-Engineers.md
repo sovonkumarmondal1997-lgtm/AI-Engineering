@@ -177,7 +177,7 @@ analytics_lab/
 
 ## 6. Phase A — Describing Data at Scale (Basics → Intermediate)
 
-### Topic 01 — [Descriptive statistics and distributions at scale](01-descriptive-statistics-and-distributions-at-scale.md)
+### Topic 01 — [Descriptive statistics and distributions at scale](SC01-Statistics-Sampling-and-Approximate-Algorithms/01-descriptive-statistics-and-distributions-at-scale.md)
 
 **Why it comes first:** before any model or test, you must describe your
 data honestly. Wrong summaries (a mean of a skewed variable, a percentile
@@ -233,7 +233,7 @@ normality.
 
 ---
 
-### Topic 02 — [Sampling and approximate algorithms: HyperLogLog and sketches](02-sampling-and-approximate-algorithms-hyperloglog-and-sketches.md)
+### Topic 02 — [Sampling and approximate algorithms: HyperLogLog and sketches](SC01-Statistics-Sampling-and-Approximate-Algorithms/02-sampling-and-approximate-algorithms-hyperloglog-and-sketches.md)
 
 **Why here:** exact answers at billion-row scale are often slow or
 expensive. Sampling and sketches give answers that are good enough, fast,
@@ -292,7 +292,7 @@ error on your data.
 
 ## 7. Phase B — Inference and Experiments (Intermediate → Advanced)
 
-### Topic 03 — [Hypothesis testing and confidence intervals](03-hypothesis-testing-and-confidence-intervals.md)
+### Topic 03 — [Hypothesis testing and confidence intervals](SC01-Statistics-Sampling-and-Approximate-Algorithms/03-hypothesis-testing-and-confidence-intervals.md)
 
 **Why here:** this is how we decide whether an observed difference is real
 or noise. It underlies A/B testing, anomaly detection, and quality
@@ -352,7 +352,7 @@ independent when users are the unit.
 
 ---
 
-### Topic 04 — [A/B testing and experiment data pipelines](04-ab-testing-and-experiment-data-pipelines.md)
+### Topic 04 — [A/B testing and experiment data pipelines](SC02-Experimentation-Behavioral-and-Time-Series-Analytics/04-ab-testing-and-experiment-data-pipelines.md)
 
 **Why here:** experimentation is where data engineering and statistics
 meet. The pipeline — assignment, exposure logging, metric computation,
@@ -415,7 +415,7 @@ knowing it; stopping early on a good-looking interval.
 
 ## 8. Phase C — Behavioural and Temporal Analysis (Intermediate → Advanced)
 
-### Topic 05 — [Cohort, funnel, and retention analysis](05-cohort-funnel-and-retention-analysis.md)
+### Topic 05 — [Cohort, funnel, and retention analysis](SC02-Experimentation-Behavioral-and-Time-Series-Analytics/05-cohort-funnel-and-retention-analysis.md)
 
 **Why here:** these are the bread-and-butter analyses of product teams —
 and mostly SQL on event tables that data engineers design.
@@ -472,7 +472,7 @@ period; comparing cohorts of different ages.
 
 ---
 
-### Topic 06 — [Time-series analysis and forecasting basics](06-time-series-analysis-and-forecasting-basics.md)
+### Topic 06 — [Time-series analysis and forecasting basics](SC02-Experimentation-Behavioral-and-Time-Series-Analytics/06-time-series-analysis-and-forecasting-basics.md)
 
 **Why here:** capacity planning, anomaly detection on pipeline metrics, and
 business forecasting all depend on time-series fundamentals. Data
@@ -530,7 +530,7 @@ time zones and DST; trusting a single backtest window.
 
 ## 9. Phase D — Presenting Results (Intermediate)
 
-### Topic 07 — [BI tools and dashboard design: Metabase, Superset, Tableau](07-bi-tools-and-dashboard-design-metabase-superset-tableau.md)
+### Topic 07 — [BI tools and dashboard design: Metabase, Superset, Tableau](SC03-BI-Visualization-and-Stakeholder-Communication/07-bi-tools-and-dashboard-design-metabase-superset-tableau.md)
 
 **Why here:** most stakeholders never see your SQL; they see dashboards.
 A data engineer must understand how BI tools query the platform, what makes
@@ -584,7 +584,7 @@ querying raw tables; no ownership; 40-chart dashboards nobody reads.
 
 ---
 
-### Topic 08 — [Data visualization with matplotlib, Plotly, and Altair](08-data-visualization-with-matplotlib-plotly-and-altair.md)
+### Topic 08 — [Data visualization with matplotlib, Plotly, and Altair](SC03-BI-Visualization-and-Stakeholder-Communication/08-data-visualization-with-matplotlib-plotly-and-altair.md)
 
 **Why here:** when BI tools are too limited, or for reports, notebooks,
 and monitoring, you need to create charts in code. Good visualisation is a
@@ -642,7 +642,7 @@ dual axes that imply false correlations; plotting millions of raw points.
 
 ---
 
-### Topic 09 — [Data storytelling and stakeholder communication](09-data-storytelling-and-stakeholder-communication.md)
+### Topic 09 — [Data storytelling and stakeholder communication](SC03-BI-Visualization-and-Stakeholder-Communication/09-data-storytelling-and-stakeholder-communication.md)
 
 **Why it comes last:** an analysis nobody understands or acts upon has no
 value. Communication is the multiplier on everything else in the module

@@ -190,7 +190,7 @@ quality_lab/
 
 ## 6. Phase A — What Quality Means (Basics)
 
-### Topic 01 — [Data quality dimensions](01-data-quality-dimensions.md)
+### Topic 01 — [Data quality dimensions](SC01-Quality-Dimensions-and-Validation-Frameworks/01-data-quality-dimensions.md)
 
 **Why it comes first:** "The data is bad" is not actionable. Quality
 dimensions turn vague complaints into specific, measurable properties.
@@ -247,7 +247,7 @@ treating "the pipeline succeeded" as "the data is correct".
 
 ## 7. Phase B — Validation Tools by Layer (Basics → Intermediate)
 
-### Topic 02 — [Pydantic: models, validators, and serialization](02-pydantic-models-validators-and-serialization.md)
+### Topic 02 — [Pydantic: models, validators, and serialization](SC01-Quality-Dimensions-and-Validation-Frameworks/02-pydantic-models-validators-and-serialization.md)
 
 **Why here:** The first place to catch bad data is the boundary where it
 enters: API responses, webhook payloads, messages, and configuration of
@@ -311,7 +311,7 @@ unnoticed; row-by-row Pydantic validation on 100-million-row tables.
 
 ---
 
-### Topic 03 — [DataFrame schema validation with Pandera](03-dataframe-schema-validation-with-pandera.md)
+### Topic 03 — [DataFrame schema validation with Pandera](SC01-Quality-Dimensions-and-Validation-Frameworks/03-dataframe-schema-validation-with-pandera.md)
 
 **Why here:** Inside transformations, data lives in DataFrames. Validating
 row by row is slow; Pandera validates whole columns at once and fits
@@ -372,7 +372,7 @@ frames.
 
 ---
 
-### Topic 04 — [Declarative checks with Great Expectations and Soda](04-declarative-checks-with-great-expectations-and-soda.md)
+### Topic 04 — [Declarative checks with Great Expectations and Soda](SC01-Quality-Dimensions-and-Validation-Frameworks/04-declarative-checks-with-great-expectations-and-soda.md)
 
 **Why here:** Pydantic and Pandera live inside Python code. Table-level
 checks are often better declared in configuration, run against warehouse
@@ -432,7 +432,7 @@ spreading the same rule across three tools.
 
 ## 8. Phase C — Agreements and Change (Intermediate → Advanced)
 
-### Topic 05 — [Data contracts and producer ownership](05-data-contracts-and-producer-ownership.md)
+### Topic 05 — [Data contracts and producer ownership](SC02-Data-Contracts-Schema-Evolution-and-Change-Governance/05-data-contracts-and-producer-ownership.md)
 
 **Why here:** Most data quality problems are created upstream — by a
 producer changing a field, a type, or a meaning without telling anyone.
@@ -494,7 +494,7 @@ data has already landed in gold.
 
 ---
 
-### Topic 06 — [Schema evolution and compatibility rules](06-schema-evolution-and-compatibility-rules.md)
+### Topic 06 — [Schema evolution and compatibility rules](SC02-Data-Contracts-Schema-Evolution-and-Change-Governance/06-schema-evolution-and-compatibility-rules.md)
 
 **Why here:** Contracts change over time. You need precise rules for which
 changes are safe for which consumers, and automation that detects unsafe
@@ -557,7 +557,7 @@ and types but not meaning.
 
 ## 9. Phase D — Operating Quality in Production (Advanced)
 
-### Topic 07 — [Quarantine, dead-letter, and bad-record handling](07-quarantine-dead-letter-and-bad-record-handling.md)
+### Topic 07 — [Quarantine, dead-letter, and bad-record handling](SC03-Bad-Record-Handling-Quality-Severity-and-Release/07-quarantine-dead-letter-and-bad-record-handling.md)
 
 **Why here:** Checks now detect bad data. The next decision is what to do
 with it: stop everything, drop it, fix it, or set it aside — and how to
@@ -619,7 +619,7 @@ afterwards.
 
 ---
 
-### Topic 08 — [Volume, freshness, and distribution anomaly checks](08-volume-freshness-and-distribution-anomaly-checks.md)
+### Topic 08 — [Volume, freshness, and distribution anomaly checks](SC04-Anomaly-Detection-Reconciliation-and-Audits/08-volume-freshness-and-distribution-anomaly-checks.md)
 
 **Why here:** Rules catch the problems you anticipated. Anomaly checks
 catch the ones you did not: a source that quietly sends half the usual
@@ -679,7 +679,7 @@ entire tables when metadata would do.
 
 ---
 
-### Topic 09 — [Reconciliation and row-count audits](09-reconciliation-and-row-count-audits.md)
+### Topic 09 — [Reconciliation and row-count audits](SC04-Anomaly-Detection-Reconciliation-and-Audits/09-reconciliation-and-row-count-audits.md)
 
 **Why last:** The final question of data quality is "did everything arrive,
 exactly once, and do the totals match?" Reconciliation proves

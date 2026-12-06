@@ -198,7 +198,7 @@ sql_lab/
 
 ## 6. Phase A — Querying Correctly (Basics)
 
-### Topic 01 — [SELECT, filter, sort, and NULL semantics](01-select-filter-sort-and-null-semantics.md)
+### Topic 01 — [SELECT, filter, sort, and NULL semantics](SC01-SQL-Query-Fundamentals-and-Expression-Semantics/01-select-filter-sort-and-null-semantics.md)
 
 **Why it comes first:** Every later query is built from these clauses, and
 NULL handling is the single biggest source of silently wrong SQL results.
@@ -255,7 +255,7 @@ functions.
 
 ---
 
-### Topic 02 — [Joins and join explosion](02-joins-and-join-explosion.md)
+### Topic 02 — [Joins and join explosion](SC02-Joins-Aggregation-Analytical-Patterns-and-Query-Correctness/02-joins-and-join-explosion.md)
 
 **Why here:** Nearly every useful query combines tables. Joins are also the
 most common cause of inflated revenue and lost customers in reports.
@@ -314,7 +314,7 @@ grain.
 
 ---
 
-### Topic 03 — [Aggregation, GROUP BY, and HAVING](03-aggregation-group-by-and-having.md)
+### Topic 03 — [Aggregation, GROUP BY, and HAVING](SC02-Joins-Aggregation-Analytical-Patterns-and-Query-Correctness/03-aggregation-group-by-and-having.md)
 
 **Why here:** Once tables are joined correctly, you summarise them. Most
 gold-layer tables are aggregations.
@@ -373,7 +373,7 @@ groups.
 
 ## 7. Phase B — Expressive Analytical SQL (Intermediate → Advanced)
 
-### Topic 04 — [Subqueries and CTEs](04-subqueries-and-ctes.md)
+### Topic 04 — [Subqueries and CTEs](SC02-Joins-Aggregation-Analytical-Patterns-and-Query-Correctness/04-subqueries-and-ctes.md)
 
 **Why here:** Real transformations have many steps. Subqueries and CTEs let
 you build them as readable, testable stages — the SQL version of `pipe`
@@ -424,7 +424,7 @@ CTEs without a stop condition; assuming CTEs are always computed once.
 
 ---
 
-### Topic 05 — [Window functions: ranking, running totals, LAG / LEAD](05-window-functions-ranking-running-totals-and-lag-lead.md)
+### Topic 05 — [Window functions: ranking, running totals, LAG / LEAD](SC02-Joins-Aggregation-Analytical-Patterns-and-Query-Correctness/05-window-functions-ranking-running-totals-and-lag-lead.md)
 
 **Why here:** Window functions are the most powerful analytical feature in
 SQL and appear in almost every data engineering interview. They compute
@@ -482,7 +482,7 @@ needed for deduplication.
 
 ---
 
-### Topic 06 — [Set operations and deduplication patterns](06-set-operations-and-deduplication-patterns.md)
+### Topic 06 — [Set operations and deduplication patterns](SC02-Joins-Aggregation-Analytical-Patterns-and-Query-Correctness/06-set-operations-and-deduplication-patterns.md)
 
 **Why here:** Combining, comparing, and deduplicating datasets are daily
 data engineering tasks: merging sources, reconciling tables, and keeping
@@ -539,7 +539,7 @@ columns in the wrong order in a `UNION`; `DISTINCT` hiding a grain problem.
 
 ## 8. Phase C — Tables and Performance (Intermediate → Advanced)
 
-### Topic 07 — [DDL, constraints, and column data types](07-ddl-constraints-and-column-data-types.md)
+### Topic 07 — [DDL, constraints, and column data types](SC03-Schema-Constraints-and-Transactional-Data-Modification/07-ddl-constraints-and-column-data-types.md)
 
 **Why here:** Until now you queried tables. Now you design them so that
 bad data is rejected at write time and queries stay correct.
@@ -600,7 +600,7 @@ naive timestamps for events; no primary key; running table-rewriting
 
 ---
 
-### Topic 08 — [Indexes and reading EXPLAIN plans](08-indexes-and-reading-explain-plans.md)
+### Topic 08 — [Indexes and reading EXPLAIN plans](SC04-Indexes-Execution-Plans-and-Performance-Diagnostics/08-indexes-and-reading-explain-plans.md)
 
 **Why here:** With tables designed, you learn why queries are slow and how
 to make them fast — by reading the plan instead of guessing.
@@ -661,7 +661,7 @@ without reading the plan; trusting `EXPLAIN` estimates without `ANALYZE`.
 
 ## 9. Phase D — Safe Data Changes (Advanced)
 
-### Topic 09 — [Transactions, isolation levels, and locking](09-transactions-isolation-levels-and-locking.md)
+### Topic 09 — [Transactions, isolation levels, and locking](SC03-Schema-Constraints-and-Transactional-Data-Modification/09-transactions-isolation-levels-and-locking.md)
 
 **Why here:** Pipelines write data while applications and other pipelines
 read and write the same tables. Without understanding transactions, loads
@@ -721,7 +721,7 @@ retries; running DDL in production without a lock timeout.
 
 ---
 
-### Topic 10 — [MERGE, upsert, and SCD implementation in SQL](10-merge-upsert-and-scd-implementation-in-sql.md)
+### Topic 10 — [MERGE, upsert, and SCD implementation in SQL](SC03-Schema-Constraints-and-Transactional-Data-Modification/10-merge-upsert-and-scd-implementation-in-sql.md)
 
 **Why last:** This is where everything comes together. Incremental loads
 compare new data to existing data (joins, dedupe), change it safely
