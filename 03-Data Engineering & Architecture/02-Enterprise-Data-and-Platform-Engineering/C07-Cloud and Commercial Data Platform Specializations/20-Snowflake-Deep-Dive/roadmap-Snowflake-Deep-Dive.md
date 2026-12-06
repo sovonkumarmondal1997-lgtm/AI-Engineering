@@ -171,7 +171,7 @@ snowflake_lab/
 
 ## 6. Phase A — Architecture and Compute (Basics → Intermediate)
 
-### Topic 01 — [Snowflake architecture: storage, compute, and services](01-snowflake-architecture-storage-compute-and-services.md)
+### Topic 01 — [Snowflake architecture: storage, compute, and services](SC01-Snowflake-Architecture-Compute-and-Storage-Optimization/01-snowflake-architecture-storage-compute-and-services.md)
 
 **Why it comes first:** every Snowflake feature and cost follows from the
 separation of storage, compute, and cloud services.
@@ -223,7 +223,7 @@ in one schema.
 
 ---
 
-### Topic 02 — [Virtual warehouses: sizing and scaling](02-virtual-warehouses-sizing-and-scaling.md)
+### Topic 02 — [Virtual warehouses: sizing and scaling](SC01-Snowflake-Architecture-Compute-and-Storage-Optimization/02-virtual-warehouses-sizing-and-scaling.md)
 
 **Why here:** the warehouse is where credits are spent. Right-sizing and
 isolating workloads is the biggest cost and performance lever.
@@ -274,7 +274,7 @@ scaling up when the query is badly written; judging size by runtime only.
 
 ## 7. Phase B — Storage Internals and Loading (Intermediate)
 
-### Topic 03 — [Micro-partitions, clustering, and pruning](03-micro-partitions-clustering-and-pruning.md)
+### Topic 03 — [Micro-partitions, clustering, and pruning](SC01-Snowflake-Architecture-Compute-and-Storage-Optimization/03-micro-partitions-clustering-and-pruning.md)
 
 **Why here:** Snowflake has no indexes you manage. Performance on large
 tables is decided by how data is laid out in micro-partitions and how well
@@ -326,7 +326,7 @@ high-cardinality columns; ignoring reclustering credits; expecting indexes.
 
 ---
 
-### Topic 04 — [Stages, COPY INTO, and Snowpipe](04-stages-copy-into-and-snowpipe.md)
+### Topic 04 — [Stages, COPY INTO, and Snowpipe](SC02-Ingestion-Incremental-Processing-and-Snowpark/04-stages-copy-into-and-snowpipe.md)
 
 **Why here:** getting data in correctly, repeatably, and cheaply is the core
 ingestion skill for Snowflake.
@@ -381,7 +381,7 @@ Snowpipe; ignoring `COPY_HISTORY` errors; assuming `FORCE` is harmless.
 
 ## 8. Phase C — Transformation and Programmability (Intermediate → Advanced)
 
-### Topic 05 — [Streams, tasks, and dynamic tables](05-streams-tasks-and-dynamic-tables.md)
+### Topic 05 — [Streams, tasks, and dynamic tables](SC02-Ingestion-Incremental-Processing-and-Snowpark/05-streams-tasks-and-dynamic-tables.md)
 
 **Why here:** these three features let you build incremental pipelines
 entirely inside Snowflake — change capture, scheduling, and declarative
@@ -435,7 +435,7 @@ accident; no monitoring of failed tasks.
 
 ---
 
-### Topic 06 — [Snowpark Python and UDFs](06-snowpark-python-and-udfs.md)
+### Topic 06 — [Snowpark Python and UDFs](SC02-Ingestion-Incremental-Processing-and-Snowpark/06-snowpark-python-and-udfs.md)
 
 **Why here:** Snowpark lets you write DataFrame code in Python that runs
 inside Snowflake, next to the data. It replaces moving data out to pandas.
@@ -488,7 +488,7 @@ undeclared package dependencies; putting secrets in code.
 
 ## 9. Phase D — Data Protection and Governance (Intermediate → Advanced)
 
-### Topic 07 — [Time Travel, cloning, and zero-copy](07-time-travel-cloning-and-zero-copy.md)
+### Topic 07 — [Time Travel, cloning, and zero-copy](SC03-Recovery-Access-Governance-and-Data-Sharing/07-time-travel-cloning-and-zero-copy.md)
 
 **Why here:** these features give recovery and cheap test environments that
 other warehouses make hard. They change how you handle mistakes and
@@ -540,7 +540,7 @@ inherit data you may need to mask.
 
 ---
 
-### Topic 08 — [RBAC, masking policies, and row access](08-rbac-masking-policies-and-row-access.md)
+### Topic 08 — [RBAC, masking policies, and row access](SC03-Recovery-Access-Governance-and-Data-Sharing/08-rbac-masking-policies-and-row-access.md)
 
 **Why here:** Snowflake concentrates sensitive data. Role-based access and
 policy-based protection are mandatory skills (building on Module 2.20).
@@ -592,7 +592,7 @@ only.
 
 ## 10. Phase E — Sharing and Cost (Advanced)
 
-### Topic 09 — [Data sharing and the Marketplace](09-data-sharing-and-marketplace.md)
+### Topic 09 — [Data sharing and the Marketplace](SC03-Recovery-Access-Governance-and-Data-Sharing/09-data-sharing-and-marketplace.md)
 
 **Why here:** secure sharing is one of Snowflake's distinctive features:
 no copies, no ETL, live access.
@@ -639,7 +639,7 @@ consumers with schema changes; forgetting cross-region replication costs.
 
 ---
 
-### Topic 10 — [Cost monitoring and resource monitors](10-cost-monitoring-and-resource-monitors.md)
+### Topic 10 — [Cost monitoring and resource monitors](SC04-Cost-Monitoring-and-Spend-Guardrails/10-cost-monitoring-and-resource-monitors.md)
 
 **Why it comes last:** cost control uses everything above and is a
 visible, valued skill.

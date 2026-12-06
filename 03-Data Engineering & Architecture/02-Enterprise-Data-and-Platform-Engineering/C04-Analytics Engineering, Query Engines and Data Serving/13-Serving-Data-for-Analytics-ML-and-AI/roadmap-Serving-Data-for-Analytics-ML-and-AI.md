@@ -201,7 +201,7 @@ serving/
 
 ## 6. Phase A — Serving Data to Applications (Basics → Intermediate)
 
-### Topic 01 — [FastAPI data services](01-fastapi-data-services.md)
+### Topic 01 — [FastAPI data services](SC01-Serving-APIs-Aggregates-and-Consumer-Contracts/01-fastapi-data-services.md)
 
 **Why it comes first:** Applications, partners, and internal tools should
 not connect directly to your warehouse or lakehouse. A data API provides a
@@ -268,7 +268,7 @@ database connection per request; returning PII by default.
 
 ---
 
-### Topic 02 — [Serving aggregates and caching layers](02-serving-aggregates-and-caching-layers.md)
+### Topic 02 — [Serving aggregates and caching layers](SC01-Serving-APIs-Aggregates-and-Consumer-Contracts/02-serving-aggregates-and-caching-layers.md)
 
 **Why here:** A dashboard or product page cannot wait for a warehouse to
 scan billions of rows on every request. Pre-computed aggregates and caches
@@ -331,7 +331,7 @@ caching errors; caching everything instead of pre-aggregating once.
 
 ## 7. Phase B — Serving Consistent Meaning (Intermediate → Advanced)
 
-### Topic 03 — [Semantic layers and metric definitions](03-semantic-layers-and-metric-definitions.md)
+### Topic 03 — [Semantic layers and metric definitions](SC02-Semantic-Layers-and-Metric-Definitions/03-semantic-layers-and-metric-definitions.md)
 
 **Why here:** When "revenue" is computed differently in five dashboards, an
 API, and a notebook, trust collapses. A semantic layer defines each metric
@@ -395,7 +395,7 @@ assistants write unrestricted SQL instead of using governed metrics.
 
 ## 8. Phase C — Serving ML and AI (Advanced)
 
-### Topic 04 — [Feature stores and ML handoff](04-feature-stores-and-ml-handoff.md)
+### Topic 04 — [Feature stores and ML handoff](SC03-ML-Feature-and-Vector-Data-Serving/04-feature-stores-and-ml-handoff.md)
 
 **Why here:** Machine-learning models are data consumers with very strict
 requirements: training data must reflect only what was known at the time,
@@ -462,7 +462,7 @@ recreated.
 
 ---
 
-### Topic 05 — [Embedding and vector data pipelines](05-embedding-and-vector-data-pipelines.md)
+### Topic 05 — [Embedding and vector data pipelines](SC03-ML-Feature-and-Vector-Data-Serving/05-embedding-and-vector-data-pipelines.md)
 
 **Why last:** AI applications that answer questions over company knowledge
 (retrieval-augmented generation, semantic search, agents with memory)

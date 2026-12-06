@@ -197,7 +197,7 @@ lakehouse_lab/
 
 ## 6. Phase A — The Problem (Basics)
 
-### Topic 01 — [Why open table formats exist](01-why-open-table-formats-exist.md)
+### Topic 01 — [Why open table formats exist](SC01-Open-Table-Format-Foundations-and-Implementations/01-why-open-table-formats-exist.md)
 
 **Why it comes first:** Every feature of a table format solves a specific
 failure of plain files. Seeing those failures clearly makes the rest of the
@@ -251,7 +251,7 @@ using table formats for data that never changes.
 
 ## 7. Phase B — Inside the Three Formats (Intermediate → Advanced)
 
-### Topic 02 — [Delta Lake transaction log](02-delta-lake-transaction-log.md)
+### Topic 02 — [Delta Lake transaction log](SC01-Open-Table-Format-Foundations-and-Implementations/02-delta-lake-transaction-log.md)
 
 **Why here:** Delta's design — an ordered log of commits next to the data
 files — is the clearest way to understand how any table format provides
@@ -309,7 +309,7 @@ evolution is on by default.
 
 ---
 
-### Topic 03 — [Apache Iceberg snapshots and manifests](03-apache-iceberg-snapshots-and-manifests.md)
+### Topic 03 — [Apache Iceberg snapshots and manifests](SC01-Open-Table-Format-Foundations-and-Implementations/03-apache-iceberg-snapshots-and-manifests.md)
 
 **Why here:** Iceberg takes a different approach: a tree of metadata files
 and a catalog pointer, designed for very large tables and many engines.
@@ -370,7 +370,7 @@ merge-on-read delete files pile up without compaction.
 
 ---
 
-### Topic 04 — [Apache Hudi overview](04-apache-hudi-overview.md)
+### Topic 04 — [Apache Hudi overview](SC01-Open-Table-Format-Foundations-and-Implementations/04-apache-hudi-overview.md)
 
 **Why here:** Hudi was built for fast upserts and incremental processing on
 lakes — especially CDC-heavy workloads. You may meet it in existing
@@ -426,7 +426,7 @@ feature lists instead of on your workload.
 
 ## 8. Phase C — Working with Tables (Intermediate → Advanced)
 
-### Topic 05 — [ACID merge, update, and delete on data lakes](05-acid-merge-update-and-delete-on-data-lakes.md)
+### Topic 05 — [ACID merge, update, and delete on data lakes](SC02-ACID-Operations-Versioning-and-Concurrency/05-acid-merge-update-and-delete-on-data-lakes.md)
 
 **Why here:** The biggest practical gain from table formats is changing
 data in place — upserting CDC changes, maintaining SCD dimensions, and
@@ -486,7 +486,7 @@ old files are removed.
 
 ---
 
-### Topic 06 — [Time travel and table versioning](06-time-travel-and-table-versioning.md)
+### Topic 06 — [Time travel and table versioning](SC02-ACID-Operations-Versioning-and-Concurrency/06-time-travel-and-table-versioning.md)
 
 **Why here:** Because every commit produces a new version, you can read
 the table as it was, undo mistakes, reproduce past results, and publish
@@ -546,7 +546,7 @@ forgetting to record which version a report or model used.
 
 ## 9. Phase D — Keeping Tables Healthy (Advanced)
 
-### Topic 07 — [Compaction, Z-ordering, and liquid clustering](07-compaction-z-ordering-and-liquid-clustering.md)
+### Topic 07 — [Compaction, Z-ordering, and liquid clustering](SC03-Table-Optimization-Retention-and-Evolution/07-compaction-z-ordering-and-liquid-clustering.md)
 
 **Why here:** Streaming appends, frequent merges, and merge-on-read deletes
 all create many small files and scattered data. Table formats let you fix
@@ -603,7 +603,7 @@ files; partitioning finely *and* clustering, fighting each other.
 
 ---
 
-### Topic 08 — [Vacuum, retention, and table maintenance](08-vacuum-retention-and-table-maintenance.md)
+### Topic 08 — [Vacuum, retention, and table maintenance](SC03-Table-Optimization-Retention-and-Evolution/08-vacuum-retention-and-table-maintenance.md)
 
 **Why here:** Every commit keeps old files for time travel. Without
 cleanup, storage costs grow forever and deleted personal data is never
@@ -664,7 +664,7 @@ compliance by itself.
 
 ## 10. Phase E — The Catalog Layer (Advanced)
 
-### Topic 09 — [Catalogs: Hive Metastore, Glue, Unity, and Polaris](09-catalogs-hive-metastore-glue-unity-and-polaris.md)
+### Topic 09 — [Catalogs: Hive Metastore, Glue, Unity, and Polaris](SC04-Catalogs-and-Engine-Interoperability/09-catalogs-hive-metastore-glue-unity-and-polaris.md)
 
 **Why last:** Tables need names, discovery, and — for Iceberg — a place to
 commit. The catalog is also where access control and governance live, and

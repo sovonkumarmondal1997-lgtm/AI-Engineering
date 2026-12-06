@@ -208,7 +208,7 @@ operations/
 
 ## 6. Phase A — Observability (Basics → Intermediate)
 
-### Topic 01 — [Pipeline metrics and run metadata](01-pipeline-metrics-and-run-metadata.md)
+### Topic 01 — [Pipeline metrics and run metadata](SC01-Pipeline-Telemetry-Alerting-and-Incident-Response/01-pipeline-metrics-and-run-metadata.md)
 
 **Why it comes first:** You cannot operate what you cannot see. Metrics
 and run metadata answer "is it healthy, is it fast enough, is it getting
@@ -268,7 +268,7 @@ regressions cannot be traced to a change.
 
 ---
 
-### Topic 02 — [OpenTelemetry tracing for pipelines](02-opentelemetry-tracing-for-pipelines.md)
+### Topic 02 — [OpenTelemetry tracing for pipelines](SC01-Pipeline-Telemetry-Alerting-and-Incident-Response/02-opentelemetry-tracing-for-pipelines.md)
 
 **Why here:** Metrics say *that* something is slow; traces say *where*.
 When a record travels from an API through Kafka into Spark and a
@@ -326,7 +326,7 @@ context was not propagated; exporting directly to vendors from every job.
 
 ---
 
-### Topic 03 — [Alerting and on-call for data](03-alerting-and-on-call-for-data.md)
+### Topic 03 — [Alerting and on-call for data](SC01-Pipeline-Telemetry-Alerting-and-Incident-Response/03-alerting-and-on-call-for-data.md)
 
 **Why here:** Signals are useless if nobody acts on them — and harmful if
 they wake people up for nothing. Good alerting turns metrics and checks into
@@ -386,7 +386,7 @@ alerts from five tools; paging at night for data nobody needs until noon.
 
 ## 7. Phase B — Metadata and Lineage (Intermediate)
 
-### Topic 04 — [Data lineage with OpenLineage](04-data-lineage-with-openlineage.md)
+### Topic 04 — [Data lineage with OpenLineage](SC02-Lineage-Catalogs-and-Metadata-Management/04-data-lineage-with-openlineage.md)
 
 **Why here:** When a number is wrong, you need to know where it came from;
 when a column changes, you need to know what it breaks. Lineage answers
@@ -443,7 +443,7 @@ nobody queries during incidents.
 
 ---
 
-### Topic 05 — [Data catalogs and metadata management](05-data-catalogs-and-metadata-management.md)
+### Topic 05 — [Data catalogs and metadata management](SC02-Lineage-Catalogs-and-Metadata-Management/05-data-catalogs-and-metadata-management.md)
 
 **Why here:** Lineage says how data flows; a catalog says what data
 **means**, who owns it, whether it can be trusted, and whether it is
@@ -500,7 +500,7 @@ the UI and lost on the next ingestion.
 
 ## 8. Phase C — Security and Privacy (Intermediate → Advanced)
 
-### Topic 06 — [PII detection, masking, and tokenization](06-pii-detection-masking-and-tokenization.md)
+### Topic 06 — [PII detection, masking, and tokenization](SC03-Data-Security-Privacy-and-Access-Control/06-pii-detection-masking-and-tokenization.md)
 
 **Why here:** You cannot protect personal data you have not found. This
 topic finds it — in columns, free text, and events — and chooses the right
@@ -561,7 +561,7 @@ detokenisation available to everyone.
 
 ---
 
-### Topic 07 — [Encryption at rest and in transit](07-encryption-at-rest-and-in-transit.md)
+### Topic 07 — [Encryption at rest and in transit](SC03-Data-Security-Privacy-and-Access-Control/07-encryption-at-rest-and-in-transit.md)
 
 **Why here:** Encryption protects data when other controls fail — a stolen
 disk, an intercepted connection, a misconfigured bucket. It is simple to
@@ -620,7 +620,7 @@ home-made encryption schemes.
 
 ---
 
-### Topic 08 — [Row- and column-level access control](08-row-and-column-level-access-control.md)
+### Topic 08 — [Row- and column-level access control](SC03-Data-Security-Privacy-and-Access-Control/08-row-and-column-level-access-control.md)
 
 **Why here:** With data classified and encrypted, you control **who sees
 which rows and columns**. Table-level permissions are rarely enough: sales
@@ -684,7 +684,7 @@ extracts.
 
 ## 9. Phase D — Compliance and Response (Advanced)
 
-### Topic 09 — [Retention, deletion, and GDPR compliance](09-retention-deletion-and-gdpr-compliance.md)
+### Topic 09 — [Retention, deletion, and GDPR compliance](SC04-Retention-Audit-and-Compliance-Evidence/09-retention-deletion-and-gdpr-compliance.md)
 
 **Why here:** Keeping data forever is a liability: it costs money, widens
 the impact of breaches, and often breaks the law. Deleting data correctly —
@@ -749,7 +749,7 @@ one person.
 
 ---
 
-### Topic 10 — [Data incident response and post-mortems](10-data-incident-response-and-postmortems.md)
+### Topic 10 — [Data incident response and post-mortems](SC01-Pipeline-Telemetry-Alerting-and-Incident-Response/10-data-incident-response-and-postmortems.md)
 
 **Why last:** Despite every control, incidents happen: wrong numbers in a
 board report, a pipeline down during month-end, a leaked table. How a team

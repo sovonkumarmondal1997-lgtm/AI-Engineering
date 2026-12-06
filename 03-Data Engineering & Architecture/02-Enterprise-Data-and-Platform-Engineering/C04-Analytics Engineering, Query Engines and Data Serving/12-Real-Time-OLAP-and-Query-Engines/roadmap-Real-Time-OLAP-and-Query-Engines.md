@@ -169,7 +169,7 @@ olap_lab/
 
 ## 6. Phase A — Real-Time OLAP Engines (Intermediate → Advanced)
 
-### Topic 01 — [ClickHouse architecture and MergeTree](01-clickhouse-architecture-and-mergetree.md)
+### Topic 01 — [ClickHouse architecture and MergeTree](SC01-Real-Time-OLAP-Engine-Architecture-and-Selection/01-clickhouse-architecture-and-mergetree.md)
 
 **Why it comes first:** ClickHouse is the most widely adopted open-source
 real-time OLAP database. Its MergeTree design teaches the core ideas —
@@ -233,7 +233,7 @@ semantics like Postgres; heavy multi-table joins as the main pattern.
 
 ---
 
-### Topic 02 — [Apache Druid and Apache Pinot overview](02-apache-druid-and-apache-pinot-overview.md)
+### Topic 02 — [Apache Druid and Apache Pinot overview](SC01-Real-Time-OLAP-Engine-Architecture-and-Selection/02-apache-druid-and-apache-pinot-overview.md)
 
 **Why here:** Druid and Pinot are purpose-built for user-facing analytics
 on streams. Their architectures — segments, real-time ingestion, and rich
@@ -291,7 +291,7 @@ clusters; using these engines for ad hoc join-heavy analytics.
 
 ## 7. Phase B — Query Engines Over Data in Place (Intermediate → Advanced)
 
-### Topic 03 — [Trino and Presto: federated queries](03-trino-and-presto-federated-queries.md)
+### Topic 03 — [Trino and Presto: federated queries](SC03-Federated-Query-Engines-and-Pushdown/03-trino-and-presto-federated-queries.md)
 
 **Why here:** Trino stores nothing. It is a distributed SQL engine that
 queries lakes, warehouses, and databases in place — the engine behind
@@ -349,7 +349,7 @@ ignoring small files in the lake.
 
 ---
 
-### Topic 04 — [StarRocks and Doris overview](04-starrocks-and-doris-overview.md)
+### Topic 04 — [StarRocks and Doris overview](SC01-Real-Time-OLAP-Engine-Architecture-and-Selection/04-starrocks-and-doris-overview.md)
 
 **Why here:** StarRocks and Apache Doris are newer MPP OLAP engines that
 combine fast columnar storage with strong SQL (joins, updates) and lake
@@ -405,7 +405,7 @@ model (duplicate vs primary key).
 
 ## 8. Phase C — Speed and Selection (Advanced)
 
-### Topic 05 — [Materialized views and pre-aggregation](05-materialized-views-and-pre-aggregation.md)
+### Topic 05 — [Materialized views and pre-aggregation](SC02-Pre-Aggregation-and-Ingestion-Correctness/05-materialized-views-and-pre-aggregation.md)
 
 **Why here:** the fastest query is one that has been computed already.
 Pre-aggregation is the universal lever across every engine, but it must be
@@ -460,7 +460,7 @@ aggregates.
 
 ---
 
-### Topic 06 — [Choosing an OLAP engine for low-latency dashboards](06-choosing-an-olap-engine-for-low-latency-dashboards.md)
+### Topic 06 — [Choosing an OLAP engine for low-latency dashboards](SC01-Real-Time-OLAP-Engine-Architecture-and-Selection/06-choosing-an-olap-engine-for-low-latency-dashboards.md)
 
 **Why it comes last:** choosing an engine is a senior skill. It requires
 all of the above plus a method that is fair, repeatable, and honest about

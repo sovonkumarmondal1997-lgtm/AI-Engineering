@@ -179,7 +179,7 @@ nosql_lab/
 
 ## 6. Phase A — Concepts and Trade-offs (Basics)
 
-### Topic 01 — [NoSQL families and when to use them](01-nosql-families-and-when-to-use-them.md)
+### Topic 01 — [NoSQL families and when to use them](SC01-NoSQL-Families-and-Distributed-Consistency/01-nosql-families-and-when-to-use-them.md)
 
 **Why it comes first:** "NoSQL" is a label for very different systems.
 Choosing the wrong family — or choosing NoSQL when PostgreSQL would do —
@@ -232,7 +232,7 @@ ignoring how data will be extracted for analytics.
 
 ---
 
-### Topic 02 — [CAP theorem and consistency models](02-cap-theorem-and-consistency-models.md)
+### Topic 02 — [CAP theorem and consistency models](SC01-NoSQL-Families-and-Distributed-Consistency/02-cap-theorem-and-consistency-models.md)
 
 **Why here:** every distributed database promises something different
 about what a read returns after a write. Without this vocabulary, vendor
@@ -287,7 +287,7 @@ lag in read-after-write flows; confusing ACID's "C" with CAP's "C".
 
 ## 7. Phase B — Document and Wide-Column Stores (Intermediate → Advanced)
 
-### Topic 03 — [MongoDB: document modelling and aggregation](03-mongodb-document-modelling-and-aggregation.md)
+### Topic 03 — [MongoDB: document modelling and aggregation](SC02-Document-Wide-Column-and-Key-Value-Databases/03-mongodb-document-modelling-and-aggregation.md)
 
 **Why here:** MongoDB is the most common document store and the most common
 NoSQL *source system* a data engineer extracts from. Its documents are
@@ -341,7 +341,7 @@ shard key; ignoring document size.
 
 ---
 
-### Topic 04 — [Cassandra: wide-column partitioning and tombstones](04-cassandra-wide-column-partitioning-and-tombstones.md)
+### Topic 04 — [Cassandra: wide-column partitioning and tombstones](SC02-Document-Wide-Column-and-Key-Value-Databases/04-cassandra-wide-column-partitioning-and-tombstones.md)
 
 **Why here:** Cassandra is built for massive write throughput and
 always-on availability. It rewards correct partition design and punishes
@@ -397,7 +397,7 @@ indexes on high-cardinality columns; skipping repairs.
 
 ---
 
-### Topic 05 — [DynamoDB: single-table design and streams](05-dynamodb-single-table-design-and-streams.md)
+### Topic 05 — [DynamoDB: single-table design and streams](SC02-Document-Wide-Column-and-Key-Value-Databases/05-dynamodb-single-table-design-and-streams.md)
 
 **Why here:** DynamoDB is the default database of serverless AWS
 applications. Its access-pattern-first design and its Streams feature
@@ -456,7 +456,7 @@ permanent log.
 
 ## 8. Phase C — Specialised Stores (Intermediate → Advanced)
 
-### Topic 06 — [Redis: caching and data structures](06-redis-caching-and-data-structures.md)
+### Topic 06 — [Redis: caching and data structures](SC02-Document-Wide-Column-and-Key-Value-Databases/06-redis-caching-and-data-structures.md)
 
 **Why here:** Redis appears next to almost every production system: as a
 cache, a rate limiter, a session store, a lightweight queue, and a
@@ -511,7 +511,7 @@ distributed locks as bulletproof; assuming persistence equals durability.
 
 ---
 
-### Topic 07 — [Elasticsearch and OpenSearch for search and logs](07-elasticsearch-and-opensearch-for-search-and-logs.md)
+### Topic 07 — [Elasticsearch and OpenSearch for search and logs](SC03-Search-and-Graph-Databases/07-elasticsearch-and-opensearch-for-search-and-logs.md)
 
 **Why here:** search and log analytics are everywhere — product search,
 application logs, security events. Elasticsearch and OpenSearch are the
@@ -568,7 +568,7 @@ treating the search index as the system of record; deep paging with
 
 ---
 
-### Topic 08 — [Graph databases: Neo4j and Cypher](08-graph-databases-neo4j-and-cypher.md)
+### Topic 08 — [Graph databases: Neo4j and Cypher](SC03-Search-and-Graph-Databases/08-graph-databases-neo4j-and-cypher.md)
 
 **Why here:** some questions — fraud rings, recommendations, dependency
 and lineage graphs, identity resolution — are about relationships. Graph
@@ -621,7 +621,7 @@ using a graph database for plain tabular analytics.
 
 ## 9. Phase D — Into the Lakehouse (Advanced)
 
-### Topic 09 — [Change streams and NoSQL-to-lakehouse ingestion](09-change-streams-and-nosql-to-lakehouse-ingestion.md)
+### Topic 09 — [Change streams and NoSQL-to-lakehouse ingestion](SC04-Change-Streams-and-Lakehouse-Integration/09-change-streams-and-nosql-to-lakehouse-ingestion.md)
 
 **Why it comes last:** this is the topic that turns everything above into
 a data engineering skill. Operational NoSQL stores must be copied into the

@@ -206,7 +206,7 @@ orchestration_lab/
 
 ## 6. Phase A — Orchestration Concepts (Basics)
 
-### Topic 01 — [DAGs, dependencies, and scheduling concepts](01-dags-dependencies-and-scheduling-concepts.md)
+### Topic 01 — [DAGs, dependencies, and scheduling concepts](SC01-Orchestration-Foundations-and-Airflow-Architecture/01-dags-dependencies-and-scheduling-concepts.md)
 
 **Why it comes first:** Every orchestrator — Airflow, Dagster, Prefect,
 Argo, managed cloud services — is built on the same few ideas. Learn them
@@ -261,7 +261,7 @@ itself.
 
 ---
 
-### Topic 02 — [The limits of cron and why orchestrators exist](02-limits-of-cron-and-why-orchestrators-exist.md)
+### Topic 02 — [The limits of cron and why orchestrators exist](SC01-Orchestration-Foundations-and-Airflow-Architecture/02-limits-of-cron-and-why-orchestrators-exist.md)
 
 **Why here:** Many pipelines start as cron jobs, and some should stay that
 way. Knowing precisely what cron lacks lets you justify an orchestrator —
@@ -313,7 +313,7 @@ extract usually finishes by 2:30").
 
 ## 7. Phase B — Airflow Core (Basics → Intermediate)
 
-### Topic 03 — [Apache Airflow architecture](03-apache-airflow-architecture.md)
+### Topic 03 — [Apache Airflow architecture](SC01-Orchestration-Foundations-and-Airflow-Architecture/03-apache-airflow-architecture.md)
 
 **Why here:** Airflow's rules — keep DAG files light, do not pass data
 through XComs, use deferrable sensors — only make sense once you know how
@@ -370,7 +370,7 @@ triggerer when using deferrable operators.
 
 ---
 
-### Topic 04 — [Airflow DAGs, operators, and the TaskFlow API](04-airflow-dags-operators-and-taskflow-api.md)
+### Topic 04 — [Airflow DAGs, operators, and the TaskFlow API](SC02-DAG-Authoring-Connections-and-Event-Scheduling/04-airflow-dags-operators-and-taskflow-api.md)
 
 **Why here:** Now you write DAGs. Airflow offers two styles — classic
 operators and the Python-first TaskFlow API — and real projects use both.
@@ -428,7 +428,7 @@ tasks where mapping would do; unbounded parallelism against a source.
 
 ---
 
-### Topic 05 — [Airflow connections, variables, hooks, and XComs](05-airflow-connections-variables-hooks-and-xcoms.md)
+### Topic 05 — [Airflow connections, variables, hooks, and XComs](SC02-DAG-Authoring-Connections-and-Event-Scheduling/05-airflow-connections-variables-hooks-and-xcoms.md)
 
 **Why here:** DAGs must reach databases, object stores, APIs, and SFTP
 servers securely, and tasks must share small pieces of information. Airflow
@@ -483,7 +483,7 @@ everything.
 
 ## 8. Phase C — Airflow in Production (Intermediate → Advanced)
 
-### Topic 06 — [Sensors, deferrable operators, and data-aware scheduling](06-sensors-deferrable-operators-and-data-aware-scheduling.md)
+### Topic 06 — [Sensors, deferrable operators, and data-aware scheduling](SC02-DAG-Authoring-Connections-and-Event-Scheduling/06-sensors-deferrable-operators-and-data-aware-scheduling.md)
 
 **Why here:** Real pipelines wait — for partner files, for upstream DAGs,
 for external jobs to finish. Waiting badly wastes worker slots; waiting
@@ -537,7 +537,7 @@ finishes; forgetting to run the triggerer.
 
 ---
 
-### Topic 07 — [Task retries, SLAs, and failure callbacks](07-task-retries-slas-and-failure-callbacks.md)
+### Topic 07 — [Task retries, SLAs, and failure callbacks](SC03-Execution-Reliability-Backfills-and-Resource-Control/07-task-retries-slas-and-failure-callbacks.md)
 
 **Why here:** Everything fails eventually. Production orchestration is
 defined by what happens next: automatic recovery for transient problems,
@@ -596,7 +596,7 @@ owner; SLA features copied from Airflow 2 tutorials into Airflow 3.
 
 ---
 
-### Topic 08 — [Backfills, catch-up, and partitioned runs](08-backfills-catchup-and-partitioned-runs.md)
+### Topic 08 — [Backfills, catch-up, and partitioned runs](SC03-Execution-Reliability-Backfills-and-Resource-Control/08-backfills-catchup-and-partitioned-runs.md)
 
 **Why here:** Every pipeline eventually needs to process the past: a new
 DAG for historical data, a logic fix, a recovered outage. The orchestrator
@@ -652,7 +652,7 @@ non-idempotent tasks; changing `start_date` casually.
 
 ## 9. Phase D — Other Orchestration Philosophies (Intermediate → Advanced)
 
-### Topic 09 — [Dagster software-defined assets](09-dagster-software-defined-assets.md)
+### Topic 09 — [Dagster software-defined assets](SC04-Alternative-Orchestrators/09-dagster-software-defined-assets.md)
 
 **Why here:** Airflow asks "which tasks should run?". Dagster asks "which
 **data assets** should exist, and are they up to date?". This asset-centric
@@ -707,7 +707,7 @@ memory; assets without partitions for time-series data.
 
 ---
 
-### Topic 10 — [Prefect flows and tasks](10-prefect-flows-and-tasks.md)
+### Topic 10 — [Prefect flows and tasks](SC04-Alternative-Orchestrators/10-prefect-flows-and-tasks.md)
 
 **Why here:** Prefect takes a third approach: ordinary Python functions
 become orchestrated flows with minimal ceremony, and dynamic, code-driven
@@ -764,7 +764,7 @@ environment.
 
 ## 10. Phase E — Quality of Orchestration Code (Advanced)
 
-### Topic 11 — [Testing and validating DAGs](11-testing-and-validating-dags.md)
+### Topic 11 — [Testing and validating DAGs](SC05-DAG-Testing-and-Idempotent-Tasks/11-testing-and-validating-dags.md)
 
 **Why last:** A DAG that fails to import takes down every pipeline in its
 file; a DAG with a wrong dependency silently publishes unchecked data.

@@ -175,7 +175,7 @@ platform_architecture/
 
 ## 6. Phase A — Architecture Styles (Intermediate)
 
-### Topic 01 — [Lambda vs kappa architecture](01-lambda-vs-kappa-architecture.md)
+### Topic 01 — [Lambda vs kappa architecture](SC01-Platform-Architecture-Patterns-and-Deployment-Topology/01-lambda-vs-kappa-architecture.md)
 
 **Why it comes first:** lambda and kappa are the classic answers to "how do
 we combine batch and real-time?" Modern platforms replace both with
@@ -230,7 +230,7 @@ and backfills.
 
 ## 7. Phase B — Organising Data at Scale (Intermediate → Advanced)
 
-### Topic 02 — [Data mesh principles and domain ownership](02-data-mesh-principles-and-domain-ownership.md)
+### Topic 02 — [Data mesh principles and domain ownership](SC02-Domain-Ownership-Data-Products-and-Consumer-SLOs/02-data-mesh-principles-and-domain-ownership.md)
 
 **Why here:** as companies grow, one central data team becomes a
 bottleneck. Data mesh is the best-known response — and widely
@@ -285,7 +285,7 @@ with five engineers.
 
 ---
 
-### Topic 03 — [Data products and SLAs](03-data-products-and-slas.md)
+### Topic 03 — [Data products and SLAs](SC02-Domain-Ownership-Data-Products-and-Consumer-SLOs/03-data-products-and-slas.md)
 
 **Why here:** a data product is the unit of value in a mesh — and in any
 well-run platform. It makes promises that consumers can rely on.
@@ -339,7 +339,7 @@ no owner on call; breaking changes without versioning.
 
 ---
 
-### Topic 04 — [Master data management and entity resolution](04-master-data-management-and-entity-resolution.md)
+### Topic 04 — [Master data management and entity resolution](SC03-Master-Data-Metadata-and-Schema-Evolution/04-master-data-management-and-entity-resolution.md)
 
 **Why here:** the same customer, product, or supplier exists in many
 systems under different ids and spellings. Without a resolved golden
@@ -399,7 +399,7 @@ audit trail.
 
 ## 8. Phase C — Building the Platform (Advanced)
 
-### Topic 05 — [Metadata-driven platform design](05-metadata-driven-platform-design.md)
+### Topic 05 — [Metadata-driven platform design](SC03-Master-Data-Metadata-and-Schema-Evolution/05-metadata-driven-platform-design.md)
 
 **Why here:** at scale, hand-written pipelines for every source do not
 survive. Metadata-driven platforms generate and run pipelines from
@@ -457,7 +457,7 @@ having three real pipelines to generalise from.
 
 ---
 
-### Topic 06 — [Multi-tenant and multi-region data platforms](06-multi-tenant-and-multi-region-data-platforms.md)
+### Topic 06 — [Multi-tenant and multi-region data platforms](SC01-Platform-Architecture-Patterns-and-Deployment-Topology/06-multi-tenant-and-multi-region-data-platforms.md)
 
 **Why here:** SaaS companies serve many customers; global companies serve
 many jurisdictions. Both need isolation, residency, and resilience, and
@@ -517,7 +517,7 @@ caches; "multi-region" without a failover drill.
 
 ## 9. Phase D — Decisions (Advanced)
 
-### Topic 07 — [Build vs buy and vendor selection](07-build-vs-buy-and-vendor-selection.md)
+### Topic 07 — [Build vs buy and vendor selection](SC04-Build-vs-Buy-and-Vendor-Selection/07-build-vs-buy-and-vendor-selection.md)
 
 **Why it comes last:** this is where architecture meets money, people, and
 risk. It is also the skill that most separates senior engineers from

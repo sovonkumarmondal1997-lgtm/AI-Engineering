@@ -217,7 +217,7 @@ cloud_lab/
 
 ## 6. Phase A — Object Storage from Python (Basics → Intermediate)
 
-### Topic 01 — [Object storage: S3, GCS, and ADLS](01-object-storage-s3-gcs-and-adls.md)
+### Topic 01 — [Object storage: S3, GCS, and ADLS](SC01-Object-Storage-Interfaces-and-Local-Labs/01-object-storage-s3-gcs-and-adls.md)
 
 **Why it comes first:** Object storage is where data lakes, lakehouse
 tables, warehouse stages, logs, and backups live. Its behaviour decides
@@ -279,7 +279,7 @@ be renamed cheaply; millions of tiny objects (Module 2.5).
 
 ---
 
-### Topic 02 — [boto3 and S3 operations](02-boto3-and-s3-operations.md)
+### Topic 02 — [boto3 and S3 operations](SC01-Object-Storage-Interfaces-and-Local-Labs/02-boto3-and-s3-operations.md)
 
 **Why here:** boto3 is the AWS SDK for Python. Even when higher-level tools
 hide it, you will use it for transfers, listings, metadata, presigned URLs,
@@ -337,7 +337,7 @@ threads; unit tests that call real AWS.
 
 ---
 
-### Topic 03 — [fsspec and cloud-agnostic file access](03-fsspec-and-cloud-agnostic-file-access.md)
+### Topic 03 — [fsspec and cloud-agnostic file access](SC01-Object-Storage-Interfaces-and-Local-Labs/03-fsspec-and-cloud-agnostic-file-access.md)
 
 **Why here:** Most data code should not care whether a file is on S3, GCS,
 ADLS, or local disk. fsspec provides one filesystem interface used by
@@ -395,7 +395,7 @@ performance differences between access libraries.
 
 ## 7. Phase B — Identity and Access (Intermediate → Advanced)
 
-### Topic 04 — [IAM roles and least privilege for pipelines](04-iam-roles-and-least-privilege-for-pipelines.md)
+### Topic 04 — [IAM roles and least privilege for pipelines](SC04-IAM-Budget-and-Sandbox-Safety/04-iam-roles-and-least-privilege-for-pipelines.md)
 
 **Why here:** In the cloud, **identity is the security perimeter**. A
 leaked access key or an over-privileged pipeline role is one of the most
@@ -459,7 +459,7 @@ forgetting KMS permissions; never reviewing unused permissions.
 
 ## 8. Phase C — Cloud Warehouses (Intermediate → Advanced)
 
-### Topic 05 — [Cloud warehouses: Snowflake, BigQuery, and Redshift](05-cloud-warehouses-snowflake-bigquery-and-redshift.md)
+### Topic 05 — [Cloud warehouses: Snowflake, BigQuery, and Redshift](SC03-Cloud-Warehouses-and-Data-Processing/05-cloud-warehouses-snowflake-bigquery-and-redshift.md)
 
 **Why here:** Cloud warehouses run a large share of analytics. Each has a
 different architecture and pricing model, and the same query can cost ten
@@ -519,7 +519,7 @@ indexing habits into columnar warehouses.
 
 ---
 
-### Topic 06 — [Python warehouse connectors and bulk loads](06-python-warehouse-connectors-and-bulk-loads.md)
+### Topic 06 — [Python warehouse connectors and bulk loads](SC03-Cloud-Warehouses-and-Data-Processing/06-python-warehouse-connectors-and-bulk-loads.md)
 
 **Why here:** Pipelines load data into warehouses and pull results out.
 Row-by-row inserts that were slow in PostgreSQL (Module 2.7) are
@@ -579,7 +579,7 @@ queries that make cost impossible to attribute.
 
 ## 9. Phase D — Cloud Compute for Data (Intermediate → Advanced)
 
-### Topic 07 — [Serverless data processing](07-serverless-data-processing.md)
+### Topic 07 — [Serverless data processing](SC03-Cloud-Warehouses-and-Data-Processing/07-serverless-data-processing.md)
 
 **Why here:** Many data tasks are small, event-driven, or spiky: process a
 file when it lands, call an API every 15 minutes, run a query on demand.
@@ -639,7 +639,7 @@ exactly once; huge deployment packages causing slow cold starts.
 
 ---
 
-### Topic 08 — [Managed Spark: Databricks, EMR, and Dataproc](08-managed-spark-databricks-emr-and-dataproc.md)
+### Topic 08 — [Managed Spark: Databricks, EMR, and Dataproc](SC03-Cloud-Warehouses-and-Data-Processing/08-managed-spark-databricks-emr-and-dataproc.md)
 
 **Why here:** Your Docker Spark cluster from Module 2.14 was for learning.
 In production, Spark runs on managed platforms that provision clusters,
@@ -701,7 +701,7 @@ tags, so nobody knows which pipeline spends what.
 
 ## 10. Phase E — Cost Control (Advanced)
 
-### Topic 09 — [Storage classes and lifecycle policies](09-storage-classes-and-lifecycle-policies.md)
+### Topic 09 — [Storage classes and lifecycle policies](SC02-Storage-Lifecycle-Consistency-and-Versioning/09-storage-classes-and-lifecycle-policies.md)
 
 **Why last:** Data only grows. Storage classes and lifecycle policies are
 the simplest large cost saving in most data platforms — if applied with an

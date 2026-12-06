@@ -219,7 +219,7 @@ databricks_lab/
 
 ## 6. Phase A — Platform Foundations (Basics)
 
-### Topic 01 — [Databricks architecture, workspaces, and planes](01-databricks-architecture-workspaces-and-planes.md)
+### Topic 01 — [Databricks architecture, workspaces, and planes](SC01-Databricks-Architecture-Compute-and-Development/01-databricks-architecture-workspaces-and-planes.md)
 
 **Why it comes first:** Security, networking, cost, and governance
 decisions all depend on where Databricks runs what — and which parts live
@@ -270,7 +270,7 @@ storing data in legacy workspace storage.
 
 ---
 
-### Topic 02 — [Compute: clusters, serverless, and SQL warehouses](02-compute-clusters-serverless-and-sql-warehouses.md)
+### Topic 02 — [Compute: clusters, serverless, and SQL warehouses](SC01-Databricks-Architecture-Compute-and-Development/02-compute-clusters-serverless-and-sql-warehouses.md)
 
 **Why here:** Compute is where most Databricks money is spent and where
 most permission surprises come from (access modes). Choosing the right
@@ -324,7 +324,7 @@ limitations until a job fails in production.
 
 ---
 
-### Topic 03 — [Notebooks, Git folders, and project structure](03-notebooks-git-folders-and-project-structure.md)
+### Topic 03 — [Notebooks, Git folders, and project structure](SC01-Databricks-Architecture-Compute-and-Development/03-notebooks-git-folders-and-project-structure.md)
 
 **Why here:** Notebooks are great for exploration and terrible as the only
 home of production logic. Professional Databricks projects are Python
@@ -379,7 +379,7 @@ secrets pasted into notebooks.
 
 ## 7. Phase B — Governance (Intermediate)
 
-### Topic 04 — [Unity Catalog deep dive: volumes, locations, and permissions](04-unity-catalog-deep-dive-volumes-locations-and-permissions.md)
+### Topic 04 — [Unity Catalog deep dive: volumes, locations, and permissions](SC02-Catalog-Governance-and-Data-Sharing/04-unity-catalog-deep-dive-volumes-locations-and-permissions.md)
 
 **Why here:** On Databricks, **everything** — tables, views, files,
 functions, models — lives in Unity Catalog. Module 2.15 introduced catalogs
@@ -442,7 +442,7 @@ convention instead of masks and filters.
 
 ## 8. Phase C — Ingestion and Pipelines (Intermediate → Advanced)
 
-### Topic 05 — [Auto Loader and incremental file ingestion](05-auto-loader-and-incremental-file-ingestion.md)
+### Topic 05 — [Auto Loader and incremental file ingestion](SC03-Lakeflow-Ingestion-Pipelines-and-Orchestration/05-auto-loader-and-incremental-file-ingestion.md)
 
 **Why here:** Most lakehouses start with files landing in cloud storage.
 Auto Loader discovers and ingests new files incrementally and exactly once
@@ -498,7 +498,7 @@ huge buckets without considering cost.
 
 ---
 
-### Topic 06 — [Lakeflow Connect managed ingestion](06-lakeflow-connect-managed-ingestion.md)
+### Topic 06 — [Lakeflow Connect managed ingestion](SC03-Lakeflow-Ingestion-Pipelines-and-Orchestration/06-lakeflow-connect-managed-ingestion.md)
 
 **Why here:** Not every source is files. Lakeflow Connect provides managed
 connectors for SaaS applications and databases — the "buy" option from
@@ -548,7 +548,7 @@ Unity Catalog connections.
 
 ---
 
-### Topic 07 — [Lakeflow Declarative Pipelines and expectations](07-lakeflow-declarative-pipelines-and-expectations.md)
+### Topic 07 — [Lakeflow Declarative Pipelines and expectations](SC03-Lakeflow-Ingestion-Pipelines-and-Orchestration/07-lakeflow-declarative-pipelines-and-expectations.md)
 
 **Why here:** Declarative pipelines let you describe **what** tables should
 contain; Databricks manages dependencies, incremental processing,
@@ -608,7 +608,7 @@ full refreshes of large tables.
 
 ---
 
-### Topic 08 — [Lakeflow Jobs orchestration](08-lakeflow-jobs-orchestration.md)
+### Topic 08 — [Lakeflow Jobs orchestration](SC03-Lakeflow-Ingestion-Pipelines-and-Orchestration/08-lakeflow-jobs-orchestration.md)
 
 **Why here:** Lakeflow Jobs is Databricks' built-in orchestrator. It runs
 notebooks, Python packages, SQL, declarative pipelines, and dbt projects
@@ -666,7 +666,7 @@ failures or long durations.
 
 ## 9. Phase D — Performance, Analytics, and Sharing (Advanced)
 
-### Topic 09 — [Photon, performance, and predictive optimization](09-photon-performance-and-predictive-optimization.md)
+### Topic 09 — [Photon, performance, and predictive optimization](SC04-Performance-SQL-Analytics-and-ML-Handoff/09-photon-performance-and-predictive-optimization.md)
 
 **Why here:** Databricks adds its own performance features on top of Spark
 and Delta. Knowing what they do — and what they cannot fix — lets you
@@ -719,7 +719,7 @@ optimization without coordination.
 
 ---
 
-### Topic 10 — [Databricks SQL, AI/BI dashboards, and Genie](10-databricks-sql-ai-bi-dashboards-and-genie.md)
+### Topic 10 — [Databricks SQL, AI/BI dashboards, and Genie](SC04-Performance-SQL-Analytics-and-ML-Handoff/10-databricks-sql-ai-bi-dashboards-and-genie.md)
 
 **Why here:** Gold tables are only useful when people can query and see
 them. Databricks SQL, AI/BI dashboards, and Genie serve analysts and
@@ -774,7 +774,7 @@ evaluation; metrics defined differently in each dashboard.
 
 ---
 
-### Topic 11 — [Delta Sharing and Marketplace](11-delta-sharing-and-marketplace.md)
+### Topic 11 — [Delta Sharing and Marketplace](SC02-Catalog-Governance-and-Data-Sharing/11-delta-sharing-and-marketplace.md)
 
 **Why here:** Data often needs to reach partners, other business units, or
 other platforms. Delta Sharing shares live data without copying or
@@ -827,7 +827,7 @@ recipients; copying data to partners when a live share would do.
 
 ## 10. Phase E — Delivery, Cost, and ML Handoff (Advanced)
 
-### Topic 12 — [Databricks Asset Bundles and CI/CD](12-databricks-asset-bundles-and-ci-cd.md)
+### Topic 12 — [Databricks Asset Bundles and CI/CD](SC05-Deployment-Automation-Cost-and-Feature-Availability/12-databricks-asset-bundles-and-ci-cd.md)
 
 **Why here:** Everything you built by clicking must become code, reviewed
 in pull requests and deployed identically to dev, staging, and production.
@@ -882,7 +882,7 @@ and integration runs.
 
 ---
 
-### Topic 13 — [Cost management and system tables](13-cost-management-and-system-tables.md)
+### Topic 13 — [Cost management and system tables](SC05-Deployment-Automation-Cost-and-Feature-Availability/13-cost-management-and-system-tables.md)
 
 **Why here:** Databricks bills by usage units (DBUs) on top of cloud
 infrastructure (for classic compute). Without attribution and controls,
@@ -932,7 +932,7 @@ only after the bill arrives.
 
 ---
 
-### Topic 14 — [MLflow and feature engineering handoff](14-mlflow-and-feature-engineering-handoff.md)
+### Topic 14 — [MLflow and feature engineering handoff](SC04-Performance-SQL-Analytics-and-ML-Handoff/14-mlflow-and-feature-engineering-handoff.md)
 
 **Why last:** On Databricks, data engineering and ML share one platform.
 The data engineer's job is to hand ML teams governed, reproducible,

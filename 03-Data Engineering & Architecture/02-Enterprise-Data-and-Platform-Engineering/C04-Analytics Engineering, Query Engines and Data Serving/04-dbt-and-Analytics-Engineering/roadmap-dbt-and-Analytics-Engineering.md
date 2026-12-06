@@ -173,7 +173,7 @@ dbt_lab/
 
 ## 6. Phase A — Building Models (Basics → Intermediate)
 
-### Topic 01 — [dbt project structure and materializations](01-dbt-project-structure-and-materializations.md)
+### Topic 01 — [dbt project structure and materializations](SC01-dbt-Project-Models-Materializations-and-Reuse/01-dbt-project-structure-and-materializations.md)
 
 **Why it comes first:** project structure and materialisation choices
 determine readability, cost, and speed for the life of the project.
@@ -226,7 +226,7 @@ consistent grain.
 
 ---
 
-### Topic 02 — [Sources, seeds, snapshots, and incremental models](02-sources-seeds-snapshots-and-incremental-models.md)
+### Topic 02 — [Sources, seeds, snapshots, and incremental models](SC01-dbt-Project-Models-Materializations-and-Reuse/02-sources-seeds-snapshots-and-incremental-models.md)
 
 **Why here:** the next step beyond static models is handling raw inputs,
 history, and large tables that cannot be rebuilt every day.
@@ -283,7 +283,7 @@ volatile derived data.
 
 ## 7. Phase B — Reusable Code (Intermediate)
 
-### Topic 03 — [Jinja, macros, and packages](03-jinja-macros-and-packages.md)
+### Topic 03 — [Jinja, macros, and packages](SC01-dbt-Project-Models-Materializations-and-Reuse/03-jinja-macros-and-packages.md)
 
 **Why here:** once you have many models, repetition appears. Jinja and
 macros fix it — but they are easy to overuse.
@@ -338,7 +338,7 @@ nobody can read; unpinned package versions; secrets in `vars`.
 
 ## 8. Phase C — Trust and Communication (Intermediate → Advanced)
 
-### Topic 04 — [Tests, contracts, and model governance](04-tests-contracts-and-model-governance.md)
+### Topic 04 — [Tests, contracts, and model governance](SC02-Testing-Contracts-Lineage-and-Governance/04-tests-contracts-and-model-governance.md)
 
 **Why here:** transformation code without tests is a liability. This topic
 turns dbt models into products with guarantees (extending Module 2.11).
@@ -392,7 +392,7 @@ breaking a public model without versioning.
 
 ---
 
-### Topic 05 — [Documentation, lineage, and exposures](05-documentation-lineage-and-exposures.md)
+### Topic 05 — [Documentation, lineage, and exposures](SC02-Testing-Contracts-Lineage-and-Governance/05-documentation-lineage-and-exposures.md)
 
 **Why here:** documentation and lineage let people trust and find your
 work. Exposures connect models to the dashboards and apps that depend on
@@ -445,7 +445,7 @@ metadata; ignoring downstream consumers when changing models.
 
 ## 9. Phase D — Production (Advanced)
 
-### Topic 06 — [dbt performance and slim CI](06-dbt-performance-and-slim-ci.md)
+### Topic 06 — [dbt performance and slim CI](SC04-Performance-CI-and-Deployment/06-dbt-performance-and-slim-ci.md)
 
 **Why here:** as projects grow, builds slow down and bills rise. Slim CI
 makes pull requests fast and safe.
@@ -496,7 +496,7 @@ no cleanup of PR schemas; too many threads for the warehouse.
 
 ---
 
-### Topic 07 — [Semantic Layer and MetricFlow](07-semantic-layer-and-metricflow.md)
+### Topic 07 — [Semantic Layer and MetricFlow](SC03-Semantic-Layer-and-Metrics/07-semantic-layer-and-metricflow.md)
 
 **Why here:** the same metric ("revenue") is often defined five ways in
 five dashboards. A semantic layer defines it once and serves it everywhere
@@ -549,7 +549,7 @@ averaging averages; semantic layer built before the marts are stable.
 
 ---
 
-### Topic 08 — [Deploying dbt with Airflow and dbt Cloud](08-deploying-dbt-with-airflow-and-dbt-cloud.md)
+### Topic 08 — [Deploying dbt with Airflow and dbt Cloud](SC04-Performance-CI-and-Deployment/08-deploying-dbt-with-airflow-and-dbt-cloud.md)
 
 **Why it comes last:** development is half the job. Production means
 scheduling, environments, secrets, alerts, and recoverability.

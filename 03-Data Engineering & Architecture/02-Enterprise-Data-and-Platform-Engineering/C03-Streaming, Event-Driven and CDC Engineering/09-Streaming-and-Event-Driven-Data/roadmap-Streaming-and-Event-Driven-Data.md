@@ -205,7 +205,7 @@ streaming_lab/
 
 ## 6. Phase A — Streaming Foundations (Basics)
 
-### Topic 01 — [Event streams vs message queues](01-event-streams-vs-message-queues.md)
+### Topic 01 — [Event streams vs message queues](SC01-Event-Streams-Kafka-Architecture-and-Client-APIs/01-event-streams-vs-message-queues.md)
 
 **Why it comes first:** "Kafka", "RabbitMQ", "SQS", and "Pub/Sub" are often
 used interchangeably, but they make very different promises. Choosing
@@ -258,7 +258,7 @@ would meet the SLA.
 
 ---
 
-### Topic 02 — [Kafka: topics, partitions, offsets, and replication](02-kafka-topics-partitions-offsets-and-replication.md)
+### Topic 02 — [Kafka: topics, partitions, offsets, and replication](SC01-Event-Streams-Kafka-Architecture-and-Client-APIs/02-kafka-topics-partitions-offsets-and-replication.md)
 
 **Why here:** Kafka is the most common event streaming platform in data
 engineering. Its core abstractions — partitioned, replicated logs — decide
@@ -317,7 +317,7 @@ future scale"; keys that concentrate traffic on one partition.
 
 ## 7. Phase B — Kafka Clients and Guarantees (Intermediate → Advanced)
 
-### Topic 03 — [Kafka producers in Python](03-kafka-producers-in-python.md)
+### Topic 03 — [Kafka producers in Python](SC01-Event-Streams-Kafka-Architecture-and-Client-APIs/03-kafka-producers-in-python.md)
 
 **Why here:** Producers decide whether events are durable, ordered, and
 duplicated — before any consumer sees them.
@@ -374,7 +374,7 @@ separate steps.
 
 ---
 
-### Topic 04 — [Kafka consumers and consumer groups](04-kafka-consumers-and-consumer-groups.md)
+### Topic 04 — [Kafka consumers and consumer groups](SC01-Event-Streams-Kafka-Architecture-and-Client-APIs/04-kafka-consumers-and-consumer-groups.md)
 
 **Why here:** Consumers turn the log into processing. Their offset commits
 decide whether events are lost, duplicated, or processed exactly as
@@ -433,7 +433,7 @@ record blocking a partition forever; non-idempotent sinks.
 
 ---
 
-### Topic 05 — [Delivery semantics: at-most-once, at-least-once, and exactly-once](05-delivery-semantics-at-most-at-least-and-exactly-once.md)
+### Topic 05 — [Delivery semantics: at-most-once, at-least-once, and exactly-once](SC02-Delivery-Semantics-Schemas-and-Transactions/05-delivery-semantics-at-most-at-least-and-exactly-once.md)
 
 **Why here:** "Exactly-once" is the most misunderstood phrase in
 streaming. With producers and consumers understood, you can reason
@@ -489,7 +489,7 @@ consumers; non-idempotent sinks behind "exactly-once" engines.
 
 ---
 
-### Topic 06 — [Protobuf and schema registry](06-protobuf-and-schema-registry.md)
+### Topic 06 — [Protobuf and schema registry](SC02-Delivery-Semantics-Schemas-and-Transactions/06-protobuf-and-schema-registry.md)
 
 **Why here:** Events are contracts between teams (Module 2.11). A schema
 registry makes those contracts machine-enforced: producers cannot publish
@@ -548,7 +548,7 @@ topic with unrelated event types and no naming strategy.
 
 ## 8. Phase C — Stream Processing Concepts (Intermediate → Advanced)
 
-### Topic 07 — [Event time, processing time, and watermarks](07-event-time-processing-time-and-watermarks.md)
+### Topic 07 — [Event time, processing time, and watermarks](SC03-Event-Time-Windows-State-and-Processing-Engines/07-event-time-processing-time-and-watermarks.md)
 
 **Why here:** Streaming results depend on *when* things happened, but
 events arrive late and out of order. Watermarks are how every modern
@@ -602,7 +602,7 @@ partitions; trusting client timestamps blindly.
 
 ---
 
-### Topic 08 — [Tumbling, sliding, and session windows](08-tumbling-sliding-and-session-windows.md)
+### Topic 08 — [Tumbling, sliding, and session windows](SC03-Event-Time-Windows-State-and-Processing-Engines/08-tumbling-sliding-and-session-windows.md)
 
 **Why here:** Aggregating an infinite stream requires cutting it into
 finite pieces. Windows define those pieces; watermarks decide when each
@@ -655,7 +655,7 @@ results before the watermark passes.
 
 ---
 
-### Topic 09 — [Stateful stream processing](09-stateful-stream-processing.md)
+### Topic 09 — [Stateful stream processing](SC03-Event-Time-Windows-State-and-Processing-Engines/09-stateful-stream-processing.md)
 
 **Why here:** Windows, deduplication, joins, and running totals all need
 the processor to **remember** things between events. That memory — state —
@@ -714,7 +714,7 @@ layout in a running job without a migration plan.
 
 ## 9. Phase D — Stream Processing Engines (Advanced)
 
-### Topic 10 — [Spark Structured Streaming](10-spark-structured-streaming.md)
+### Topic 10 — [Spark Structured Streaming](SC03-Event-Time-Windows-State-and-Processing-Engines/10-spark-structured-streaming.md)
 
 **Why here:** You already know Spark (Module 2.14). Structured Streaming
 lets you write streaming jobs with the same DataFrame API, and it is one of
@@ -776,7 +776,7 @@ non-idempotent `foreachBatch` logic; thousands of tiny files in sinks.
 
 ---
 
-### Topic 11 — [Apache Flink and PyFlink overview](11-apache-flink-and-pyflink-overview.md)
+### Topic 11 — [Apache Flink and PyFlink overview](SC03-Event-Time-Windows-State-and-Processing-Engines/11-apache-flink-and-pyflink-overview.md)
 
 **Why here:** Flink is the leading engine for low-latency, heavily stateful
 streaming. Even if you mainly use Spark, you must understand what Flink
@@ -833,7 +833,7 @@ for workloads that hourly micro-batches would serve.
 
 ## 10. Phase E — Integration and Operations (Advanced)
 
-### Topic 12 — [Debezium CDC streams into Kafka](12-debezium-cdc-streams-into-kafka.md)
+### Topic 12 — [Debezium CDC streams into Kafka](SC04-CDC-Backpressure-and-Access-Governance/12-debezium-cdc-streams-into-kafka.md)
 
 **Why here:** In Module 2.9 you read PostgreSQL's change log yourself.
 Debezium does this in production: it streams every database change into
@@ -893,7 +893,7 @@ by log position; re-snapshotting large tables in production without a plan.
 
 ---
 
-### Topic 13 — [Backpressure and consumer lag](13-backpressure-and-consumer-lag.md)
+### Topic 13 — [Backpressure and consumer lag](SC04-CDC-Backpressure-and-Access-Governance/13-backpressure-and-consumer-lag.md)
 
 **Why last:** A streaming system is only healthy if every consumer keeps
 up. Lag is the single most important streaming metric, and backpressure is

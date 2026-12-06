@@ -166,7 +166,7 @@ gcp_lab/
 
 ## 6. Phase A — The Platform (Basics)
 
-### Topic 01 — [GCP data services landscape](01-gcp-data-services-landscape.md)
+### Topic 01 — [GCP data services landscape](SC01-GCP-Landscape-and-BigQuery-Architecture/01-gcp-data-services-landscape.md)
 
 **Why it comes first:** GCP has many overlapping products. A map prevents
 choosing by name recognition instead of by fit.
@@ -217,7 +217,7 @@ do.
 
 ## 7. Phase B — BigQuery Core (Intermediate → Advanced)
 
-### Topic 02 — [BigQuery architecture, slots, and storage](02-bigquery-architecture-slots-and-storage.md)
+### Topic 02 — [BigQuery architecture, slots, and storage](SC01-GCP-Landscape-and-BigQuery-Architecture/02-bigquery-architecture-slots-and-storage.md)
 
 **Why here:** BigQuery's cost and speed make sense only when you know how
 it executes queries and stores data.
@@ -268,7 +268,7 @@ reservations.
 
 ---
 
-### Topic 03 — [Partitioning, clustering, and query cost control](03-partitioning-clustering-and-query-cost-control.md)
+### Topic 03 — [Partitioning, clustering, and query cost control](SC02-BigQuery-Loading-Analytics-and-Query-Cost/03-partitioning-clustering-and-query-cost-control.md)
 
 **Why here:** BigQuery cost scales with bytes read. Partitioning and
 clustering are the main way to read less.
@@ -319,7 +319,7 @@ filters; believing `LIMIT` reduces cost; no cost guardrails for analysts.
 
 ---
 
-### Topic 04 — [BigQuery loading, streaming, and external tables](04-bigquery-loading-streaming-and-external-tables.md)
+### Topic 04 — [BigQuery loading, streaming, and external tables](SC02-BigQuery-Loading-Analytics-and-Query-Cost/04-bigquery-loading-streaming-and-external-tables.md)
 
 **Why here:** getting data in reliably is the central engineering task.
 BigQuery offers several paths with different cost, latency, and
@@ -375,7 +375,7 @@ production; heavy use of federated queries as a pipeline.
 
 ---
 
-### Topic 05 — [BigQuery ML and scheduled queries](05-bigquery-ml-and-scheduled-queries.md)
+### Topic 05 — [BigQuery ML and scheduled queries](SC02-BigQuery-Loading-Analytics-and-Query-Cost/05-bigquery-ml-and-scheduled-queries.md)
 
 **Why here:** two features that turn BigQuery from a store into a small
 platform: SQL-based machine learning and built-in scheduling.
@@ -427,7 +427,7 @@ as a full MLOps solution; no evaluation tracking.
 
 ## 8. Phase C — Processing Services (Intermediate → Advanced)
 
-### Topic 06 — [Pub/Sub and Dataflow (Apache Beam)](06-pubsub-and-dataflow-apache-beam.md)
+### Topic 06 — [Pub/Sub and Dataflow (Apache Beam)](SC03-Streaming-Distributed-Processing-and-Orchestration/06-pubsub-and-dataflow-apache-beam.md)
 
 **Why here:** Pub/Sub carries events; Dataflow processes them with Beam.
 Together they are GCP's streaming core, and Beam is the portable model
@@ -480,7 +480,7 @@ idle streaming jobs.
 
 ---
 
-### Topic 07 — [Dataproc and Dataproc Serverless](07-dataproc-and-dataproc-serverless.md)
+### Topic 07 — [Dataproc and Dataproc Serverless](SC03-Streaming-Distributed-Processing-and-Orchestration/07-dataproc-and-dataproc-serverless.md)
 
 **Why here:** when you need Spark, Hive, or existing Hadoop-ecosystem
 code on GCP, Dataproc is the managed answer (and a migration target from
@@ -532,7 +532,7 @@ the cluster; Spark for work BigQuery SQL does cheaper.
 
 ## 9. Phase D — Orchestration (Intermediate)
 
-### Topic 08 — [Cloud Composer and Workflows](08-cloud-composer-and-workflows.md)
+### Topic 08 — [Cloud Composer and Workflows](SC03-Streaming-Distributed-Processing-and-Orchestration/08-cloud-composer-and-workflows.md)
 
 **Why here:** pipelines need scheduling, dependencies, retries, and
 visibility. Composer (managed Airflow) is the standard; Workflows is the
@@ -584,7 +584,7 @@ Airflow workers; hard-coded credentials; non-idempotent tasks.
 
 ## 10. Phase E — Governance (Advanced)
 
-### Topic 09 — [Dataplex, IAM, and governance](09-dataplex-iam-and-governance.md)
+### Topic 09 — [Dataplex, IAM, and governance](SC04-Data-Governance-and-IAM/09-dataplex-iam-and-governance.md)
 
 **Why it comes last:** governance spans every service above and mirrors
 Lake Formation (Stage 2B) and Unity Catalog (Databricks).

@@ -161,7 +161,7 @@ hadoop_lab/
 
 ## 6. Phase A — Storage and Resource Management (Basics → Intermediate)
 
-### Topic 01 — [HDFS architecture: NameNode, DataNodes, and replication](01-hdfs-architecture-namenode-datanodes-and-replication.md)
+### Topic 01 — [HDFS architecture: NameNode, DataNodes, and replication](SC01-Hadoop-Storage-Resource-Management-and-Processing/01-hdfs-architecture-namenode-datanodes-and-replication.md)
 
 **Why it comes first:** HDFS is the storage layer of every Hadoop
 workload. Its design — large blocks, replication, a central namespace —
@@ -217,7 +217,7 @@ moves to trash first.
 
 ---
 
-### Topic 02 — [YARN resource management](02-yarn-resource-management.md)
+### Topic 02 — [YARN resource management](SC01-Hadoop-Storage-Resource-Management-and-Processing/02-yarn-resource-management.md)
 
 **Why here:** YARN decides who gets CPU and memory in a Hadoop cluster.
 Most "my job is stuck" problems on legacy clusters are YARN problems.
@@ -270,7 +270,7 @@ client log, not the aggregated container logs.
 
 ## 7. Phase B — Processing (Intermediate)
 
-### Topic 03 — [MapReduce and why Spark replaced it](03-mapreduce-model-and-why-spark-replaced-it.md)
+### Topic 03 — [MapReduce and why Spark replaced it](SC01-Hadoop-Storage-Resource-Management-and-Processing/03-mapreduce-model-and-why-spark-replaced-it.md)
 
 **Why here:** MapReduce is the idea behind "shuffle", "partition", and
 "combiner" in every later engine. Existing jobs also still run in
@@ -320,7 +320,7 @@ memory.
 
 ---
 
-### Topic 04 — [Hive: metastore and HiveQL](04-hive-metastore-and-hiveql.md)
+### Topic 04 — [Hive: metastore and HiveQL](SC02-Legacy-Query-Storage-and-Integration-Tools/04-hive-metastore-and-hiveql.md)
 
 **Why here:** Hive brought SQL to Hadoop, and its **metastore** survives
 everywhere — Spark, Trino, Athena, Glue, and Unity Catalog all speak its
@@ -379,7 +379,7 @@ for large tables.
 
 ## 8. Phase C — Wide-Column and Legacy Tooling (Intermediate)
 
-### Topic 05 — [HBase and wide-column on HDFS](05-hbase-and-wide-column-on-hdfs.md)
+### Topic 05 — [HBase and wide-column on HDFS](SC02-Legacy-Query-Storage-and-Integration-Tools/05-hbase-and-wide-column-on-hdfs.md)
 
 **Why here:** HBase gave Hadoop random, low-latency reads and writes
 (Module 2C.1 covered the same family via Cassandra). It still sits under
@@ -426,7 +426,7 @@ families; treating HBase as a general SQL store.
 
 ---
 
-### Topic 06 — [Sqoop, Flume, and Oozie: legacy tooling](06-sqoop-flume-and-oozie-legacy-tooling.md)
+### Topic 06 — [Sqoop, Flume, and Oozie: legacy tooling](SC02-Legacy-Query-Storage-and-Integration-Tools/06-sqoop-flume-and-oozie-legacy-tooling.md)
 
 **Why here:** these tools carried ingestion and scheduling in the Hadoop
 era. You will meet them in old jobs; the skill is recognising what each did
@@ -478,7 +478,7 @@ between jobs.
 
 ## 9. Phase D — Moving Forward (Advanced)
 
-### Topic 07 — [Migrating Hadoop workloads to a cloud lakehouse](07-migrating-hadoop-workloads-to-cloud-lakehouse.md)
+### Topic 07 — [Migrating Hadoop workloads to a cloud lakehouse](SC03-Cloud-Lakehouse-Migration/07-migrating-hadoop-workloads-to-cloud-lakehouse.md)
 
 **Why it comes last:** this is the most valuable skill in the module.
 Migrations are common, risky, and expensive — and they use everything

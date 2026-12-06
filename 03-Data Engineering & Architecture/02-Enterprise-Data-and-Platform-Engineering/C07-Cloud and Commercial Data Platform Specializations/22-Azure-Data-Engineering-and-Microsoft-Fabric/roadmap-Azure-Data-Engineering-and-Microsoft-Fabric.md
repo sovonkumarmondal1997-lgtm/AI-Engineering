@@ -170,7 +170,7 @@ azure_lab/
 
 ## 6. Phase A — The Platform (Basics)
 
-### Topic 01 — [Azure data services landscape](01-azure-data-services-landscape.md)
+### Topic 01 — [Azure data services landscape](SC01-Azure-Data-Landscape-and-Storage/01-azure-data-services-landscape.md)
 
 **Why it comes first:** Azure has many overlapping and renamed services. A
 map prevents confusion and expensive mistakes.
@@ -214,7 +214,7 @@ decision; no tags or budgets; public network access left open.
 
 ## 7. Phase B — Storage and Integration (Intermediate)
 
-### Topic 02 — [ADLS Gen2 and Blob Storage](02-adls-gen2-and-blob-storage.md)
+### Topic 02 — [ADLS Gen2 and Blob Storage](SC01-Azure-Data-Landscape-and-Storage/02-adls-gen2-and-blob-storage.md)
 
 **Why here:** every Azure data platform sits on ADLS Gen2. Its
 hierarchical namespace and ACL model differ from S3 in ways that matter for
@@ -268,7 +268,7 @@ security model; ignoring transaction costs.
 
 ---
 
-### Topic 03 — [Azure Data Factory: pipelines and mapping data flows](03-azure-data-factory-pipelines-and-mapping-data-flows.md)
+### Topic 03 — [Azure Data Factory: pipelines and mapping data flows](SC02-Batch-Integration-and-Stream-Processing/03-azure-data-factory-pipelines-and-mapping-data-flows.md)
 
 **Why here:** Data Factory (ADF) is Azure's main data-movement and
 orchestration service, and the model carries into Fabric Data Factory.
@@ -323,7 +323,7 @@ transformation logic.
 
 ## 8. Phase C — Analytics and Streaming (Intermediate → Advanced)
 
-### Topic 04 — [Synapse Analytics: dedicated and serverless pools](04-synapse-analytics-dedicated-and-serverless-pools.md)
+### Topic 04 — [Synapse Analytics: dedicated and serverless pools](SC03-Analytics-Lakehouse-and-Managed-Spark/04-synapse-analytics-dedicated-and-serverless-pools.md)
 
 **Why here:** Synapse is the incumbent Azure analytics service in many
 companies. You will maintain or migrate it even as Fabric grows.
@@ -373,7 +373,7 @@ checking its roadmap.
 
 ---
 
-### Topic 05 — [Event Hubs and Stream Analytics](05-event-hubs-and-stream-analytics.md)
+### Topic 05 — [Event Hubs and Stream Analytics](SC02-Batch-Integration-and-Stream-Processing/05-event-hubs-and-stream-analytics.md)
 
 **Why here:** Azure's streaming ingestion and simple stream processing
 (concepts from Module 2.16 in Azure form).
@@ -426,7 +426,7 @@ Analytics for complex stateful logic; ignoring throughput limits.
 
 ## 9. Phase D — The Unified Platform (Advanced)
 
-### Topic 06 — [Microsoft Fabric: lakehouse and OneLake](06-microsoft-fabric-lakehouse-and-onelake.md)
+### Topic 06 — [Microsoft Fabric: lakehouse and OneLake](SC03-Analytics-Lakehouse-and-Managed-Spark/06-microsoft-fabric-lakehouse-and-onelake.md)
 
 **Why here:** Fabric is Microsoft's strategic analytics platform. It
 combines storage, engines, pipelines, real-time analytics, and BI behind
@@ -482,7 +482,7 @@ Power BI layer.
 
 ---
 
-### Topic 07 — [Azure Databricks integration](07-azure-databricks-integration.md)
+### Topic 07 — [Azure Databricks integration](SC03-Analytics-Lakehouse-and-Managed-Spark/07-azure-databricks-integration.md)
 
 **Why here:** Azure Databricks is first-party and extremely common.
 Module 2B.4 covered the platform; this topic covers the **Azure-specific
@@ -536,7 +536,7 @@ workspace for dev/test/prod; ignoring VM costs outside DBUs.
 
 ## 10. Phase E — Security and Governance (Advanced)
 
-### Topic 08 — [Entra ID, RBAC, and Key Vault](08-entra-id-rbac-and-key-vault.md)
+### Topic 08 — [Entra ID, RBAC, and Key Vault](SC04-Identity-Governance-and-Capacity-Guardrails/08-entra-id-rbac-and-key-vault.md)
 
 **Why here:** identity is the Azure security perimeter. Most real-world
 failures here are permission mistakes, not technology failures.
@@ -588,7 +588,7 @@ for private endpoints.
 
 ---
 
-### Topic 09 — [Purview: governance and lineage](09-purview-governance-and-lineage.md)
+### Topic 09 — [Purview: governance and lineage](SC04-Identity-Governance-and-Capacity-Guardrails/09-purview-governance-and-lineage.md)
 
 **Why it comes last:** governance is the final layer over everything built
 above, extending Module 2.20 to the Azure ecosystem.

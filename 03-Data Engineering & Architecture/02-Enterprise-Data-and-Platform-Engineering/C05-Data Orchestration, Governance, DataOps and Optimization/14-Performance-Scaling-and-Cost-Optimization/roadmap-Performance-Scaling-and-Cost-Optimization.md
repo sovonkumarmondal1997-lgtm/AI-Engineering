@@ -201,7 +201,7 @@ perf_lab/
 
 ## 6. Phase A — Understand and Shrink the Workload (Basics → Intermediate)
 
-### Topic 01 — [Estimating data size and memory footprint](01-estimating-data-size-and-memory-footprint.md)
+### Topic 01 — [Estimating data size and memory footprint](SC01-Workload-Sizing-and-Query-Optimization/01-estimating-data-size-and-memory-footprint.md)
 
 **Why it comes first:** Many "we need a cluster" decisions are wrong
 because nobody estimated the data. A five-minute calculation often shows
@@ -260,7 +260,7 @@ scaling out before estimating.
 
 ---
 
-### Topic 02 — [Predicate pushdown and projection pruning](02-predicate-pushdown-and-projection-pruning.md)
+### Topic 02 — [Predicate pushdown and projection pruning](SC01-Workload-Sizing-and-Query-Optimization/02-predicate-pushdown-and-projection-pruning.md)
 
 **Why here:** The fastest data is data you never read. Pushdown and
 pruning are the single biggest performance and cost lever in modern data
@@ -318,7 +318,7 @@ without checking the plan.
 
 ## 7. Phase B — Scale Out Python (Intermediate → Advanced)
 
-### Topic 03 — [Parallel DataFrames with Dask](03-parallel-dataframes-with-dask.md)
+### Topic 03 — [Parallel DataFrames with Dask](SC02-Parallel-Processing-and-Hot-Loop-Acceleration/03-parallel-dataframes-with-dask.md)
 
 **Why here:** When data or computation outgrows one core or one machine,
 Dask scales familiar pandas and NumPy code — and arbitrary Python — without
@@ -374,7 +374,7 @@ millions of tiny tasks; pandas-style index manipulation at scale; calling
 
 ---
 
-### Topic 04 — [Ray Data overview](04-ray-data-overview.md)
+### Topic 04 — [Ray Data overview](SC02-Parallel-Processing-and-Hot-Loop-Acceleration/04-ray-data-overview.md)
 
 **Why here:** Ray is a general distributed Python framework widely used for
 ML and AI workloads. **Ray Data** handles large-scale data loading,
@@ -432,7 +432,7 @@ work.
 
 ## 8. Phase C — Speed Up the Hot Path (Advanced)
 
-### Topic 05 — [Numba and Cython for hot loops](05-numba-and-cython-for-hot-loops.md)
+### Topic 05 — [Numba and Cython for hot loops](SC02-Parallel-Processing-and-Hot-Loop-Acceleration/05-numba-and-cython-for-hot-loops.md)
 
 **Why here:** Some logic cannot be vectorised: sequential state machines,
 custom sessionisation, unusual parsing, complex scoring. When profiling
@@ -492,7 +492,7 @@ compilation; shipping unreviewed native code without tests.
 
 ## 9. Phase D — Prove It and Pay Less (Advanced)
 
-### Topic 06 — [Benchmarking pipelines](06-benchmarking-pipelines.md)
+### Topic 06 — [Benchmarking pipelines](SC03-Benchmarking-and-Reproducibility/06-benchmarking-pipelines.md)
 
 **Why here:** You have measured things throughout this module. This topic
 makes measurement **rigorous and repeatable**, so claims like "30% faster"
@@ -552,7 +552,7 @@ reporting only the best run.
 
 ---
 
-### Topic 07 — [Compute cost optimization](07-compute-cost-optimization.md)
+### Topic 07 — [Compute cost optimization](SC04-Compute-Cost-and-Unit-Economics/07-compute-cost-optimization.md)
 
 **Why last:** Performance work ends in money. A platform that is fast but
 unaffordable fails as surely as one that is slow. This topic makes cost a

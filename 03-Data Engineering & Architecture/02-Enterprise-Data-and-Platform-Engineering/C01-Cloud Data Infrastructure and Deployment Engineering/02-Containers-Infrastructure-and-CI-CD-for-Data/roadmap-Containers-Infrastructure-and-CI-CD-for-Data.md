@@ -200,7 +200,7 @@ platform_delivery/
 
 ## 6. Phase A — Containers (Basics → Intermediate)
 
-### Topic 01 — [Docker images for Python pipelines](01-docker-images-for-python-pipelines.md)
+### Topic 01 — [Docker images for Python pipelines](SC01-Container-Images-and-Local-Data-Stacks/01-docker-images-for-python-pipelines.md)
 
 **Why it comes first:** "It works on my machine" is not acceptable in
 production. A container image packages your code, its exact dependencies,
@@ -262,7 +262,7 @@ entrypoints that swallow signals; relying on `latest` tags.
 
 ---
 
-### Topic 02 — [Docker Compose for local data stacks](02-docker-compose-for-local-data-stacks.md)
+### Topic 02 — [Docker Compose for local data stacks](SC01-Container-Images-and-Local-Data-Stacks/02-docker-compose-for-local-data-stacks.md)
 
 **Why here:** A data pipeline rarely runs alone — it needs a database,
 object storage, a broker, an orchestrator. Compose runs the whole stack
@@ -321,7 +321,7 @@ Compose files; one giant stack that no laptop can run.
 
 ## 7. Phase B — Running Containers at Scale (Intermediate → Advanced)
 
-### Topic 03 — [Kubernetes concepts for data workloads](03-kubernetes-concepts-for-data-workloads.md)
+### Topic 03 — [Kubernetes concepts for data workloads](SC02-Kubernetes-and-Infrastructure-as-Code/03-kubernetes-concepts-for-data-workloads.md)
 
 **Why here:** Kubernetes is where many production data platforms run
 their orchestrators, Spark jobs, streaming processors, and APIs. A data
@@ -390,7 +390,7 @@ everything.
 
 ## 8. Phase C — Infrastructure as Code (Intermediate → Advanced)
 
-### Topic 04 — [Terraform basics for data infrastructure](04-terraform-basics-for-data-infrastructure.md)
+### Topic 04 — [Terraform basics for data infrastructure](SC02-Kubernetes-and-Infrastructure-as-Code/04-terraform-basics-for-data-infrastructure.md)
 
 **Why here:** In Module 2.17 you created cloud resources with the CLI and
 SDKs. Infrastructure as code turns those resources into reviewed,
@@ -454,7 +454,7 @@ manual console changes that drift from code.
 
 ## 9. Phase D — Delivering Changes (Intermediate → Advanced)
 
-### Topic 05 — [CI pipelines for data projects](05-ci-pipelines-for-data-projects.md)
+### Topic 05 — [CI pipelines for data projects](SC03-CI-CD-Environment-Promotion-and-Deployment/05-ci-pipelines-for-data-projects.md)
 
 **Why here:** Every earlier module produced checks: tests, DAG tests,
 contracts, dbt tests, schema diffs. CI runs all of them automatically on
@@ -518,7 +518,7 @@ actions; dbt CI that rebuilds the entire project on every change.
 
 ---
 
-### Topic 06 — [Environment promotion: dev, staging, and prod](06-environment-promotion-dev-staging-and-prod.md)
+### Topic 06 — [Environment promotion: dev, staging, and prod](SC03-CI-CD-Environment-Promotion-and-Deployment/06-environment-promotion-dev-staging-and-prod.md)
 
 **Why here:** Passing CI proves a change is probably correct. Promotion
 proves it works against real infrastructure and realistic data before it
@@ -584,7 +584,7 @@ plans that ignore data already written; manual production deployments.
 
 ## 10. Phase E — Protecting Credentials (Advanced)
 
-### Topic 07 — [Cloud secrets managers](07-cloud-secrets-managers.md)
+### Topic 07 — [Cloud secrets managers](SC04-Secrets-Infrastructure-Review-and-Rollback/07-cloud-secrets-managers.md)
 
 **Why last:** Every layer of this module touches credentials: images must
 not contain them, Compose and Kubernetes must deliver them, Terraform state

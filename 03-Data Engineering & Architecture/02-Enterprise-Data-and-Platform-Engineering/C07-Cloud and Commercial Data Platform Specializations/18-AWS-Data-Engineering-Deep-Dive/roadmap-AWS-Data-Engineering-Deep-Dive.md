@@ -219,7 +219,7 @@ aws_lab/
 
 ## 6. Phase A — Landscape and Storage (Basics → Intermediate)
 
-### Topic 01 — [AWS data services landscape and reference architectures](01-aws-data-services-landscape-and-reference-architectures.md)
+### Topic 01 — [AWS data services landscape and reference architectures](SC01-AWS-Architecture-Object-Storage-and-Catalog/01-aws-data-services-landscape-and-reference-architectures.md)
 
 **Why it comes first:** AWS offers many overlapping data services. Without a
 map, teams pick services by habit and end up with expensive, fragmented
@@ -267,7 +267,7 @@ availability.
 
 ---
 
-### Topic 02 — [S3 Tables, access points, and Batch Operations](02-s3-tables-access-points-and-batch-operations.md)
+### Topic 02 — [S3 Tables, access points, and Batch Operations](SC01-AWS-Architecture-Object-Storage-and-Catalog/02-s3-tables-access-points-and-batch-operations.md)
 
 **Why here:** Module 2.17 covered S3 fundamentals. Data lakes on AWS also
 use S3 capabilities built specifically for analytics, per-application
@@ -322,7 +322,7 @@ features without checking cost and engine support.
 
 ## 7. Phase B — Catalog, Processing, and Query (Intermediate)
 
-### Topic 03 — [Glue Data Catalog, crawlers, and schema management](03-glue-data-catalog-crawlers-and-schema-management.md)
+### Topic 03 — [Glue Data Catalog, crawlers, and schema management](SC01-AWS-Architecture-Object-Storage-and-Catalog/03-glue-data-catalog-crawlers-and-schema-management.md)
 
 **Why here:** The Glue Data Catalog is the metadata backbone of AWS
 analytics: Athena, Glue, EMR, Redshift Spectrum, and Lake Formation all use
@@ -381,7 +381,7 @@ forgetting to register partitions after writes.
 
 ---
 
-### Topic 04 — [Glue ETL jobs and Glue Data Quality](04-glue-etl-jobs-and-glue-data-quality.md)
+### Topic 04 — [Glue ETL jobs and Glue Data Quality](SC02-Batch-ETL-Query-Engines-and-Warehouses/04-glue-etl-jobs-and-glue-data-quality.md)
 
 **Why here:** AWS Glue is AWS's serverless ETL service: managed Spark (and
 Python) without clusters. It is the default batch-processing choice on many
@@ -441,7 +441,7 @@ every job with standard execution when Flex would do.
 
 ---
 
-### Topic 05 — [Athena advanced: partition projection, CTAS, and Iceberg](05-athena-advanced-partition-projection-ctas-and-iceberg.md)
+### Topic 05 — [Athena advanced: partition projection, CTAS, and Iceberg](SC02-Batch-ETL-Query-Engines-and-Warehouses/05-athena-advanced-partition-projection-ctas-and-iceberg.md)
 
 **Why here:** Athena is serverless SQL over the lake, billed mainly by data
 scanned. Used well, it is fast and cheap; used carelessly, it scans
@@ -501,7 +501,7 @@ Iceberg maintenance.
 
 ## 8. Phase C — Governance and Warehousing (Intermediate → Advanced)
 
-### Topic 06 — [Lake Formation permissions and governance](06-lake-formation-permissions-and-governance.md)
+### Topic 06 — [Lake Formation permissions and governance](SC04-Governance-Identity-Networking-and-Data-Discovery/06-lake-formation-permissions-and-governance.md)
 
 **Why here:** IAM policies on S3 prefixes cannot express "analysts may see
 these columns and only their region's rows". Lake Formation adds
@@ -559,7 +559,7 @@ do not scale; assuming every engine enforces fine-grained permissions.
 
 ---
 
-### Topic 07 — [Redshift deep dive: Serverless, Spectrum, and data sharing](07-redshift-deep-dive-serverless-spectrum-and-data-sharing.md)
+### Topic 07 — [Redshift deep dive: Serverless, Spectrum, and data sharing](SC02-Batch-ETL-Query-Engines-and-Warehouses/07-redshift-deep-dive-serverless-spectrum-and-data-sharing.md)
 
 **Why here:** Amazon Redshift is AWS's data warehouse. Module 2.17 compared
 it with other warehouses; this topic makes you able to design, load, tune,
@@ -622,7 +622,7 @@ warehouses instead of sharing it.
 
 ## 9. Phase D — Streaming, Big Compute, Orchestration, Replication (Advanced)
 
-### Topic 08 — [Kinesis Data Streams, Firehose, and MSK](08-kinesis-data-streams-firehose-and-msk.md)
+### Topic 08 — [Kinesis Data Streams, Firehose, and MSK](SC03-Streaming-CDC-and-Orchestration/08-kinesis-data-streams-firehose-and-msk.md)
 
 **Why here:** Module 2.16 taught streaming with Kafka. On AWS you choose
 between **Kinesis** (AWS-native) and **MSK** (managed Kafka) — and use
@@ -683,7 +683,7 @@ buffers producing tiny files; provisioned clusters left running.
 
 ---
 
-### Topic 09 — [EMR on EC2, EKS, and Serverless](09-emr-on-ec2-eks-and-serverless.md)
+### Topic 09 — [EMR on EC2, EKS, and Serverless](SC02-Batch-ETL-Query-Engines-and-Warehouses/09-emr-on-ec2-eks-and-serverless.md)
 
 **Why here:** When Glue is not enough — very large or long-running Spark,
 custom configurations, other big-data engines, or cost optimisation at
@@ -738,7 +738,7 @@ the Spark UI.
 
 ---
 
-### Topic 10 — [Step Functions, EventBridge, and MWAA orchestration](10-step-functions-eventbridge-and-mwaa-orchestration.md)
+### Topic 10 — [Step Functions, EventBridge, and MWAA orchestration](SC03-Streaming-CDC-and-Orchestration/10-step-functions-eventbridge-and-mwaa-orchestration.md)
 
 **Why here:** AWS pipelines combine many services. You need to coordinate
 Glue, EMR, Athena, Lambda, and Redshift steps — on schedules and on events —
@@ -794,7 +794,7 @@ running; event-driven pipelines without deduplication of repeated events.
 
 ---
 
-### Topic 11 — [DMS and zero-ETL integrations](11-dms-and-zero-etl-integrations.md)
+### Topic 11 — [DMS and zero-ETL integrations](SC03-Streaming-CDC-and-Orchestration/11-dms-and-zero-etl-integrations.md)
 
 **Why here:** Replicating operational databases into the lake and warehouse
 is a core need (Module 2.9, Project 02). AWS offers managed options that
@@ -854,7 +854,7 @@ without merging; assuming zero-ETL covers every source and schema change.
 
 ## 10. Phase E — Operating, Securing, and Unifying (Advanced)
 
-### Topic 12 — [CloudWatch, CloudTrail, and Cost Explorer for data](12-cloudwatch-cloudtrail-and-cost-explorer-for-data.md)
+### Topic 12 — [CloudWatch, CloudTrail, and Cost Explorer for data](SC05-Observability-Cost-and-Sandbox-Guardrails/12-cloudwatch-cloudtrail-and-cost-explorer-for-data.md)
 
 **Why here:** Module 2.20 taught observability in general. On AWS, you must
 know exactly where each service publishes metrics and logs, how to audit
@@ -909,7 +909,7 @@ events enabled for every bucket (expensive); alarms nobody receives.
 
 ---
 
-### Topic 13 — [KMS, VPC endpoints, and private networking for data](13-kms-vpc-endpoints-and-private-networking-for-data.md)
+### Topic 13 — [KMS, VPC endpoints, and private networking for data](SC04-Governance-Identity-Networking-and-Data-Discovery/13-kms-vpc-endpoints-and-private-networking-for-data.md)
 
 **Why here:** Production AWS data platforms keep data encrypted with
 controlled keys and traffic off the public internet. These topics are also
@@ -967,7 +967,7 @@ endpoints left running in labs.
 
 ---
 
-### Topic 14 — [SageMaker Unified Studio and DataZone overview](14-sagemaker-unified-studio-and-datazone-overview.md)
+### Topic 14 — [SageMaker Unified Studio and DataZone overview](SC04-Governance-Identity-Networking-and-Data-Discovery/14-sagemaker-unified-studio-and-datazone-overview.md)
 
 **Why last:** AWS is converging data, analytics, and AI tooling into a
 unified experience with a business data catalog and governed data sharing.

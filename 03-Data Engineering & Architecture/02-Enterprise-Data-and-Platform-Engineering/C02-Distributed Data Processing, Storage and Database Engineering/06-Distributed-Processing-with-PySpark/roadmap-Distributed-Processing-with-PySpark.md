@@ -219,7 +219,7 @@ spark_lab/
 
 ## 6. Phase A — How Spark Works (Basics)
 
-### Topic 01 — [Distributed computing: driver, executors, and cluster managers](01-distributed-computing-driver-executors-and-cluster-managers.md)
+### Topic 01 — [Distributed computing: driver, executors, and cluster managers](SC01-Distributed-Execution-Architecture-and-Environment/01-distributed-computing-driver-executors-and-cluster-managers.md)
 
 **Why it comes first:** Every Spark behaviour — performance, failures,
 memory errors, costs — follows from how work is split across machines.
@@ -274,7 +274,7 @@ separate processes.
 
 ---
 
-### Topic 02 — [SparkSession, configuration, and deploy modes](02-sparksession-configuration-and-deploy-modes.md)
+### Topic 02 — [SparkSession, configuration, and deploy modes](SC01-Distributed-Execution-Architecture-and-Environment/02-sparksession-configuration-and-deploy-modes.md)
 
 **Why here:** Before writing transformations, you must be able to start
 Spark correctly — with the right resources, dependencies, and settings — in
@@ -330,7 +330,7 @@ across notebooks; session time zone left as the machine's local zone.
 
 ---
 
-### Topic 03 — [RDDs vs DataFrames](03-rdds-vs-dataframes.md)
+### Topic 03 — [RDDs vs DataFrames](SC02-RDDs-DataFrames-and-Spark-SQL/03-rdds-vs-dataframes.md)
 
 **Why here:** Spark has two main APIs. Knowing why DataFrames won — and
 when RDDs still appear — explains why "Pythonic" low-level code is often
@@ -380,7 +380,7 @@ functions can do; schema inference on large production inputs.
 
 ---
 
-### Topic 04 — [Transformations, actions, and lazy evaluation](04-transformations-actions-and-lazy-evaluation.md)
+### Topic 04 — [Transformations, actions, and lazy evaluation](SC02-RDDs-DataFrames-and-Spark-SQL/04-transformations-actions-and-lazy-evaluation.md)
 
 **Why here:** Spark does nothing until you ask for a result. Understanding
 laziness explains surprising run times, repeated work, and driver
@@ -436,7 +436,7 @@ line runs when it is written.
 
 ## 7. Phase B — Writing Spark Code (Basics → Intermediate)
 
-### Topic 05 — [DataFrame API: select, filter, and withColumn](05-dataframe-api-select-filter-and-withcolumn.md)
+### Topic 05 — [DataFrame API: select, filter, and withColumn](SC02-RDDs-DataFrames-and-Spark-SQL/05-dataframe-api-select-filter-and-withcolumn.md)
 
 **Why here:** The DataFrame API is how most PySpark pipelines are written.
 It feels like Polars expressions (Module 2.4) and SQL (Module 2.6) — this
@@ -497,7 +497,7 @@ where a built-in function exists.
 
 ---
 
-### Topic 06 — [Spark SQL and temporary views](06-spark-sql-and-temporary-views.md)
+### Topic 06 — [Spark SQL and temporary views](SC02-RDDs-DataFrames-and-Spark-SQL/06-spark-sql-and-temporary-views.md)
 
 **Why here:** Many Spark pipelines — and most analysts — prefer SQL. Spark
 SQL and the DataFrame API compile to the same plans, so you can mix them
@@ -549,7 +549,7 @@ freely.
 
 ## 8. Phase C — Moving Data Across the Cluster (Intermediate → Advanced)
 
-### Topic 07 — [Joins, shuffle, and broadcast joins](07-joins-shuffle-and-broadcast-joins.md)
+### Topic 07 — [Joins, shuffle, and broadcast joins](SC03-Joins-Partitioning-Skew-and-Caching/07-joins-shuffle-and-broadcast-joins.md)
 
 **Why here:** Joins are where distributed processing gets expensive: to
 join on a key, matching rows must end up on the same machine. That
@@ -604,7 +604,7 @@ self-joins.
 
 ---
 
-### Topic 08 — [Partitioning: repartition and coalesce](08-partitioning-repartition-and-coalesce.md)
+### Topic 08 — [Partitioning: repartition and coalesce](SC03-Joins-Partitioning-Skew-and-Caching/08-partitioning-repartition-and-coalesce.md)
 
 **Why here:** Partitions decide parallelism in memory and file counts on
 disk. Too few partitions waste the cluster; too many drown it in tiny
@@ -660,7 +660,7 @@ tasks and tiny files.
 
 ---
 
-### Topic 09 — [Data skew and salting](09-data-skew-and-salting.md)
+### Topic 09 — [Data skew and salting](SC03-Joins-Partitioning-Skew-and-Caching/09-data-skew-and-salting.md)
 
 **Why here:** In real data, some keys are huge — one giant customer, a
 default "unknown" country, NULLs. One partition gets most of the data, one
@@ -713,7 +713,7 @@ handles the case.
 
 ---
 
-### Topic 10 — [Caching and persistence levels](10-caching-and-persistence-levels.md)
+### Topic 10 — [Caching and persistence levels](SC03-Joins-Partitioning-Skew-and-Caching/10-caching-and-persistence-levels.md)
 
 **Why here:** Laziness (Topic 04) means reused DataFrames are recomputed.
 Caching avoids that — but misused, it wastes memory and slows jobs down.
@@ -767,7 +767,7 @@ immediately.
 
 ## 9. Phase D — Performance Internals (Advanced)
 
-### Topic 11 — [Python UDFs vs pandas UDFs vs built-ins](11-python-udfs-vs-pandas-udfs-vs-built-ins.md)
+### Topic 11 — [Python UDFs vs pandas UDFs vs built-ins](SC04-UDFs-Query-Optimization-and-Adaptive-Execution/11-python-udfs-vs-pandas-udfs-vs-built-ins.md)
 
 **Why here:** Sooner or later you need logic Spark does not provide. How
 you write it can change a job's run time by 10× or more.
@@ -821,7 +821,7 @@ per row.
 
 ---
 
-### Topic 12 — [Catalyst optimizer and explain plans](12-catalyst-optimizer-and-explain-plans.md)
+### Topic 12 — [Catalyst optimizer and explain plans](SC04-UDFs-Query-Optimization-and-Adaptive-Execution/12-catalyst-optimizer-and-explain-plans.md)
 
 **Why here:** Every DataFrame and SQL query passes through the Catalyst
 optimizer. Reading its plans is the most reliable way to know what Spark
@@ -872,7 +872,7 @@ misreading partial and final aggregates as two separate queries; ignoring
 
 ---
 
-### Topic 13 — [Adaptive Query Execution](13-adaptive-query-execution.md)
+### Topic 13 — [Adaptive Query Execution](SC04-UDFs-Query-Optimization-and-Adaptive-Execution/13-adaptive-query-execution.md)
 
 **Why here:** Catalyst plans before running, using estimates. **Adaptive
 Query Execution (AQE)** re-plans *during* the run, using real statistics
@@ -926,7 +926,7 @@ problems.
 
 ## 10. Phase E — Production I/O and Operations (Advanced)
 
-### Topic 14 — [Data sources, save modes, and bucketing](14-data-sources-save-modes-and-bucketing.md)
+### Topic 14 — [Data sources, save modes, and bucketing](SC05-Data-Sources-Testing-and-Operational-Diagnostics/14-data-sources-save-modes-and-bucketing.md)
 
 **Why here:** Every Spark pipeline begins with a read and ends with a
 write. Getting them right decides correctness (no duplicated or lost
@@ -987,7 +987,7 @@ schema inference in production; credentials in job code.
 
 ---
 
-### Topic 15 — [Spark UI and debugging slow jobs](15-spark-ui-and-debugging-slow-jobs.md)
+### Topic 15 — [Spark UI and debugging slow jobs](SC05-Data-Sources-Testing-and-Operational-Diagnostics/15-spark-ui-and-debugging-slow-jobs.md)
 
 **Why here:** Knowing the theory is not enough; production Spark work is
 diagnosis. The Spark UI shows exactly where time and memory went — if you
@@ -1043,7 +1043,7 @@ failed production runs cannot be investigated.
 
 ---
 
-### Topic 16 — [Testing PySpark code](16-testing-pyspark-code.md)
+### Topic 16 — [Testing PySpark code](SC05-Data-Sources-Testing-and-Operational-Diagnostics/16-testing-pyspark-code.md)
 
 **Why last:** Spark code is notoriously hard to test when business logic
 is tangled with sessions and I/O. With the structure from Module 2.12 and
