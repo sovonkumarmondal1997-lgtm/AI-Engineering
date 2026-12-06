@@ -113,7 +113,7 @@ This distinction matters because a program can look correct as source code
 (no typing mistakes) but still behave incorrectly at runtime (wrong
 answer, crash, or unexpected result). Reading code is not the same as
 knowing what it will do — you have to trace through it, which you will
-practice in [topic 7](07-pseudocode-flowcharts-and-dry-runs.md).
+practice in [topic 7](../SC02-Problem-Decomposition-State-and-Program-Modelling/07-pseudocode-flowcharts-and-dry-runs.md).
 
 ### 6. How Python actually runs your instructions
 
@@ -263,7 +263,7 @@ environments).
   completely because the **data** changed. A program that looks correct on
   paper can still fail at runtime for certain inputs. Thinking about which
   inputs might break your code is exactly what
-  [topic 6](06-preconditions-postconditions-and-edge-cases.md) is about.
+  [topic 6](../SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md) is about.
 
 ## Common beginner mistakes
 
@@ -285,7 +285,7 @@ environments).
 ## Try it yourself
 
 Do not look up full solutions. Use the engineering loop from the module
-[README](README.md): understand, predict, implement, test, debug, refactor,
+[README](../README.md): understand, predict, implement, test, debug, refactor,
 document, explain aloud.
 
 1. Write a program that prints your name and then, on a separate line,

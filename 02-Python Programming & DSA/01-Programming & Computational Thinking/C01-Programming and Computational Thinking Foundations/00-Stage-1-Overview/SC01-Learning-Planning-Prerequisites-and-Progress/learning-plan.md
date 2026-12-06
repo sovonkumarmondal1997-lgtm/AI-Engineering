@@ -38,10 +38,10 @@ yet. Using them in these projects would defeat their purpose: the standard libra
 
 | # | Project | What it proves | Core skills | Prerequisite modules | Effort |
 |---|---|---|---|---|---|
-| 1 | [Personal Expense Ledger CLI](./Projects/01-personal-expense-ledger-cli.md) | You can build a complete, tested, installable CLI over a small data store | types, dicts, files, CSV, `argparse`, `Decimal`, dataclasses, `pytest`, atomic writes | 01–07 | 15–25 h |
-| 2 | [Log Investigation & Reliability CLI](./Projects/02-log-investigation-and-reliability-cli.md) | You can analyse large, dirty text streams and surface incidents | regex, generators, `Counter`, `deque`, datetimes, streaming, exit codes | 01–07, 09 (iterators, datetime, collections) | 15–25 h |
-| 3 | [Data Quality & Transformation Pipeline](./Projects/03-data-quality-and-transformation-pipeline.md) | You can validate, clean, transform and audit tabular data repeatably | validation rules, pure functions, reject files, quality reports, idempotency, hashing | 01–08, 10 | 20–30 h |
-| 4 | [Rule-Based Risk Review Engine](./Projects/04-rule-based-risk-review-engine.md) | You can design an explainable, configurable decision system | OOP/Protocols, enums, TOML config, stateful rules, golden-file tests, layered design | 01–11 | 25–35 h |
+| 1 | [Personal Expense Ledger CLI](../Projects/01-personal-expense-ledger-cli.md) | You can build a complete, tested, installable CLI over a small data store | types, dicts, files, CSV, `argparse`, `Decimal`, dataclasses, `pytest`, atomic writes | 01–07 | 15–25 h |
+| 2 | [Log Investigation & Reliability CLI](../Projects/02-log-investigation-and-reliability-cli.md) | You can analyse large, dirty text streams and surface incidents | regex, generators, `Counter`, `deque`, datetimes, streaming, exit codes | 01–07, 09 (iterators, datetime, collections) | 15–25 h |
+| 3 | [Data Quality & Transformation Pipeline](../Projects/03-data-quality-and-transformation-pipeline.md) | You can validate, clean, transform and audit tabular data repeatably | validation rules, pure functions, reject files, quality reports, idempotency, hashing | 01–08, 10 | 20–30 h |
+| 4 | [Rule-Based Risk Review Engine](../Projects/04-rule-based-risk-review-engine.md) | You can design an explainable, configurable decision system | OOP/Protocols, enums, TOML config, stateful rules, golden-file tests, layered design | 01–11 | 25–35 h |
 
 The projects are **cumulative**: Project 2 reuses the CLI skeleton and test habits of Project 1,
 Project 3 reuses Project 1's atomic-write and Project 2's reporting, and Project 4 reuses the
@@ -243,7 +243,7 @@ Before declaring any project done, every box must be ticked:
 
 ## 5. Project 1 — Personal Expense Ledger CLI
 
-Brief: [`Projects/01-personal-expense-ledger-cli.md`](./Projects/01-personal-expense-ledger-cli.md)
+Brief: [`Projects/01-personal-expense-ledger-cli.md`](../Projects/01-personal-expense-ledger-cli.md)
 
 ### 5.1 What it is and why it matters
 
@@ -608,7 +608,7 @@ so I tested the logic without touching the filesystem."
 
 ## 6. Project 2 — Log Investigation & Reliability CLI
 
-Brief: [`Projects/02-log-investigation-and-reliability-cli.md`](./Projects/02-log-investigation-and-reliability-cli.md)
+Brief: [`Projects/02-log-investigation-and-reliability-cli.md`](../Projects/02-log-investigation-and-reliability-cli.md)
 
 ### 6.1 What it is and why it matters
 
@@ -913,7 +913,7 @@ neither crash nor hide it." · "Synthetic seeded data gives a reproducible incid
 
 ## 7. Project 3 — Data Quality & Transformation Pipeline
 
-Brief: [`Projects/03-data-quality-and-transformation-pipeline.md`](./Projects/03-data-quality-and-transformation-pipeline.md)
+Brief: [`Projects/03-data-quality-and-transformation-pipeline.md`](../Projects/03-data-quality-and-transformation-pipeline.md)
 
 ### 7.1 What it is and why it matters
 
@@ -1315,7 +1315,7 @@ enforceable gate rather than a hope."
 
 ## 8. Project 4 — Rule-Based Risk Review Engine
 
-Brief: [`Projects/04-rule-based-risk-review-engine.md`](./Projects/04-rule-based-risk-review-engine.md)
+Brief: [`Projects/04-rule-based-risk-review-engine.md`](../Projects/04-rule-based-risk-review-engine.md)
 
 ### 8.1 What it is and why it matters
 

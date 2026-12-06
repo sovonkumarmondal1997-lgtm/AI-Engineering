@@ -15,6 +15,17 @@
 │   │   └── test-plan-and-edge-case-template.md
 │   ├── C01-Programming and Computational Thinking Foundations/
 │   │   ├── 00-Stage-1-Overview/
+│   │   │   ├── SC01-Learning-Planning-Prerequisites-and-Progress/
+│   │   │   │   ├── core-vs-specialist-topic-map.md
+│   │   │   │   ├── learning-plan.md
+│   │   │   │   ├── prerequisite-and-learning-sequence.md
+│   │   │   │   ├── progress-tracker.md
+│   │   │   │   └── stage-2-and-stage-3-boundary-map.md
+│   │   │   ├── SC02-Engineering-Verification-Sources-and-Completion/
+│   │   │   │   ├── ai-assisted-coding-verification-rules.md
+│   │   │   │   ├── project-acceptance-and-evidence-standard.md
+│   │   │   │   ├── source-and-version-register.md
+│   │   │   │   └── stage-completion-gates.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-personal-expense-ledger-cli/
 │   │   │   │   │   ├── .env.example
@@ -266,28 +277,22 @@
 │   │   │   │   │       └── test_unit.py
 │   │   │   │   ├── 10-production-python-application.md
 │   │   │   │   └── README.md
-│   │   │   ├── README.md
-│   │   │   ├── ai-assisted-coding-verification-rules.md
-│   │   │   ├── core-vs-specialist-topic-map.md
-│   │   │   ├── learning-plan.md
-│   │   │   ├── prerequisite-and-learning-sequence.md
-│   │   │   ├── progress-tracker.md
-│   │   │   ├── project-acceptance-and-evidence-standard.md
-│   │   │   ├── source-and-version-register.md
-│   │   │   ├── stage-2-and-stage-3-boundary-map.md
-│   │   │   └── stage-completion-gates.md
+│   │   │   └── README.md
 │   │   ├── 01-Computational-Thinking-and-Program-Design/
-│   │   │   ├── 01-algorithms-programs-and-data.md
-│   │   │   ├── 02-values-expressions-statements-and-variables.md
-│   │   │   ├── 03-input-process-output.md
-│   │   │   ├── 04-sequence-selection-iteration-and-abstraction.md
-│   │   │   ├── 05-problem-decomposition.md
-│   │   │   ├── 06-preconditions-postconditions-and-edge-cases.md
-│   │   │   ├── 07-pseudocode-flowcharts-and-dry-runs.md
-│   │   │   ├── 08-state-and-state-modelling.md
-│   │   │   ├── 09-requirements-constraints-and-test-cases-before-coding.md
-│   │   │   ├── 10-loop-invariants-and-basic-correctness-reasoning.md
-│   │   │   ├── 11-debugging-by-tracing-and-checking-assumptions.md
+│   │   │   ├── SC01-Computation-Expressions-and-Control-Basics/
+│   │   │   │   ├── 01-algorithms-programs-and-data.md
+│   │   │   │   ├── 02-values-expressions-statements-and-variables.md
+│   │   │   │   ├── 03-input-process-output.md
+│   │   │   │   └── 04-sequence-selection-iteration-and-abstraction.md
+│   │   │   ├── SC02-Problem-Decomposition-State-and-Program-Modelling/
+│   │   │   │   ├── 05-problem-decomposition.md
+│   │   │   │   ├── 07-pseudocode-flowcharts-and-dry-runs.md
+│   │   │   │   └── 08-state-and-state-modelling.md
+│   │   │   ├── SC03-Requirements-Correctness-and-Debugging/
+│   │   │   │   ├── 06-preconditions-postconditions-and-edge-cases.md
+│   │   │   │   ├── 09-requirements-constraints-and-test-cases-before-coding.md
+│   │   │   │   ├── 10-loop-invariants-and-basic-correctness-reasoning.md
+│   │   │   │   └── 11-debugging-by-tracing-and-checking-assumptions.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-trace-and-test-a-small-business-rule-algorithm.md
 │   │   │   │   └── README.md
@@ -296,29 +301,35 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Computational-Thinking-and-Program-Design.md
 │   │   ├── 02-Python-Core-Language-and-Data-Types/
-│   │   │   ├── 01-python-files-interpreter-repl-and-indentation.md
-│   │   │   ├── 02-comments-naming-keywords-and-reading-syntax-errors.md
-│   │   │   ├── 03-variables-basic-types-and-none.md
-│   │   │   ├── 04-input-print-and-console-formatting.md
-│   │   │   ├── 05-integer-float-complex-bool-and-numeric-representations.md
-│   │   │   ├── 06-operators-and-precedence.md
-│   │   │   ├── 07-floating-point-precision-rounding-and-isclose.md
-│   │   │   ├── 08-decimal-fractions-and-choosing-numeric-types.md
-│   │   │   ├── 09-strings-indexing-slicing-and-formatting.md
-│   │   │   ├── 10-string-methods-split-join-strip-and-search.md
-│   │   │   ├── 11-lists-mutation-copying-and-aliasing.md
-│   │   │   ├── 12-list-methods-nested-lists-and-shallow-vs-deep-copy-basics.md
-│   │   │   ├── 13-tuples-and-unpacking.md
-│   │   │   ├── 14-tuple-methods-starred-unpacking-and-swap.md
-│   │   │   ├── 15-dictionaries-and-lookups.md
-│   │   │   ├── 16-dictionary-methods-iteration-get-update-and-missing-keys.md
-│   │   │   ├── 17-sets-and-unique-values.md
-│   │   │   ├── 18-set-operations-frozenset-and-membership.md
-│   │   │   ├── 19-type-conversion-and-truthiness.md
-│   │   │   ├── 20-mutability-and-immutability.md
-│   │   │   ├── 21-object-identity-is-equality-and-hashability.md
-│   │   │   ├── 22-builtins-len-sum-min-max-abs-round-and-type.md
-│   │   │   ├── 23-none-sentinels-and-missing-vs-empty-values.md
+│   │   │   ├── SC01-Interpreter-Syntax-Variables-and-Console-IO/
+│   │   │   │   ├── 01-python-files-interpreter-repl-and-indentation.md
+│   │   │   │   ├── 02-comments-naming-keywords-and-reading-syntax-errors.md
+│   │   │   │   ├── 03-variables-basic-types-and-none.md
+│   │   │   │   └── 04-input-print-and-console-formatting.md
+│   │   │   ├── SC02-Numeric-Types-Operators-and-Precision/
+│   │   │   │   ├── 05-integer-float-complex-bool-and-numeric-representations.md
+│   │   │   │   ├── 06-operators-and-precedence.md
+│   │   │   │   ├── 07-floating-point-precision-rounding-and-isclose.md
+│   │   │   │   └── 08-decimal-fractions-and-choosing-numeric-types.md
+│   │   │   ├── SC03-Strings-and-Text-Operations/
+│   │   │   │   ├── 09-strings-indexing-slicing-and-formatting.md
+│   │   │   │   └── 10-string-methods-split-join-strip-and-search.md
+│   │   │   ├── SC04-Lists-Tuples-and-Sequence-Operations/
+│   │   │   │   ├── 11-lists-mutation-copying-and-aliasing.md
+│   │   │   │   ├── 12-list-methods-nested-lists-and-shallow-vs-deep-copy-basics.md
+│   │   │   │   ├── 13-tuples-and-unpacking.md
+│   │   │   │   └── 14-tuple-methods-starred-unpacking-and-swap.md
+│   │   │   ├── SC05-Dictionaries-Sets-and-Membership/
+│   │   │   │   ├── 15-dictionaries-and-lookups.md
+│   │   │   │   ├── 16-dictionary-methods-iteration-get-update-and-missing-keys.md
+│   │   │   │   ├── 17-sets-and-unique-values.md
+│   │   │   │   └── 18-set-operations-frozenset-and-membership.md
+│   │   │   ├── SC06-Type-Conversion-Object-Semantics-and-Builtins/
+│   │   │   │   ├── 19-type-conversion-and-truthiness.md
+│   │   │   │   ├── 20-mutability-and-immutability.md
+│   │   │   │   ├── 21-object-identity-is-equality-and-hashability.md
+│   │   │   │   ├── 22-builtins-len-sum-min-max-abs-round-and-type.md
+│   │   │   │   └── 23-none-sentinels-and-missing-vs-empty-values.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-interactive-expense-and-temperature-calculator.md
 │   │   │   │   └── README.md
@@ -327,15 +338,19 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Python-Core-Language-and-Data-Types.md
 │   │   ├── 03-Control-Flow-and-Iteration/
-│   │   │   ├── 01-conditionals-guards-and-boolean-logic.md
-│   │   │   ├── 02-short-circuiting-chained-comparisons-and-conditional-expressions.md
-│   │   │   ├── 03-for-while-loops-and-loop-control.md
-│   │   │   ├── 04-range-enumerate-zip-and-reversed.md
-│   │   │   ├── 05-nested-loops-break-continue-pass-and-loop-else.md
-│   │   │   ├── 06-any-all-and-sorted-in-control-flow.md
-│   │   │   ├── 07-structural-pattern-matching.md
-│   │   │   ├── 08-assignment-expressions-and-walrus-operator.md
-│   │   │   ├── 09-loop-termination-invariants-and-basic-trace-tests.md
+│   │   │   ├── SC01-Conditionals-Boolean-Logic-and-Expressions/
+│   │   │   │   ├── 01-conditionals-guards-and-boolean-logic.md
+│   │   │   │   └── 02-short-circuiting-chained-comparisons-and-conditional-expressions.md
+│   │   │   ├── SC02-Loops-Iteration-Tools-and-Collection-Predicates/
+│   │   │   │   ├── 03-for-while-loops-and-loop-control.md
+│   │   │   │   ├── 04-range-enumerate-zip-and-reversed.md
+│   │   │   │   ├── 05-nested-loops-break-continue-pass-and-loop-else.md
+│   │   │   │   └── 06-any-all-and-sorted-in-control-flow.md
+│   │   │   ├── SC03-Pattern-Matching-and-Assignment-Expressions/
+│   │   │   │   ├── 07-structural-pattern-matching.md
+│   │   │   │   └── 08-assignment-expressions-and-walrus-operator.md
+│   │   │   ├── SC04-Loop-Correctness-and-Trace-Testing/
+│   │   │   │   └── 09-loop-termination-invariants-and-basic-trace-tests.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-transaction-classifier-and-summary.md
 │   │   │   │   └── README.md
@@ -344,23 +359,27 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Control-Flow-and-Iteration.md
 │   │   ├── 04-Functions-Scope-and-Functional-Programming/
-│   │   │   ├── 01-functions-parameters-and-return-values.md
-│   │   │   ├── 02-function-arguments-defaults-and-docstrings.md
-│   │   │   ├── 03-argument-binding-object-sharing-and-mutable-defaults.md
-│   │   │   ├── 04-args-kwargs-and-call-site-unpacking.md
-│   │   │   ├── 05-positional-only-keyword-only-and-star-argument-design.md
-│   │   │   ├── 06-scope-lifetime-and-global-state.md
-│   │   │   ├── 07-legb-namespaces-and-name-resolution.md
-│   │   │   ├── 08-first-class-functions-and-callables.md
-│   │   │   ├── 09-lambda-expressions-and-when-not-to-use-them.md
-│   │   │   ├── 10-map-filter-reduce-and-sorting-with-key-functions.md
-│   │   │   ├── 11-closures-and-captured-variables.md
-│   │   │   ├── 12-nonlocal-and-late-binding-pitfalls.md
-│   │   │   ├── 13-pure-functions-and-side-effects.md
-│   │   │   ├── 14-pure-functions-immutability-and-higher-order-functions.md
-│   │   │   ├── 15-function-composition-and-small-testable-interfaces.md
-│   │   │   ├── 16-assertions-table-driven-examples-and-edge-case-checks.md
-│   │   │   ├── 17-function-design-review-and-refactoring-checklist.md
+│   │   │   ├── SC01-Function-Definitions-Arguments-and-Call-Contracts/
+│   │   │   │   ├── 01-functions-parameters-and-return-values.md
+│   │   │   │   ├── 02-function-arguments-defaults-and-docstrings.md
+│   │   │   │   ├── 03-argument-binding-object-sharing-and-mutable-defaults.md
+│   │   │   │   ├── 04-args-kwargs-and-call-site-unpacking.md
+│   │   │   │   └── 05-positional-only-keyword-only-and-star-argument-design.md
+│   │   │   ├── SC02-Scope-Namespaces-Closures-and-Binding/
+│   │   │   │   ├── 06-scope-lifetime-and-global-state.md
+│   │   │   │   ├── 07-legb-namespaces-and-name-resolution.md
+│   │   │   │   ├── 11-closures-and-captured-variables.md
+│   │   │   │   └── 12-nonlocal-and-late-binding-pitfalls.md
+│   │   │   ├── SC03-First-Class-Functions-and-Functional-Operations/
+│   │   │   │   ├── 08-first-class-functions-and-callables.md
+│   │   │   │   ├── 09-lambda-expressions-and-when-not-to-use-them.md
+│   │   │   │   └── 10-map-filter-reduce-and-sorting-with-key-functions.md
+│   │   │   ├── SC04-Pure-Functions-Composition-and-Design-Verification/
+│   │   │   │   ├── 13-pure-functions-and-side-effects.md
+│   │   │   │   ├── 14-pure-functions-immutability-and-higher-order-functions.md
+│   │   │   │   ├── 15-function-composition-and-small-testable-interfaces.md
+│   │   │   │   ├── 16-assertions-table-driven-examples-and-edge-case-checks.md
+│   │   │   │   └── 17-function-design-review-and-refactoring-checklist.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-reusable-business-rule-function-library.md
 │   │   │   │   └── README.md
@@ -372,16 +391,20 @@
 │   │   │   ├── roadmap-Functions-Scope-and-Functional-Programming.md
 │   │   │   └── roadmap-Functions-and-OOP-Gap-Lessons.md
 │   │   └── 05-Problem-Solving-Collections-and-Algorithmic-Habits/
-│   │       ├── 01-search-count-filter-map-and-aggregate.md
-│   │       ├── 02-grouping-deduplication-and-sorting.md
-│   │       ├── 03-big-o-time-and-space-complexity.md
-│   │       ├── 04-choosing-lists-dictionaries-sets-stacks-and-queues.md
-│   │       ├── 05-comprehensions-and-readable-code.md
-│   │       ├── 06-recursion-basics.md
-│   │       ├── 07-basic-parsing-and-regular-expressions.md
-│   │       ├── 08-sorting-stability-key-functions-and-multiple-keys.md
-│   │       ├── 09-nested-comprehensions-and-when-to-prefer-loops.md
-│   │       ├── 10-common-collection-bugs-and-readability-review.md
+│   │       ├── SC01-Collection-Processing-Grouping-and-Deduplication/
+│   │       │   ├── 01-search-count-filter-map-and-aggregate.md
+│   │       │   └── 02-grouping-deduplication-and-sorting.md
+│   │       ├── SC02-Complexity-Data-Structure-Selection-and-Recursion/
+│   │       │   ├── 03-big-o-time-and-space-complexity.md
+│   │       │   ├── 04-choosing-lists-dictionaries-sets-stacks-and-queues.md
+│   │       │   └── 06-recursion-basics.md
+│   │       ├── SC03-Comprehensions-Sorting-and-Readability/
+│   │       │   ├── 05-comprehensions-and-readable-code.md
+│   │       │   ├── 08-sorting-stability-key-functions-and-multiple-keys.md
+│   │       │   ├── 09-nested-comprehensions-and-when-to-prefer-loops.md
+│   │       │   └── 10-common-collection-bugs-and-readability-review.md
+│   │       ├── SC04-Parsing-and-Regular-Expressions/
+│   │       │   └── 07-basic-parsing-and-regular-expressions.md
 │   │       ├── Projects/
 │   │       │   ├── 01-group-and-deduplicate-order-records.md
 │   │       │   └── README.md
@@ -391,14 +414,17 @@
 │   │       └── roadmap-Problem-Solving-Collections-and-Algorithmic-Habits.md
 │   ├── C02-Practical Python and Data Processing/
 │   │   ├── 06-Exceptions-Validation-and-Resource-Management/
-│   │   │   ├── 01-exceptions-validation-and-useful-errors.md
-│   │   │   ├── 02-syntax-runtime-and-logic-errors-and-tracebacks.md
-│   │   │   ├── 03-try-except-else-finally-and-raise.md
-│   │   │   ├── 04-exception-hierarchy-specific-catches-and-cleanup.md
-│   │   │   ├── 05-with-statement-resource-lifetime-and-file-handle-cleanup.md
-│   │   │   ├── 06-exception-chaining-notes-and-custom-hierarchies.md
-│   │   │   ├── 07-validation-at-boundaries-and-fail-fast-vs-recovery.md
-│   │   │   ├── 08-assertions-are-not-untrusted-input-validation.md
+│   │   │   ├── SC01-Error-Taxonomy-and-Exception-Handling/
+│   │   │   │   ├── 01-exceptions-validation-and-useful-errors.md
+│   │   │   │   ├── 02-syntax-runtime-and-logic-errors-and-tracebacks.md
+│   │   │   │   ├── 03-try-except-else-finally-and-raise.md
+│   │   │   │   ├── 04-exception-hierarchy-specific-catches-and-cleanup.md
+│   │   │   │   └── 06-exception-chaining-notes-and-custom-hierarchies.md
+│   │   │   ├── SC02-Resource-Lifetime-and-Cleanup/
+│   │   │   │   └── 05-with-statement-resource-lifetime-and-file-handle-cleanup.md
+│   │   │   ├── SC03-Boundary-Validation-and-Recovery-Policy/
+│   │   │   │   ├── 07-validation-at-boundaries-and-fail-fast-vs-recovery.md
+│   │   │   │   └── 08-assertions-are-not-untrusted-input-validation.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-validated-input-and-resource-cleanup-lab.md
 │   │   │   │   └── README.md
@@ -407,18 +433,21 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Exceptions-Validation-and-Resource-Management.md
 │   │   ├── 07-Text-Files-Structured-Data-and-CLI-Programs/
-│   │   │   ├── 01-reading-and-writing-text-files.md
-│   │   │   ├── 02-pathlib-and-portable-paths.md
-│   │   │   ├── 03-csv-files.md
-│   │   │   ├── 04-json-and-serialization.md
-│   │   │   ├── 05-encodings-and-newlines.md
-│   │   │   ├── 06-command-line-arguments-with-argparse.md
-│   │   │   ├── 07-standard-streams-and-exit-codes.md
-│   │   │   ├── 08-logging-versus-print.md
-│   │   │   ├── 09-environment-configuration-and-input-validation.md
-│   │   │   ├── 10-streaming-files-line-by-line-and-large-file-safety.md
-│   │   │   ├── 11-jsonl-and-incremental-record-processing.md
-│   │   │   ├── 12-safe-paths-file-overwrite-and-untrusted-input-basics.md
+│   │   │   ├── SC01-Text-Files-Paths-Encodings-and-Safe-File-Access/
+│   │   │   │   ├── 01-reading-and-writing-text-files.md
+│   │   │   │   ├── 02-pathlib-and-portable-paths.md
+│   │   │   │   ├── 05-encodings-and-newlines.md
+│   │   │   │   └── 12-safe-paths-file-overwrite-and-untrusted-input-basics.md
+│   │   │   ├── SC02-Structured-Data-and-Incremental-Processing/
+│   │   │   │   ├── 03-csv-files.md
+│   │   │   │   ├── 04-json-and-serialization.md
+│   │   │   │   ├── 10-streaming-files-line-by-line-and-large-file-safety.md
+│   │   │   │   └── 11-jsonl-and-incremental-record-processing.md
+│   │   │   ├── SC03-CLI-Streams-Logging-and-Configuration/
+│   │   │   │   ├── 06-command-line-arguments-with-argparse.md
+│   │   │   │   ├── 07-standard-streams-and-exit-codes.md
+│   │   │   │   ├── 08-logging-versus-print.md
+│   │   │   │   └── 09-environment-configuration-and-input-validation.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-csv-to-json-cli-with-malformed-record-handling.md
 │   │   │   │   └── README.md
@@ -427,26 +456,33 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Text-Files-Structured-Data-and-CLI-Programs.md
 │   │   ├── 14-Standard-Library-Toolkit/
-│   │   │   ├── 01-datetime-timezones-and-timestamps.md
-│   │   │   ├── 02-counter-defaultdict-and-deque.md
-│   │   │   ├── 03-functools-cache-and-partial.md
-│   │   │   ├── 04-math-decimal-fractions-and-numerical-utilities.md
-│   │   │   ├── 05-time-monotonic-perf-counter-and-duration-measurement.md
-│   │   │   ├── 06-bisect-heapq-and-sorted-collection-utilities.md
-│   │   │   ├── 07-itertools-and-iteration-recipes.md
-│   │   │   ├── 08-operator-and-functional-composition.md
-│   │   │   ├── 09-shutil-tempfile-zipfile-and-tarfile.md
-│   │   │   ├── 10-subprocess-and-running-external-commands-safely.md
-│   │   │   ├── 11-sqlite3-embedded-database.md
-│   │   │   ├── 12-hashlib-hmac-secrets-and-uuid.md
-│   │   │   ├── 13-random-and-statistics.md
-│   │   │   ├── 14-tomllib-and-configparser.md
-│   │   │   ├── 15-urllib-sockets-and-http-server-basics.md
-│   │   │   ├── 16-weakref-contextvars-and-copy.md
-│   │   │   ├── 17-pathlib-os-and-platform-portability-review.md
-│   │   │   ├── 18-contextlib-resource-composition-and-cleanup-recipes.md
-│   │   │   ├── 19-practical-http-clients-with-requests-or-httpx.md
-│   │   │   ├── 20-database-connections-transactions-commit-rollback-and-resource-cleanup.md
+│   │   │   ├── SC01-Time-Numeric-and-Statistical-Utilities/
+│   │   │   │   ├── 01-datetime-timezones-and-timestamps.md
+│   │   │   │   ├── 04-math-decimal-fractions-and-numerical-utilities.md
+│   │   │   │   ├── 05-time-monotonic-perf-counter-and-duration-measurement.md
+│   │   │   │   └── 13-random-and-statistics.md
+│   │   │   ├── SC02-Collections-Iteration-and-Functional-Utilities/
+│   │   │   │   ├── 02-counter-defaultdict-and-deque.md
+│   │   │   │   ├── 03-functools-cache-and-partial.md
+│   │   │   │   ├── 06-bisect-heapq-and-sorted-collection-utilities.md
+│   │   │   │   ├── 07-itertools-and-iteration-recipes.md
+│   │   │   │   └── 08-operator-and-functional-composition.md
+│   │   │   ├── SC03-Filesystem-Archives-Processes-and-Portability/
+│   │   │   │   ├── 09-shutil-tempfile-zipfile-and-tarfile.md
+│   │   │   │   ├── 10-subprocess-and-running-external-commands-safely.md
+│   │   │   │   └── 17-pathlib-os-and-platform-portability-review.md
+│   │   │   ├── SC04-Database-Access-and-Transaction-Lifecycle/
+│   │   │   │   ├── 11-sqlite3-embedded-database.md
+│   │   │   │   └── 20-database-connections-transactions-commit-rollback-and-resource-cleanup.md
+│   │   │   ├── SC05-Security-Identifiers-and-Configuration/
+│   │   │   │   ├── 12-hashlib-hmac-secrets-and-uuid.md
+│   │   │   │   └── 14-tomllib-and-configparser.md
+│   │   │   ├── SC06-Networking-and-HTTP-Clients/
+│   │   │   │   ├── 15-urllib-sockets-and-http-server-basics.md
+│   │   │   │   └── 19-practical-http-clients-with-requests-or-httpx.md
+│   │   │   ├── SC07-Object-Copying-Context-and-Resource-Composition/
+│   │   │   │   ├── 16-weakref-contextvars-and-copy.md
+│   │   │   │   └── 18-contextlib-resource-composition-and-cleanup-recipes.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-standard-library-file-and-time-toolkit.md
 │   │   │   │   └── README.md
@@ -455,16 +491,20 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Standard-Library-Toolkit.md
 │   │   ├── 15-Bytes-Binary-Data-and-Advanced-Text-Processing/
-│   │   │   ├── 01-bytes-bytearray-and-memoryview.md
-│   │   │   ├── 02-struct-and-binary-file-formats.md
-│   │   │   ├── 03-unicode-normalization-and-text-pitfalls.md
-│   │   │   ├── 04-advanced-regular-expressions.md
-│   │   │   ├── 05-difflib-textwrap-and-string-utilities.md
-│   │   │   ├── 06-pickle-marshal-and-shelve-risks.md
-│   │   │   ├── 07-base64-zlib-gzip-and-stream-compression.md
-│   │   │   ├── 08-mmap-and-large-binary-files.md
-│   │   │   ├── 09-text-binary-boundaries-and-stream-decoding.md
-│   │   │   ├── 10-untrusted-archives-and-decompression-resource-limits.md
+│   │   │   ├── SC01-Binary-Representation-and-Binary-Formats/
+│   │   │   │   ├── 01-bytes-bytearray-and-memoryview.md
+│   │   │   │   └── 02-struct-and-binary-file-formats.md
+│   │   │   ├── SC02-Unicode-Regex-and-Text-Utilities/
+│   │   │   │   ├── 03-unicode-normalization-and-text-pitfalls.md
+│   │   │   │   ├── 04-advanced-regular-expressions.md
+│   │   │   │   ├── 05-difflib-textwrap-and-string-utilities.md
+│   │   │   │   └── 09-text-binary-boundaries-and-stream-decoding.md
+│   │   │   ├── SC03-Serialization-Encoding-and-Compression-Safety/
+│   │   │   │   ├── 06-pickle-marshal-and-shelve-risks.md
+│   │   │   │   ├── 07-base64-zlib-gzip-and-stream-compression.md
+│   │   │   │   └── 10-untrusted-archives-and-decompression-resource-limits.md
+│   │   │   ├── SC04-Memory-Mapped-and-Large-Binary-Files/
+│   │   │   │   └── 08-mmap-and-large-binary-files.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-unicode-and-binary-record-parser.md
 │   │   │   │   └── README.md
@@ -473,14 +513,16 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Bytes-Binary-Data-and-Advanced-Text-Processing.md
 │   │   └── 25-Data-Visualization-and-Notebook-Workflows/
-│   │       ├── 01-matplotlib-figure-and-axes-model.md
-│   │       ├── 02-choosing-the-right-chart.md
-│   │       ├── 03-seaborn-and-plotly.md
-│   │       ├── 04-jupyter-notebook-workflows.md
-│   │       ├── 05-reproducible-notebooks-with-papermill-and-nbstripout.md
-│   │       ├── 06-figures-for-reports-and-dashboards.md
-│   │       ├── 07-notebook-kernel-environments-and-reproducible-execution.md
-│   │       ├── 08-moving-reusable-notebook-logic-into-tested-modules.md
+│   │       ├── SC01-Visualization-Fundamentals-and-Chart-Libraries/
+│   │       │   ├── 01-matplotlib-figure-and-axes-model.md
+│   │       │   ├── 02-choosing-the-right-chart.md
+│   │       │   ├── 03-seaborn-and-plotly.md
+│   │       │   └── 06-figures-for-reports-and-dashboards.md
+│   │       ├── SC02-Notebook-Execution-Reproducibility-and-Code-Reuse/
+│   │       │   ├── 04-jupyter-notebook-workflows.md
+│   │       │   ├── 05-reproducible-notebooks-with-papermill-and-nbstripout.md
+│   │       │   ├── 07-notebook-kernel-environments-and-reproducible-execution.md
+│   │       │   └── 08-moving-reusable-notebook-logic-into-tested-modules.md
 │   │       ├── Projects/
 │   │       │   ├── 01-reproducible-data-quality-notebook.md
 │   │       │   └── README.md
@@ -490,18 +532,22 @@
 │   │       └── roadmap-Data-Visualization-and-Notebook-Workflows.md
 │   ├── C03-Object-Oriented and Advanced Python Programming/
 │   │   ├── 10-Object-Oriented-Programming-and-Data-Modelling/
-│   │   │   ├── 01-classes-and-objects-from-first-principles.md
-│   │   │   ├── 02-self-instance-methods-and-init-from-first-principles.md
-│   │   │   ├── 03-class-and-instance-attributes.md
-│   │   │   ├── 04-classmethod-staticmethod-and-alternative-constructors.md
-│   │   │   ├── 05-encapsulation-abstraction-and-composition.md
-│   │   │   ├── 06-inheritance-and-polymorphism.md
-│   │   │   ├── 07-inheritance-and-super-constructor-chaining.md
-│   │   │   ├── 08-dataclasses-and-data-models.md
-│   │   │   ├── 09-dataclass-default-factory-frozen-models-and-validation-boundaries.md
-│   │   │   ├── 10-advanced-dataclasses-and-attrs.md
-│   │   │   ├── 11-enums-and-state-machines.md
-│   │   │   ├── 12-class-design-review-and-refactoring-checklist.md
+│   │   │   ├── SC01-Classes-Objects-Attributes-and-Methods/
+│   │   │   │   ├── 01-classes-and-objects-from-first-principles.md
+│   │   │   │   ├── 02-self-instance-methods-and-init-from-first-principles.md
+│   │   │   │   ├── 03-class-and-instance-attributes.md
+│   │   │   │   └── 04-classmethod-staticmethod-and-alternative-constructors.md
+│   │   │   ├── SC02-Encapsulation-Composition-Inheritance-and-Polymorphism/
+│   │   │   │   ├── 05-encapsulation-abstraction-and-composition.md
+│   │   │   │   ├── 06-inheritance-and-polymorphism.md
+│   │   │   │   └── 07-inheritance-and-super-constructor-chaining.md
+│   │   │   ├── SC03-Dataclasses-Enums-and-State-Modelling/
+│   │   │   │   ├── 08-dataclasses-and-data-models.md
+│   │   │   │   ├── 09-dataclass-default-factory-frozen-models-and-validation-boundaries.md
+│   │   │   │   ├── 10-advanced-dataclasses-and-attrs.md
+│   │   │   │   └── 11-enums-and-state-machines.md
+│   │   │   ├── SC04-Class-Design-Review-and-Refactoring/
+│   │   │   │   └── 12-class-design-review-and-refactoring-checklist.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-inventory-domain-model.md
 │   │   │   │   └── README.md
@@ -510,17 +556,21 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Object-Oriented-Programming-and-Data-Modelling.md
 │   │   ├── 11-Python-Typing-and-Interface-Contracts/
-│   │   │   ├── 01-annotations-optional-union-and-collection-types.md
-│   │   │   ├── 02-type-aliases-and-generics-with-typevar.md
-│   │   │   ├── 03-type-narrowing-overloads-and-literal-types.md
-│   │   │   ├── 04-advanced-typing-essentials.md
-│   │   │   ├── 05-modern-generics-typeddict-and-type-parameter-syntax.md
-│   │   │   ├── 06-protocols-interfaces-and-dependency-inversion.md
-│   │   │   ├── 07-structural-vs-nominal-typing-and-protocol-test-doubles.md
-│   │   │   ├── 08-type-checker-diagnostics-any-object-and-cast.md
-│   │   │   ├── 09-runtime-validation-vs-static-type-checking.md
-│   │   │   ├── 10-param-spec-and-typing-callable-interfaces.md
-│   │   │   ├── 11-type-variance-annotated-typeguard-and-typeis.md
+│   │   │   ├── SC01-Type-Annotations-Aliases-and-Generics/
+│   │   │   │   ├── 01-annotations-optional-union-and-collection-types.md
+│   │   │   │   ├── 02-type-aliases-and-generics-with-typevar.md
+│   │   │   │   ├── 04-advanced-typing-essentials.md
+│   │   │   │   └── 05-modern-generics-typeddict-and-type-parameter-syntax.md
+│   │   │   ├── SC02-Type-Narrowing-Overloads-and-Advanced-Type-Semantics/
+│   │   │   │   ├── 03-type-narrowing-overloads-and-literal-types.md
+│   │   │   │   └── 11-type-variance-annotated-typeguard-and-typeis.md
+│   │   │   ├── SC03-Protocols-Interfaces-and-Callable-Contracts/
+│   │   │   │   ├── 06-protocols-interfaces-and-dependency-inversion.md
+│   │   │   │   ├── 07-structural-vs-nominal-typing-and-protocol-test-doubles.md
+│   │   │   │   └── 10-param-spec-and-typing-callable-interfaces.md
+│   │   │   ├── SC04-Type-Checker-Diagnostics-and-Runtime-Validation/
+│   │   │   │   ├── 08-type-checker-diagnostics-any-object-and-cast.md
+│   │   │   │   └── 09-runtime-validation-vs-static-type-checking.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-typed-validation-contracts.md
 │   │   │   │   └── README.md
@@ -529,14 +579,17 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Python-Typing-and-Interface-Contracts.md
 │   │   ├── 12-Iterators-Generators-Decorators-and-Context-Managers/
-│   │   │   ├── 01-iterables-iterators-and-generators.md
-│   │   │   ├── 02-generator-expressions-and-memory-tradeoffs.md
-│   │   │   ├── 03-yield-from-generator-lifecycle-and-lazy-pipeline-composition.md
-│   │   │   ├── 04-decorators.md
-│   │   │   ├── 05-decorator-functools-wraps-and-preserving-function-signatures.md
-│   │   │   ├── 06-context-managers.md
-│   │   │   ├── 07-enter-exit-contextlib-contextmanager-and-exitstack.md
-│   │   │   ├── 08-generator-cleanup-and-exception-propagation.md
+│   │   │   ├── SC01-Iteration-Generators-and-Lazy-Pipelines/
+│   │   │   │   ├── 01-iterables-iterators-and-generators.md
+│   │   │   │   ├── 02-generator-expressions-and-memory-tradeoffs.md
+│   │   │   │   ├── 03-yield-from-generator-lifecycle-and-lazy-pipeline-composition.md
+│   │   │   │   └── 08-generator-cleanup-and-exception-propagation.md
+│   │   │   ├── SC02-Decorators-and-Signature-Preservation/
+│   │   │   │   ├── 04-decorators.md
+│   │   │   │   └── 05-decorator-functools-wraps-and-preserving-function-signatures.md
+│   │   │   ├── SC03-Context-Managers-and-Resource-Composition/
+│   │   │   │   ├── 06-context-managers.md
+│   │   │   │   └── 07-enter-exit-contextlib-contextmanager-and-exitstack.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-lazy-log-stream-and-timing-decorator.md
 │   │   │   │   └── README.md
@@ -545,20 +598,25 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Iterators-Generators-Decorators-and-Context-Managers.md
 │   │   └── 13-Advanced-Python-Data-Model-and-Object-Design/
-│   │       ├── 01-init-new-and-object-construction.md
-│   │       ├── 02-dunder-methods-repr-str-eq-and-hash.md
-│   │       ├── 03-rich-comparison-and-total-ordering.md
-│   │       ├── 04-container-protocols-getitem-len-iter-and-contains.md
-│   │       ├── 05-operator-overloading-and-numeric-protocols.md
-│   │       ├── 06-properties-and-computed-attributes.md
-│   │       ├── 07-callable-objects-with-call.md
-│   │       ├── 08-abstract-base-classes-and-collections-abc.md
-│   │       ├── 09-mro-super-and-cooperative-inheritance.md
-│   │       ├── 10-mixins-and-multiple-inheritance-pitfalls.md
-│   │       ├── 11-descriptors-and-attribute-lookup-order.md
-│   │       ├── 12-slots-and-memory-layout.md
-│   │       ├── 13-copying-pickling-and-object-lifecycle-hooks.md
-│   │       ├── 14-python-object-model-and-garbage-collection.md
+│   │       ├── SC01-Object-Construction-Representation-and-Comparison/
+│   │       │   ├── 01-init-new-and-object-construction.md
+│   │       │   ├── 02-dunder-methods-repr-str-eq-and-hash.md
+│   │       │   └── 03-rich-comparison-and-total-ordering.md
+│   │       ├── SC02-Container-Numeric-and-Callable-Protocols/
+│   │       │   ├── 04-container-protocols-getitem-len-iter-and-contains.md
+│   │       │   ├── 05-operator-overloading-and-numeric-protocols.md
+│   │       │   ├── 07-callable-objects-with-call.md
+│   │       │   └── 08-abstract-base-classes-and-collections-abc.md
+│   │       ├── SC03-Properties-Descriptors-and-Attribute-Lookup/
+│   │       │   ├── 06-properties-and-computed-attributes.md
+│   │       │   └── 11-descriptors-and-attribute-lookup-order.md
+│   │       ├── SC04-Inheritance-MRO-and-Mixins/
+│   │       │   ├── 09-mro-super-and-cooperative-inheritance.md
+│   │       │   └── 10-mixins-and-multiple-inheritance-pitfalls.md
+│   │       ├── SC05-Memory-Layout-Copying-and-Object-Lifecycle/
+│   │       │   ├── 12-slots-and-memory-layout.md
+│   │       │   ├── 13-copying-pickling-and-object-lifecycle-hooks.md
+│   │       │   └── 14-python-object-model-and-garbage-collection.md
 │   │       ├── Projects/
 │   │       │   ├── 01-custom-collection-and-equality-contract.md
 │   │       │   └── README.md
@@ -568,19 +626,23 @@
 │   │       └── roadmap-Advanced-Python-Data-Model-and-Object-Design.md
 │   ├── C04-Software Design, Architecture and Package Engineering/
 │   │   ├── 08-Modules-Packages-Dependencies-and-Code-Quality/
-│   │   │   ├── 01-imports-modules-and-main.md
-│   │   │   ├── 02-absolute-relative-imports-module-search-path-and-circular-imports.md
-│   │   │   ├── 03-script-vs-module-execution-and-main-guard.md
-│   │   │   ├── 04-project-layout-and-package-structure.md
-│   │   │   ├── 05-pyproject-lock-files-and-uv.md
-│   │   │   ├── 06-dependency-management-and-semantic-versioning.md
-│   │   │   ├── 07-ruff-formatting-and-linting.md
-│   │   │   ├── 08-venv-pip-uv-and-reproducible-install-workflows.md
-│   │   │   ├── 09-type-hints-and-type-checking.md
-│   │   │   ├── 10-docstrings-readmes-and-user-documentation.md
-│   │   │   ├── 11-pyproject-tool-config-and-basic-type-checker-setup.md
-│   │   │   ├── 12-git-commits-branches-and-small-reviewable-changes.md
-│   │   │   ├── 13-dependency-groups-extras-environment-markers-and-lockfile-standards.md
+│   │   │   ├── SC01-Modules-Imports-and-Execution/
+│   │   │   │   ├── 01-imports-modules-and-main.md
+│   │   │   │   ├── 02-absolute-relative-imports-module-search-path-and-circular-imports.md
+│   │   │   │   └── 03-script-vs-module-execution-and-main-guard.md
+│   │   │   ├── SC02-Project-Layout-Environments-and-Dependency-Management/
+│   │   │   │   ├── 04-project-layout-and-package-structure.md
+│   │   │   │   ├── 05-pyproject-lock-files-and-uv.md
+│   │   │   │   ├── 06-dependency-management-and-semantic-versioning.md
+│   │   │   │   ├── 08-venv-pip-uv-and-reproducible-install-workflows.md
+│   │   │   │   └── 13-dependency-groups-extras-environment-markers-and-lockfile-standards.md
+│   │   │   ├── SC03-Linting-Typing-and-Tool-Configuration/
+│   │   │   │   ├── 07-ruff-formatting-and-linting.md
+│   │   │   │   ├── 09-type-hints-and-type-checking.md
+│   │   │   │   └── 11-pyproject-tool-config-and-basic-type-checker-setup.md
+│   │   │   ├── SC04-Documentation-and-Version-Control-Habits/
+│   │   │   │   ├── 10-docstrings-readmes-and-user-documentation.md
+│   │   │   │   └── 12-git-commits-branches-and-small-reviewable-changes.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-reproducible-python-cli-package.md
 │   │   │   │   └── README.md
@@ -589,22 +651,25 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Modules-Packages-Dependencies-and-Code-Quality.md
 │   │   ├── 16-Software-Design-Principles-Patterns-and-Library-API-Design/
-│   │   │   ├── 01-coupling-cohesion-solid-dry-kiss-yagni-and-tradeoffs.md
-│   │   │   ├── 02-separation-of-concerns-and-dependency-direction.md
-│   │   │   ├── 03-separating-side-effects-from-domain-logic.md
-│   │   │   ├── 04-dependency-boundaries-and-layered-design.md
-│   │   │   ├── 05-pythonic-design-patterns-overview.md
-│   │   │   ├── 06-creational-patterns-factory-builder-and-singleton-alternatives.md
-│   │   │   ├── 07-structural-patterns-adapter-facade-and-proxy.md
-│   │   │   ├── 08-behavioural-patterns-strategy-observer-and-command.md
-│   │   │   ├── 09-plugin-and-registry-patterns.md
-│   │   │   ├── 10-designing-public-apis.md
-│   │   │   ├── 11-backward-compatibility-and-deprecation-policy.md
-│   │   │   ├── 12-error-hierarchies-for-libraries.md
-│   │   │   ├── 13-sans-io-and-testable-library-design.md
-│   │   │   ├── 14-anti-patterns-and-refactoring-to-patterns.md
-│   │   │   ├── 15-dependency-injection-without-overengineering.md
-│   │   │   ├── 16-api-contracts-and-architecture-decision-records.md
+│   │   │   ├── SC01-Design-Principles-Layers-and-Dependency-Boundaries/
+│   │   │   │   ├── 01-coupling-cohesion-solid-dry-kiss-yagni-and-tradeoffs.md
+│   │   │   │   ├── 02-separation-of-concerns-and-dependency-direction.md
+│   │   │   │   ├── 03-separating-side-effects-from-domain-logic.md
+│   │   │   │   ├── 04-dependency-boundaries-and-layered-design.md
+│   │   │   │   └── 15-dependency-injection-without-overengineering.md
+│   │   │   ├── SC02-Design-Patterns-Plugins-and-Registries/
+│   │   │   │   ├── 05-pythonic-design-patterns-overview.md
+│   │   │   │   ├── 06-creational-patterns-factory-builder-and-singleton-alternatives.md
+│   │   │   │   ├── 07-structural-patterns-adapter-facade-and-proxy.md
+│   │   │   │   ├── 08-behavioural-patterns-strategy-observer-and-command.md
+│   │   │   │   ├── 09-plugin-and-registry-patterns.md
+│   │   │   │   └── 14-anti-patterns-and-refactoring-to-patterns.md
+│   │   │   ├── SC03-Public-API-Contracts-Compatibility-and-Library-Design/
+│   │   │   │   ├── 10-designing-public-apis.md
+│   │   │   │   ├── 11-backward-compatibility-and-deprecation-policy.md
+│   │   │   │   ├── 12-error-hierarchies-for-libraries.md
+│   │   │   │   ├── 13-sans-io-and-testable-library-design.md
+│   │   │   │   └── 16-api-contracts-and-architecture-decision-records.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-refactor-a-plugin-based-task-runner.md
 │   │   │   │   └── README.md
@@ -614,18 +679,22 @@
 │   │   │   ├── roadmap-Design-Patterns-and-Library-API-Design.md
 │   │   │   └── roadmap-Software-Design-Principles-Patterns-and-Library-API-Design.md
 │   │   ├── 22-Packaging-Distribution-and-Publishing/
-│   │   │   ├── 01-build-backends-and-pep-517.md
-│   │   │   ├── 02-wheels-sdists-and-binary-compatibility.md
-│   │   │   ├── 03-entry-points-and-console-scripts.md
-│   │   │   ├── 04-plugin-architectures-with-entry-points.md
-│   │   │   ├── 05-publishing-to-testpypi-and-pypi.md
-│   │   │   ├── 06-trusted-publishing-and-signed-releases.md
-│   │   │   ├── 07-versioning-changelogs-and-release-automation.md
-│   │   │   ├── 08-namespace-packages-and-monorepos.md
-│   │   │   ├── 09-private-indexes-and-internal-packages.md
-│   │   │   ├── 10-sbom-and-license-compliance.md
-│   │   │   ├── 11-build-install-smoke-test-and-release-checklist.md
-│   │   │   ├── 12-pinning-supported-python-versions-and-dependency-constraints.md
+│   │   │   ├── SC01-Build-Systems-Distribution-and-Compatibility/
+│   │   │   │   ├── 01-build-backends-and-pep-517.md
+│   │   │   │   ├── 02-wheels-sdists-and-binary-compatibility.md
+│   │   │   │   └── 12-pinning-supported-python-versions-and-dependency-constraints.md
+│   │   │   ├── SC02-Entry-Points-Plugins-and-Package-Organization/
+│   │   │   │   ├── 03-entry-points-and-console-scripts.md
+│   │   │   │   ├── 04-plugin-architectures-with-entry-points.md
+│   │   │   │   └── 08-namespace-packages-and-monorepos.md
+│   │   │   ├── SC03-Publishing-Release-Automation-and-Verification/
+│   │   │   │   ├── 05-publishing-to-testpypi-and-pypi.md
+│   │   │   │   ├── 06-trusted-publishing-and-signed-releases.md
+│   │   │   │   ├── 07-versioning-changelogs-and-release-automation.md
+│   │   │   │   └── 11-build-install-smoke-test-and-release-checklist.md
+│   │   │   ├── SC04-Private-Indexes-Supply-Chain-and-License-Compliance/
+│   │   │   │   ├── 09-private-indexes-and-internal-packages.md
+│   │   │   │   └── 10-sbom-and-license-compliance.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-build-and-install-a-local-wheel.md
 │   │   │   │   └── README.md
@@ -634,17 +703,21 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Packaging-Distribution-and-Publishing.md
 │   │   └── 23-Code-Reading-Refactoring-and-Code-Review/
-│   │       ├── 01-reading-unfamiliar-codebases.md
-│   │       ├── 02-characterization-tests-for-legacy-code.md
-│   │       ├── 03-refactoring-catalogue.md
-│   │       ├── 04-code-smells-and-technical-debt.md
-│   │       ├── 05-writing-and-receiving-code-review.md
-│   │       ├── 06-git-blame-bisect-and-history-archaeology.md
-│   │       ├── 07-contributing-to-open-source-python-projects.md
-│   │       ├── 08-ai-assisted-programming-prompting-and-verifying-generated-code.md
-│   │       ├── 09-ai-generated-code-testing-security-and-licensing-review.md
-│   │       ├── 10-independent-debugging-and-explaining-every-code-change.md
-│   │       ├── 11-reading-cpython-and-library-source.md
+│   │       ├── SC01-Codebase-Reading-and-History-Investigation/
+│   │       │   ├── 01-reading-unfamiliar-codebases.md
+│   │       │   ├── 06-git-blame-bisect-and-history-archaeology.md
+│   │       │   └── 11-reading-cpython-and-library-source.md
+│   │       ├── SC02-Legacy-Code-Testing-Refactoring-and-Technical-Debt/
+│   │       │   ├── 02-characterization-tests-for-legacy-code.md
+│   │       │   ├── 03-refactoring-catalogue.md
+│   │       │   └── 04-code-smells-and-technical-debt.md
+│   │       ├── SC03-Code-Review-and-Open-Source-Collaboration/
+│   │       │   ├── 05-writing-and-receiving-code-review.md
+│   │       │   └── 07-contributing-to-open-source-python-projects.md
+│   │       ├── SC04-AI-Assisted-Coding-Verification-and-Independent-Defence/
+│   │       │   ├── 08-ai-assisted-programming-prompting-and-verifying-generated-code.md
+│   │       │   ├── 09-ai-generated-code-testing-security-and-licensing-review.md
+│   │       │   └── 10-independent-debugging-and-explaining-every-code-change.md
 │   │       ├── Projects/
 │   │       │   ├── 01-legacy-code-review-and-ai-assisted-refactoring.md
 │   │       │   └── README.md
@@ -654,16 +727,20 @@
 │   │       └── roadmap-Code-Reading-Refactoring-and-Code-Review.md
 │   ├── C05-Software Quality, Security and Production Engineering/
 │   │   ├── 09-Testing-and-Systematic-Debugging/
-│   │   │   ├── 01-test-levels-unit-integration-and-end-to-end.md
-│   │   │   ├── 02-pytest-assertions-fixtures-and-parametrization.md
-│   │   │   ├── 03-arrange-act-assert-and-test-design.md
-│   │   │   ├── 04-boundary-invalid-and-regression-tests.md
-│   │   │   ├── 05-debuggers-breakpoints-and-call-stacks.md
-│   │   │   ├── 06-tracebacks-logging-and-minimal-reproductions.md
-│   │   │   ├── 07-mocking-and-test-doubles.md
-│   │   │   ├── 08-assertions-and-pytest-raises-for-exception-contracts.md
-│   │   │   ├── 09-temporary-files-monkeypatch-and-isolated-tests.md
-│   │   │   ├── 10-regression-test-first-bug-fixing-and-basic-ci-checks.md
+│   │   │   ├── SC01-Test-Levels-Pytest-and-Test-Design/
+│   │   │   │   ├── 01-test-levels-unit-integration-and-end-to-end.md
+│   │   │   │   ├── 02-pytest-assertions-fixtures-and-parametrization.md
+│   │   │   │   ├── 03-arrange-act-assert-and-test-design.md
+│   │   │   │   ├── 04-boundary-invalid-and-regression-tests.md
+│   │   │   │   └── 08-assertions-and-pytest-raises-for-exception-contracts.md
+│   │   │   ├── SC02-Systematic-Debugging-and-Minimal-Reproduction/
+│   │   │   │   ├── 05-debuggers-breakpoints-and-call-stacks.md
+│   │   │   │   └── 06-tracebacks-logging-and-minimal-reproductions.md
+│   │   │   ├── SC03-Test-Doubles-and-Isolated-Test-Environments/
+│   │   │   │   ├── 07-mocking-and-test-doubles.md
+│   │   │   │   └── 09-temporary-files-monkeypatch-and-isolated-tests.md
+│   │   │   ├── SC04-Regression-First-Fixing-and-CI-Checks/
+│   │   │   │   └── 10-regression-test-first-bug-fixing-and-basic-ci-checks.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-debug-and-test-a-faulty-data-transform.md
 │   │   │   │   └── README.md
@@ -672,18 +749,23 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Testing-and-Systematic-Debugging.md
 │   │   ├── 17-Secure-Python-Coding/
-│   │   │   ├── 01-untrusted-input-and-injection-risks.md
-│   │   │   ├── 02-unsafe-deserialization.md
-│   │   │   ├── 03-path-traversal-and-safe-file-handling.md
-│   │   │   ├── 04-shell-and-subprocess-injection.md
-│   │   │   ├── 05-secrets-tokens-and-cryptography-basics.md
-│   │   │   ├── 06-ssrf-and-safe-http-clients.md
-│   │   │   ├── 07-static-analysis-with-bandit-and-pip-audit.md
-│   │   │   ├── 08-threat-modelling-small-python-services.md
-│   │   │   ├── 09-parameterized-sql-and-safe-local-database-access.md
-│   │   │   ├── 10-trust-boundaries-resource-exhaustion-and-input-size-limits.md
-│   │   │   ├── 11-secure-configuration-and-secret-redaction-tests.md
-│   │   │   ├── 12-dependency-confusion-typosquatting-and-trusted-package-indexes.md
+│   │   │   ├── SC01-Threat-Modelling-Trust-Boundaries-and-Input-Validation/
+│   │   │   │   ├── 01-untrusted-input-and-injection-risks.md
+│   │   │   │   ├── 08-threat-modelling-small-python-services.md
+│   │   │   │   └── 10-trust-boundaries-resource-exhaustion-and-input-size-limits.md
+│   │   │   ├── SC02-Unsafe-Data-Files-Commands-and-Database-Access/
+│   │   │   │   ├── 02-unsafe-deserialization.md
+│   │   │   │   ├── 03-path-traversal-and-safe-file-handling.md
+│   │   │   │   ├── 04-shell-and-subprocess-injection.md
+│   │   │   │   └── 09-parameterized-sql-and-safe-local-database-access.md
+│   │   │   ├── SC03-Secrets-Cryptography-and-Secure-Configuration/
+│   │   │   │   ├── 05-secrets-tokens-and-cryptography-basics.md
+│   │   │   │   └── 11-secure-configuration-and-secret-redaction-tests.md
+│   │   │   ├── SC04-Network-Request-Security/
+│   │   │   │   └── 06-ssrf-and-safe-http-clients.md
+│   │   │   ├── SC05-Security-Scanning-and-Dependency-Supply-Chain/
+│   │   │   │   ├── 07-static-analysis-with-bandit-and-pip-audit.md
+│   │   │   │   └── 12-dependency-confusion-typosquatting-and-trusted-package-indexes.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-secure-file-and-command-validation-lab.md
 │   │   │   │   └── README.md
@@ -692,18 +774,22 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Secure-Python-Coding.md
 │   │   ├── 18-Production-Habits-for-Python-Programs/
-│   │   │   ├── 01-configuration-and-env-files.md
-│   │   │   ├── 02-safe-and-useful-logging.md
-│   │   │   ├── 03-validation-errors-and-exit-codes.md
-│   │   │   ├── 04-idempotency-and-repeatable-jobs.md
-│   │   │   ├── 05-safe-file-writes.md
-│   │   │   ├── 06-profiling-and-measuring-before-optimizing.md
-│   │   │   ├── 07-dependency-upgrades-and-supply-chain-awareness.md
-│   │   │   ├── 08-readmes-runbooks-and-release-basics.md
-│   │   │   ├── 09-bounded-retries-timeouts-backoff-and-jitter.md
-│   │   │   ├── 10-structured-logs-correlation-ids-and-basic-metrics.md
-│   │   │   ├── 11-graceful-shutdown-and-recovery-from-partial-failure.md
-│   │   │   ├── 12-configuration-precedence-and-validated-startup.md
+│   │   │   ├── SC01-Configuration-Validation-and-Startup/
+│   │   │   │   ├── 01-configuration-and-env-files.md
+│   │   │   │   ├── 03-validation-errors-and-exit-codes.md
+│   │   │   │   └── 12-configuration-precedence-and-validated-startup.md
+│   │   │   ├── SC02-Logging-Observability-and-Metrics/
+│   │   │   │   ├── 02-safe-and-useful-logging.md
+│   │   │   │   └── 10-structured-logs-correlation-ids-and-basic-metrics.md
+│   │   │   ├── SC03-Idempotency-Safe-Writes-Retries-and-Recovery/
+│   │   │   │   ├── 04-idempotency-and-repeatable-jobs.md
+│   │   │   │   ├── 05-safe-file-writes.md
+│   │   │   │   ├── 09-bounded-retries-timeouts-backoff-and-jitter.md
+│   │   │   │   └── 11-graceful-shutdown-and-recovery-from-partial-failure.md
+│   │   │   ├── SC04-Performance-Dependencies-and-Release-Operations/
+│   │   │   │   ├── 06-profiling-and-measuring-before-optimizing.md
+│   │   │   │   ├── 07-dependency-upgrades-and-supply-chain-awareness.md
+│   │   │   │   └── 08-readmes-runbooks-and-release-basics.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-idempotent-batch-job-with-runbook.md
 │   │   │   │   └── README.md
@@ -712,18 +798,23 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Production-Habits-for-Python-Programs.md
 │   │   └── 20-Advanced-Testing-and-Test-Architecture/
-│   │       ├── 01-coverage-line-branch-and-what-it-really-means.md
-│   │       ├── 02-mutation-testing.md
-│   │       ├── 03-pytest-plugins-hooks-and-conftest-architecture.md
-│   │       ├── 04-snapshot-and-golden-file-testing.md
-│   │       ├── 05-flaky-tests-and-test-isolation.md
-│   │       ├── 06-testing-cli-and-subprocess-programs.md
-│   │       ├── 07-testing-time-randomness-and-concurrency.md
-│   │       ├── 08-test-matrices-with-tox-and-nox.md
-│   │       ├── 09-fuzzing-basics.md
-│   │       ├── 10-property-based-testing-with-hypothesis-and-invariants.md
-│   │       ├── 11-contract-tests-and-deterministic-fixture-data.md
-│   │       ├── 12-ci-quality-gates-test-reports-and-failure-triage.md
+│   │       ├── SC01-Coverage-Mutation-and-Test-Effectiveness/
+│   │       │   ├── 01-coverage-line-branch-and-what-it-really-means.md
+│   │       │   └── 02-mutation-testing.md
+│   │       ├── SC02-Pytest-Architecture-Snapshots-and-Isolation/
+│   │       │   ├── 03-pytest-plugins-hooks-and-conftest-architecture.md
+│   │       │   ├── 04-snapshot-and-golden-file-testing.md
+│   │       │   └── 05-flaky-tests-and-test-isolation.md
+│   │       ├── SC03-CLI-Time-Randomness-and-Concurrency-Testing/
+│   │       │   ├── 06-testing-cli-and-subprocess-programs.md
+│   │       │   └── 07-testing-time-randomness-and-concurrency.md
+│   │       ├── SC04-Fuzzing-Properties-and-Contract-Testing/
+│   │       │   ├── 09-fuzzing-basics.md
+│   │       │   ├── 10-property-based-testing-with-hypothesis-and-invariants.md
+│   │       │   └── 11-contract-tests-and-deterministic-fixture-data.md
+│   │       ├── SC05-Runtime-Test-Matrices-CI-and-Failure-Triage/
+│   │       │   ├── 08-test-matrices-with-tox-and-nox.md
+│   │       │   └── 12-ci-quality-gates-test-reports-and-failure-triage.md
 │   │       ├── Projects/
 │   │       │   ├── 01-regression-property-and-failure-test-suite.md
 │   │       │   └── README.md
@@ -733,22 +824,27 @@
 │   │       └── roadmap-Advanced-Testing-and-Test-Architecture.md
 │   ├── C06-Concurrency, Parallelism and Performance Engineering/
 │   │   ├── 19-Concurrency-Parallelism-and-Asynchronous-Python/
-│   │   │   ├── 01-concurrency-vocabulary.md
-│   │   │   ├── 02-io-bound-vs-cpu-bound-work-and-choosing-a-concurrency-model.md
-│   │   │   ├── 03-threading-threadpoolexecutor-futures-and-exception-propagation.md
-│   │   │   ├── 04-multiprocessing-processpoolexecutor-pickling-and-main-guard.md
-│   │   │   ├── 05-race-conditions-locks-deadlocks-and-thread-safety.md
-│   │   │   ├── 06-queues-producer-consumer-patterns-and-backpressure.md
-│   │   │   ├── 07-asyncio-event-loop-coroutines-tasks-and-futures.md
-│   │   │   ├── 08-async-await-and-avoiding-blocking-the-event-loop.md
-│   │   │   ├── 09-taskgroups-cancellation-timeouts-and-structured-concurrency.md
-│   │   │   ├── 10-exception-groups-and-except-star.md
-│   │   │   ├── 11-async-queues-semaphores-and-bounded-concurrency.md
-│   │   │   ├── 12-async-iterators-generators-and-context-managers.md
-│   │   │   ├── 13-async-http-client-timeouts-retries-and-resource-cleanup-with-mock-server.md
-│   │   │   ├── 14-gil-free-threaded-python-and-version-dependent-behaviour.md
-│   │   │   ├── 15-concurrency-shutdown-cancellation-and-resource-leak-tests.md
-│   │   │   ├── 16-multiprocessing-start-methods-fork-spawn-and-forkserver.md
+│   │   │   ├── SC01-Concurrency-Models-and-Runtime-Constraints/
+│   │   │   │   ├── 01-concurrency-vocabulary.md
+│   │   │   │   ├── 02-io-bound-vs-cpu-bound-work-and-choosing-a-concurrency-model.md
+│   │   │   │   └── 14-gil-free-threaded-python-and-version-dependent-behaviour.md
+│   │   │   ├── SC02-Threads-Processes-Executors-and-Start-Methods/
+│   │   │   │   ├── 03-threading-threadpoolexecutor-futures-and-exception-propagation.md
+│   │   │   │   ├── 04-multiprocessing-processpoolexecutor-pickling-and-main-guard.md
+│   │   │   │   └── 16-multiprocessing-start-methods-fork-spawn-and-forkserver.md
+│   │   │   ├── SC03-Synchronization-Queues-and-Backpressure/
+│   │   │   │   ├── 05-race-conditions-locks-deadlocks-and-thread-safety.md
+│   │   │   │   └── 06-queues-producer-consumer-patterns-and-backpressure.md
+│   │   │   ├── SC04-Asyncio-Coroutines-and-Structured-Concurrency/
+│   │   │   │   ├── 07-asyncio-event-loop-coroutines-tasks-and-futures.md
+│   │   │   │   ├── 08-async-await-and-avoiding-blocking-the-event-loop.md
+│   │   │   │   ├── 09-taskgroups-cancellation-timeouts-and-structured-concurrency.md
+│   │   │   │   └── 10-exception-groups-and-except-star.md
+│   │   │   ├── SC05-Bounded-Async-IO-and-Resource-Lifecycle/
+│   │   │   │   ├── 11-async-queues-semaphores-and-bounded-concurrency.md
+│   │   │   │   ├── 12-async-iterators-generators-and-context-managers.md
+│   │   │   │   ├── 13-async-http-client-timeouts-retries-and-resource-cleanup-with-mock-server.md
+│   │   │   │   └── 15-concurrency-shutdown-cancellation-and-resource-leak-tests.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-bounded-concurrent-job-runner.md
 │   │   │   │   └── README.md
@@ -757,17 +853,20 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Concurrency-Parallelism-and-Asynchronous-Python.md
 │   │   └── 21-Profiling-Memory-and-Runtime-Performance/
-│   │       ├── 01-cprofile-pstats-and-flame-graphs.md
-│   │       ├── 02-sampling-profilers-with-py-spy.md
-│   │       ├── 03-timeit-and-microbenchmark-pitfalls.md
-│   │       ├── 04-tracemalloc-and-memory-leak-hunting.md
-│   │       ├── 05-memray-and-allocation-analysis.md
-│   │       ├── 06-garbage-collector-tuning-and-reference-cycles.md
-│   │       ├── 07-cpython-performance-idioms.md
-│   │       ├── 08-ctypes-and-cffi-for-native-code.md
-│   │       ├── 09-c-and-rust-extensions-awareness-pyo3-and-pybind11.md
-│   │       ├── 10-baseline-measurement-and-end-to-end-performance-regression.md
-│   │       ├── 11-memory-vs-throughput-tradeoffs-for-streaming-data.md
+│   │       ├── SC01-CPU-Profiling-Benchmarks-and-Regression-Measurement/
+│   │       │   ├── 01-cprofile-pstats-and-flame-graphs.md
+│   │       │   ├── 02-sampling-profilers-with-py-spy.md
+│   │       │   ├── 03-timeit-and-microbenchmark-pitfalls.md
+│   │       │   └── 10-baseline-measurement-and-end-to-end-performance-regression.md
+│   │       ├── SC02-Memory-Allocation-Garbage-Collection-and-Streaming/
+│   │       │   ├── 04-tracemalloc-and-memory-leak-hunting.md
+│   │       │   ├── 05-memray-and-allocation-analysis.md
+│   │       │   ├── 06-garbage-collector-tuning-and-reference-cycles.md
+│   │       │   └── 11-memory-vs-throughput-tradeoffs-for-streaming-data.md
+│   │       ├── SC03-Runtime-Optimization-and-Native-Code-Integration/
+│   │       │   ├── 07-cpython-performance-idioms.md
+│   │       │   ├── 08-ctypes-and-cffi-for-native-code.md
+│   │       │   └── 09-c-and-rust-extensions-awareness-pyo3-and-pybind11.md
 │   │       ├── Projects/
 │   │       │   ├── 01-profile-and-optimize-a-streaming-parser.md
 │   │       │   └── README.md
@@ -777,12 +876,15 @@
 │   │       └── roadmap-Profiling-Memory-and-Runtime-Performance.md
 │   ├── C07-Advanced Python Language and Runtime Engineering/
 │   │   ├── 24-Modern-Python-Language-Features-and-Version-Compatibility/
-│   │   │   ├── 01-f-string-internals-and-template-strings.md
-│   │   │   ├── 02-the-warnings-module-and-deprecations.md
-│   │   │   ├── 03-python-version-differences-and-supported-release-matrix.md
-│   │   │   ├── 04-feature-availability-and-version-specific-syntax-checks.md
-│   │   │   ├── 05-supported-runtime-and-library-compatibility-matrix.md
-│   │   │   ├── 06-migration-with-deprecation-tests-and-backward-compatibility.md
+│   │   │   ├── SC01-Modern-String-Features-and-Deprecation-Awareness/
+│   │   │   │   ├── 01-f-string-internals-and-template-strings.md
+│   │   │   │   └── 02-the-warnings-module-and-deprecations.md
+│   │   │   ├── SC02-Version-Feature-and-Runtime-Compatibility/
+│   │   │   │   ├── 03-python-version-differences-and-supported-release-matrix.md
+│   │   │   │   ├── 04-feature-availability-and-version-specific-syntax-checks.md
+│   │   │   │   └── 05-supported-runtime-and-library-compatibility-matrix.md
+│   │   │   ├── SC03-Migration-and-Backward-Compatibility-Testing/
+│   │   │   │   └── 06-migration-with-deprecation-tests-and-backward-compatibility.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-python-version-migration-and-compatibility-check.md
 │   │   │   │   └── README.md
@@ -792,17 +894,21 @@
 │   │   │   ├── roadmap-Modern-Python-Language-Features-and-Version-Compatibility.md
 │   │   │   └── roadmap-Modern-Python-Language-Features.md
 │   │   ├── 26-Metaprogramming-and-Dynamic-Python/
-│   │   │   ├── 01-introspection-with-inspect-and-dir.md
-│   │   │   ├── 02-getattr-setattr-and-dynamic-attribute-access.md
-│   │   │   ├── 03-parametrized-and-class-based-decorators.md
-│   │   │   ├── 04-class-decorators-and-class-factories.md
-│   │   │   ├── 05-init-subclass-and-subclass-registries.md
-│   │   │   ├── 06-type-and-dynamic-class-creation.md
-│   │   │   ├── 07-metaclasses.md
-│   │   │   ├── 08-ast-and-code-generation-basics.md
-│   │   │   ├── 09-eval-exec-and-their-risks.md
-│   │   │   ├── 10-designing-declarative-apis-and-mini-dsls.md
-│   │   │   ├── 11-prefer-explicit-registries-over-unnecessary-metaprogramming.md
+│   │   │   ├── SC01-Introspection-and-Dynamic-Attributes/
+│   │   │   │   ├── 01-introspection-with-inspect-and-dir.md
+│   │   │   │   └── 02-getattr-setattr-and-dynamic-attribute-access.md
+│   │   │   ├── SC02-Decorators-Class-Factories-and-Registries/
+│   │   │   │   ├── 03-parametrized-and-class-based-decorators.md
+│   │   │   │   ├── 04-class-decorators-and-class-factories.md
+│   │   │   │   └── 05-init-subclass-and-subclass-registries.md
+│   │   │   ├── SC03-Dynamic-Class-Creation-and-Metaclasses/
+│   │   │   │   ├── 06-type-and-dynamic-class-creation.md
+│   │   │   │   └── 07-metaclasses.md
+│   │   │   ├── SC04-AST-Code-Generation-and-Safe-Declarative-Design/
+│   │   │   │   ├── 08-ast-and-code-generation-basics.md
+│   │   │   │   ├── 09-eval-exec-and-their-risks.md
+│   │   │   │   ├── 10-designing-declarative-apis-and-mini-dsls.md
+│   │   │   │   └── 11-prefer-explicit-registries-over-unnecessary-metaprogramming.md
 │   │   │   ├── Projects/
 │   │   │   │   ├── 01-explicit-registry-and-declarative-api-lab.md
 │   │   │   │   └── README.md
@@ -811,18 +917,23 @@
 │   │   │   ├── practice-questions.md
 │   │   │   └── roadmap-Metaprogramming-and-Dynamic-Python.md
 │   │   └── 27-CPython-Internals-and-Runtime-Behaviour/
-│   │       ├── 01-source-to-bytecode-pipeline.md
-│   │       ├── 02-reading-bytecode-with-dis.md
-│   │       ├── 03-frames-call-stack-and-the-evaluation-loop.md
-│   │       ├── 04-import-system-finders-loaders-and-sys-modules.md
-│   │       ├── 05-memory-allocator-and-small-object-optimizations.md
-│   │       ├── 06-gil-internals-and-subinterpreters.md
-│   │       ├── 07-specializing-interpreter-and-jit.md
-│   │       ├── 08-sys-os-and-runtime-introspection.md
-│   │       ├── 09-post-mortem-and-remote-attach-debugging.md
-│   │       ├── 10-sys-monitoring-and-tracing-hooks.md
-│   │       ├── 11-cpython-vs-language-guarantees-and-other-implementations.md
-│   │       ├── 12-version-specific-runtime-features-and-optional-builds.md
+│   │       ├── SC01-Compilation-Bytecode-and-Interpreter-Execution/
+│   │       │   ├── 01-source-to-bytecode-pipeline.md
+│   │       │   ├── 02-reading-bytecode-with-dis.md
+│   │       │   ├── 03-frames-call-stack-and-the-evaluation-loop.md
+│   │       │   └── 07-specializing-interpreter-and-jit.md
+│   │       ├── SC02-Import-System-and-Runtime-Introspection/
+│   │       │   ├── 04-import-system-finders-loaders-and-sys-modules.md
+│   │       │   └── 08-sys-os-and-runtime-introspection.md
+│   │       ├── SC03-Memory-Allocation-GIL-and-Subinterpreters/
+│   │       │   ├── 05-memory-allocator-and-small-object-optimizations.md
+│   │       │   └── 06-gil-internals-and-subinterpreters.md
+│   │       ├── SC04-Runtime-Debugging-Monitoring-and-Tracing/
+│   │       │   ├── 09-post-mortem-and-remote-attach-debugging.md
+│   │       │   └── 10-sys-monitoring-and-tracing-hooks.md
+│   │       ├── SC05-Implementation-Guarantees-and-Version-Specific-Builds/
+│   │       │   ├── 11-cpython-vs-language-guarantees-and-other-implementations.md
+│   │       │   └── 12-version-specific-runtime-features-and-optional-builds.md
 │   │       ├── Projects/
 │   │       │   ├── 01-bytecode-and-runtime-profiling-lab.md
 │   │       │   └── README.md

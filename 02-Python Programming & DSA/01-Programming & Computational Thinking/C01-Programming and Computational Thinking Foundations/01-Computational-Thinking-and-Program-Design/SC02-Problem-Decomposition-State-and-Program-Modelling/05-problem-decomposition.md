@@ -24,7 +24,7 @@ By the end of this lesson, you will be able to:
 
 ## Prerequisites
 
-- [Sequence, Selection, Iteration, and Abstraction](04-sequence-selection-iteration-and-abstraction.md)
+- [Sequence, Selection, Iteration, and Abstraction](../SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md)
 
 ## Key terms
 
@@ -65,7 +65,7 @@ separate jobs happening here?" For the expense script above, you might spot:
 
 Each of these could become its own small function. This mirrors the
 **Input → Process → Output** model from
-[topic 3](03-input-process-output.md): decomposition is really the same
+[topic 3](../SC01-Computation-Expressions-and-Control-Basics/03-input-process-output.md): decomposition is really the same
 idea applied at a larger scale, where the "process" step itself gets
 broken down into multiple smaller processes.
 
@@ -88,7 +88,7 @@ program becomes short and readable: it just calls the functions in the
 right order, passing the result of one into the next. Combining small
 functions by calling them together to build larger behavior is a simple
 form of **composition**. This is related to the sequence idea from
-[topic 4](04-sequence-selection-iteration-and-abstraction.md), where
+[topic 4](../SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md), where
 operations are performed in an intentional order, just applied to functions
 instead of individual statements.
 
@@ -162,7 +162,7 @@ print(describe_spending(expenses))
 - `average_of(expenses)` has its own single responsibility: compute the
   average, guarding against dividing by zero when the list is empty (this
   guard is a small preview of
-  [topic 6](06-preconditions-postconditions-and-edge-cases.md)). For this
+  [topic 6](../SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md)). For this
   example, an empty list is assigned an average of `0` as a simple
   application policy so the function has a defined result; this is a design
   choice, not the mathematical average of an empty collection. Notice it
@@ -174,7 +174,7 @@ print(describe_spending(expenses))
   numbers it needs, then focuses only on building the text. `str(total)`
   and `str(average)` convert numbers into text so they can be joined with
   `+` onto other text, the opposite conversion direction from
-  [topic 3](03-input-process-output.md)'s `int(...)`/`float(...)`.
+  [topic 3](../SC01-Computation-Expressions-and-Control-Basics/03-input-process-output.md)'s `int(...)`/`float(...)`.
 - If the way totals are calculated ever needs to change, you only need to
   fix it in `total_of` — `average_of` and `describe_spending` will
   use the updated logic when they call `total_of`, because they reuse that
@@ -286,7 +286,7 @@ print_password_report(passwords_to_check)
    functions; you decided and defined what happens for an empty score
    list.
 3. Look back at Example 3 in
-   [topic 4](04-sequence-selection-iteration-and-abstraction.md)
+   [topic 4](../SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md)
    (`is_password_long_enough` and `count_signs`). Add a third small,
    separate function of your own — for example, one that checks whether a
    password contains no spaces — and compose it into `check_password`

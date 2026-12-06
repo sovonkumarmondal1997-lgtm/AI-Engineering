@@ -25,7 +25,7 @@ By the end of this lesson, you will be able to:
 
 ## Prerequisites
 
-- [Problem Decomposition](05-problem-decomposition.md)
+- [Problem Decomposition](../SC02-Problem-Decomposition-State-and-Program-Modelling/05-problem-decomposition.md)
 
 ## Key terms
 
@@ -78,7 +78,7 @@ invariant might be "the total money across both accounts never changes"
 invariant always depends on the rules and assumptions of the system being
 modelled.
 Invariants are especially important once you study state in
-[topic 8](08-state-and-state-modelling.md), where you must ensure certain
+[topic 8](../SC02-Problem-Decomposition-State-and-Program-Modelling/08-state-and-state-modelling.md), where you must ensure certain
 facts about a system's state remain true across many operations.
 
 ### 4. Edge cases: where bugs hide
@@ -132,7 +132,7 @@ print(average([]))             # crashes
   `len([])` is `0`, so `total / len(numbers)` becomes `total / 0`, which
   Python cannot do. It raises a `ZeroDivisionError` and the program stops.
 - This example is the same crash you first saw in
-  [topic 1](01-algorithms-programs-and-data.md), but now you have the
+  [topic 1](../SC01-Computation-Expressions-and-Control-Basics/01-algorithms-programs-and-data.md), but now you have the
   vocabulary to describe *why* it happened precisely: an unstated
   precondition ("the list is not empty") was silently assumed, and never
   checked.
@@ -238,7 +238,7 @@ for case in test_cases:
 - Running this prints one line per test case, showing exactly how the
   function responds to each category. Trace through it by hand — for each
   line, decide what you expect *before* running it, exactly as the
-  engineering loop in the module [README](README.md) describes.
+  engineering loop in the module [README](../README.md) describes.
 - This example shows the complete discipline this topic teaches: identify
   the categories of edge cases first, deliberately construct a test input
   for each category, and confirm the function's behavior matches its
@@ -270,7 +270,7 @@ for case in test_cases:
 ## Try it yourself
 
 1. For the function `total_of(expenses)` from
-   [topic 5](05-problem-decomposition.md), write down its precondition(s)
+   [topic 5](../SC02-Problem-Decomposition-State-and-Program-Modelling/05-problem-decomposition.md), write down its precondition(s)
    and postcondition in plain English. Does it currently handle an empty
    list correctly? What about a list containing a negative number (a
    refund)? Decide whether that should be considered valid or invalid, and

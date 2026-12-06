@@ -25,8 +25,8 @@ By the end of this lesson, you will be able to:
 
 ## Prerequisites
 
-- [Sequence, Selection, Iteration, and Abstraction](04-sequence-selection-iteration-and-abstraction.md)
-- [Preconditions, Postconditions, and Edge Cases](06-preconditions-postconditions-and-edge-cases.md)
+- [Sequence, Selection, Iteration, and Abstraction](../SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md)
+- [Preconditions, Postconditions, and Edge Cases](../SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md)
 
 ## Key terms
 
@@ -77,7 +77,7 @@ directly from red to yellow, or from green to red, skipping yellow. A **valid tr
 of the system; an **invalid transition** violates them. A well-designed
 program actively **prevents** invalid transitions, rather than merely
 hoping they never happen. This connects directly to the precondition idea
-from [topic 6](06-preconditions-postconditions-and-edge-cases.md): before
+from [topic 6](../SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md): before
 allowing a transition, you check a precondition ("is this transition
 allowed from the current state?").
 
@@ -104,7 +104,7 @@ error or refusing the change and leaving the state unchanged.
 At this stage, the simplest way to represent state is with a variable
 holding the current state's name (as a string), and a small function that
 uses `if` / `elif` / `else` (from
-[topic 4](04-sequence-selection-iteration-and-abstraction.md)) to decide
+[topic 4](../SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md)) to decide
 what the next state should be, or whether a requested change is even
 allowed. The function checks the current state's value before allowing any
 change, exactly like a precondition check.
@@ -132,7 +132,7 @@ print(counter_value)                       # 2
   that persists between lines, in contrast to a value that gets
   recalculated fresh every time.
 - `increment(current_value)` is a small function (from
-  [topic 4](04-sequence-selection-iteration-and-abstraction.md)): it takes
+  [topic 4](../SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md)): it takes
   whatever value it is given and simply `return`s one more than it. The
   function itself does not remember anything and does not change
   `counter_value` directly — it only hands back a new value.
@@ -273,7 +273,7 @@ print(current_state)                                          # still door_open 
 - This is the key lesson of the example: a well-built state machine does
   not just perform whatever transition is asked for — it **checks first**,
   exactly like a precondition check from
-  [topic 6](06-preconditions-postconditions-and-edge-cases.md), and the
+  [topic 6](../SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md), and the
   state is only ever changed after the check succeeds. This prevents the
   transition logic from accepting requests that violate the rules defined
   by this state model.

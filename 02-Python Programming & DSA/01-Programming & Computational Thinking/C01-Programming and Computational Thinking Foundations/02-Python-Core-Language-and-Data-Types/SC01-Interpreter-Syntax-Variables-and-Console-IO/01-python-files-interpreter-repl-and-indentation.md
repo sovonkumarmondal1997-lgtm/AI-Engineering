@@ -35,10 +35,10 @@ By the end of this lesson, you will be able to:
 
 - Stage 0: a working computer with Python installed, and comfort opening a
   terminal.
-- [Algorithms, Programs, and Data](../01-Computational-Thinking-and-Program-Design/01-algorithms-programs-and-data.md) —
+- [Algorithms, Programs, and Data](../../01-Computational-Thinking-and-Program-Design/SC01-Computation-Expressions-and-Control-Basics/01-algorithms-programs-and-data.md) —
   the algorithm / program / data / source-code / runtime vocabulary this
   lesson builds on directly.
-- [Sequence, Selection, Iteration, and Abstraction](../01-Computational-Thinking-and-Program-Design/04-sequence-selection-iteration-and-abstraction.md) —
+- [Sequence, Selection, Iteration, and Abstraction](../../01-Computational-Thinking-and-Program-Design/SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md) —
   this lesson uses one simple `if` block; the full rules for `if` were
   taught there, so it is only reused here, not re-taught.
 
@@ -65,7 +65,7 @@ you would get from a simple text editor — with one important difference:
 its name normally ends in `.py` (for example, `hello.py`), and its content
 follows Python's grammar. The extension is a naming convention; the
 contents still need to be valid Python source code. As you learned in
-[Algorithms, Programs, and Data](../01-Computational-Thinking-and-Program-Design/01-algorithms-programs-and-data.md),
+[Algorithms, Programs, and Data](../../01-Computational-Thinking-and-Program-Design/SC01-Computation-Expressions-and-Control-Basics/01-algorithms-programs-and-data.md),
 this file is the **source code**: it just sits on your disk, unmoving,
 until something reads and runs it.
 
@@ -207,7 +207,7 @@ The two indented `print` lines are inside the `if` block, so they only run
 when the condition is true. The third `print` line is not indented, so it
 is outside the `if` block entirely — it always runs, regardless of `age`,
 because Python's default behavior (as you saw in
-[Algorithms, Programs, and Data](../01-Computational-Thinking-and-Program-Design/01-algorithms-programs-and-data.md))
+[Algorithms, Programs, and Data](../../01-Computational-Thinking-and-Program-Design/SC01-Computation-Expressions-and-Control-Basics/01-algorithms-programs-and-data.md))
 is to run statements in sequence, one after another.
 
 **The rule that matters most:** use consistent spacing throughout an entire
@@ -282,7 +282,7 @@ print("Their favorite number is", favorite_number)
 - Running this file shows both lines, top to bottom, in the exact order
   they appear in the source code — this is **sequence**, the default
   behavior you first saw in
-  [Algorithms, Programs, and Data](../01-Computational-Thinking-and-Program-Design/01-algorithms-programs-and-data.md).
+  [Algorithms, Programs, and Data](../../01-Computational-Thinking-and-Program-Design/SC01-Computation-Expressions-and-Control-Basics/01-algorithms-programs-and-data.md).
 
 ### Example 3 — A basic `if` block: indentation decides what belongs together
 

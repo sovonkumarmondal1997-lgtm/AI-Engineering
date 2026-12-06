@@ -28,14 +28,14 @@ Applied AI and agent systems) assumes you can already think this way.
 Work through these files in order. Each one builds on the ideas from the
 one before it.
 
-1. [Algorithms, Programs, and Data](01-algorithms-programs-and-data.md)
-2. [Values, Expressions, Statements, and Variables](02-values-expressions-statements-and-variables.md)
-3. [Input → Process → Output](03-input-process-output.md)
-4. [Sequence, Selection, Iteration, and Abstraction](04-sequence-selection-iteration-and-abstraction.md)
-5. [Problem Decomposition](05-problem-decomposition.md)
-6. [Preconditions, Postconditions, and Edge Cases](06-preconditions-postconditions-and-edge-cases.md)
-7. [Pseudocode, Flowcharts, and Dry Runs](07-pseudocode-flowcharts-and-dry-runs.md)
-8. [State and State Modelling](08-state-and-state-modelling.md)
+1. [Algorithms, Programs, and Data](SC01-Computation-Expressions-and-Control-Basics/01-algorithms-programs-and-data.md)
+2. [Values, Expressions, Statements, and Variables](SC01-Computation-Expressions-and-Control-Basics/02-values-expressions-statements-and-variables.md)
+3. [Input → Process → Output](SC01-Computation-Expressions-and-Control-Basics/03-input-process-output.md)
+4. [Sequence, Selection, Iteration, and Abstraction](SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md)
+5. [Problem Decomposition](SC02-Problem-Decomposition-State-and-Program-Modelling/05-problem-decomposition.md)
+6. [Preconditions, Postconditions, and Edge Cases](SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md)
+7. [Pseudocode, Flowcharts, and Dry Runs](SC02-Problem-Decomposition-State-and-Program-Modelling/07-pseudocode-flowcharts-and-dry-runs.md)
+8. [State and State Modelling](SC02-Problem-Decomposition-State-and-Program-Modelling/08-state-and-state-modelling.md)
 
 Do not skip ahead. Topic 4 (loops and functions) will not make sense unless
 you already understand topic 2 (variables), and topic 8 (state) leans on
@@ -60,7 +60,7 @@ In plain words:
 3. **Implement** — Type the code yourself. Do not copy and paste.
 4. **Test normal case** — Run it with an ordinary, expected input.
 5. **Test edge cases** — Run it with empty input, unusual input, or extreme
-   values (see [topic 6](06-preconditions-postconditions-and-edge-cases.md)).
+   values (see [topic 6](SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md)).
 6. **Debug** — When it breaks (it will), read the error message carefully
    and fix the real cause, not just the symptom.
 7. **Refactor** — Once it works, tidy the code: better names, less

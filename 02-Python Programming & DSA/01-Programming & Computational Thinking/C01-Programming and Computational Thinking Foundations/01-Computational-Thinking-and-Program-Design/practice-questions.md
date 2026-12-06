@@ -17,8 +17,8 @@ every question.
 
 Follow these steps, in this order, for every question below. This is the
 same discipline taught in
-[topic 7](07-pseudocode-flowcharts-and-dry-runs.md) and
-[topic 6](06-preconditions-postconditions-and-edge-cases.md), applied as a
+[topic 7](SC02-Problem-Decomposition-State-and-Program-Modelling/07-pseudocode-flowcharts-and-dry-runs.md) and
+[topic 6](SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md), applied as a
 single repeatable routine.
 
 1. **Understand the problem** — Read the question until you could explain
@@ -30,9 +30,9 @@ single repeatable routine.
    assumption down before coding.
 4. **List edge cases** — Write down the empty-input case, any invalid
    input, duplicates, and boundary values you should test, following
-   [topic 6](06-preconditions-postconditions-and-edge-cases.md).
+   [topic 6](SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md).
 5. **Write pseudocode** — Plan the steps in plain, structured English
-   first, as shown in [topic 7](07-pseudocode-flowcharts-and-dry-runs.md).
+   first, as shown in [topic 7](SC02-Problem-Decomposition-State-and-Program-Modelling/07-pseudocode-flowcharts-and-dry-runs.md).
    Do not open a Python file yet.
 6. **Dry-run your pseudocode** — Trace through your own pseudocode by hand,
    using a made-up example, before trusting it.
@@ -58,8 +58,8 @@ amount per expense.
 
 **Learning goal:** Practise the running-total pattern, basic iteration, and
 handling a possible empty list correctly (see
-[topic 4](04-sequence-selection-iteration-and-abstraction.md) and
-[topic 6](06-preconditions-postconditions-and-edge-cases.md)).
+[topic 4](SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md) and
+[topic 6](SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md)).
 
 **Suggested inputs / outputs:**
 
@@ -84,14 +84,14 @@ handling a possible empty list correctly (see
 **Hints:**
 
 - You have already seen the running-total pattern in
-  [topic 1](01-algorithms-programs-and-data.md) and
-  [topic 2](02-values-expressions-statements-and-variables.md). Reuse the
+  [topic 1](SC01-Computation-Expressions-and-Control-Basics/01-algorithms-programs-and-data.md) and
+  [topic 2](SC01-Computation-Expressions-and-Control-Basics/02-values-expressions-statements-and-variables.md). Reuse the
   idea, not the exact code.
 - Think about what your function should do for an empty list *before* you
   write the division for the average — dividing by the count of items
   only works if there is at least one item.
 - Consider writing this as two small functions, following
-  [topic 5](05-problem-decomposition.md), rather than one large block.
+  [topic 5](SC02-Problem-Decomposition-State-and-Program-Modelling/05-problem-decomposition.md), rather than one large block.
 
 **Completion checklist:**
 
@@ -112,8 +112,8 @@ and contains at least one digit).
 
 **Learning goal:** Practise selection (`if` / `elif` / `else`), combining
 conditions, and thinking through edge cases for text input, as covered in
-[topic 4](04-sequence-selection-iteration-and-abstraction.md) and
-[topic 6](06-preconditions-postconditions-and-edge-cases.md).
+[topic 4](SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md) and
+[topic 6](SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md).
 
 **Suggested inputs / outputs:**
 
@@ -139,13 +139,13 @@ conditions, and thinking through edge cases for text input, as covered in
 
 **Hints:**
 
-- [Topic 6](06-preconditions-postconditions-and-edge-cases.md) shows a
+- [Topic 6](SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md) shows a
   similar password example — read it again for the *shape* of the
   approach, then design your own rules rather than copying that one.
 - `len(text)` gives you the number of characters; looping over each
   character with `for character in text:` lets you check things like
   digits, following the pattern from
-  [topic 5](05-problem-decomposition.md)'s `has_a_digit` example.
+  [topic 5](SC02-Problem-Decomposition-State-and-Program-Modelling/05-problem-decomposition.md)'s `has_a_digit` example.
 
 **Completion checklist:**
 
@@ -169,7 +169,7 @@ correct order, rejecting any request to change to a state that isn't
 allowed next.
 
 **Learning goal:** Practise state and state transitions, as covered in
-[topic 8](08-state-and-state-modelling.md).
+[topic 8](SC02-Problem-Decomposition-State-and-Program-Modelling/08-state-and-state-modelling.md).
 
 **Suggested inputs / outputs:**
 
@@ -199,7 +199,7 @@ allowed next.
 
 **Hints:**
 
-- [Topic 8](08-state-and-state-modelling.md) has two worked examples (a
+- [Topic 8](SC02-Problem-Decomposition-State-and-Program-Modelling/08-state-and-state-modelling.md) has two worked examples (a
   traffic light and an elevator) showing both styles described above.
   Study the *shape* of the solution, then build your own version rather
   than copying the exact code.
@@ -227,7 +227,7 @@ positive, how many are negative, and how many are exactly zero.
 
 **Learning goal:** Practise iteration combined with selection (a loop with
 an `if` / `elif` / `else` inside it), as covered in
-[topic 4](04-sequence-selection-iteration-and-abstraction.md).
+[topic 4](SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md).
 
 **Suggested inputs / outputs:**
 
@@ -307,7 +307,7 @@ that reappears constantly in programming.
   negative numbers.
 - This is a precondition question too: what must be true about the list
   for your approach to work at all? Write that down, following
-  [topic 6](06-preconditions-postconditions-and-edge-cases.md).
+  [topic 6](SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md).
 
 **Completion checklist:**
 
@@ -330,7 +330,7 @@ ignoring punctuation such as commas and periods.
 **Learning goal:** Practise combining several small processing steps
 (cleaning text, splitting it into words, counting) into one program,
 following the decomposition habit from
-[topic 5](05-problem-decomposition.md).
+[topic 5](SC02-Problem-Decomposition-State-and-Program-Modelling/05-problem-decomposition.md).
 
 **Suggested inputs / outputs:**
 
@@ -361,7 +361,7 @@ following the decomposition habit from
 **Hints:**
 
 - Break this into small steps rather than one big block, following
-  [topic 5](05-problem-decomposition.md): first make everything lowercase,
+  [topic 5](SC02-Problem-Decomposition-State-and-Program-Modelling/05-problem-decomposition.md): first make everything lowercase,
   then remove punctuation, then split the text into a list of words, then
   count them.
 - `text.lower()` and `text.split()` are useful building blocks; look up
@@ -389,7 +389,7 @@ following the decomposition habit from
 
 ## After you finish all six questions
 
-- Re-read [topic 6](06-preconditions-postconditions-and-edge-cases.md) and
+- Re-read [topic 6](SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md) and
   check that every solution above states its precondition(s) and
   postcondition, even just as a comment.
 - Pick one question and re-solve it a few days later, from a blank file,

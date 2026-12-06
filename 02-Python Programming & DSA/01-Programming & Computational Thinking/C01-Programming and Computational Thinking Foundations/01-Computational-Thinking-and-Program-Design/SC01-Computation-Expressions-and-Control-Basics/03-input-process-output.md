@@ -188,7 +188,7 @@ print("Total cost:", total)
 This example chains together more than one round of input, process, and
 output, and starts hinting at the idea that a bigger problem is really a
 sequence of smaller IPO steps (fully developed in
-[topic 5](05-problem-decomposition.md)).
+[topic 5](../SC02-Problem-Decomposition-State-and-Program-Modelling/05-problem-decomposition.md)).
 
 ```python
 expense_1 = float(input("Enter first expense: "))

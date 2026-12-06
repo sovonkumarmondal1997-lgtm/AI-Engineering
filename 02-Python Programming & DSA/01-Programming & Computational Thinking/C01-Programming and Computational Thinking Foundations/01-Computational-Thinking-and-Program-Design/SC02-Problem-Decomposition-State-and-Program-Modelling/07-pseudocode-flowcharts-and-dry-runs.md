@@ -26,8 +26,8 @@ By the end of this lesson, you will be able to:
 
 ## Prerequisites
 
-- [Sequence, Selection, Iteration, and Abstraction](04-sequence-selection-iteration-and-abstraction.md)
-- [Preconditions, Postconditions, and Edge Cases](06-preconditions-postconditions-and-edge-cases.md)
+- [Sequence, Selection, Iteration, and Abstraction](../SC01-Computation-Expressions-and-Control-Basics/04-sequence-selection-iteration-and-abstraction.md)
+- [Preconditions, Postconditions, and Edge Cases](../SC03-Requirements-Correctness-and-Debugging/06-preconditions-postconditions-and-edge-cases.md)
 
 ## Key terms
 
@@ -116,7 +116,7 @@ runs. This is usually done with a simple **trace table**: one column per
 variable of interest, one row per traced step. Dry runs are extremely
 effective for two purposes: predicting what unfamiliar code will do before
 running it (part of the engineering loop in the module
-[README](README.md)), and finding a bug by comparing what you *expected*
+[README](../README.md)), and finding a bug by comparing what you *expected*
 each variable to be against what a print statement (or the debugger, later
 in Module 1.7) shows it actually is.
 
@@ -225,7 +225,7 @@ print(average)
 This example shows the real payoff: using a dry run to find a bug in code
 that looks correct at a glance, connecting back to the
 source-code-versus-runtime-behavior idea from
-[topic 1](01-algorithms-programs-and-data.md).
+[topic 1](../SC01-Computation-Expressions-and-Control-Basics/01-algorithms-programs-and-data.md).
 
 ```python
 def count_positive_and_negative(numbers):
