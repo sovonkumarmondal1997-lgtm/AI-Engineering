@@ -251,7 +251,7 @@ below are **recommended** learning focuses, not source-derived claims.
 
 ### E.1 Topic 01 — Reliability objectives, SLI, SLO and SLA
 
-Source: [`01-reliability-objectives-sli-slo-and-sla.md`](01-reliability-objectives-sli-slo-and-sla.md)
+Source: [`01-reliability-objectives-sli-slo-and-sla.md`](SC01-Reliability-Objectives-Failure-Domains-and-Availability/01-reliability-objectives-sli-slo-and-sla.md)
 
 #### 1. Topic overview
 
@@ -408,7 +408,7 @@ P1, P2. Review `../02-Requirements-Constraints-and-Architecture-Decisions/04-lat
 
 ### E.2 Topic 02 — Failure domains and blast radius
 
-Source: [`02-failure-domains-and-blast-radius.md`](02-failure-domains-and-blast-radius.md)
+Source: [`02-failure-domains-and-blast-radius.md`](SC01-Reliability-Objectives-Failure-Domains-and-Availability/02-failure-domains-and-blast-radius.md)
 
 #### 1. Topic overview
 
@@ -545,7 +545,7 @@ Seq 1; P5 (planes, tenancy), P9 (lineage).
 
 ### E.3 Topic 03 — High availability and redundancy patterns
 
-Source: [`03-high-availability-and-redundancy-patterns.md`](03-high-availability-and-redundancy-patterns.md)
+Source: [`03-high-availability-and-redundancy-patterns.md`](SC01-Reliability-Objectives-Failure-Domains-and-Availability/03-high-availability-and-redundancy-patterns.md)
 
 #### 1. Topic overview
 
@@ -702,7 +702,7 @@ Seq 1–2; P3 (replication), P6 (zones/regions).
 
 ### E.4 Topic 04 — Backup, restore and recovery validation
 
-Source: [`04-backup-restore-and-recovery-validation.md`](04-backup-restore-and-recovery-validation.md)
+Source: [`04-backup-restore-and-recovery-validation.md`](SC02-Backup-Recovery-Disaster-Recovery-and-Reprocessing/04-backup-restore-and-recovery-validation.md)
 
 #### 1. Topic overview
 
@@ -863,7 +863,7 @@ Seq 2–3; P3 (retention, replication), P8 (keys, retention, deletion).
 
 ### E.5 Topic 05 — RPO, RTO and disaster recovery strategies
 
-Source: [`05-rpo-rto-and-disaster-recovery-strategies.md`](05-rpo-rto-and-disaster-recovery-strategies.md)
+Source: [`05-rpo-rto-and-disaster-recovery-strategies.md`](SC02-Backup-Recovery-Disaster-Recovery-and-Reprocessing/05-rpo-rto-and-disaster-recovery-strategies.md)
 
 #### 1. Topic overview
 
@@ -1026,7 +1026,7 @@ Seq 1, 3, 4; P2, P6.
 
 ### E.6 Topic 06 — Replay, reprocessing and backfill architecture
 
-Source: [`06-replay-reprocessing-and-backfill-architecture.md`](06-replay-reprocessing-and-backfill-architecture.md)
+Source: [`06-replay-reprocessing-and-backfill-architecture.md`](SC02-Backup-Recovery-Disaster-Recovery-and-Reprocessing/06-replay-reprocessing-and-backfill-architecture.md)
 
 #### 1. Topic overview
 
@@ -1183,7 +1183,7 @@ Seq 4–5; P4, P7.
 
 ### E.7 Topic 07 — Incident response, runbooks and postmortems
 
-Source: [`07-incident-response-runbooks-and-postmortems.md`](07-incident-response-runbooks-and-postmortems.md)
+Source: [`07-incident-response-runbooks-and-postmortems.md`](SC03-Incident-Response-Business-Continuity-and-Resilience-Tests/07-incident-response-runbooks-and-postmortems.md)
 
 #### 1. Topic overview
 
@@ -1338,7 +1338,7 @@ Seq 5–6; P9 (observability and ownership).
 
 ### E.8 Topic 08 — Business continuity and resilience testing
 
-Source: [`08-business-continuity-and-resilience-testing.md`](08-business-continuity-and-resilience-testing.md)
+Source: [`08-business-continuity-and-resilience-testing.md`](SC03-Incident-Response-Business-Continuity-and-Resilience-Tests/08-business-continuity-and-resilience-testing.md)
 
 #### 1. Topic overview
 

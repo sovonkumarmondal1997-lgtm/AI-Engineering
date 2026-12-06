@@ -194,7 +194,7 @@ interview_prep/
 
 ## 6. Phase A — Understand the Interview (Basics)
 
-### Topic 01 — [System design interview format and evaluation rubric](01-system-design-interview-format-and-evaluation-rubric.md)
+### Topic 01 — [System design interview format and evaluation rubric](SC01-Interview-Format-Scoping-Estimation-and-Design-Framework/01-system-design-interview-format-and-evaluation-rubric.md)
 
 **Why it comes first:** Many strong engineers fail design interviews not
 from lack of knowledge but from misunderstanding what is being assessed and
@@ -246,7 +246,7 @@ collaborator.
 
 ## 7. Phase B — The Core Method (Basics → Intermediate)
 
-### Topic 02 — [Requirements clarification and scoping](02-requirements-clarification-and-scoping.md)
+### Topic 02 — [Requirements clarification and scoping](SC01-Interview-Format-Scoping-Estimation-and-Design-Framework/02-requirements-clarification-and-scoping.md)
 
 **Why here:** Every good design starts with the right questions. Clarifying
 requirements shows seniority and prevents designing the wrong system.
@@ -291,7 +291,7 @@ forgetting correctness and privacy; not writing requirements down.
 
 ---
 
-### Topic 03 — [Back-of-the-envelope estimation for data systems](03-back-of-the-envelope-estimation-for-data-systems.md)
+### Topic 03 — [Back-of-the-envelope estimation for data systems](SC01-Interview-Format-Scoping-Estimation-and-Design-Framework/03-back-of-the-envelope-estimation-for-data-systems.md)
 
 **Why here:** Numbers drive design: whether data fits on one machine, how
 many partitions a topic needs, whether streaming is affordable. Interviewers
@@ -340,7 +340,7 @@ never used in the design.
 
 ---
 
-### Topic 04 — [A reusable design framework for data platforms](04-a-reusable-design-framework-for-data-platforms.md)
+### Topic 04 — [A reusable design framework for data platforms](SC01-Interview-Format-Scoping-Estimation-and-Design-Framework/04-a-reusable-design-framework-for-data-platforms.md)
 
 **Why here:** A framework keeps you structured under pressure and ensures
 you never forget areas interviewers value, such as data quality or
@@ -382,7 +382,7 @@ time on the high-level diagram; never reaching failure handling or cost.
 
 ---
 
-### Topic 05 — [Trade-off catalogue: batch, streaming, storage, and engines](05-trade-off-catalogue-batch-streaming-storage-and-engines.md)
+### Topic 05 — [Trade-off catalogue: batch, streaming, storage, and engines](SC02-Architecture-Trade-Offs-Diagramming-and-Failure-Deep-Dives/05-trade-off-catalogue-batch-streaming-storage-and-engines.md)
 
 **Why here:** "It depends" is only a good answer when followed by *on
 what*. Strong candidates compare options against the stated requirements
@@ -428,7 +428,7 @@ preferences instead of criteria; ignoring cost and operational burden.
 
 ---
 
-### Topic 06 — [Diagramming and communicating designs](06-diagramming-and-communicating-designs.md)
+### Topic 06 — [Diagramming and communicating designs](SC02-Architecture-Trade-Offs-Diagramming-and-Failure-Deep-Dives/06-diagramming-and-communicating-designs.md)
 
 **Why here:** A design the interviewer cannot follow does not score well,
 however good it is. Clear diagrams and narration are skills you can
@@ -494,7 +494,7 @@ questions. For each case:
 
 ---
 
-### Case 07 — [Batch analytics platform](07-design-case-batch-analytics-platform.md)
+### Case 07 — [Batch analytics platform](SC03-Batch-Streaming-CDC-and-Telemetry-Design-Cases/07-design-case-batch-analytics-platform.md)
 
 **Prompt type:** "Design the analytics platform for a company with several
 operational systems and SaaS tools; finance needs daily reports by 07:00."
@@ -509,7 +509,7 @@ backfill of two years; metric consistency across dashboards.
 
 ---
 
-### Case 08 — [Real-time clickstream analytics](08-design-case-real-time-clickstream-analytics.md)
+### Case 08 — [Real-time clickstream analytics](SC03-Batch-Streaming-CDC-and-Telemetry-Design-Cases/08-design-case-real-time-clickstream-analytics.md)
 
 **Prompt type:** "Design live product analytics for a web and mobile app
 with 50 million daily users."
@@ -524,7 +524,7 @@ keys; streaming vs micro-batch cost.
 
 ---
 
-### Case 09 — [CDC replication to the lakehouse](09-design-case-cdc-replication-to-lakehouse.md)
+### Case 09 — [CDC replication to the lakehouse](SC03-Batch-Streaming-CDC-and-Telemetry-Design-Cases/09-design-case-cdc-replication-to-lakehouse.md)
 
 **Prompt type:** "Replicate 200 production database tables into the
 lakehouse with minutes of latency and full history."
@@ -539,7 +539,7 @@ re-snapshotting; source failover; schema changes.
 
 ---
 
-### Case 10 — [ML feature platform](10-design-case-ml-feature-platform.md)
+### Case 10 — [ML feature platform](SC04-ML-Feature-RAG-and-Privacy-Design-Cases/10-design-case-ml-feature-platform.md)
 
 **Prompt type:** "Design a feature platform for fraud and churn models,
 with batch and real-time features."
@@ -554,7 +554,7 @@ feature backfills; online store sizing.
 
 ---
 
-### Case 11 — [Log and metrics analytics at scale](11-design-case-log-and-metrics-analytics-at-scale.md)
+### Case 11 — [Log and metrics analytics at scale](SC03-Batch-Streaming-CDC-and-Telemetry-Design-Cases/11-design-case-log-and-metrics-analytics-at-scale.md)
 
 **Prompt type:** "Collect and analyse application logs and metrics from
 10,000 servers; engineers need search within minutes; keep one year."
@@ -569,7 +569,7 @@ columnar storage; label cardinality; lifecycle tiers.
 
 ---
 
-### Case 12 — [Ad attribution and deduplication](12-design-case-ad-attribution-and-deduplication.md)
+### Case 12 — [Ad attribution and deduplication](SC03-Batch-Streaming-CDC-and-Telemetry-Design-Cases/12-design-case-ad-attribution-and-deduplication.md)
 
 **Prompt type:** "Attribute conversions to ad clicks within a 7-day window,
 dedupe events, and produce billing-grade numbers."
@@ -584,7 +584,7 @@ dedupe events, and produce billing-grade numbers."
 
 ---
 
-### Case 13 — [IoT telemetry ingestion](13-design-case-iot-telemetry-ingestion.md)
+### Case 13 — [IoT telemetry ingestion](SC03-Batch-Streaming-CDC-and-Telemetry-Design-Cases/13-design-case-iot-telemetry-ingestion.md)
 
 **Prompt type:** "Ingest telemetry from 5 million devices every 10 seconds;
 detect anomalies and keep history for analysis."
@@ -599,7 +599,7 @@ storing years of high-resolution data cheaply.
 
 ---
 
-### Case 14 — [GDPR deletion across a platform](14-design-case-gdpr-deletion-across-a-platform.md)
+### Case 14 — [GDPR deletion across a platform](SC04-ML-Feature-RAG-and-Privacy-Design-Cases/14-design-case-gdpr-deletion-across-a-platform.md)
 
 **Prompt type:** "Design a system that guarantees a user's data is deleted
 from every data system within 30 days of a request — and proves it."
@@ -614,7 +614,7 @@ deleting from lakehouse history; proving deletion to auditors.
 
 ---
 
-### Case 15 — [RAG and vector data platform](15-design-case-rag-and-vector-data-platform.md)
+### Case 15 — [RAG and vector data platform](SC04-ML-Feature-RAG-and-Privacy-Design-Cases/15-design-case-rag-and-vector-data-platform.md)
 
 **Prompt type:** "Build the data platform behind a company-wide AI
 assistant that answers questions from documents, tickets, and databases."
@@ -631,7 +631,7 @@ change; keeping permissions in sync; measuring retrieval quality.
 
 ## 9. Phase D — Depth Under Pressure (Advanced)
 
-### Topic 16 — [Failure scenarios and deep-dive follow-up questions](16-failure-scenarios-and-deep-dive-follow-up-questions.md)
+### Topic 16 — [Failure scenarios and deep-dive follow-up questions](SC02-Architecture-Trade-Offs-Diagramming-and-Failure-Deep-Dives/16-failure-scenarios-and-deep-dive-follow-up-questions.md)
 
 **Why here:** Senior interviews are decided in the follow-ups. After the
 high-level design, interviewers probe: "what happens when…?". Calm,
@@ -677,7 +677,7 @@ consumer impact; answers without numbers; bluffing.
 
 ## 10. Phase E — Beyond the Design Round (Intermediate → Advanced)
 
-### Topic 17 — [Behavioural interviews for data engineers](17-behavioural-interviews-for-data-engineers.md)
+### Topic 17 — [Behavioural interviews for data engineers](SC05-Behavioral-Take-Home-Mock-Interviews-and-Self-Review/17-behavioural-interviews-for-data-engineers.md)
 
 **Why here:** Behavioural rounds often decide seniority and hiring
 outcomes. Data engineers are asked about incidents, stakeholders, quality,
@@ -721,7 +721,7 @@ team; overly long context; stories that do not answer the question asked.
 
 ---
 
-### Topic 18 — [Take-home assignments and live pipeline coding](18-take-home-assignments-and-live-pipeline-coding.md)
+### Topic 18 — [Take-home assignments and live pipeline coding](SC05-Behavioral-Take-Home-Mock-Interviews-and-Self-Review/18-take-home-assignments-and-live-pipeline-coding.md)
 
 **Why here:** Many companies assess data engineers with a take-home
 pipeline or a live coding session building a small data transformation.
@@ -775,7 +775,7 @@ input).
 
 ## 11. Phase F — The Practice System (Ongoing)
 
-### Topic 19 — [Mock interview plans and self-review](19-mock-interview-plans-and-self-review.md)
+### Topic 19 — [Mock interview plans and self-review](SC05-Behavioral-Take-Home-Mock-Interviews-and-Self-Review/19-mock-interview-plans-and-self-review.md)
 
 **Why last:** Knowing the material is not the same as performing it. A
 deliberate practice system — mocks, recordings, scoring, and an error log —

@@ -620,7 +620,7 @@ A deliverable is not complete merely because a table is filled in. The numbers m
 
 ### Practice-question answer crosswalk
 
-Use the companion [`practice-questions.md`](practice-questions.md), Section D, as the assessment source. These concise checks align this lesson with D4.1–D4.11; they are answer criteria, not claims that a real bank has approved the example targets.
+Use the companion [`practice-questions.md`](../practice-questions.md), Section D, as the assessment source. These concise checks align this lesson with D4.1–D4.11; they are answer criteria, not claims that a real bank has approved the example targets.
 
 | Question | Required answer / correction check |
 |---|---|

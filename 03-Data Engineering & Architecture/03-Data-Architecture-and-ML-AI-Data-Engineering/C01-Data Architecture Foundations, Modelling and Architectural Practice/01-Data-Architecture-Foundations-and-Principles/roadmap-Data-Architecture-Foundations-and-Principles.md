@@ -190,7 +190,7 @@ Beginner before Intermediate, and so on.
 
 ---
 
-### Module 1 — [What data architecture is and what data architects do](01-what-data-architecture-is-and-what-data-architects-do.md)
+### Module 1 — [What data architecture is and what data architects do](SC01-Architecture-Roles-Business-Domains-and-Ownership/01-what-data-architecture-is-and-what-data-architects-do.md)
 
 #### 1.1 Learning objective
 
@@ -324,7 +324,7 @@ merits rather than on missing information.
 
 ---
 
-### Module 2 — [Data architecture vs data engineering and solution architecture](02-data-architecture-vs-data-engineering-and-solution-architecture.md)
+### Module 2 — [Data architecture vs data engineering and solution architecture](SC01-Architecture-Roles-Business-Domains-and-Ownership/02-data-architecture-vs-data-engineering-and-solution-architecture.md)
 
 #### 2.1 Learning objective
 
@@ -448,7 +448,7 @@ actually follow.
 
 ---
 
-### Module 3 — [Business capabilities, domains and data ownership](03-business-capabilities-domains-and-data-ownership.md)
+### Module 3 — [Business capabilities, domains and data ownership](SC01-Architecture-Roles-Business-Domains-and-Ownership/03-business-capabilities-domains-and-data-ownership.md)
 
 #### 3.1 Learning objective
 
@@ -572,7 +572,7 @@ recorded so it can be revisited.
 
 ---
 
-### Module 4 — [Architecture principles and quality attributes](04-architecture-principles-and-quality-attributes.md)
+### Module 4 — [Architecture principles and quality attributes](SC02-Architecture-Principles-Lifecycle-and-Reference-Models/04-architecture-principles-and-quality-attributes.md)
 
 #### 4.1 Learning objective
 
@@ -697,7 +697,7 @@ priorities, evidence and accepted risk.
 
 ---
 
-### Module 5 — [Data architecture lifecycle and governance](05-data-architecture-lifecycle-and-governance.md)
+### Module 5 — [Data architecture lifecycle and governance](SC02-Architecture-Principles-Lifecycle-and-Reference-Models/05-data-architecture-lifecycle-and-governance.md)
 
 #### 5.1 Learning objective
 
@@ -819,7 +819,7 @@ evidence.
 
 ---
 
-### Module 6 — [Enterprise data architecture frameworks and reference models](06-enterprise-data-architecture-frameworks-and-reference-models.md)
+### Module 6 — [Enterprise data architecture frameworks and reference models](SC02-Architecture-Principles-Lifecycle-and-Reference-Models/06-enterprise-data-architecture-frameworks-and-reference-models.md)
 
 #### 6.1 Learning objective
 

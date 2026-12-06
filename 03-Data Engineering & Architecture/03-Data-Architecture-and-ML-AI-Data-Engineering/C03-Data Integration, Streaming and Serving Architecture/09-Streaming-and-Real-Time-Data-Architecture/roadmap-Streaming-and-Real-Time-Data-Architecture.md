@@ -251,7 +251,7 @@ the source topic files are empty, any specific subtopic named below is a
 
 ### 5.1 Topic 01 — Real-time use cases and latency budgets
 
-Source: [`01-real-time-use-cases-and-latency-budgets.md`](01-real-time-use-cases-and-latency-budgets.md)
+Source: [`01-real-time-use-cases-and-latency-budgets.md`](SC01-Real-Time-Requirements-Event-Backbones-Replay-and-Serving/01-real-time-use-cases-and-latency-budgets.md)
 
 #### 5.1.1 Topic overview
 
@@ -400,7 +400,7 @@ P1–P4. `../02-Requirements-Constraints-and-Architecture-Decisions/04-latency-t
 
 ### 5.2 Topic 02 — Event brokers, topics, partitions and retention
 
-Source: [`02-event-brokers-topics-partitions-and-retention.md`](02-event-brokers-topics-partitions-and-retention.md)
+Source: [`02-event-brokers-topics-partitions-and-retention.md`](SC01-Real-Time-Requirements-Event-Backbones-Replay-and-Serving/02-event-brokers-topics-partitions-and-retention.md)
 
 #### 5.2.1 Topic overview
 
@@ -569,7 +569,7 @@ Seq 1; P5, P6, P8 (`../06-Data-Integration-and-Interoperability/04-streaming-eve
 
 ### 5.3 Topic 03 — Event-time processing, ordering and watermarks
 
-Source: [`03-event-time-processing-ordering-and-watermarks.md`](03-event-time-processing-ordering-and-watermarks.md)
+Source: [`03-event-time-processing-ordering-and-watermarks.md`](SC02-Event-Time-State-Delivery-Semantics-and-Failure-Modes/03-event-time-processing-ordering-and-watermarks.md)
 
 #### 5.3.1 Topic overview
 
@@ -726,7 +726,7 @@ Seq 2 (partition ordering); P5 (event models).
 
 ### 5.4 Topic 04 — Stream processing, state and delivery semantics
 
-Source: [`04-stream-processing-state-and-delivery-semantics.md`](04-stream-processing-state-and-delivery-semantics.md)
+Source: [`04-stream-processing-state-and-delivery-semantics.md`](SC02-Event-Time-State-Delivery-Semantics-and-Failure-Modes/04-stream-processing-state-and-delivery-semantics.md)
 
 #### 5.4.1 Topic overview
 
@@ -896,7 +896,7 @@ Seq 2–3; P8 (`../06-Data-Integration-and-Interoperability/07-idempotency-dedup
 
 ### 5.5 Topic 05 — CDC, event backbones and replay
 
-Source: [`05-cdc-event-backbones-and-replay.md`](05-cdc-event-backbones-and-replay.md)
+Source: [`05-cdc-event-backbones-and-replay.md`](SC01-Real-Time-Requirements-Event-Backbones-Replay-and-Serving/05-cdc-event-backbones-and-replay.md)
 
 #### 5.5.1 Topic overview
 
@@ -1056,7 +1056,7 @@ Seq 2–4; P8 (`../06-Data-Integration-and-Interoperability/02-change-data-captu
 
 ### 5.6 Topic 06 — Real-time serving stores and materialized views
 
-Source: [`06-real-time-serving-stores-and-materialized-views.md`](06-real-time-serving-stores-and-materialized-views.md)
+Source: [`06-real-time-serving-stores-and-materialized-views.md`](SC01-Real-Time-Requirements-Event-Backbones-Replay-and-Serving/06-real-time-serving-stores-and-materialized-views.md)
 
 #### 5.6.1 Topic overview
 
@@ -1214,7 +1214,7 @@ Seq 1, 4; P7 (`../05-Database-and-Storage-Architecture/02-relational-nosql-and-s
 
 ### 5.7 Topic 07 — Late events, backpressure and stream failure modes
 
-Source: [`07-late-events-backpressure-and-stream-failure-modes.md`](07-late-events-backpressure-and-stream-failure-modes.md)
+Source: [`07-late-events-backpressure-and-stream-failure-modes.md`](SC02-Event-Time-State-Delivery-Semantics-and-Failure-Modes/07-late-events-backpressure-and-stream-failure-modes.md)
 
 #### 5.7.1 Topic overview
 

@@ -246,7 +246,7 @@ named below is a **recommended** learning focus.
 
 ### 5.1 Topic 01 — Platform capabilities and logical reference architecture
 
-Source: [`01-platform-capabilities-and-logical-reference-architecture.md`](01-platform-capabilities-and-logical-reference-architecture.md)
+Source: [`01-platform-capabilities-and-logical-reference-architecture.md`](SC01-Logical-Platform-Architecture-and-Data-Zones/01-platform-capabilities-and-logical-reference-architecture.md)
 
 #### 5.1.1 Topic overview
 
@@ -380,7 +380,7 @@ reference architecture vs blueprint).
 
 ### 5.2 Topic 02 — Ingestion, storage, processing and consumption zones
 
-Source: [`02-ingestion-storage-processing-and-consumption-zones.md`](02-ingestion-storage-processing-and-consumption-zones.md)
+Source: [`02-ingestion-storage-processing-and-consumption-zones.md`](SC01-Logical-Platform-Architecture-and-Data-Zones/02-ingestion-storage-processing-and-consumption-zones.md)
 
 #### 5.2.1 Topic overview
 
@@ -506,7 +506,7 @@ contracts: `../06-Data-Integration-and-Interoperability/01-batch-etl-elt-and-inc
 
 ### 5.3 Topic 03 — Bronze, silver, gold and data product boundaries
 
-Source: [`03-bronze-silver-gold-and-data-product-boundaries.md`](03-bronze-silver-gold-and-data-product-boundaries.md)
+Source: [`03-bronze-silver-gold-and-data-product-boundaries.md`](SC01-Logical-Platform-Architecture-and-Data-Zones/03-bronze-silver-gold-and-data-product-boundaries.md)
 
 #### 5.3.1 Topic overview
 
@@ -647,7 +647,7 @@ Seq 2; P7 (models, history, schema evolution); P9 (contracts, reconciliation).
 
 ### 5.4 Topic 04 — Compute, storage and control-plane separation
 
-Source: [`04-compute-storage-and-control-plane-separation.md`](04-compute-storage-and-control-plane-separation.md)
+Source: [`04-compute-storage-and-control-plane-separation.md`](SC02-Plane-Separation-Catalogs-and-Tenant-Isolation/04-compute-storage-and-control-plane-separation.md)
 
 #### 5.4.1 Topic overview
 
@@ -791,7 +791,7 @@ Seq 1–3; P8 (object storage, table formats); `../05-Database-and-Storage-Archi
 
 ### 5.5 Topic 05 — Catalogs, metastores and platform metadata
 
-Source: [`05-catalogs-metastores-and-platform-metadata.md`](05-catalogs-metastores-and-platform-metadata.md)
+Source: [`05-catalogs-metastores-and-platform-metadata.md`](SC02-Plane-Separation-Catalogs-and-Tenant-Isolation/05-catalogs-metastores-and-platform-metadata.md)
 
 #### 5.5.1 Topic overview
 
@@ -941,7 +941,7 @@ Seq 3–4; P6 (fabric and metadata-driven architecture:
 
 ### 5.6 Topic 06 — Self-service platforms and developer experience
 
-Source: [`06-self-service-platforms-and-developer-experience.md`](06-self-service-platforms-and-developer-experience.md)
+Source: [`06-self-service-platforms-and-developer-experience.md`](SC03-Self-Service-Platform-Product-and-Service-Levels/06-self-service-platforms-and-developer-experience.md)
 
 #### 5.6.1 Topic overview
 
@@ -1075,7 +1075,7 @@ Seq 1–5; P2 (governance), P9 (contracts, idempotency as built-in patterns).
 
 ### 5.7 Topic 07 — Multi-team isolation and tenant boundaries
 
-Source: [`07-multi-team-isolation-and-tenant-boundaries.md`](07-multi-team-isolation-and-tenant-boundaries.md)
+Source: [`07-multi-team-isolation-and-tenant-boundaries.md`](SC02-Plane-Separation-Catalogs-and-Tenant-Isolation/07-multi-team-isolation-and-tenant-boundaries.md)
 
 #### 5.7.1 Topic overview
 
@@ -1235,7 +1235,7 @@ Seq 4–6; P2 (governance); `../05-Database-and-Storage-Architecture/06-replicat
 
 ### 5.8 Topic 08 — Platform service levels and product thinking
 
-Source: [`08-platform-service-levels-and-product-thinking.md`](08-platform-service-levels-and-product-thinking.md)
+Source: [`08-platform-service-levels-and-product-thinking.md`](SC03-Self-Service-Platform-Product-and-Service-Levels/08-platform-service-levels-and-product-thinking.md)
 
 #### 5.8.1 Topic overview
 

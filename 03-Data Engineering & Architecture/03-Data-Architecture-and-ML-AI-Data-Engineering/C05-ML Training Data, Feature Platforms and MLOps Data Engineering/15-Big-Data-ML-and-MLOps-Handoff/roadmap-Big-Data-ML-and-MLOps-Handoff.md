@@ -178,7 +178,7 @@ ml_data_lab/
 
 ## 6. Phase A — Data for ML at Scale (Intermediate)
 
-### Topic 01 — [Distributed ML with Spark MLlib](01-distributed-ml-with-spark-mllib.md)
+### Topic 01 — [Distributed ML with Spark MLlib](SC01-Distributed-ML-Features-and-Training-Data/01-distributed-ml-with-spark-mllib.md)
 
 **Why it comes first:** many organisations already hold their data in
 Spark. MLlib lets you train and score on that data without moving it — and
@@ -233,7 +233,7 @@ fits on one machine; judging by accuracy on imbalanced classes.
 
 ---
 
-### Topic 02 — [Feature engineering at scale](02-feature-engineering-at-scale.md)
+### Topic 02 — [Feature engineering at scale](SC01-Distributed-ML-Features-and-Training-Data/02-feature-engineering-at-scale.md)
 
 **Why here:** features are the largest lever on model quality and the
 biggest source of production bugs. Data engineers own their correctness,
@@ -296,7 +296,7 @@ with no owner or documentation; backfilling without respecting time.
 
 ## 7. Phase B — Reproducibility and Lifecycle (Intermediate → Advanced)
 
-### Topic 03 — [Training data pipelines and dataset versioning](03-training-data-pipelines-and-dataset-versioning.md)
+### Topic 03 — [Training data pipelines and dataset versioning](SC01-Distributed-ML-Features-and-Training-Data/03-training-data-pipelines-and-dataset-versioning.md)
 
 **Why here:** "Which exact data was this model trained on?" must be
 answerable months later — for debugging, audits, and trust.
@@ -355,7 +355,7 @@ delete a person's data from derived datasets.
 
 ---
 
-### Topic 04 — [Model registry and batch vs online inference](04-model-registry-and-batch-vs-online-inference.md)
+### Topic 04 — [Model registry and batch vs online inference](SC02-Model-Serving-Handoff-and-Data-Drift/04-model-registry-and-batch-vs-online-inference.md)
 
 **Why here:** a trained model is only useful when it is stored,
 versioned, promoted, and used — either on schedule over many rows (batch)
@@ -416,7 +416,7 @@ no rollback path.
 
 ## 8. Phase C — Staying Healthy in Production (Advanced)
 
-### Topic 05 — [Data drift monitoring for ML pipelines](05-data-drift-monitoring-for-ml-pipelines.md)
+### Topic 05 — [Data drift monitoring for ML pipelines](SC02-Model-Serving-Handoff-and-Data-Drift/05-data-drift-monitoring-for-ml-pipelines.md)
 
 **Why it comes last:** models decay silently because the world changes.
 Monitoring turns that silent failure into an alert and a retraining

@@ -139,13 +139,13 @@ the conclusion follows from the evidence (roadmap Section 7.7).
 
 | Concept (lesson) | Where it is applied |
 | --- | --- |
-| Centralized, federated and domain-oriented models; responsibility and failure modes ([Topic 1](../01-centralized-federated-and-domain-oriented-architectures.md)) | DEC-01; OPT-01 to OPT-03; backlog queue model (EST-01 to EST-06); D7 responsibilities |
-| Warehouse, lake and lakehouse; workload fit; data swamp risk ([Topic 2](../02-data-warehouse-data-lake-and-lakehouse-patterns.md)) | DEC-02; OPT-05 to OPT-08; workload map WL-01 to WL-05 |
-| Lambda, Kappa, micro-batch; replay time and recovery ([Topic 3](../03-lambda-and-kappa-architectures.md)) | DEC-03; OPT-09 to OPT-12; replay-time estimates EST-09 and EST-10 |
-| Data mesh principles, data products, readiness scoring and pilot stop criteria ([Topic 4](../04-data-mesh-principles-and-domain-data-products.md)) | DEC-01 (OPT-03, OPT-04); readiness table RD; pilot in Section 6.7 |
-| Data fabric, metadata-driven control, minimum metadata ([Topic 5](../05-data-fabric-and-metadata-driven-architecture.md)) | DEC-04; OPT-13 to OPT-16; controls CTL |
-| Event-driven and data-sharing patterns, contracts, delivery semantics ([Topic 6](../06-event-driven-and-data-sharing-patterns.md)) | DEC-05, DEC-06; OPT-17 to OPT-24 |
-| Selecting and combining patterns; gates, sensitivity, parsimony, ADR, reference view ([Topic 7](../07-selecting-and-combining-architecture-patterns.md)) | DEC-07; Sections 6.5 to 6.11 |
+| Centralized, federated and domain-oriented models; responsibility and failure modes ([Topic 1](../SC01-Enterprise-Topology-and-Data-Platform-Patterns/01-centralized-federated-and-domain-oriented-architectures.md)) | DEC-01; OPT-01 to OPT-03; backlog queue model (EST-01 to EST-06); D7 responsibilities |
+| Warehouse, lake and lakehouse; workload fit; data swamp risk ([Topic 2](../SC01-Enterprise-Topology-and-Data-Platform-Patterns/02-data-warehouse-data-lake-and-lakehouse-patterns.md)) | DEC-02; OPT-05 to OPT-08; workload map WL-01 to WL-05 |
+| Lambda, Kappa, micro-batch; replay time and recovery ([Topic 3](../SC01-Enterprise-Topology-and-Data-Platform-Patterns/03-lambda-and-kappa-architectures.md)) | DEC-03; OPT-09 to OPT-12; replay-time estimates EST-09 and EST-10 |
+| Data mesh principles, data products, readiness scoring and pilot stop criteria ([Topic 4](../SC02-Domain-Oriented-Metadata-Driven-Event-Patterns-and-Selection/04-data-mesh-principles-and-domain-data-products.md)) | DEC-01 (OPT-03, OPT-04); readiness table RD; pilot in Section 6.7 |
+| Data fabric, metadata-driven control, minimum metadata ([Topic 5](../SC02-Domain-Oriented-Metadata-Driven-Event-Patterns-and-Selection/05-data-fabric-and-metadata-driven-architecture.md)) | DEC-04; OPT-13 to OPT-16; controls CTL |
+| Event-driven and data-sharing patterns, contracts, delivery semantics ([Topic 6](../SC02-Domain-Oriented-Metadata-Driven-Event-Patterns-and-Selection/06-event-driven-and-data-sharing-patterns.md)) | DEC-05, DEC-06; OPT-17 to OPT-24 |
+| Selecting and combining patterns; gates, sensitivity, parsimony, ADR, reference view ([Topic 7](../SC02-Domain-Oriented-Metadata-Driven-Event-Patterns-and-Selection/07-selecting-and-combining-architecture-patterns.md)) | DEC-07; Sections 6.5 to 6.11 |
 
 **Roadmap project parts**
 

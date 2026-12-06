@@ -284,7 +284,7 @@ levels).**
 
 ### E.1 Case study 01 — Banking data platform
 
-Source: [`01-case-study-banking-data-platform.md`](01-case-study-banking-data-platform.md)
+Source: [`01-case-study-banking-data-platform.md`](SC01-Banking-Customer-Master-Data-and-Real-Time-Risk-Case-Studies/01-case-study-banking-data-platform.md)
 
 #### 1. Case-study overview
 
@@ -437,7 +437,7 @@ trade-off analysis; lessons-log entry.
 
 ### E.2 Case study 02 — Customer 360 and master data
 
-Source: [`02-case-study-customer-360-and-master-data.md`](02-case-study-customer-360-and-master-data.md)
+Source: [`02-case-study-customer-360-and-master-data.md`](SC01-Banking-Customer-Master-Data-and-Real-Time-Risk-Case-Studies/02-case-study-customer-360-and-master-data.md)
 
 #### 1. Case-study overview
 
@@ -571,7 +571,7 @@ assessment; decision record; lessons-log entry.
 
 ### E.3 Case study 03 — Real-time fraud and risk platform
 
-Source: [`03-case-study-real-time-fraud-and-risk-platform.md`](03-case-study-real-time-fraud-and-risk-platform.md)
+Source: [`03-case-study-real-time-fraud-and-risk-platform.md`](SC01-Banking-Customer-Master-Data-and-Real-Time-Risk-Case-Studies/03-case-study-real-time-fraud-and-risk-platform.md)
 
 > Do not invent latency targets, accuracy levels or regulatory obligations; use
 > the source's. The numbers below are for method practice only.
@@ -725,7 +725,7 @@ alert-quality analysis; decision record; lessons-log entry.
 
 ### E.4 Case study 04 — Enterprise lakehouse modernization
 
-Source: [`04-case-study-enterprise-lakehouse-modernization.md`](04-case-study-enterprise-lakehouse-modernization.md)
+Source: [`04-case-study-enterprise-lakehouse-modernization.md`](SC02-Lakehouse-Modernization-and-Multi-Cloud-Case-Studies/04-case-study-enterprise-lakehouse-modernization.md)
 
 #### 1. Case-study overview
 
@@ -858,7 +858,7 @@ validation design; decommissioning plan; decision records; lessons-log entry.
 
 ### E.5 Case study 05 — Multi-cloud data platform
 
-Source: [`05-case-study-multi-cloud-data-platform.md`](05-case-study-multi-cloud-data-platform.md)
+Source: [`05-case-study-multi-cloud-data-platform.md`](SC02-Lakehouse-Modernization-and-Multi-Cloud-Case-Studies/05-case-study-multi-cloud-data-platform.md)
 
 > Do not assume multi-cloud is automatically superior to a single-cloud design.
 > No provider-specific facts are asserted here.
@@ -994,7 +994,7 @@ and sensitivity analysis; decision record; lessons-log entry.
 
 ### E.6 Case study 06 — Governed RAG and enterprise knowledge
 
-Source: [`06-case-study-governed-rag-and-enterprise-knowledge.md`](06-case-study-governed-rag-and-enterprise-knowledge.md)
+Source: [`06-case-study-governed-rag-and-enterprise-knowledge.md`](SC03-RAG-ML-Feature-and-Governed-Agent-Case-Studies/06-case-study-governed-rag-and-enterprise-knowledge.md)
 
 > No model, vector store, embedding strategy or evaluation metric is assumed
 > unless the source specifies it; named ideas are examples only.

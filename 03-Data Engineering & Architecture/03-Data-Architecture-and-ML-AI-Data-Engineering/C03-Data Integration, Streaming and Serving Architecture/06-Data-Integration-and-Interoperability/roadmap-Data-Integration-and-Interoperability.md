@@ -312,7 +312,7 @@ mid-sized bank (Section 7.2).
 
 ---
 
-### Module 1 — [Batch ETL/ELT and incremental ingestion](01-batch-etl-elt-and-incremental-ingestion.md)
+### Module 1 — [Batch ETL/ELT and incremental ingestion](SC01-Batch-CDC-and-Connector-Integration-Patterns/01-batch-etl-elt-and-incremental-ingestion.md)
 
 #### 1.1 Learning objectives
 
@@ -487,7 +487,7 @@ repeated execution and recovers from partial failure.
 
 ---
 
-### Module 2 — [Change data capture and database replication](02-change-data-capture-and-database-replication.md)
+### Module 2 — [Change data capture and database replication](SC01-Batch-CDC-and-Connector-Integration-Patterns/02-change-data-capture-and-database-replication.md)
 
 #### 2.1 Learning objectives
 
@@ -675,7 +675,7 @@ failure behaviour and recovery, with quantified lag and backlog.
 
 ---
 
-### Module 3 — [APIs, files and managed connectors](03-apis-files-and-managed-connectors.md)
+### Module 3 — [APIs, files and managed connectors](SC01-Batch-CDC-and-Connector-Integration-Patterns/03-apis-files-and-managed-connectors.md)
 
 #### 3.1 Learning objectives
 
@@ -857,7 +857,7 @@ for each.
 
 ---
 
-### Module 4 — [Streaming events and message contracts](04-streaming-events-and-message-contracts.md)
+### Module 4 — [Streaming events and message contracts](SC02-Event-Contracts-Schema-Compatibility-and-Data-Sharing/04-streaming-events-and-message-contracts.md)
 
 #### 4.1 Learning objectives
 
@@ -1038,7 +1038,7 @@ business correctness, with ordering, replay and contract evolution handled.
 
 ---
 
-### Module 5 — [Data contracts, schema registry and compatibility](05-data-contracts-schema-registry-and-compatibility.md)
+### Module 5 — [Data contracts, schema registry and compatibility](SC02-Event-Contracts-Schema-Compatibility-and-Data-Sharing/05-data-contracts-schema-registry-and-compatibility.md)
 
 #### 5.1 Learning objectives
 
@@ -1224,7 +1224,7 @@ for multiple consumers.
 
 ---
 
-### Module 6 — [Data virtualization, federation and data sharing](06-data-virtualization-federation-and-data-sharing.md)
+### Module 6 — [Data virtualization, federation and data sharing](SC02-Event-Contracts-Schema-Compatibility-and-Data-Sharing/06-data-virtualization-federation-and-data-sharing.md)
 
 #### 6.1 Learning objectives
 
@@ -1402,7 +1402,7 @@ and an explicit statement of limitations.
 
 ---
 
-### Module 7 — [Idempotency, deduplication and reconciliation](07-idempotency-deduplication-and-reconciliation.md)
+### Module 7 — [Idempotency, deduplication and reconciliation](SC03-Integration-Correctness-Pattern-Selection-and-Failure-Handling/07-idempotency-deduplication-and-reconciliation.md)
 
 #### 7.1 Learning objectives
 
@@ -1584,7 +1584,7 @@ reconciliation and show which defect each does and does not catch.
 
 ---
 
-### Module 8 — [Integration pattern selection and failure handling](08-integration-pattern-selection-and-failure-handling.md)
+### Module 8 — [Integration pattern selection and failure handling](SC03-Integration-Correctness-Pattern-Selection-and-Failure-Handling/08-integration-pattern-selection-and-failure-handling.md)
 
 #### 8.1 Learning objectives
 

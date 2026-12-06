@@ -33,10 +33,10 @@ The module roadmap identifies Topic 09 dependencies as Topics 04, 05, and 08, pl
 
 | Prior topic or input | What it contributes | How Topic 09 uses it |
 |---|---|---|
-| [Topic 03 — Architecture description and viewpoints](03-architecture-description-and-viewpoints.md) | Stakeholders, concerns, views, scope, known gaps | Choose the right message and diagram for the audience; avoid repeating the whole architecture when one view answers the concern. |
-| [Topic 04 — ADRs and decision log](04-architecture-decision-records-and-decision-log.md) | Context, options, criteria, decision, rationale, consequences, status | Ensure the brief explains why the choice was made and links to the durable decision record. |
-| [Topic 05 — Design reviews, threat models, and risk registers](05-design-reviews-threat-models-and-risk-registers.md) | Evidence-based findings, threats, risk owners, treatments, residual risks | Communicate risk honestly, distinguish mitigated from accepted risk, and state who owns follow-up. |
-| [Topic 06 — Reference architectures, standards, and reusable patterns](06-reference-architectures-standards-and-reusable-patterns.md) | Reuse rationale, applicability, adaptations, deviations, exceptions | Explain why a pattern fits this context and which adaptations or exceptions remain. |
+| [Topic 03 — Architecture description and viewpoints](../SC01-Architecture-Views-Diagrams-and-Trust-Boundaries/03-architecture-description-and-viewpoints.md) | Stakeholders, concerns, views, scope, known gaps | Choose the right message and diagram for the audience; avoid repeating the whole architecture when one view answers the concern. |
+| [Topic 04 — ADRs and decision log](../SC02-Decision-Records-Design-Reviews-and-Architecture-Standards/04-architecture-decision-records-and-decision-log.md) | Context, options, criteria, decision, rationale, consequences, status | Ensure the brief explains why the choice was made and links to the durable decision record. |
+| [Topic 05 — Design reviews, threat models, and risk registers](../SC02-Decision-Records-Design-Reviews-and-Architecture-Standards/05-design-reviews-threat-models-and-risk-registers.md) | Evidence-based findings, threats, risk owners, treatments, residual risks | Communicate risk honestly, distinguish mitigated from accepted risk, and state who owns follow-up. |
+| [Topic 06 — Reference architectures, standards, and reusable patterns](../SC02-Decision-Records-Design-Reviews-and-Architecture-Standards/06-reference-architectures-standards-and-reusable-patterns.md) | Reuse rationale, applicability, adaptations, deviations, exceptions | Explain why a pattern fits this context and which adaptations or exceptions remain. |
 | [Topic 07 — Team boundaries and operating model](07-team-boundaries-ownership-and-platform-operating-model.md) | Accountable owners, interfaces, support duties, decision rights | Make implementation, operation, escalation, and acceptance responsibilities explicit. |
 | [Topic 08 — Migration roadmaps and modernization](08-migration-roadmaps-and-architecture-modernization.md) | Current/target state, phases, dependencies, checkpoints, cutover, rollback | Explain timing, transition risk, what is reversible, what must be proven, and what may delay delivery. |
 | P10 — Evidence-based cost/performance reasoning | Measurement and estimation discipline | `Roadmap_ptree.md` describes P10 as evidence-based cost/performance reasoning and points to the cost-modeling and measured-optimization lessons. Label figures, units, ranges, measurement windows, assumptions, and evidence limits; do not invent a more formal prerequisite definition than the source provides. |
@@ -437,7 +437,7 @@ Do not answer a question you cannot support by substituting confidence, jargon, 
 
 ## 8. Practical exercises
 
-Try each exercise before reading the model answer. Use the scenario fact register in Section 6; do not invent new facts unless you label them as new assumptions. For broader topic coverage and scoring, also use the module [practice-question bank](practice-questions.md).
+Try each exercise before reading the model answer. Use the scenario fact register in Section 6; do not invent new facts unless you label them as new assumptions. For broader topic coverage and scoring, also use the module [practice-question bank](../practice-questions.md).
 
 ### Exercise 1 — Beginner: explain a technical decision to a non-technical audience
 
@@ -672,12 +672,12 @@ Topic 09 is the communication layer for the package assembled across the module.
 
 | Topic | Core artifact | Communication question |
 |---|---|---|
-| [01 — Context, container, component, deployment diagrams](01-context-container-component-and-deployment-diagrams.md) | Architecture views | What system is in scope and how is it structured? |
-| [02 — Data flow and trust boundaries](02-data-flow-and-trust-boundary-diagrams.md) | Flow and boundary views | Where does data move, cross trust boundaries, or become exposed? |
-| [03 — Architecture description and viewpoints](03-architecture-description-and-viewpoints.md) | Stakeholder/concern/view mapping | Which view answers each audience's concern? |
-| [04 — ADRs and decision log](04-architecture-decision-records-and-decision-log.md) | Decision rationale and status | Why was this choice made, what alternatives were considered, and what would change it? |
-| [05 — Design reviews, threat models, risk registers](05-design-reviews-threat-models-and-risk-registers.md) | Findings and risk treatment | What is unresolved, who owns it, and what risk remains? |
-| [06 — Reference architectures, standards, reusable patterns](06-reference-architectures-standards-and-reusable-patterns.md) | Pattern fit and deviation/exception records | Why is the pattern appropriate here, and what has been adapted? |
+| [01 — Context, container, component, deployment diagrams](../SC01-Architecture-Views-Diagrams-and-Trust-Boundaries/01-context-container-component-and-deployment-diagrams.md) | Architecture views | What system is in scope and how is it structured? |
+| [02 — Data flow and trust boundaries](../SC01-Architecture-Views-Diagrams-and-Trust-Boundaries/02-data-flow-and-trust-boundary-diagrams.md) | Flow and boundary views | Where does data move, cross trust boundaries, or become exposed? |
+| [03 — Architecture description and viewpoints](../SC01-Architecture-Views-Diagrams-and-Trust-Boundaries/03-architecture-description-and-viewpoints.md) | Stakeholder/concern/view mapping | Which view answers each audience's concern? |
+| [04 — ADRs and decision log](../SC02-Decision-Records-Design-Reviews-and-Architecture-Standards/04-architecture-decision-records-and-decision-log.md) | Decision rationale and status | Why was this choice made, what alternatives were considered, and what would change it? |
+| [05 — Design reviews, threat models, risk registers](../SC02-Decision-Records-Design-Reviews-and-Architecture-Standards/05-design-reviews-threat-models-and-risk-registers.md) | Findings and risk treatment | What is unresolved, who owns it, and what risk remains? |
+| [06 — Reference architectures, standards, reusable patterns](../SC02-Decision-Records-Design-Reviews-and-Architecture-Standards/06-reference-architectures-standards-and-reusable-patterns.md) | Pattern fit and deviation/exception records | Why is the pattern appropriate here, and what has been adapted? |
 | [07 — Team boundaries and operating model](07-team-boundaries-ownership-and-platform-operating-model.md) | Ownership and interface matrix | Who implements, operates, approves, supports, and escalates? |
 | [08 — Migration roadmaps and modernization](08-migration-roadmaps-and-architecture-modernization.md) | Phases, dependencies, checkpoints, rollback | How do we move safely from current to target, and what must be proven at each gate? |
 | [09 — Stakeholder communication](09-communicating-trade-offs-to-technical-and-business-stakeholders.md) | Technical and business briefs, Q&A, decision record | Can each audience make an informed decision from the same fact base? |
@@ -698,7 +698,7 @@ You have demonstrated mastery when you can:
 - [ ] Record decisions, conditions, dissent, and follow-ups in the decision log.
 - [ ] Link claims to the relevant architecture views, ADRs, findings, risks, ownership records, and roadmap.
 - [ ] Obtain a non-specialist restatement of the trade-off and a technical review of the key evidence.
-- [ ] Attempt the [module practice questions](practice-questions.md) and record remaining gaps.
+- [ ] Attempt the [module practice questions](../practice-questions.md) and record remaining gaps.
 
 ## 13. Topic 09 completion gate
 
@@ -712,7 +712,7 @@ The Topic 09 gate is satisfied when all of the following are true:
 - [ ] A non-specialist can restate the trade-off correctly.
 - [ ] A technical reviewer can trace at least three material claims to their sources.
 - [ ] The decision outcome and follow-ups are recorded in the decision log.
-- [ ] [Practice questions](practice-questions.md) are attempted and learning gaps logged.
+- [ ] [Practice questions](../practice-questions.md) are attempted and learning gaps logged.
 
 These are learning-gate criteria recommended by the module roadmap, not an external certification or proof that a real architecture is safe, compliant, funded, or production-ready.
 

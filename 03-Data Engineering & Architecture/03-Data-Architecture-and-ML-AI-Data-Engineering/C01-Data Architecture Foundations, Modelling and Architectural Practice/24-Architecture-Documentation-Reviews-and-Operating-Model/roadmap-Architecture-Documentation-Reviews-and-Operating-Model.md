@@ -296,7 +296,7 @@ topic files are empty, specific methods and subtopics named below are
 
 ### E.1 Topic 01 — Context, container, component and deployment diagrams
 
-Source: [`01-context-container-component-and-deployment-diagrams.md`](01-context-container-component-and-deployment-diagrams.md)
+Source: [`01-context-container-component-and-deployment-diagrams.md`](SC01-Architecture-Views-Diagrams-and-Trust-Boundaries/01-context-container-component-and-deployment-diagrams.md)
 
 #### 1. Topic overview
 
@@ -466,7 +466,7 @@ flowchart LR
 
 ### E.2 Topic 02 — Data flow and trust boundary diagrams
 
-Source: [`02-data-flow-and-trust-boundary-diagrams.md`](02-data-flow-and-trust-boundary-diagrams.md)
+Source: [`02-data-flow-and-trust-boundary-diagrams.md`](SC01-Architecture-Views-Diagrams-and-Trust-Boundaries/02-data-flow-and-trust-boundary-diagrams.md)
 
 #### 1. Topic overview
 
@@ -610,7 +610,7 @@ Seq 1; P6, P7, P8.
 
 ### E.3 Topic 03 — Architecture description and viewpoints
 
-Source: [`03-architecture-description-and-viewpoints.md`](03-architecture-description-and-viewpoints.md)
+Source: [`03-architecture-description-and-viewpoints.md`](SC01-Architecture-Views-Diagrams-and-Trust-Boundaries/03-architecture-description-and-viewpoints.md)
 
 #### 1. Topic overview
 
@@ -753,7 +753,7 @@ Seq 1–2.
 
 ### E.4 Topic 04 — Architecture decision records and decision log
 
-Source: [`04-architecture-decision-records-and-decision-log.md`](04-architecture-decision-records-and-decision-log.md)
+Source: [`04-architecture-decision-records-and-decision-log.md`](SC02-Decision-Records-Design-Reviews-and-Architecture-Standards/04-architecture-decision-records-and-decision-log.md)
 
 #### 1. Topic overview
 
@@ -906,7 +906,7 @@ Seq 3; P3, P4 (`../02-Requirements-Constraints-and-Architecture-Decisions/07-arc
 
 ### E.5 Topic 05 — Design reviews, threat models and risk registers
 
-Source: [`05-design-reviews-threat-models-and-risk-registers.md`](05-design-reviews-threat-models-and-risk-registers.md)
+Source: [`05-design-reviews-threat-models-and-risk-registers.md`](SC02-Decision-Records-Design-Reviews-and-Architecture-Standards/05-design-reviews-threat-models-and-risk-registers.md)
 
 > **Legal and security caution.** This topic teaches review and analysis methods.
 > It does not certify any design as secure or compliant; specialists and formal
@@ -1068,7 +1068,7 @@ Seq 2, 4; P6, P9.
 
 ### E.6 Topic 06 — Reference architectures, standards and reusable patterns
 
-Source: [`06-reference-architectures-standards-and-reusable-patterns.md`](06-reference-architectures-standards-and-reusable-patterns.md)
+Source: [`06-reference-architectures-standards-and-reusable-patterns.md`](SC02-Decision-Records-Design-Reviews-and-Architecture-Standards/06-reference-architectures-standards-and-reusable-patterns.md)
 
 #### 1. Topic overview
 
@@ -1216,7 +1216,7 @@ Seq 4–5; P5 (`../01-Data-Architecture-Foundations-and-Principles/06-enterprise
 
 ### E.7 Topic 07 — Team boundaries, ownership and platform operating model
 
-Source: [`07-team-boundaries-ownership-and-platform-operating-model.md`](07-team-boundaries-ownership-and-platform-operating-model.md)
+Source: [`07-team-boundaries-ownership-and-platform-operating-model.md`](SC03-Operating-Model-Modernization-and-Stakeholder-Communication/07-team-boundaries-ownership-and-platform-operating-model.md)
 
 #### 1. Topic overview
 
@@ -1373,7 +1373,7 @@ Seq 3, 6; P2, P5, P11.
 
 ### E.8 Topic 08 — Migration roadmaps and architecture modernization
 
-Source: [`08-migration-roadmaps-and-architecture-modernization.md`](08-migration-roadmaps-and-architecture-modernization.md)
+Source: [`08-migration-roadmaps-and-architecture-modernization.md`](SC03-Operating-Model-Modernization-and-Stakeholder-Communication/08-migration-roadmaps-and-architecture-modernization.md)
 
 #### 1. Topic overview
 
@@ -1547,7 +1547,7 @@ Seq 5–7; P3, P8, P9; P12 learned here.
 
 ### E.9 Topic 09 — Communicating trade-offs to technical and business stakeholders
 
-Source: [`09-communicating-trade-offs-to-technical-and-business-stakeholders.md`](09-communicating-trade-offs-to-technical-and-business-stakeholders.md)
+Source: [`09-communicating-trade-offs-to-technical-and-business-stakeholders.md`](SC03-Operating-Model-Modernization-and-Stakeholder-Communication/09-communicating-trade-offs-to-technical-and-business-stakeholders.md)
 
 #### 1. Topic overview
 

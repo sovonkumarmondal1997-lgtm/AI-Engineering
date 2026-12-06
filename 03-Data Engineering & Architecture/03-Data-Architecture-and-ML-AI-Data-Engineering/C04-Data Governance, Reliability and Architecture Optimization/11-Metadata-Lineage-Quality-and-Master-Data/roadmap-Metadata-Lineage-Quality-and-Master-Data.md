@@ -244,7 +244,7 @@ empty, any specific subtopic named below is a **recommended** learning focus.
 
 ### 5.1 Topic 01 — Business, technical and operational metadata
 
-Source: [`01-business-technical-and-operational-metadata.md`](01-business-technical-and-operational-metadata.md)
+Source: [`01-business-technical-and-operational-metadata.md`](SC01-Metadata-Catalogs-Lineage-and-Interoperability/01-business-technical-and-operational-metadata.md)
 
 #### 5.1.1 Topic overview
 
@@ -405,7 +405,7 @@ P1, P4, P6.
 
 ### 5.2 Topic 02 — Data catalogues, discovery and classification
 
-Source: [`02-data-catalogs-discovery-and-classification.md`](02-data-catalogs-discovery-and-classification.md)
+Source: [`02-data-catalogs-discovery-and-classification.md`](SC01-Metadata-Catalogs-Lineage-and-Interoperability/02-data-catalogs-discovery-and-classification.md)
 
 #### 5.2.1 Topic overview
 
@@ -568,7 +568,7 @@ Seq 1; P2, P6.
 
 ### 5.3 Topic 03 — End-to-end lineage and impact analysis
 
-Source: [`03-end-to-end-lineage-and-impact-analysis.md`](03-end-to-end-lineage-and-impact-analysis.md)
+Source: [`03-end-to-end-lineage-and-impact-analysis.md`](SC01-Metadata-Catalogs-Lineage-and-Interoperability/03-end-to-end-lineage-and-impact-analysis.md)
 
 #### 5.3.1 Topic overview
 
@@ -737,7 +737,7 @@ Seq 1–2; P7 (`../06-Data-Integration-and-Interoperability/07-idempotency-dedup
 
 ### 5.4 Topic 04 — Data quality dimensions and critical data elements
 
-Source: [`04-data-quality-dimensions-and-critical-data-elements.md`](04-data-quality-dimensions-and-critical-data-elements.md)
+Source: [`04-data-quality-dimensions-and-critical-data-elements.md`](SC02-Data-Quality-Observability-and-Service-Levels/04-data-quality-dimensions-and-critical-data-elements.md)
 
 #### 5.4.1 Topic overview
 
@@ -907,7 +907,7 @@ Seq 1–3; P8.
 
 ### 5.5 Topic 05 — Data observability and quality service levels
 
-Source: [`05-data-observability-and-quality-service-levels.md`](05-data-observability-and-quality-service-levels.md)
+Source: [`05-data-observability-and-quality-service-levels.md`](SC02-Data-Quality-Observability-and-Service-Levels/05-data-observability-and-quality-service-levels.md)
 
 #### 5.5.1 Topic overview
 
@@ -1081,7 +1081,7 @@ Seq 3–4; P8, P9.
 
 ### 5.6 Topic 06 — Master data management and golden records
 
-Source: [`06-master-data-management-and-golden-records.md`](06-master-data-management-and-golden-records.md)
+Source: [`06-master-data-management-and-golden-records.md`](SC03-Master-Reference-Data-and-Entity-Resolution/06-master-data-management-and-golden-records.md)
 
 #### 5.6.1 Topic overview
 
@@ -1250,7 +1250,7 @@ Seq 1, 4; P1; Topic 7 Beginner level.
 
 ### 5.7 Topic 07 — Reference data, entity resolution and identifiers
 
-Source: [`07-reference-data-entity-resolution-and-identifiers.md`](07-reference-data-entity-resolution-and-identifiers.md)
+Source: [`07-reference-data-entity-resolution-and-identifiers.md`](SC03-Master-Reference-Data-and-Entity-Resolution/07-reference-data-entity-resolution-and-identifiers.md)
 
 #### 5.7.1 Topic overview
 
@@ -1444,7 +1444,7 @@ Seq 4, 6 (Beginner); P4 (keys).
 
 ### 5.8 Topic 08 — Metadata standards and interoperability
 
-Source: [`08-metadata-standards-and-interoperability.md`](08-metadata-standards-and-interoperability.md)
+Source: [`08-metadata-standards-and-interoperability.md`](SC01-Metadata-Catalogs-Lineage-and-Interoperability/08-metadata-standards-and-interoperability.md)
 
 #### 5.8.1 Topic overview
 

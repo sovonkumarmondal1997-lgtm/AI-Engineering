@@ -228,7 +228,7 @@ mid-sized bank (Section 7.2).
 
 ---
 
-### Module 1 — [Stakeholder discovery and business requirements](01-stakeholder-discovery-and-business-requirements.md)
+### Module 1 — [Stakeholder discovery and business requirements](SC01-Stakeholder-Discovery-Requirements-and-Constraints/01-stakeholder-discovery-and-business-requirements.md)
 
 #### 1.1 Learning objectives
 
@@ -372,7 +372,7 @@ choosing a side.
 
 ---
 
-### Module 2 — [Functional and non-functional requirements](02-functional-and-non-functional-requirements.md)
+### Module 2 — [Functional and non-functional requirements](SC01-Stakeholder-Discovery-Requirements-and-Constraints/02-functional-and-non-functional-requirements.md)
 
 #### 2.1 Learning objectives
 
@@ -514,7 +514,7 @@ the requirements that drive the design.
 
 ---
 
-### Module 3 — [Data volume, velocity, variety and growth estimation](03-data-volume-velocity-variety-and-growth-estimation.md)
+### Module 3 — [Data volume, velocity, variety and growth estimation](SC02-Workload-Estimation-Service-Targets-and-Acceptance-Evidence/03-data-volume-velocity-variety-and-growth-estimation.md)
 
 #### 3.1 Learning objectives
 
@@ -687,7 +687,7 @@ evidence-quality label for each input and architecture implications.
 
 ---
 
-### Module 4 — [Latency, throughput, freshness and availability targets](04-latency-throughput-freshness-and-availability-targets.md)
+### Module 4 — [Latency, throughput, freshness and availability targets](SC02-Workload-Estimation-Service-Targets-and-Acceptance-Evidence/04-latency-throughput-freshness-and-availability-targets.md)
 
 #### 4.1 Learning objectives
 
@@ -862,7 +862,7 @@ tested for achievability, with the trade-offs stated.
 
 ---
 
-### Module 5 — [Constraints, assumptions, dependencies and risks](05-constraints-assumptions-dependencies-and-risks.md)
+### Module 5 — [Constraints, assumptions, dependencies and risks](SC01-Stakeholder-Discovery-Requirements-and-Constraints/05-constraints-assumptions-dependencies-and-risks.md)
 
 #### 5.1 Learning objectives
 
@@ -1018,7 +1018,7 @@ decisions it affects, with validation dates and revisit triggers.
 
 ---
 
-### Module 6 — [Architecture trade-offs and decision criteria](06-architecture-trade-offs-and-decision-criteria.md)
+### Module 6 — [Architecture trade-offs and decision criteria](SC03-Trade-Off-Analysis-and-Architecture-Decision-Records/06-architecture-trade-offs-and-decision-criteria.md)
 
 #### 6.1 Learning objectives
 
@@ -1176,7 +1176,7 @@ which assumptions, what trade-offs are accepted and what would change it.
 
 ---
 
-### Module 7 — [Architecture decision records (ADRs)](07-architecture-decision-records-adrs.md)
+### Module 7 — [Architecture decision records (ADRs)](SC03-Trade-Off-Analysis-and-Architecture-Decision-Records/07-architecture-decision-records-adrs.md)
 
 #### 7.1 Learning objectives
 

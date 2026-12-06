@@ -256,7 +256,7 @@ named below is a **recommended** learning focus.
 
 ### 5.1 Topic 01 — Cloud data architecture principles
 
-Source: [`01-cloud-data-architecture-principles.md`](01-cloud-data-architecture-principles.md)
+Source: [`01-cloud-data-architecture-principles.md`](SC01-Cloud-Architecture-Principles-and-Provider-Reference-Patterns/01-cloud-data-architecture-principles.md)
 
 #### 5.1.1 Topic overview
 
@@ -405,7 +405,7 @@ P1–P4, P9 (Section 3). Terms from `../07-Enterprise-Data-Platform-and-Lakehous
 
 ### 5.2 Topic 02 — AWS data architecture reference patterns
 
-Source: [`02-aws-data-architecture-reference-patterns.md`](02-aws-data-architecture-reference-patterns.md)
+Source: [`02-aws-data-architecture-reference-patterns.md`](SC01-Cloud-Architecture-Principles-and-Provider-Reference-Patterns/02-aws-data-architecture-reference-patterns.md)
 
 > **Source status.** The topic file is empty. The services named below are
 > general-knowledge **starting points for investigation**; confirm each against
@@ -568,7 +568,7 @@ Seq 1–2; P7–P9; the Topic 5 Beginner level.
 
 ### 5.3 Topic 03 — Azure data architecture reference patterns
 
-Source: [`03-azure-data-architecture-reference-patterns.md`](03-azure-data-architecture-reference-patterns.md)
+Source: [`03-azure-data-architecture-reference-patterns.md`](SC01-Cloud-Architecture-Principles-and-Provider-Reference-Patterns/03-azure-data-architecture-reference-patterns.md)
 
 > **Source status.** The topic file is empty. Services below are general-knowledge
 > **starting points for investigation**; confirm against current Azure
@@ -718,7 +718,7 @@ Seq 3; Topic 5 Beginner level.
 
 ### 5.4 Topic 04 — GCP data architecture reference patterns
 
-Source: [`04-gcp-data-architecture-reference-patterns.md`](04-gcp-data-architecture-reference-patterns.md)
+Source: [`04-gcp-data-architecture-reference-patterns.md`](SC01-Cloud-Architecture-Principles-and-Provider-Reference-Patterns/04-gcp-data-architecture-reference-patterns.md)
 
 > **Source status.** The topic file is empty. Services below are general-knowledge
 > **starting points for investigation**; confirm against current Google Cloud
@@ -868,7 +868,7 @@ Seq 3–4; Topic 5 Beginner level.
 
 ### 5.5 Topic 05 — Networking, identity and private connectivity
 
-Source: [`05-networking-identity-and-private-connectivity.md`](05-networking-identity-and-private-connectivity.md)
+Source: [`05-networking-identity-and-private-connectivity.md`](SC02-Networking-Identity-and-Hybrid-Integration/05-networking-identity-and-private-connectivity.md)
 
 #### 5.5.1 Topic overview
 
@@ -1023,7 +1023,7 @@ Seq 1; basics of IP addressing (learned here); P9 (tenant boundaries:
 
 ### 5.6 Topic 06 — Hybrid connectivity and on-premises integration
 
-Source: [`06-hybrid-connectivity-and-on-premises-integration.md`](06-hybrid-connectivity-and-on-premises-integration.md)
+Source: [`06-hybrid-connectivity-and-on-premises-integration.md`](SC02-Networking-Identity-and-Hybrid-Integration/06-hybrid-connectivity-and-on-premises-integration.md)
 
 #### 5.6.1 Topic overview
 
@@ -1184,7 +1184,7 @@ Seq 6; P8 (CDC, batch, failure handling); Topic 5.
 
 ### 5.7 Topic 07 — Portability, lock-in and multi-cloud trade-offs
 
-Source: [`07-portability-lock-in-and-multi-cloud-trade-offs.md`](07-portability-lock-in-and-multi-cloud-trade-offs.md)
+Source: [`07-portability-lock-in-and-multi-cloud-trade-offs.md`](SC03-Portability-Infrastructure-as-Code-and-Environment-Strategy/07-portability-lock-in-and-multi-cloud-trade-offs.md)
 
 #### 5.7.1 Topic overview
 
@@ -1345,7 +1345,7 @@ Seq 3–7; P4 (trade-offs); `../05-Database-and-Storage-Architecture/03-object-s
 
 ### 5.8 Topic 08 — Infrastructure as code and environment strategy
 
-Source: [`08-infrastructure-as-code-and-environment-strategy.md`](08-infrastructure-as-code-and-environment-strategy.md)
+Source: [`08-infrastructure-as-code-and-environment-strategy.md`](SC03-Portability-Infrastructure-as-Code-and-Environment-Strategy/08-infrastructure-as-code-and-environment-strategy.md)
 
 #### 5.8.1 Topic overview
 

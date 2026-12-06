@@ -122,14 +122,14 @@ finding, and the checker runs every scenario with an explained outcome (roadmap 
 
 | Concept (lesson) | Where it is applied |
 | --- | --- |
-| Conceptual, logical and physical levels; transformation; traceability; deferred decisions ([Topic 1](../01-conceptual-logical-and-physical-models.md)) | D6 and D7; the conceptual-to-logical mapping CLM; the physical-term scan; deferred decisions DF |
-| Entities, relationships, cardinality, keys, constraints, supertypes and time-dependent relationships ([Topic 2](../02-entities-relationships-cardinality-and-constraints.md)) | D4 to D9; the rules register; the executable scenarios |
-| Normalisation, functional dependencies, lossless joins, dependency preservation ([Topic 3](../03-normalization-and-relational-modeling.md)) | Section 6.9: dependency tables, candidate keys and normal forms computed, decomposition proofs |
-| Dimensional modeling and grain ([Topic 4](../04-dimensional-modeling-facts-dimensions-and-grain.md)) | Grain statements for every entity; analytical needs NE-05 and NE-06 (structures deferred) |
-| Data Vault and historical modeling ([Topic 5](../05-data-vault-and-historical-modeling.md)) | Valid-interval history; the record-time gap (OQ-11); needs NE-01 to NE-04 and NE-08 (structures deferred) |
-| Event modeling and domain-driven design ([Topic 6](../06-event-modeling-and-domain-driven-design.md)) | Bounded contexts BCX; homonym register; event need NE-07 |
-| Schema evolution and backward compatibility ([Topic 7](../07-schema-evolution-and-backward-compatibility.md)) | Change classifications CH-01 to CH-07; interval and naming conventions designed for change |
-| Model review, naming standards and data dictionaries ([Topic 8](../08-model-review-naming-standards-and-data-dictionaries.md)) | D11 naming standard (checked by its own patterns); D12 dictionary; review RV and findings FND |
+| Conceptual, logical and physical levels; transformation; traceability; deferred decisions ([Topic 1](../SC01-Modeling-Levels-Entities-and-Relational-Design/01-conceptual-logical-and-physical-models.md)) | D6 and D7; the conceptual-to-logical mapping CLM; the physical-term scan; deferred decisions DF |
+| Entities, relationships, cardinality, keys, constraints, supertypes and time-dependent relationships ([Topic 2](../SC01-Modeling-Levels-Entities-and-Relational-Design/02-entities-relationships-cardinality-and-constraints.md)) | D4 to D9; the rules register; the executable scenarios |
+| Normalisation, functional dependencies, lossless joins, dependency preservation ([Topic 3](../SC01-Modeling-Levels-Entities-and-Relational-Design/03-normalization-and-relational-modeling.md)) | Section 6.9: dependency tables, candidate keys and normal forms computed, decomposition proofs |
+| Dimensional modeling and grain ([Topic 4](../SC02-Analytical-Historical-and-Event-Modeling/04-dimensional-modeling-facts-dimensions-and-grain.md)) | Grain statements for every entity; analytical needs NE-05 and NE-06 (structures deferred) |
+| Data Vault and historical modeling ([Topic 5](../SC02-Analytical-Historical-and-Event-Modeling/05-data-vault-and-historical-modeling.md)) | Valid-interval history; the record-time gap (OQ-11); needs NE-01 to NE-04 and NE-08 (structures deferred) |
+| Event modeling and domain-driven design ([Topic 6](../SC02-Analytical-Historical-and-Event-Modeling/06-event-modeling-and-domain-driven-design.md)) | Bounded contexts BCX; homonym register; event need NE-07 |
+| Schema evolution and backward compatibility ([Topic 7](../SC03-Schema-Evolution-and-Model-Governance/07-schema-evolution-and-backward-compatibility.md)) | Change classifications CH-01 to CH-07; interval and naming conventions designed for change |
+| Model review, naming standards and data dictionaries ([Topic 8](../SC03-Schema-Evolution-and-Model-Governance/08-model-review-naming-standards-and-data-dictionaries.md)) | D11 naming standard (checked by its own patterns); D12 dictionary; review RV and findings FND |
 
 **Roadmap project parts**
 

@@ -237,7 +237,7 @@ mid-sized bank (Section 7.2).
 
 ---
 
-### Module 1 — [Centralized, federated and domain-oriented architectures](01-centralized-federated-and-domain-oriented-architectures.md)
+### Module 1 — [Centralized, federated and domain-oriented architectures](SC01-Enterprise-Topology-and-Data-Platform-Patterns/01-centralized-federated-and-domain-oriented-architectures.md)
 
 #### 1.1 Learning objectives
 
@@ -382,7 +382,7 @@ organisational conditions required and the failure modes to watch.
 
 ---
 
-### Module 2 — [Data warehouse, data lake and lakehouse patterns](02-data-warehouse-data-lake-and-lakehouse-patterns.md)
+### Module 2 — [Data warehouse, data lake and lakehouse patterns](SC01-Enterprise-Topology-and-Data-Platform-Patterns/02-data-warehouse-data-lake-and-lakehouse-patterns.md)
 
 #### 2.1 Learning objectives
 
@@ -522,7 +522,7 @@ governance and complexity consequences stated.
 
 ---
 
-### Module 3 — [Lambda and Kappa architectures](03-lambda-and-kappa-architectures.md)
+### Module 3 — [Lambda and Kappa architectures](SC01-Enterprise-Topology-and-Data-Platform-Patterns/03-lambda-and-kappa-architectures.md)
 
 #### 3.1 Learning objectives
 
@@ -666,7 +666,7 @@ identifies correctness risks and states when a simpler design suffices.
 
 ---
 
-### Module 4 — [Data mesh principles and domain data products](04-data-mesh-principles-and-domain-data-products.md)
+### Module 4 — [Data mesh principles and domain data products](SC02-Domain-Oriented-Metadata-Driven-Event-Patterns-and-Selection/04-data-mesh-principles-and-domain-data-products.md)
 
 #### 4.1 Learning objectives
 
@@ -807,7 +807,7 @@ with explicit adoption risks.
 
 ---
 
-### Module 5 — [Data fabric and metadata-driven architecture](05-data-fabric-and-metadata-driven-architecture.md)
+### Module 5 — [Data fabric and metadata-driven architecture](SC02-Domain-Oriented-Metadata-Driven-Event-Patterns-and-Selection/05-data-fabric-and-metadata-driven-architecture.md)
 
 #### 5.1 Learning objectives
 
@@ -952,7 +952,7 @@ metadata-driven design.
 
 ---
 
-### Module 6 — [Event-driven and data-sharing patterns](06-event-driven-and-data-sharing-patterns.md)
+### Module 6 — [Event-driven and data-sharing patterns](SC02-Domain-Oriented-Metadata-Driven-Event-Patterns-and-Selection/06-event-driven-and-data-sharing-patterns.md)
 
 #### 6.1 Learning objectives
 
@@ -1106,7 +1106,7 @@ design at pattern level.
 
 ---
 
-### Module 7 — [Selecting and combining architecture patterns](07-selecting-and-combining-architecture-patterns.md)
+### Module 7 — [Selecting and combining architecture patterns](SC02-Domain-Oriented-Metadata-Driven-Event-Patterns-and-Selection/07-selecting-and-combining-architecture-patterns.md)
 
 #### 7.1 Learning objectives
 

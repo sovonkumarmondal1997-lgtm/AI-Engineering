@@ -128,12 +128,12 @@ each concept reappears and to find the source lesson.
 
 | Concept (lesson) | Where it is applied in the project |
 | --- | --- |
-| What data architecture is; scope; deliverables; distinguishing symptoms from root causes ([Lesson 01](../01-what-data-architecture-is-and-what-data-architects-do.md)) | Section 1 framing; Step 1 scope; Step 11 findings versus symptoms; the "five systems, different definitions of active customer" pattern behind F-01 and F-02 |
-| Role boundaries and decision rights ([Lesson 02](../02-data-architecture-vs-data-engineering-and-solution-architecture.md)) | Section 4.1 project RACI; keeping out-of-scope items (schema design, tooling) with data engineering and solution architecture |
-| Capabilities, domains, ownership ([Lesson 03](../03-business-capabilities-domains-and-data-ownership.md)) | Steps 3–6; D3 capability map and D4 ownership register; the ownership test; `UNKNOWN` as a legitimate status |
-| Principles and quality attributes ([Lesson 04](../04-architecture-principles-and-quality-attributes.md)) | Steps 9–10; D6 principle lens; D7 assessment; target-versus-evidence discipline; drivers, constraints and assumptions kept apart |
-| Lifecycle and governance ([Lesson 05](../05-data-architecture-lifecycle-and-governance.md)) | The project *is* lifecycle stage 1 (discover and assess current state); Step 9 documented versus practised; Step 13 validation; decision-record format for later hand-off |
-| Frameworks and reference models ([Lesson 06](../06-enterprise-data-architecture-frameworks-and-reference-models.md)) | Section 4.5 documentation approach: adopt a minimal subset of framework ideas, adapt, defer, ignore; no claim of framework compliance |
+| What data architecture is; scope; deliverables; distinguishing symptoms from root causes ([Lesson 01](../SC01-Architecture-Roles-Business-Domains-and-Ownership/01-what-data-architecture-is-and-what-data-architects-do.md)) | Section 1 framing; Step 1 scope; Step 11 findings versus symptoms; the "five systems, different definitions of active customer" pattern behind F-01 and F-02 |
+| Role boundaries and decision rights ([Lesson 02](../SC01-Architecture-Roles-Business-Domains-and-Ownership/02-data-architecture-vs-data-engineering-and-solution-architecture.md)) | Section 4.1 project RACI; keeping out-of-scope items (schema design, tooling) with data engineering and solution architecture |
+| Capabilities, domains, ownership ([Lesson 03](../SC01-Architecture-Roles-Business-Domains-and-Ownership/03-business-capabilities-domains-and-data-ownership.md)) | Steps 3–6; D3 capability map and D4 ownership register; the ownership test; `UNKNOWN` as a legitimate status |
+| Principles and quality attributes ([Lesson 04](../SC02-Architecture-Principles-Lifecycle-and-Reference-Models/04-architecture-principles-and-quality-attributes.md)) | Steps 9–10; D6 principle lens; D7 assessment; target-versus-evidence discipline; drivers, constraints and assumptions kept apart |
+| Lifecycle and governance ([Lesson 05](../SC02-Architecture-Principles-Lifecycle-and-Reference-Models/05-data-architecture-lifecycle-and-governance.md)) | The project *is* lifecycle stage 1 (discover and assess current state); Step 9 documented versus practised; Step 13 validation; decision-record format for later hand-off |
+| Frameworks and reference models ([Lesson 06](../SC02-Architecture-Principles-Lifecycle-and-Reference-Models/06-enterprise-data-architecture-frameworks-and-reference-models.md)) | Section 4.5 documentation approach: adopt a minimal subset of framework ideas, adapt, defer, ignore; no claim of framework compliance |
 
 **Mapping to the roadmap's project parts**
 

@@ -293,7 +293,7 @@ mid-sized bank (Section 7.2).
 
 ---
 
-### Module 1 — [OLTP, OLAP and operational-analytical separation](01-oltp-olap-and-operational-analytical-separation.md)
+### Module 1 — [OLTP, OLAP and operational-analytical separation](SC01-Workload-Separation-and-Database-Selection/01-oltp-olap-and-operational-analytical-separation.md)
 
 #### 1.1 Learning objectives
 
@@ -469,7 +469,7 @@ evidence, with a quantified data-movement estimate and revisit trigger.
 
 ---
 
-### Module 2 — [Relational, NoSQL and specialized database selection](02-relational-nosql-and-specialized-database-selection.md)
+### Module 2 — [Relational, NoSQL and specialized database selection](SC01-Workload-Separation-and-Database-Selection/02-relational-nosql-and-specialized-database-selection.md)
 
 #### 2.1 Learning objectives
 
@@ -656,7 +656,7 @@ polyglot-justification rule.
 
 ---
 
-### Module 3 — [Object storage and file format selection](03-object-storage-and-file-format-selection.md)
+### Module 3 — [Object storage and file format selection](SC02-Storage-Formats-Table-Design-and-Physical-Layout/03-object-storage-and-file-format-selection.md)
 
 #### 3.1 Learning objectives
 
@@ -849,7 +849,7 @@ file-count, size and scan implications.
 
 ---
 
-### Module 4 — [Warehouse, lakehouse and table format design](04-warehouse-lakehouse-and-table-format-design.md)
+### Module 4 — [Warehouse, lakehouse and table format design](SC02-Storage-Formats-Table-Design-and-Physical-Layout/04-warehouse-lakehouse-and-table-format-design.md)
 
 #### 4.1 Learning objectives
 
@@ -1022,7 +1022,7 @@ and platform and quantifies maintenance and retention costs.
 
 ---
 
-### Module 5 — [Partitioning, indexing, clustering and data layout](05-partitioning-indexing-clustering-and-data-layout.md)
+### Module 5 — [Partitioning, indexing, clustering and data layout](SC02-Storage-Formats-Table-Design-and-Physical-Layout/05-partitioning-indexing-clustering-and-data-layout.md)
 
 #### 5.1 Learning objectives
 
@@ -1192,7 +1192,7 @@ analysis and a measurable validation plan.
 
 ---
 
-### Module 6 — [Replication, consistency and transaction boundaries](06-replication-consistency-and-transaction-boundaries.md)
+### Module 6 — [Replication, consistency and transaction boundaries](SC03-Consistency-Replication-and-Storage-Lifecycle/06-replication-consistency-and-transaction-boundaries.md)
 
 #### 6.1 Learning objectives
 
@@ -1378,7 +1378,7 @@ failure analysis and the guarantee relied on at each step.
 
 ---
 
-### Module 7 — [Retention, archival and data lifecycle storage tiers](07-retention-archival-and-data-lifecycle-storage-tiers.md)
+### Module 7 — [Retention, archival and data lifecycle storage tiers](SC03-Consistency-Replication-and-Storage-Lifecycle/07-retention-archival-and-data-lifecycle-storage-tiers.md)
 
 #### 7.1 Learning objectives
 

@@ -271,7 +271,7 @@ empty, any specific subtopic named below is a **recommended** learning focus.
 
 ### 5.1 Topic 01 — Governance operating model and accountability
 
-Source: [`01-governance-operating-model-and-accountability.md`](01-governance-operating-model-and-accountability.md)
+Source: [`01-governance-operating-model-and-accountability.md`](SC01-Governance-Accountability-Classification-and-Policy-Enforcement/01-governance-operating-model-and-accountability.md)
 
 #### 5.1.1 Topic overview
 
@@ -418,7 +418,7 @@ P1–P3 (Section 3); `../07-Enterprise-Data-Platform-and-Lakehouse-Architecture/
 
 ### 5.2 Topic 02 — Data classification, sensitivity and criticality
 
-Source: [`02-data-classification-sensitivity-and-criticality.md`](02-data-classification-sensitivity-and-criticality.md)
+Source: [`02-data-classification-sensitivity-and-criticality.md`](SC01-Governance-Accountability-Classification-and-Policy-Enforcement/02-data-classification-sensitivity-and-criticality.md)
 
 #### 5.2.1 Topic overview
 
@@ -574,7 +574,7 @@ Seq 1; P4 (data dictionary), P7 (metadata).
 
 ### 5.3 Topic 03 — Identity, access control and least privilege
 
-Source: [`03-identity-access-control-and-least-privilege.md`](03-identity-access-control-and-least-privilege.md)
+Source: [`03-identity-access-control-and-least-privilege.md`](SC02-Identity-Encryption-and-Sensitive-Data-Protection/03-identity-access-control-and-least-privilege.md)
 
 #### 5.3.1 Topic overview
 
@@ -736,7 +736,7 @@ Seq 1–2; P8 (`../08-Cloud-Hybrid-and-Multi-Cloud-Data-Architecture/05-networki
 
 ### 5.4 Topic 04 — Encryption, key management and secrets
 
-Source: [`04-encryption-key-management-and-secrets.md`](04-encryption-key-management-and-secrets.md)
+Source: [`04-encryption-key-management-and-secrets.md`](SC02-Identity-Encryption-and-Sensitive-Data-Protection/04-encryption-key-management-and-secrets.md)
 
 #### 5.4.1 Topic overview
 
@@ -904,7 +904,7 @@ Seq 2–3; P8.
 
 ### 5.5 Topic 05 — PII, masking, tokenization and de-identification
 
-Source: [`05-pii-masking-tokenization-and-de-identification.md`](05-pii-masking-tokenization-and-de-identification.md)
+Source: [`05-pii-masking-tokenization-and-de-identification.md`](SC02-Identity-Encryption-and-Sensitive-Data-Protection/05-pii-masking-tokenization-and-de-identification.md)
 
 #### 5.5.1 Topic overview
 
@@ -1083,7 +1083,7 @@ Seq 2–4.
 
 ### 5.6 Topic 06 — Consent, purpose limitation and data residency
 
-Source: [`06-consent-purpose-limitation-and-data-residency.md`](06-consent-purpose-limitation-and-data-residency.md)
+Source: [`06-consent-purpose-limitation-and-data-residency.md`](SC03-Privacy-Purpose-Retention-and-Deletion-Propagation/06-consent-purpose-limitation-and-data-residency.md)
 
 > **Legal caution.** Consent, lawful bases, purposes and cross-border rules
 > differ by jurisdiction and sector. The material below teaches how to design
@@ -1251,7 +1251,7 @@ Seq 1–5; P6 (lineage and contracts), P8 (regions and residency).
 
 ### 5.7 Topic 07 — Retention, deletion, legal holds and auditability
 
-Source: [`07-retention-deletion-legal-holds-and-auditability.md`](07-retention-deletion-legal-holds-and-auditability.md)
+Source: [`07-retention-deletion-legal-holds-and-auditability.md`](SC03-Privacy-Purpose-Retention-and-Deletion-Propagation/07-retention-deletion-legal-holds-and-auditability.md)
 
 > **Legal caution.** Retention periods and deletion duties come from specific
 > laws, regulations and contracts. Periods in this roadmap are illustrative.
@@ -1423,7 +1423,7 @@ Seq 2, 4–6; P5.
 
 ### 5.8 Topic 08 — Regulatory controls and evidence design
 
-Source: [`08-regulatory-controls-and-evidence-design.md`](08-regulatory-controls-and-evidence-design.md)
+Source: [`08-regulatory-controls-and-evidence-design.md`](SC04-Regulatory-Control-Evidence-and-Legal-Review/08-regulatory-controls-and-evidence-design.md)
 
 > **Legal caution.** Which obligations apply, and what satisfies them, depends on
 > jurisdiction, sector and organisation, and requires qualified interpretation.
@@ -1594,7 +1594,7 @@ Seq 1–7; P3 (constraints and risks).
 
 ### 5.9 Topic 09 — Governance by design and policy enforcement
 
-Source: [`09-governance-by-design-and-policy-enforcement.md`](09-governance-by-design-and-policy-enforcement.md)
+Source: [`09-governance-by-design-and-policy-enforcement.md`](SC01-Governance-Accountability-Classification-and-Policy-Enforcement/09-governance-by-design-and-policy-enforcement.md)
 
 #### 5.9.1 Topic overview
 

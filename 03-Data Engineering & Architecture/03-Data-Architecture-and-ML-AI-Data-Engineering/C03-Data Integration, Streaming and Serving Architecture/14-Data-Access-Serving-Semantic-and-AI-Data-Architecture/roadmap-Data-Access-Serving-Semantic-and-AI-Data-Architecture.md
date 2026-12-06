@@ -276,7 +276,7 @@ specific subtopics named below are **recommended** learning focuses.
 
 ### E.1 Topic 01 — Analytical serving patterns and consumer needs
 
-Source: [`01-analytical-serving-patterns-and-consumer-needs.md`](01-analytical-serving-patterns-and-consumer-needs.md)
+Source: [`01-analytical-serving-patterns-and-consumer-needs.md`](SC01-Analytical-Operational-and-Contract-Based-Data-Serving/01-analytical-serving-patterns-and-consumer-needs.md)
 
 #### 1. Topic overview
 
@@ -427,7 +427,7 @@ P1–P3. Review `../05-Database-and-Storage-Architecture/01-oltp-olap-and-operat
 
 ### E.2 Topic 02 — Warehouses, marts and semantic layers
 
-Source: [`02-warehouse-marts-and-semantic-layers.md`](02-warehouse-marts-and-semantic-layers.md)
+Source: [`02-warehouse-marts-and-semantic-layers.md`](SC01-Analytical-Operational-and-Contract-Based-Data-Serving/02-warehouse-marts-and-semantic-layers.md)
 
 #### 1. Topic overview
 
@@ -578,7 +578,7 @@ Seq 1; P2 (grain, facts, dimensions), P3, P9 (glossary).
 
 ### E.3 Topic 03 — Operational data serving and low-latency access
 
-Source: [`03-operational-data-serving-and-low-latency-access.md`](03-operational-data-serving-and-low-latency-access.md)
+Source: [`03-operational-data-serving-and-low-latency-access.md`](SC01-Analytical-Operational-and-Contract-Based-Data-Serving/03-operational-data-serving-and-low-latency-access.md)
 
 #### 1. Topic overview
 
@@ -735,7 +735,7 @@ Seq 1; P4, P5, P6.
 
 ### E.4 Topic 04 — Feature platforms and training-serving consistency
 
-Source: [`04-feature-platforms-and-training-serving-consistency.md`](04-feature-platforms-and-training-serving-consistency.md)
+Source: [`04-feature-platforms-and-training-serving-consistency.md`](SC02-ML-RAG-Vector-and-Agent-Data-Serving-Boundaries/04-feature-platforms-and-training-serving-consistency.md)
 
 #### 1. Topic overview
 
@@ -901,7 +901,7 @@ Seq 3; P9 (lineage), P10; P12 learned here.
 
 ### E.5 Topic 05 — Document data, embedding and vector pipelines
 
-Source: [`05-document-data-embedding-and-vector-pipelines.md`](05-document-data-embedding-and-vector-pipelines.md)
+Source: [`05-document-data-embedding-and-vector-pipelines.md`](SC02-ML-RAG-Vector-and-Agent-Data-Serving-Boundaries/05-document-data-embedding-and-vector-pipelines.md)
 
 > **Scope note.** No embedding model, chunking method or vector store is assumed.
 > Follow whatever the topic file specifies; this roadmap teaches the pipeline
@@ -1077,7 +1077,7 @@ Seq 1; P9 (metadata, lineage), P10; P12 learned here.
 
 ### E.6 Topic 06 — RAG knowledge data and permission-aware retrieval
 
-Source: [`06-rag-knowledge-data-and-permission-aware-retrieval.md`](06-rag-knowledge-data-and-permission-aware-retrieval.md)
+Source: [`06-rag-knowledge-data-and-permission-aware-retrieval.md`](SC02-ML-RAG-Vector-and-Agent-Data-Serving-Boundaries/06-rag-knowledge-data-and-permission-aware-retrieval.md)
 
 > **Scope note.** No particular AI platform or model is assumed. Permissions are
 > treated as a core requirement, not an afterthought.
@@ -1256,7 +1256,7 @@ Seq 5; P8 (access control, masking, purpose, deletion).
 
 ### E.7 Topic 07 — Data products, APIs and consumer contracts
 
-Source: [`07-data-products-apis-and-consumer-contracts.md`](07-data-products-apis-and-consumer-contracts.md)
+Source: [`07-data-products-apis-and-consumer-contracts.md`](SC01-Analytical-Operational-and-Contract-Based-Data-Serving/07-data-products-apis-and-consumer-contracts.md)
 
 #### 1. Topic overview
 
@@ -1425,7 +1425,7 @@ Seq 2, 4, 6; P7 (data products, contracts).
 
 ### E.8 Topic 08 — Access patterns, cache strategy and freshness
 
-Source: [`08-access-patterns-cache-strategy-and-freshness.md`](08-access-patterns-cache-strategy-and-freshness.md)
+Source: [`08-access-patterns-cache-strategy-and-freshness.md`](SC01-Analytical-Operational-and-Contract-Based-Data-Serving/08-access-patterns-cache-strategy-and-freshness.md)
 
 #### 1. Topic overview
 

@@ -267,7 +267,7 @@ methods), not source-derived claims.
 
 ### E.1 Topic 01 — Capacity planning and growth forecasting
 
-Source: [`01-capacity-planning-and-growth-forecasting.md`](01-capacity-planning-and-growth-forecasting.md)
+Source: [`01-capacity-planning-and-growth-forecasting.md`](SC01-Capacity-Planning-Queueing-and-Workload-Estimation/01-capacity-planning-and-growth-forecasting.md)
 
 #### 1. Topic overview
 
@@ -427,7 +427,7 @@ P1, P2, P10. Review `../02-Requirements-Constraints-and-Architecture-Decisions/0
 
 ### E.2 Topic 02 — Throughput, latency, concurrency and queueing
 
-Source: [`02-throughput-latency-concurrency-and-queueing.md`](02-throughput-latency-concurrency-and-queueing.md)
+Source: [`02-throughput-latency-concurrency-and-queueing.md`](SC01-Capacity-Planning-Queueing-and-Workload-Estimation/02-throughput-latency-concurrency-and-queueing.md)
 
 #### 1. Topic overview
 
@@ -587,7 +587,7 @@ Seq 1; P2 (percentiles), P7 (backlog).
 
 ### E.3 Topic 03 — Query performance and data locality
 
-Source: [`03-query-performance-and-data-locality.md`](03-query-performance-and-data-locality.md)
+Source: [`03-query-performance-and-data-locality.md`](SC02-Data-Locality-Scaling-Partitioning-and-Caching/03-query-performance-and-data-locality.md)
 
 #### 1. Topic overview
 
@@ -737,7 +737,7 @@ Seq 2; P4 (layout, formats, pruning), P5.
 
 ### E.4 Topic 04 — Scaling, partitioning, sharding and hotspots
 
-Source: [`04-scaling-partitioning-sharding-and-hotspots.md`](04-scaling-partitioning-sharding-and-hotspots.md)
+Source: [`04-scaling-partitioning-sharding-and-hotspots.md`](SC02-Data-Locality-Scaling-Partitioning-and-Caching/04-scaling-partitioning-sharding-and-hotspots.md)
 
 #### 1. Topic overview
 
@@ -891,7 +891,7 @@ Seq 2–3; P4, P7.
 
 ### E.5 Topic 05 — Caching, materialization and serving trade-offs
 
-Source: [`05-caching-materialization-and-serving-trade-offs.md`](05-caching-materialization-and-serving-trade-offs.md)
+Source: [`05-caching-materialization-and-serving-trade-offs.md`](SC02-Data-Locality-Scaling-Partitioning-and-Caching/05-caching-materialization-and-serving-trade-offs.md)
 
 #### 1. Topic overview
 
@@ -1054,7 +1054,7 @@ Seq 3–4; P9.
 
 ### E.6 Topic 06 — Cost modeling, unit economics and FinOps
 
-Source: [`06-cost-modeling-unit-economics-and-finops.md`](06-cost-modeling-unit-economics-and-finops.md)
+Source: [`06-cost-modeling-unit-economics-and-finops.md`](SC03-Cost-Modeling-Performance-Testing-and-Evidence-Based-Optimization/06-cost-modeling-unit-economics-and-finops.md)
 
 > **Pricing caution.** This topic uses **placeholder prices only**. Real prices vary
 > by provider, region, service, contract and time. Never present a placeholder as a
@@ -1229,7 +1229,7 @@ Seq 1, 4, 5; P6.
 
 ### E.7 Topic 07 — Performance testing and capacity validation
 
-Source: [`07-performance-testing-and-capacity-validation.md`](07-performance-testing-and-capacity-validation.md)
+Source: [`07-performance-testing-and-capacity-validation.md`](SC03-Cost-Modeling-Performance-Testing-and-Evidence-Based-Optimization/07-performance-testing-and-capacity-validation.md)
 
 #### 1. Topic overview
 
@@ -1393,7 +1393,7 @@ Seq 1–2, 6.
 
 ### E.8 Topic 08 — Architecture optimization with measured evidence
 
-Source: [`08-architecture-optimization-with-measured-evidence.md`](08-architecture-optimization-with-measured-evidence.md)
+Source: [`08-architecture-optimization-with-measured-evidence.md`](SC03-Cost-Modeling-Performance-Testing-and-Evidence-Based-Optimization/08-architecture-optimization-with-measured-evidence.md)
 
 #### 1. Topic overview
 

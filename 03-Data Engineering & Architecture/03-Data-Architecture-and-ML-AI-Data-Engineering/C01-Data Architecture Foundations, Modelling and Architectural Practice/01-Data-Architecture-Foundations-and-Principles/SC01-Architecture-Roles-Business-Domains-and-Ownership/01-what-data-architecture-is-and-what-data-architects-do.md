@@ -7,7 +7,7 @@
 
 ## How this lesson fits the roadmap
 
-The Stage 2D project tree places this file in `Stage 2D — Data Architecture/01-Data-Architecture-Foundations-and-Principles/`. It is followed by lessons on data architecture versus neighbouring disciplines, business capabilities/domains/ownership, principles/quality attributes, lifecycle/governance, and frameworks/reference models. The module also contains [`practice-questions.md`](practice-questions.md) and the project [`Projects/01-current-state-data-architecture-inventory.md`](Projects/01-current-state-data-architecture-inventory.md).
+The Stage 2D project tree places this file in `Stage 2D — Data Architecture/01-Data-Architecture-Foundations-and-Principles/`. It is followed by lessons on data architecture versus neighbouring disciplines, business capabilities/domains/ownership, principles/quality attributes, lifecycle/governance, and frameworks/reference models. The module also contains [`practice-questions.md`](../practice-questions.md) and the project [`Projects/01-current-state-data-architecture-inventory.md`](../Projects/01-current-state-data-architecture-inventory.md).
 
 The roadmap assumes Stage 2–2C data engineering experience: you have built or read a batch pipeline, a warehouse/lakehouse table design, and a streaming flow end to end; can work with SQL and basic relational/analytical stores; can read or draw simple data-flow diagrams; and can write a structured one-page note. If these are unfamiliar, revisit those prerequisites before treating the examples as operational designs. No enterprise-architecture certification or modeling-tool experience is required.
 

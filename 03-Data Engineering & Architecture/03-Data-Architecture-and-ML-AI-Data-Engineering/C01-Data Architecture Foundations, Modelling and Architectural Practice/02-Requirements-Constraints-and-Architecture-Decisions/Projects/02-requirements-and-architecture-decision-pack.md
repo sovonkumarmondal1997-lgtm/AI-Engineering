@@ -130,13 +130,13 @@ and (4) agree that the evidence supports the conclusions (roadmap Section 7.7).
 
 | Concept (lesson) | Where it is applied |
 | --- | --- |
-| Stakeholder discovery, request → need, conflicts, hidden stakeholders ([Topic 1](../01-stakeholder-discovery-and-business-requirements.md)) | Steps 1–3; D1–D3; interview records INT; conflict log CF |
-| Functional versus non-functional requirements, acceptance criteria, architecturally significant requirements ([Topic 2](../02-functional-and-non-functional-requirements.md)) | Steps 4–5; D4; the REQ register |
-| Volume, velocity, variety, growth, peak and sensitivity ([Topic 3](../03-data-volume-velocity-variety-and-growth-estimation.md)) | Step 6; D6; INP / EST worksheet and tornado |
-| Latency, throughput, freshness, availability, timing budgets ([Topic 4](../04-latency-throughput-freshness-and-availability-targets.md)) | Step 7; D7; TGT specification; TB timing budgets; availability composition |
-| Constraints, assumptions, dependencies, risks, unknowns ([Topic 5](../05-constraints-assumptions-dependencies-and-risks.md)) | Step 8; D8; CON / ASM / DEP / RSK / UNK registers |
-| Trade-offs, gates, weighted criteria, sensitivity, reversibility ([Topic 6](../06-architecture-trade-offs-and-decision-criteria.md)) | Steps 9–13; D9–D11 |
-| Architecture decision records ([Topic 7](../07-architecture-decision-records-adrs.md)) | Steps 14–15; D12; D5 traceability |
+| Stakeholder discovery, request → need, conflicts, hidden stakeholders ([Topic 1](../SC01-Stakeholder-Discovery-Requirements-and-Constraints/01-stakeholder-discovery-and-business-requirements.md)) | Steps 1–3; D1–D3; interview records INT; conflict log CF |
+| Functional versus non-functional requirements, acceptance criteria, architecturally significant requirements ([Topic 2](../SC01-Stakeholder-Discovery-Requirements-and-Constraints/02-functional-and-non-functional-requirements.md)) | Steps 4–5; D4; the REQ register |
+| Volume, velocity, variety, growth, peak and sensitivity ([Topic 3](../SC02-Workload-Estimation-Service-Targets-and-Acceptance-Evidence/03-data-volume-velocity-variety-and-growth-estimation.md)) | Step 6; D6; INP / EST worksheet and tornado |
+| Latency, throughput, freshness, availability, timing budgets ([Topic 4](../SC02-Workload-Estimation-Service-Targets-and-Acceptance-Evidence/04-latency-throughput-freshness-and-availability-targets.md)) | Step 7; D7; TGT specification; TB timing budgets; availability composition |
+| Constraints, assumptions, dependencies, risks, unknowns ([Topic 5](../SC01-Stakeholder-Discovery-Requirements-and-Constraints/05-constraints-assumptions-dependencies-and-risks.md)) | Step 8; D8; CON / ASM / DEP / RSK / UNK registers |
+| Trade-offs, gates, weighted criteria, sensitivity, reversibility ([Topic 6](../SC03-Trade-Off-Analysis-and-Architecture-Decision-Records/06-architecture-trade-offs-and-decision-criteria.md)) | Steps 9–13; D9–D11 |
+| Architecture decision records ([Topic 7](../SC03-Trade-Off-Analysis-and-Architecture-Decision-Records/07-architecture-decision-records-adrs.md)) | Steps 14–15; D12; D5 traceability |
 
 **Roadmap project parts**
 

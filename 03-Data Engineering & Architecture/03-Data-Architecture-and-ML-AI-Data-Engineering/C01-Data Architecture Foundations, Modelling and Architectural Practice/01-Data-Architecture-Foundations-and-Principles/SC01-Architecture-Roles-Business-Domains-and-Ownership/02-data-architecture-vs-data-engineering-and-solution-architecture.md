@@ -29,7 +29,7 @@ You should be able to produce and explain:
 2. A classification of twenty representative tasks, including tasks that require collaboration.
 3. A RACI-style table covering six realistic decisions with no unassigned decision.
 4. A one-page working agreement that a delivery team could actually follow.
-5. Answers to the Topic 02 section of [`practice-questions.md`](practice-questions.md).
+5. Answers to the Topic 02 section of [`practice-questions.md`](../practice-questions.md).
 
 ---
 
@@ -695,7 +695,7 @@ Include the purpose, decision boundaries, shared artefacts, review triggers, esc
 
 ### Deliverable 5 — Topic 02 practice questions
 
-Answer the Topic 02 section of [`practice-questions.md`](practice-questions.md). Correct each wrong answer and attempt it again. If the file is not yet populated, record that the questions are unavailable rather than claiming to have completed them.
+Answer the Topic 02 section of [`practice-questions.md`](../practice-questions.md). Correct each wrong answer and attempt it again. If the file is not yet populated, record that the questions are unavailable rather than claiming to have completed them.
 
 ### Suggested review questions for your artefacts
 

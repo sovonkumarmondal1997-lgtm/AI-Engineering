@@ -246,7 +246,7 @@ use the **illustrative** domain of *Northbridge Bank* (Section 7.2).
 
 ---
 
-### Module 1 — [Conceptual, logical and physical models](01-conceptual-logical-and-physical-models.md)
+### Module 1 — [Conceptual, logical and physical models](SC01-Modeling-Levels-Entities-and-Relational-Design/01-conceptual-logical-and-physical-models.md)
 
 #### 1.1 Learning objectives
 
@@ -387,7 +387,7 @@ level, and how it would be realised or adapted physically.
 
 ---
 
-### Module 2 — [Entities, relationships, cardinality and constraints](02-entities-relationships-cardinality-and-constraints.md)
+### Module 2 — [Entities, relationships, cardinality and constraints](SC01-Modeling-Levels-Entities-and-Relational-Design/02-entities-relationships-cardinality-and-constraints.md)
 
 #### 2.1 Learning objectives
 
@@ -543,7 +543,7 @@ defend identifier choices.
 
 ---
 
-### Module 3 — [Normalization and relational modeling](03-normalization-and-relational-modeling.md)
+### Module 3 — [Normalization and relational modeling](SC01-Modeling-Levels-Entities-and-Relational-Design/03-normalization-and-relational-modeling.md)
 
 #### 3.1 Learning objectives
 
@@ -699,7 +699,7 @@ integrity, workload and maintenance reasoning.
 
 ---
 
-### Module 4 — [Dimensional modeling: facts, dimensions and grain](04-dimensional-modeling-facts-dimensions-and-grain.md)
+### Module 4 — [Dimensional modeling: facts, dimensions and grain](SC02-Analytical-Historical-and-Event-Modeling/04-dimensional-modeling-facts-dimensions-and-grain.md)
 
 #### 4.1 Learning objectives
 
@@ -859,7 +859,7 @@ numerical consequences.
 
 ---
 
-### Module 5 — [Data Vault and historical modeling](05-data-vault-and-historical-modeling.md)
+### Module 5 — [Data Vault and historical modeling](SC02-Analytical-Historical-and-Event-Modeling/05-data-vault-and-historical-modeling.md)
 
 #### 5.1 Learning objectives
 
@@ -1013,7 +1013,7 @@ with evidence, and explain downstream consumption.
 
 ---
 
-### Module 6 — [Event modeling and domain-driven design](06-event-modeling-and-domain-driven-design.md)
+### Module 6 — [Event modeling and domain-driven design](SC02-Analytical-Historical-and-Event-Modeling/06-event-modeling-and-domain-driven-design.md)
 
 #### 6.1 Learning objectives
 
@@ -1162,7 +1162,7 @@ cross-context events, and an explanation of consistency implications.
 
 ---
 
-### Module 7 — [Schema evolution and backward compatibility](07-schema-evolution-and-backward-compatibility.md)
+### Module 7 — [Schema evolution and backward compatibility](SC03-Schema-Evolution-and-Model-Governance/07-schema-evolution-and-backward-compatibility.md)
 
 #### 7.1 Learning objectives
 
@@ -1322,7 +1322,7 @@ safety and cost.
 
 ---
 
-### Module 8 — [Model review, naming standards and data dictionaries](08-model-review-naming-standards-and-data-dictionaries.md)
+### Module 8 — [Model review, naming standards and data dictionaries](SC03-Schema-Evolution-and-Model-Governance/08-model-review-naming-standards-and-data-dictionaries.md)
 
 #### 8.1 Learning objectives
 
