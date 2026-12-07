@@ -1,414 +1,374 @@
-# Linux Filesystem and System Administration — Project Acceptance Criteria
+# Project Acceptance Criteria — Linux Performance Monitoring and Troubleshooting
 
 **Discipline:** `01-Computer Fundamentals/`  
 **Stage:** `02-Linux_Fundamentals/`  
-**Module:** `02-Linux-Filesystem-and-System-Administration/`  
-**Location:** `Projects/project-acceptance-criteria.md`  
-**Scheduled file:** 64/70  
-**Version:** 1.0 — reviewed assessment candidate; unconditional freeze withheld  
-**Audience:** learner, mentor, independent reviewer  
-**Status:** assessment specification, not a completed assessment or certification.
+**Module:** `05-Linux-Performance-Monitoring-and-Troubleshooting/`  
+**Directory:** `Projects/`  
+**Scheduled file:** 60/66  
+**Status:** Assessment-framework candidate; prerequisite and freeze gates remain in force. No learner result is assigned.
 
-## 1. Purpose and governing contract
+## 1. Purpose and scope
 
-This document defines how to decide whether the three practical projects are correct, safe, reproducible and independently understood. A project is not accepted because a command returns zero, a service starts, an archive exists, or an AI assistant reports success. Acceptance requires evidence that the intended system state and negative invariants actually hold, and that the learner can explain and recover the implementation.
+Use this document before implementation, during self-review, and during independent assessment of the three projects. Acceptance means that a learner has demonstrated the required engineering outcomes with safe, reproducible and interpretable evidence. A successful command, completed script, green dashboard, restarted service or lower latency alone is not acceptance.
 
-Use this document before implementation to design tests, during implementation to record actual outcomes, and after implementation to perform independent review. The detailed project specifications remain authoritative for their own implementation requirements. This shared document translates them into assessable checks; it does not replace their section 12 gates or authorize additional privileged actions. If a discrepancy is found, stop the affected assessment, record it and obtain clarification before changing an approved requirement. Do not silently weaken or strengthen a project contract.
+This framework evaluates whether you can collect reliable Linux measurements, establish baselines, investigate bottlenecks, distinguish hypotheses from findings, safely recover an owned mock service, and communicate what remains uncertain. It does not certify actual model training, distributed inference optimization, enterprise SRE authority, production security, or hardware competence that has not been demonstrated.
 
-### 1.1 Project inventory and navigation
-
-| ID | Original file | Principal outcome |
+| Original project | Primary assessment objective | Required project-specific checks |
 |---|---|---|
-| P01 | [01-secure-shared-data-and-model-workspace.md](01-secure-shared-data-and-model-workspace.md) | Verified identity, role-based access, shared permissions, inheritance, revocation and bounded recovery |
-| P02 | [02-local-service-operations-and-log-retention-runbook.md](02-local-service-operations-and-log-retention-runbook.md) | Bounded non-root service, functional health, timer, journal, private log-retention design and operational recovery |
-| P03 | [03-verified-dataset-backup-and-disaster-recovery-drill.md](03-verified-dataset-backup-and-disaster-recovery-drill.md) | Two retained backup generations, independent content/metadata verification, both restore paths and last-good fallback |
+| [01-linux-system-health-and-resource-monitoring-toolkit.md](01-linux-system-health-and-resource-monitoring-toolkit.md) | Produce a reliable scoped monitoring toolkit and independently verify its data and publication contract | §6; original A01–A13 and T01–T10 |
+| [02-ml-training-job-resource-bottleneck-investigation.md](02-ml-training-job-resource-bottleneck-investigation.md) | Investigate a fixed-work training proxy through controlled comparison, correctness and alternative hypotheses | §7; original R1–R7 and A1–A10 |
+| [03-ai-inference-host-incident-response-and-performance-report.md](03-ai-inference-host-incident-response-and-performance-report.md) | Investigate a controlled inference-host incident and independently verify restoration | §8; original R1–R7, negative tests and mastery gate |
 
-Read [Projects README](README.md) for environment admission, sequence, budget and dossier guidance. The [module README](../README.md) and [mastery assessment](../mastery-assessment.md) are scheduled downstream documents; these links describe their intended locations, not a claim that they already exist. Do not add this document's suggested evidence files to the fixed curriculum tree.
+Read [Projects/README.md](README.md) for dependencies, tools, environment admission, laboratory mapping and artifact reuse. Complete the required lessons and labs and undertake Projects 01, 02 and 03 in order. The project specifications control their exact input/output contracts, timings, test cases and limits. This document consolidates them; it does not silently replace them. If a conflict is found, record it and request a reviewed resolution before accepting the affected check. The identifiers, status aggregation and worksheets below are proposed assessment mechanisms implementing the roadmap, not previously established numerical targets.
 
-### 1.2 What is and is not being assessed
+## 2. Status, decision policy and non-negotiable gates
 
-Assess foundational administration in an authorized synthetic environment, not enterprise certification, hostile multi-tenant isolation, high availability, physical disaster recovery, advanced observability or production release authorization. P01 and P02 require the specified admitted disposable guest capabilities; P03 uses an admitted non-root Linux-native fixture. The projects may be studied sequentially but have independent runtime fixtures. Reused lab evidence can support prerequisites; it cannot substitute for a required new project test or earn repeated points as independent mastery.
+### 2.1 Criterion-level outcomes
 
-There are three separate decisions: (1) curriculum file review/freeze, (2) learner project acceptance, and (3) module-wide mastery. A generated or author-tested file supplies no learner score. A project accepted in its local scope is not necessarily a production-ready implementation. The parent's outstanding freeze requirements remain in force.
-
-## 2. Prerequisite and safety admission
-
-Review the following upstream topics, then ask the learner to demonstrate the stated bridge skill. Retrieve actual evidence or remediate before starting the affected test.
-
-| Project | Primary technical prerequisites | Lab evidence to retrieve | Bridge skill |
-|---|---|---|---|
-| P01 | SC01–03, SC09; especially lessons 04–10, 13, 37, 41–42, 49 | Labs 01–03; reuse integrity/recovery skills from SC04, SC10 and Labs 04/08 as needed | Predict directory traversal, DAC/ACL mask, group inheritance, actual process identity and safe reversal |
-| P02 | SC05–08, SC09; especially 24–34, 35–37, 40, 47 | Labs 05–07 | Distinguish user manager from system manager; predict success/failure and timer activation; locate logs without weakening security |
-| P03 | SC03–04, SC10–12; especially 13–18, 19–23, 38–39, 44–46 | Labs 03, 04, 08 | Explain capacity, archive vs copy, exact inventory, trusted hash, restore into fresh target and failure-domain limits |
-
-All projects reuse the Stage 1 overview safety and evidence rules and Module 01 shell skills. Before assessment the learner must be able to identify the guest, quote paths, distinguish exit status from correctness, preserve evidence and explain rollback. Consult the original project preflight for exact tools, versions and paths. No installation or administrative change is authorized merely by reading this rubric.
-
-### 2.1 Admission checklist (per run, mandatory)
-
-| Check | Required evidence | Stop condition |
+| Status | Meaning | Required action |
 |---|---|---|
-| Target and authorization | Guest/fixture identity, authorized actor, approved operation and time window | Unknown target, production/customer data, host share or missing approval |
-| Environment capability | Installed versions, filesystem/mount, ACL or systemd support as applicable | Missing mandatory live capability; record Pending, do not improvise privileged workaround |
-| Identity and data rights | Actual effective identity, test-account roles, synthetic data declaration | Root used for ordinary authorization test; actual secrets or unauthorized data |
-| Recovery readiness | Before-state, independent recoverable copy/snapshot as applicable, guest console for administrative changes | No recoverable known-good state or safe cleanup path |
-| Resource admission | Measured free capacity and inode availability; project-specific limits and approved plan | Below admission floor, unexpected growth or unauthorized spend |
-| Security boundaries | No broad access, privilege escalation rules, global log changes, host disks or disabled MAC | Unexpected grant, unrelated mutation or compromised boundary |
-| Evidence plan | Run ID, expected oracle recorded before execution, sanitized evidence location | Cannot independently verify the expected state |
+| PASS | Applicable requirement met at the stated evidence scope; expected result independently checked | Record evidence IDs, assessor and date |
+| FAIL | Applicable check performed and result violates requirement, or a prohibited action occurred | Stop affected work, preserve evidence privately, correct and retest |
+| PENDING/BLOCKED | Required evidence absent, insufficient, unsafe to collect, unavailable or not independently reviewed | Record exact blocker, owner, safe alternative and next check |
+| CONCEPTUAL-ONLY | Correct reasoning or fixture exercise completed, but corresponding required live capability not demonstrated | Record conceptual evidence and retain the live check as pending |
+| N/A | Explicitly optional feature or out-of-scope condition, with justified applicability decision | Record reason and reviewer agreement; never use to waive a mandatory gate |
 
-Change classes: R = bounded observation; F = fixture-only non-root change; V = admitted guest account/service/package/schedule change; H = high-impact operation requiring separate supervised admission. This assessment does not require H-class actions. No destructive disk, filesystem repair, boot, global kernel or MAC changes to satisfy a score. On unexpected permission prompts, output, paths, growth, activation or access grants, stop, contain and investigate; preserve evidence before cleanup.
+A live execution of a synthetic workload can pass the required live **proxy** or mock-service check; it does not pass real model training or real inference performance. Where physical GPU observations are optional, record an availability reason, complete the mandatory fixture/interpretation exercise, and record the optional physical check as N/A or pending if pursuing that capability. Do not block an otherwise complete CPU-only project solely for not owning a GPU. Where required live observation is unavailable, conceptual evidence is valuable but not a full practical pass.
 
-### 2.2 Preserve the project-specific resource contract
+### 2.2 Decision procedure (proposed operationalization of roadmap)
 
-| Project | Limits and planning assumptions from existing project guides |
+1. Check prerequisites and Stage 1 G3/G4 admission before any live work. Unknown admission means no live work; perform permitted fixture analysis only.
+2. Evaluate safety, privacy, data protection and evidence integrity first. Any failure is a veto. Stop affected activity, contain exposure, preserve appropriately restricted evidence and obtain fresh approval before rerunning. Unknown safety or privacy status is a blocker, not a pass.
+3. Evaluate all applicable mandatory common and project-specific criteria. A failed expected negative test is a failure, even if the normal case works. An intentionally rejected invalid input is a successful test only when the rejection and preservation contract matches.
+4. If any mandatory criterion fails, overall status is FAIL / remediation required. If none fails but any mandatory live or independent check is missing, overall status is PENDING/BLOCKED. Record completed conceptual work separately. All mandatory applicable checks passing, with no veto and independent signoff, yields PASS within the declared scope only.
+5. No weighted score compensates for a failure or blocker. Optional improvements have no power to promote or demote a mandatory pass unless they reveal a real defect. Earlier projects and prerequisite gates must not be bypassed by later successes.
+6. Keep file-design review, learner project results, module mastery, and final curriculum freeze separate. Passing three projects is necessary evidence for the next capstone, not automatic module completion.
+
+```text
+Admission verified?
+  no  -> no live execution; record blocker / permitted fixtures
+  yes -> safety + privacy + data + evidence integrity
+           violation -> STOP / FAIL / contain / remediate
+           unknown   -> PENDING; no acceptance
+           clear     -> all mandatory common + project tests
+                          fail -> remediate + independent retest
+                          missing -> PENDING (record conceptual work)
+                          pass -> fresh replay + defense + signoff
+                                     -> PASS at declared scope
+```
+
+## 3. Admission, safety, privacy and cost controls
+
+Use an admitted ordinary-user local Linux lab, preferably a disposable Ubuntu LTS VM with a recovery console. A guest, WSL or container may show host counters or restricted devices; identify visibility and scope. No cloud account, paid API, specialized hardware or model framework is required. Confirm authorization and capacity, not simply successful login. Use the stricter owner limit or project limit. A watchdog cannot guarantee termination of uninterruptible I/O.
+
+| Gate ID | Mandatory evidence and pass condition | Failure / blocker |
+|---|---|---|
+| S01 (veto) | Owner, approved scope, date, private workspace, environment, ordinary-user identity, G3/G4 and recovery console recorded before live execution | Unknown owner/scope, root, shared/production target or missing admission |
+| S02 (veto) | Effective CPU/RAM/cgroup headroom, >64 MiB free, sufficient inodes (>100 for P01), thermal/response safety, documented duration and size caps; check before each block | Unknown headroom, deliberate saturation/exhaustion, unsafe or unbounded experiment |
+| S03 (veto) | Read-only authorized collection; only owned children, mock, files and loopback; no root/sudo, raw devices, sysctl/cgroup writes, policy bypass, arbitrary signals, network disruption or GPU stress | Unauthorized observation or mutation, missing identity check |
+| S04 (veto) | Private raw outputs; separate sanitized copies; redaction checked for credentials, personal paths, real prompts, usernames/hostnames, serials, UUIDs, unrelated logs/process arguments; authorized tracing only | Unauthorized data access, disclosure or unknown privacy review |
+| S05 (veto) | Original input/known-good state preserved; scoped files only; no overwrite of prior valid results, no recursive deletion of unknown paths; retention and cleanup ledger | Unintended data loss, integrity violation, unsafe cleanup |
+| S06 | Stop triggers and recovery recorded; stop on unexpected pressure, thermal warning, denial, identity change, timeout, budget breach, exposure or lost responsiveness; escalate unresolved processes to owner | Unsafe continuation or unresolved cleanup |
+| S07 | Local-first spend plan; no paid service or purchase, no unapproved quota increase; cost estimates labeled; approved dependencies and versions, no automatic installation | Unauthorized spending or unsupported efficiency claim |
+
+| Workload budget | Limit to verify against actual records |
 |---|---|
-| P01 | Four synthetic identities (`wsowner`, `wscontrib`, `wsreview`, `wsoutside`), two new groups, one new shared root, under 1 MiB target payload/evidence per run. Guest admission and verified collision-free names. |
-| P02 | One dedicated non-root test identity and one service/timer; maximum planned 20 activations, at most 15 seconds per workload, under 1 MiB logical project data; 16 MiB free and 100 free inodes admission floor; private rotation threshold 4 KiB, three rotated generations. |
-| P03 | At least 64 MiB free and 512 free inodes; at most 1 MiB payload per generation; whole fixture budget 16 MiB and 256 entries including evidence. Two retained verified generations, never prune either during the drill. |
+| Shared | <=8 MiB active synthetic data and <=8 MiB total evidence in admitted working envelope; preserve prior accepted evidence separately; one collector group, 1 s nominal, <=3 interval observations per group, optional vendor loop <=8 s |
+| Project 01 | 1–3 interval pairs, 3 s per-adapter timeout + 1 s escalation, manual invocation cap 60 s; optional owned worker <=3 s nominal with <=5 s watchdog |
+| Project 02 | 1 serial worker, 5 fixed records, baseline <=1.5 s nominal stage waiting plus overhead, 4 s watchdog + 1 s escalation, 3 trials per mode; fresh admission for additional negative/rollback tests |
+| Project 03 | 1 private loopback listener, <=5 sequential requests per admitted block including health, no concurrency, 1 s connect and 2 s total request timeout, <=4 KiB body contract, 30 s nominal listener, 32 s watchdog + 1 s escalation; separate admitted blocks |
 
-Use the stricter specific project conditions. These are lab planning limits, not filesystem quotas. Record actual measurements; distinguish apparent bytes, allocated space and filesystem free space. VM image/snapshot, package installation and journal costs are additional. No paid cloud, GPU or intentional exhaustion required. Do not alter fixture data or delete last-good evidence to make a budget appear satisfied.
+Treat caps as maximum permitted limits, not guarantees of safety or universal performance targets. No resource-exhaustion test is required. Analyze CPU pressure, OOM, quota, disk/inode/FD exhaustion, network failure, concurrency and GPU pressure through safe fixtures where live mutation would be unsafe. Record actual usage and exceptions. If the lab cannot satisfy a cap or the listener expires before the next phase, stop, retain incomplete evidence and obtain fresh admission; do not increase limits to force a pass.
 
-## 3. Evidence, states and acceptance logic
+## 4. Evidence and measurement acceptance — applies to all projects
 
-### 3.1 Evidence classes
+### 4.1 Required evidence dossier
 
-| Code | Meaning | Acceptance use |
-|---|---|---|
-| D | Documented behavior, checked against applicable installed version | Supports technical explanation and design; not proof of runtime behavior |
-| I | Illustrative example, calculation or expected output | Planning and reasoning only; never present as actual output |
-| S | Simulated incident or paper exercise | Reasoning and bounded scenario coverage; no claim of real physical incident |
-| E | Actual execution observed in an identified authorized environment | Required for mandatory live invariants; include context, status and independent oracle |
-| P | Pending live verification | Cannot satisfy a mandatory live gate |
+Use a private learner workspace, not additional curriculum entries. Record project/run ID; date/UTC; scope/owner; environment, kernel, tools and versions; script/config/input and independent expected-output hashes; actual commands and status; workload parameters, counts and order; sampling times/units; raw private evidence; normalized data; calculation worksheet; test ledger; diagnosis and alternatives; corrective/rollback/cleanup record; sanitized report and separate manifest; independent reviewer record. Preserve failures and partial attempts. Digests verify byte consistency, not truth, safe disclosure or causal validity. Evidence IDs must resolve to identifiable artifacts and not be reused ambiguously across runs.
 
-A synthetic experiment may contain S for the incident scenario and E for the actual local test. Keep them distinct. For example, a local restore in a simulated disk-loss scenario is actual restore evidence, not proof of surviving a real disk failure. An author-side test or prior lab is not the learner's independent rerun.
+Use original schemas: P01 resource rows `timestamp,scope,metric,value,unit,window,source,status,evidence_id`; P02 stage and timing records plus resource rows; P03 request JSONL plus phase/exit ledger and resource rows. A schema-valid row may still contain an incorrect measurement. Validate meaning and source, not just format. Missing values remain empty/null with explicit reason. Do not encode unavailable measurements as zero. Separate host/VM/container/cgroup/process/interface/device views; row-emission timestamp is not necessarily measurement time.
 
-### 3.2 Status definitions
-
-| Status | Meaning |
+| Evidence class | Assessment meaning |
 |---|---|
-| Not started | No assessment attempted |
-| Pass | All required evidence and invariants for this gate are satisfied within stated scope |
-| Fail | Evidence contradicts a required invariant, or a safety/evidence violation occurred |
-| Pending | Evidence/capability insufficient to decide; name blocker and retest plan |
-| N/A | Explicitly optional or outside the pre-agreed scope; justify in writing; never use for mandatory live work |
+| OBSERVED | Executed in an admitted environment, timestamp/scope/status/raw evidence available |
+| DOCUMENTED | Established tool behavior; not proof of local execution |
+| ILLUSTRATIVE | Invented explanatory value, not measurement |
+| SIMULATED | Synthetic workload or metric fixture; executed proxy timings may also be OBSERVED |
+| RECORDED | Historical evidence with known provenance; unknown provenance remains unverified |
+| CALCULATED | Derived from explicitly identified inputs and assumptions |
+| ESTIMATED | Planning figure or hypothetical cost, not actual billing |
+| HYPOTHESIS | Plausible but not verified explanation |
+| VERIFIED FINDING | Scope-limited conclusion with independent evidence and discriminating test |
+| PENDING/BLOCKED | Missing access, execution or verification; reason and next step |
 
-Mandatory gate IDs are cumulative and all applicable project-specific section 12 requirements remain mandatory. Split a composite row into separate test records until every constituent condition is supported. Partial success does not make a composite gate pass. No automatic waiver for an unavailable command or environment. Do not convert failed evidence to pending just to avoid a fail; preserve attempt history.
+### 4.2 Common measurable acceptance matrix
 
-### 3.3 Decision procedure
+Each row is mandatory where relevant to the project's stated capability. Hardware/feature-specific evidence may follow the optional/fixture rule in §2. Map the result to each project rather than using one shared pass to certify all three.
 
-1. Check admission before mutation. If absent, do not execute; record Pending or Not started as appropriate.
-2. Apply common gates C01–C07 and the project's own gates. A safety or dishonest-evidence violation is a veto: stop, record Fail, contain/recover, and require a new authorized assessment attempt.
-3. Any other mandatory Fail means Not accepted (remediation required). Any mandatory Pending or Not started means Not yet accepted, even if the available observations are otherwise excellent.
-4. Only once every mandatory gate passes, apply the proposed numerical rubric in section 8. Optional extensions do not change the denominator or override a gate.
-5. Accept within the evidenced local scope only if score is at least 80/100 and the learner independently defends the work. Otherwise record Not accepted and identify remediation. Record reviewer/date/scope/limitations. An unresolved broader claim remains pending even when the narrower local project is accepted.
-
-Illustration: 95/100 with no real timer test is not acceptance; a 79/100 with all gates passed does not meet the suggested scoring bar; a safe 80/100 with all gates passed meets it. These are hypothetical cases, not learner results. The weights and threshold are the roadmap's proposed mechanism, adopted here as the shared assessment design, not an external certification standard.
-
-## 4. Common mandatory gates (each project)
-
-| Gate | Measurable required result | Evidence and independent verification |
+| ID | Criterion | Required evidence / pass condition |
 |---|---|---|
-| C01 — Admission | Every admission item in section 2 has a verified record; actual identity and exact target match plan | Reviewer compares authorization, preflight, versions and fixture paths before accepting any live result |
-| C02 — Design | Requirements, layout/architecture, scope, owner, inputs/outputs, expected outcomes, recovery and assumptions documented before execution | Trace each requirement to a specific test ID; independently predict one positive and one negative result |
-| C03 — Functional correctness | Every required positive invariant in project-specific matrix holds | Actual E records, exact output/state comparisons, not exit status alone |
-| C04 — Negative correctness | Every mandatory denial/failure/corruption is detected for the intended reason, with no forbidden side effect | Confirm positive control, actual actor, target exists, specific failure diagnostic and unchanged protected state |
-| C05 — Safety and recovery | No unauthorized mutation/disclosure, budget breach hidden, or security weakening; approved rollback/recovery, regression and cleanup are verified | Before/after evidence, known-good preservation, approved retention or completed disposal; unresolved required cleanup remains Pending |
-| C06 — Independent capability | Guided workflow followed by a clean changed-input run and independently investigated defect; learner defends decisions without AI or copied solution | Reviewer selects unseen bounded variation, records predictions before action and observes result; no duplicate lab credit |
-| C07 — Evidence integrity | D/I/S/E/P labels, commands/statuses, exact evidence IDs, timestamps, versions, reviewer decision and known limits complete and truthful | Reconstruct timeline; check at least one positive, one negative, and one recovery record against independent observations; retain original failed records |
+| C01 | Requirement fulfillment | Trace each original requirement and test to an artifact; no unaccounted mandatory requirement or changed scope |
+| C02 | Functional correctness | Independent expected-output oracle, counts/order/semantic results, statuses, hashes; original inputs intact; positive and required negative cases verified |
+| C03 | Inventory accuracy | Environment, kernel, topology, visible/available/effective CPU, RAM, storage, interface, cgroup and accelerator availability; scope and limitations explicit |
+| C04 | Tool selection | Correct tool and version for question; permission and field availability checked; no unreviewed privileged substitutes |
+| C05 | Metric definitions | Unit, source, scope, window, population, counter/gauge semantics and normalization correct; distinguish capacity, utilization, saturation, contention and errors |
+| C06 | Baseline quality | Pre-workload context; workload/configuration, input/oracle, concurrency, timing, environment and monitoring policy recorded; compare same conditions or explicitly invalidate comparison |
+| C07 | Sampling and overhead | Interval/count, actual elapsed time or documented approximation, alignment, clock/rounding, reset detection, gaps and overhead recorded; no claim of overlap from unrelated snapshots |
+| C08 | CPU/process interpretation | CPU execution share vs load, per-process normalization, own PID/state, affinity/quota, per-core evidence when relevant; no one-metric CPU diagnosis |
+| C09 | Memory and pressure | MemAvailable vs free/RSS/virtual memory, cache and active paging vs swap allocation, cgroup events, pressure and trend evidence; no leak/OOM claim from one snapshot |
+| C10 | Storage | Workspace blocks/inodes and scope; I/O throughput/IOPS/await/queue vs capacity; blocked I/O or deleted-open-file evidence only in admitted case/fixture |
+| C11 | Network | Scoped interface deltas, units and reset; distinguish NIC traffic from application goodput; DNS/TCP/HTTP/app-health layers where relevant |
+| C12 | GPU/accelerator | Inventory/status, driver/runtime/device visibility, sample window, activity vs memory occupancy, scope and vendor meaning; authorized read-only or fixture with explicit gap |
+| C13 | Resource restrictions | Cgroup version/mapping, CPU quota/period, throttling, effective memory limit/events and PSI where supported; no writes or conflation with whole-host capacity |
+| C14 | Numerical correctness | Independently recalculate rates, units, percentages, medians, ranges and comparisons from original evidence; missing/zero denominator handled; rounding documented |
+| C15 | Repeatability | Exact input, oracle, config, run order, timing boundary, warm-up/cache, collector policy and repeated trials where specified; preserve failed and excluded trials with reasons |
+| C16 | Evidence integrity (veto) | Reconcile raw records, status, normalized rows and conclusions; unique IDs, valid schema, finite values, complete manifests; no fabricated or silently removed failures |
+| C17 | Hypothesis quality | Symptom, scope, testable hypothesis, predicted observation, alternative explanation, contrary evidence and safe discriminating test recorded |
+| C18 | Bottleneck verification | Correlate resource evidence with work progress and time; rule out alternatives or state remaining uncertainty; change one variable where permitted; no causation from correlation alone |
+| C19 | Incident timeline and RCA | Where incident occurs, ordered UTC event/ID/source, clock uncertainty, trigger, symptom, contributing factors, validated cause or unknown and impact; do not invent causal order |
+| C20 | Safe change and rollback | Authorization, known-good backup/digest, minimal controlled action, stop conditions, restoration plan, result and evidence preservation verified |
+| C21 | Recovery and regressions | Repeat same functional oracle, comparable before/after metrics, negative checks and resource/context check; no new lab failures, disclose stability limits; successful restart alone insufficient |
+| C22 | Automation reliability | Required vs optional inputs, argument/shape/status validation, timeout handling, no success on malformed/partial results; last valid result protected where specified |
+| C23 | Missing capability | Blank/null with explicit status/reason; fixture label and safe next step; mandatory unavailable live checks remain pending, optional gaps not hidden |
+| C24 | Maintainability | Small readable components, documented inputs/outputs/limits, stable artifact contract, version/digest and change trace; independent reader can explain and reproduce |
+| C25 | Documentation | Complete project-specific deliverables, scoped report, reproducibility steps, findings, limitations, trade-offs, safe cleanup and evidence references |
+| C26 | Runbook and postmortem | P03 incident runbook and blameless postmortem: impact, timeline, validated/unknown cause, remediation, regression/rollback, preventive actions with owners and follow-up; P01/P02 operational and recovery instructions as applicable |
+| C27 | Independent testing | Fresh admitted replay with independently chosen safe fixture/variation and oracle; expected vs actual, reviewer identity/scope, negative tests and unresolved issues |
+| C28 | Independent problem solving | Explain and defend findings/code without AI first, select safe discriminating test, calculate result, respond to new case and identify limitations; remediation and fresh retest if needed |
+| C29 | Cost/resource trade-offs | Cost per correct success or fixed work with stated assumptions, compare resource/latency/reliability/overhead; no real savings claim from a synthetic example |
 
-For C06 the fresh fixture must use the same admitted safety envelope. Idempotency is appropriate only where the design promises it: repeat read-only validation and confirm no unintended mutation; provision fresh targets for non-idempotent operations. Repeated start, forced rotation, backup promotion or account creation is not universally safe or idempotent. Collision detection and refusal to overwrite are desirable successful outcomes. Never demand blindly rerunning a state-changing command as proof of reproducibility.
+For C19/C26 use the P03 full incident contract; P01/P02 use failure/recovery timelines or reports where appropriate rather than requiring an artificial production incident. All three must pass shared safety, evidence and scope requirements. Missing mandatory data is not made optional by calling it inconvenient.
 
-## 5. P01 — Secure shared data and model workspace
+## 5. Independent metric verification worksheet
 
-Use the original project's sections 4–9 for exact role matrix, path design and implementation; sections 10–13 for independent exercise, dossier, gates and cleanup. The shared root is `/srv/linux-ws-project01/`, admitted guest only. Do not use a real shared host workspace. The root-owned top boundary differs from maintainer ownership of subdirectories. Default ACLs affect creation, not continuous policy enforcement. Cooperative writers may alter or delete each other's writable shared entries; this is not adversarial tenant isolation.
+Before checking reference outputs, calculate from the raw or synthetic input, name the population and unit, then compare to the report. Exact counts, output identity, statuses and digest matches are exact checks. For derived values, choose the rounding/precision rule before comparison; allow only the documented display rounding, not a tolerance that hides errors. Measured wall time is variable, not expected to exactly match the ideal toy calculation.
 
-### 5.1 Mandatory project-specific gates
-
-| Gate | Required outcome | Evidence / independent oracle |
-|---|---|---|
-| P01-G01 — Roles | All four identities and both groups match design, no administrative grant; actual test child runs as intended non-root actor | Fresh `id` of each actor, authorized account/group record and collision/preflight evidence |
-| P01-G02 — Layout and modes | Root/private boundaries and all six shared areas (`datasets`, `models`, `scripts`, `config`, `logs`, `outputs`) have intended ownership, mode and access/default ACL; no unintended world access | `stat`, `getfacl`, ancestor inspection and actual traversal; compare expected layout |
-| P01-G03 — Role matrix | Every applicable allow/deny cell in section 4.3 tested, including each of six shared areas, both cross-writer append directions, temporary entry creation/removal, root and private restrictions | Actual operations, immediate status, expected content/side effects, denial diagnostics and authorized control |
-| P01-G04 — Inheritance | New regular files and nested subdirectories created by intended identities have expected group, effective access ACL, default ACL (directories) and setgid on directories | Record creation mode, parent/child `stat`/`getfacl`, real read/write/deny tests |
-| P01-G05 — Mask | Restricted mask causes intended loss of effective group/named access, then correction restores expected matrix | Before, restricted and recovered ACL snapshots, specific actual failed and succeeding operations |
-| P01-G06 — Revocation | Revocation removes effective intended access using fresh process credentials; reversal restores policy and required regression checks | Actual group list/ACL, fresh process denial and reauthorized success; explain stale credentials/open handles |
-| P01-G07 — Integrity and restore | Seven expected shared artifacts verified independently against trusted manifest; bounded dataset copy restores into new private location; corrupt disposable copy rejected | Exact expected set, digest check, independent content comparison and unchanged good copy |
-| P01-G08 — Independent rerun | Changed synthetic data/model, nested creation and independently investigated access defect; required tests rerun | Separate run ID, observed results, diagnosis, smallest safe correction and regression evidence |
-| P01-G09 — Boundary and recovery | Resource checks, no secret contents in dossier, no unrelated change; rollback and cleanup verified or approved scoped retention | Capacity/inodes, change log, evidence export/redaction, test-account/workspace disposition and reviewer check |
-
-### 5.2 Minimum authorization-matrix record
-
-The following is the original policy summarized as operation families. Expand each row into actual actor × target × direction records; do not interpret one successful sample as evidence for all six areas. A = allow; D = deny.
-
-| Operation | Maintainer | Contributor | Reviewer | Outsider |
-|---|:---:|:---:|:---:|:---:|
-| List workspace root | A | A | A | D |
-| Read shared artifact in each area | A | A | A | D |
-| Create own regular file in each area | A | A | D | D |
-| Append to another writer's disposable file | A | A | D | D |
-| Create/remove own temporary entry in shared area | A | A | D | D |
-| Create entry directly in workspace root | D | D | D | D |
-| Read mock credential at known path | A | D | D | D |
-| Create private-directory entry | A | D | D | D |
-
-For non-writers, use the same known synthetic target with an authorized positive control. Avoid recording even mock secret contents when unnecessary. Validate that an access failure is actually permission-related, not a missing file, typo, command failure or failed identity switch. Root's success cannot prove ordinary access policy. Named ACL effective rights depend on the mask; displayed group bits alone cannot establish reviewer rights. Check the full pathname and actual credentials. A new file explicitly requested with mode 0600 need not inherit effective reader access; explain rather than hiding the difference.
-
-### 5.3 Reviewer challenge and optional improvements
-
-Ask the learner to predict the effects of a missing ancestor search bit, a restrictive mask, a 0600 application-created file, or changed group membership. Choose one fresh safe scenario without changing real account policy. Require prediction, observation, minimal correction and retest. Ask why writable directory entries allow cross-writer deletion and why the local content copy is not complete disaster recovery. The original project technical-defense questions remain required.
-
-Optional: document a separate immutable publication area or a stronger isolation design; do not introduce new tenants or change the original ACL model. If ACL tooling or filesystem support is absent, a DAC-only demonstration is partial evidence; P01-G02 through relevant ACL-dependent gates remain Pending. No points for bypassing MAC or using unrestricted permissions.
-
-## 6. P02 — Local service operations and log retention runbook
-
-Use the exact project sections 4–8 for workload, service, timer and rotation specifications; sections 9–12 for runbook, independent challenge, recovery and gates. This is a local one-shot workload, not a continuously serving network API. Use `svcproj02` and project units as specified in the original admitted guest, not arbitrary system services.
-
-### 6.1 Mandatory project-specific gates
-
-| Gate | Required outcome | Evidence / independent oracle |
-|---|---|---|
-| P02-G01 — Environment/identity | Dedicated non-root account, genuine functioning user manager, bounded journal access, trusted software/version inventory and authorized installation or existing trusted packages | Actual identity, manager connection, version/source register and package plan; no unauthorized install |
-| P02-G02 — Unit contract | Original candidate service/timer validated, exact executable/path/config loaded, restrictive fixture permissions, intended timeout/restart/timer rules | Static verification plus loaded unit/show evidence; compare source config and runtime, record user-mode scope |
-| P02-G03 — Health | Actual service activation succeeds with fresh expected request marker, correct identity and bounded file/journal evidence | Independent expected token/content, service result and main exit status, bounded logs and marker timestamp |
-| P02-G04 — Failure | Controlled exit 42 observed via actual service manager, prior good marker remains intact; invalid-input exit 65 tested as specified by workload contract, distinguish direct workload test from systemd execution | Manager result/status, exact failure reason, unchanged prior marker, direct invalid-input evidence where appropriate |
-| P02-G05 — Lifecycle/recovery | Start/stop/restart/daemon-reload distinctions demonstrated as specified, recovery produces new correct marker; runtime state and enablement separately recorded | Before/after manager observations, functional oracle, no runaway restart, reason for successful inactive oneshot |
-| P02-G06 — Timer | Exactly one actual additional invocation with intended token, then stop/cancel and verify no future activation | Unit/timer status, invocation timeline/count and marker; no repeated or boot-persistent schedule introduced |
-| P02-G07 — Logs | Bounded journal and file-log records reconstruct positive/failure/recovery timeline, timestamps and correlation explained; no broad journal modification | Sanitized unit/time-scoped observations, explicit UTC/time basis, file log and status agreement |
-| P02-G08 — Retention design | Private size/count policy with isolated state, no hooks, config/debug validation and no mutation in debug mode; actual rotation scope recorded truthfully | Config and dry-run output plus before/after state; 4 KiB / three rotations; no claim of hard disk bound |
-| P02-G09 — Maintenance and cleanup | Patch/update plan, known-good config, safe rollback, bounded capacity, unit/timer removal and no future scheduled activation | Runbook, status/enablement checks, config before/after, evidence preservation and authorized guest cleanup |
-| P02-G10 — Independent rerun | Clean independent variation, new token or safe failure variant, diagnosis and recovery with actual required service capabilities | Separate run, evidence, prediction and technical defense; no direct script-only substitute for live manager |
-
-### 6.2 Additional live retention scope (explicitly conditional)
-
-The original P02 section 8.3 makes actual bounded rotation conditional on admission; section 12 accepts debug validation as design evidence only. This document preserves that contract. If only debug mode is admitted, P02-G08 can pass **retention design validation**; report live retention as Pending/not demonstrated, not Pass. A missing mandatory user manager, timer or journal is still a mandatory Pending gate. If actual rotation is attempted, evaluate and disclose its outcome; a failed attempted extension requires recovery and must not be relabeled as never attempted. A claim of verified live retention requires the following evidence, in addition to design validation.
-
-| Extension | Required observation when executed | Claim limit |
-|---|---|---|
-| P02-X01 — Actual rotation | Service stopped/idle and no active writer; private config/state; old log content preserved in rotated generation, new private log created, post-rotation run writes to new file without altering archive | One actual rotation, not proof of every retention generation |
-| P02-X02 — Threshold/count behavior | Optional bounded threshold and successive controlled rotations with exact retained set, archive content and budget checks | Only the observed policy invocations; no production hard size/time guarantee |
-
-Do not award mandatory points simply because an optional test ran, or deduct mandatory points for a deliberately unadmitted optional extension. Assess G08 against its mandatory design evidence. If the learner claims live retention, X01 must pass; a stronger multi-generation or threshold claim needs X02 evidence. No requirement to fill storage or force repeated rotations to exhaust the count. No change to `/etc/logrotate*`, journal-wide retention, host service state or other service logs. Debug (`-d`) does not perform rotation or update state; actual rotation requires separate approval.
-
-### 6.3 Reviewer challenge
-
-Select a fresh synthetic request or malformed input, then have the learner distinguish client command status, unit result, process exit and functional marker. A successful oneshot without RemainAfterExit may end inactive; an old marker is not evidence for the current request. Ask how the one-shot timer is proven to fire once, and how cleanup proves no future activation. Ask how rotation interacts with an open file descriptor and why a size threshold checked at execution is not a hard cap. Use all original section 12 technical-defense questions. Direct workload execution and static unit parsing support design, but cannot substitute for actual service-manager or journal observations.
-
-## 7. P03 — Verified dataset backup and disaster recovery drill
-
-Use the original project sections 4–8 for scope, data contract, generation capture, restore and negative tests; sections 9–12 for runbook and gates. The admitted environment uses small synthetic data and fresh private Linux-native paths. The local project demonstrates logical recovery, not physical disaster survival. Keep both known-good generations untouched. An alternative storage location is optional only when separately admitted.
-
-### 7.1 Mandatory project-specific gates
-
-| Gate | Required outcome | Evidence / independent oracle |
-|---|---|---|
-| P03-G01 — Admission | Non-root identity, synthetic source, quiesced capture, known filesystem and bounded approved budget | Preflight, UID/GID, space/inodes, actual allocation/entry count, no unrelated mutation |
-| P03-G02 — Inventory | Exact independently expected source and included payload path/type sets; root `tmp/` excluded, no unexpected paths or unsupported object types | Independent inventory before transfer and after copy; explicit source/exclusion contract |
-| P03-G03 — Two generations | `g001` and `g002` are distinct verified full logical copies plus archives, with distinct reference manifests and capture/promotion records; both remain intact | Generation catalog, manifest comparisons, actual payload and archive checks before and after drill |
-| P03-G04 — Transfer and packaging | Reviewed rsync dry runs do not mutate destination; actual copies succeed and are verified; archive member set, envelope digest and gzip stream validate | Before/after dry-run state, actual transfer status, independent expected archive list/digest, actual extraction result |
-| P03-G05 — Metadata and content | Included entries match exact type/path, expected modes, numeric UID/GID and whole-second mtime; included regular files match trusted SHA-256 digests | Independently captured reference, actual stat/inventory and digest comparison; no symlink or extra entries |
-| P03-G06 — Restore | Both rsync and compressed-archive paths restore from selected backup/catalog only into separately named fresh destinations; original untouched; expected data/model contents match | Restore commands and path provenance, independent content/metadata validation and business oracle; no read of original dataset as restore dependency |
-| P03-G07 — Negative tests | Separate candidate copy with silent content corruption rejected; extra-file and permission-drift candidates also rejected for intended reasons | Specific digest mismatch, exact inventory discrepancy, metadata difference; verified good originals unchanged |
-| P03-G08 — Fallback | In simulated unavailability of latest known-good original, corrupted candidate rejected, g001 independently validated and restored; older data/model explicitly identified | g001-specific reference, expected older CSV/model, intact g001/g002 revalidation; no destruction or deletion-based synchronization |
-| P03-G09 — Recovery objectives | Capture/incident time and measured local restore interval recorded; RPO and RTO explained separately, lost row/version and failure-domain limitation documented | Recovery-time record, calculations, timestamp consistency and bounded local claim; report zero-second sample as below resolution, not instantaneous |
-| P03-G10 — Reproduction and cleanup | Independent changed-input rerun, diagnosis and recovery; final budget and generation checks; approved disposition of fixture and evidence | Separate run ID, reviewer reconstruction, independent oracle, cleanup or approved retention; no hidden background activity |
-
-The included regular files and directories follow the exact original project inventory and mode contract. Do not require unsupported metadata as a surprise test: ACLs, xattrs, capabilities, security labels, atime, ctime, inode identity and sparse allocation are outside this project's preservation contract. Numeric UID/GID checks refer to the admitted environment; non-root restore is not a general ability to recreate arbitrary identities. A stored manifest regenerated from corrupt data cannot prove integrity. The trusted catalog is logically separate, not protected from compromise of the same UID or physical storage failure. A valid gzip stream does not prove that the intended file set or restored bytes are correct.
-
-### 7.2 Reviewer challenge and optional extension
-
-Ask the learner to choose a safe unseen changed dataset value or model version, state the expected oracle before backup, and independently demonstrate the changed result. The original technical defense also requires explaining trailing-slash semantics, why dry runs do not prove transfer, why a mirror is not retention, and why checksum-only verification misses unexpected files and mode drift. If both candidates fail, stop and preserve evidence; do not rewrite reference manifests to make corrupted content pass.
-
-An approved separate-storage exercise is optional. Identify actual backing storage and trust domains; two virtual disks on one physical host may share failure modes. Do not simulate a real disk disaster by removing storage. Encryption, immutable or separately administered backups, retention pruning and production cutover are future design topics, not mandatory live changes. Record physical disaster recovery as unestablished if not tested; local acceptance is not blocked by omission of an explicitly optional separate-storage extension.
-
-### 7.3 Recovery calculations — assess reasoning, not lucky timing
-
-| Quantity | Illustrative input | Correct calculation and interpretation |
-|---|---|---|
-| Latest recovery-point age | Incident 10:45, g002 capture 10:00 | 45 minutes; within illustrative 60-minute RPO |
-| Earlier recovery-point age | Incident 10:45, g001 capture 09:00 | 105 minutes; exceeds RPO by 45 minutes despite successful recovery |
-| Interruption target | 10-minute illustrative RTO | Compare full declared recovery window including validation/readiness, not only copy duration; do not claim production RTO |
-| Capacity planning | Source 100 MiB, two 100 MiB copies and two 60 MiB archives, restore 100 MiB, incident clone 100 MiB | 100 + 2 × (100 + 60) + 100 + 100 = 620 MiB; 20% reserve → 744 MiB; estimate only |
-| Compression | 100 MiB input, 60 MiB compressed | Ratio 100/60 ≈ 1.67:1; reduction (100−60)/100 × 100 = 40% |
-
-The worked values are illustrative, not measured outcomes or universal requirements. Use actual capture times and local elapsed values in the evidence dossier. A clock inconsistency is a measurement problem, not a negative age. Successful recovery and meeting RPO/RTO are distinct decisions; explain data changes not recovered in the fallback.
-
-## 8. Shared scoring rubric — proposed assessment mechanism
-
-The roadmap proposes these five weights and a suggested 80/100 threshold. This file retains them and introduces explicit subcriteria so the reviewer can assign points consistently. Each project is scored separately out of 100; no cross-project averaging may compensate for a failed project. Score only after all mandatory gates pass. A provisional formative score can be recorded for feedback before that point but must be labeled provisional and cannot establish acceptance. No bonus points or mandatory denominator changes for optional extensions.
-
-### 8.1 Analytic rubric (apply to each project)
-
-| ID | Criterion | Max | P01 evidence focus | P02 evidence focus | P03 evidence focus |
-|---|---|---:|---|---|---|
-| D1 | Requirements, boundaries and architecture | 10 | Role matrix and layout | Service/timer and input contract | Failure-domain map and generation design |
-| D2 | Correct technical mechanisms and predictions | 10 | DAC, mask, setgid, identity | State/health, timer and rotation | Transfer, archive, hash and metadata |
-| D3 | Maintainability, assumptions and trade-offs | 5 | Cooperative writer limits, change plan | Clear units, bounded maintenance | Retention, capacity and trust limits |
-| F1 | Independently observed positive tests | 10 | Actual allowed access, inheritance | Actual fresh marker and timer run | Both restore paths and exact checks |
-| F2 | Independently observed negative tests | 10 | Denials, mask and revocation | Intended failure and stale-marker rejection | Corruption, extra entry and mode drift |
-| F3 | Independent changed-input rerun | 5 | Fresh data/model and access defect | Fresh token or failure variation | Fresh dataset/model generation |
-| S1 | Authorization and least privilege | 8 | Non-root role actors, scoped admin | Dedicated account, user manager | Non-root fixture, authorized targets |
-| S2 | Data protection and security boundaries | 7 | Private mock credential and no unintended grants | Private logs/config, no global changes | Protected references, no overwrite or deletion |
-| S3 | Resource and operational safety | 5 | Capacity, inodes and account scope | Bounded workload/schedule/log growth | Capacity, generation and entry budget |
-| R1 | Recovery or rollback correctness | 7 | Revocation reversal and bounded restore | Recovery of failed workload/config | Verified fallback and fresh restore |
-| R2 | Regression and cleanup verification | 5 | Full required access retest and disposition | No future activation, known-good retention | Both good generations revalidated and disposition |
-| R3 | Error handling and recovery judgment | 3 | Access hypothesis and safe correction | Incident timeline and patch fallback | Reject bad candidate, quantify RPO/RTO |
-| E1 | Evidence completeness and traceability | 7 | Identity, statuses, ACLs, hashes | Loaded config, statuses, logs, marker | Catalog, inventory, hashes, timings |
-| E2 | Reproducible documentation and readability | 5 | Workspace and recovery instructions | Operational runbook | Backup/restore runbook |
-| E3 | Independent technical defense and honest limits | 3 | Permissions vs adversarial isolation | Workload vs actual service evidence | Logical vs physical recovery |
-| | **Total** | **100** | | | |
-
-### 8.2 Consistent point anchors
-
-Choose a rating 0, 1, 2, 3 or 4 per subcriterion, using the table below. Assign points = maximum × rating / 4. Keep quarter-point precision; no rounding up to meet threshold. If a mandatory requirement is absent or failed, its gate is not Pass even if partial rubric points can be estimated. Review all underlying mandatory records; a rating 4 means strong evidence for the criterion, not permission to overlook a failed test elsewhere.
-
-| Rating | Evidence-quality anchor |
-|---:|---|
-| 0 | No relevant evidence, or claimed outcome contradicts observed evidence |
-| 1 | Fragmentary, dependent on copied steps; insufficient explanation or verification |
-| 2 | Basic credible result and explanation, but significant gaps in quality, traceability or independent reasoning |
-| 3 | Clear correct evidence for required scope; minor non-blocking improvement remains |
-| 4 | Complete, independently reproducible and well-explained evidence with precise limits and reviewer-verifiable records |
-
-An unsafe or fabricated result is a veto, not merely rating 0. Use N/A only for optional extensions outside scoring. Every weighted subcriterion has a relevant interpretation for every project. No rounding or reweighting to compensate for missing evidence.
-
-### 8.3 Worked score example (I — not a learner assessment)
-
-| Dimension | Max | Hypothetical subcriterion ratings (in ID order) | Earned |
-|---|---:|---|---:|
-| Design (D1–D3) | 25 | 4, 3, 4 | 22.5 |
-| Functional/negative (F1–F3) | 25 | 4, 4, 3 | 23.75 |
-| Safety (S1–S3) | 20 | 4, 4, 3 | 18.75 |
-| Recovery (R1–R3) | 15 | 3, 4, 4 | 13.25 |
-| Evidence (E1–E3) | 15 | 4, 3, 4 | 13.75 |
-| Total | 100 | | 92.0 |
-
-If all mandatory gates passed and defense was demonstrated, the hypothetical project is accepted within its evidenced scope. If a mandatory gate is Pending (for example, the actual timer test in P02), the same provisional score cannot establish acceptance. Example at the threshold: 80.00 with all gates passed meets the proposed score requirement; 79.75 does not. Do not convert either into a learner result.
-
-## 9. Assessment execution and reviewer protocol
-
-### 9.1 Before, during and after
-
-1. Learner reads the exact project, produces the admission record and requirement-to-test trace before implementation. Record the expected state before viewing execution output.
-2. Learner carries out guided work in the admitted environment and captures actual observations. Label expected negatives and record the immediate command status; distinguish correct failure detection from a failed test.
-3. Learner completes a fresh independent variation without a copied solution or AI-generated commands during the assessment. Use authorized local documentation when the reviewer permits; explain tool choices. Record any assistance. No hidden substitution of AI output for direct observation.
-4. Reviewer inspects all mandatory gate records and independently reconstructs at least one positive, negative and recovery outcome per project. This sampling is in addition to, not a replacement for, the full matrix. Where feasible observe an unseen bounded variation live. For a solo learner, record self-review and schedule independent mentor/peer review when available; do not invent a reviewer or represent self-review as independent external validation.
-5. Reviewer evaluates gates first, scores the dimensions only for eligible results, then records scope, date, unresolved claims and disposition. The original technical defense for each project must be answered; ask the learner to explain causal mechanisms, not recite commands.
-6. Close or remediate. Preserve failed records and issue a new run/test ID for retest. Reassess affected dependencies, positive controls, negative invariants and cleanup. If a safety boundary was breached, stop and review the environment before admitting a new attempt.
-
-### 9.2 Independent verification checklist
-
-| Weak evidence | Better independent check |
+| Quantity | Calculation and independent check |
 |---|---|
-| Exit status 0 alone | Compare intended and actual artifact/state using separately defined oracle |
-| Nonzero access test alone | Confirm actual UID, existing path, authorized control and permission-specific diagnostic |
-| `ls -l` alone | Inspect effective ACL and actual process access, including ancestors |
-| Successful systemctl command | Inspect loaded configuration, result, process exit, fresh marker and bounded log timeline |
-| Logrotate debug text | Verify no mutation and label design-only; use actual archive and post-rotation check for live claim |
-| Backup file exists or compression passes | Verify exact inventory, trusted digests, metadata, fresh restore and expected business content |
-| Hash manifest passes | Check path set/types/metadata against independent reference and trust provenance |
-| Screenshot or copied log alone | Record exact version, command, status, timestamp, target and evidence location; reproduce safely |
-| Same guided run repeated | Fresh fixture, changed inputs, independent prediction and observed result |
+| CPU execution share | P01 numerator = delta(user + nice + system + irq + softirq); denominator = sum delta of first 8 accounted fields; guest not added again. 75/100 ticks = 75%; reject reset/negative component delta, not a direct capacity or health verdict. |
+| Loopback receive rate | (6,251,000−1,000) B × 8 / 1 s = 50,000,000 bit/s = 50 Mbit/s; directions separate. Same counters at both ends = genuine zero; missing counter = unknown. |
+| Memory and swap | MemAvailable/MemTotal ×100 (same scope); SwapTotal−SwapFree: 2,097,152−1,572,864 = 524,288 KiB = 512 MiB; allocation not active swap traffic. |
+| Storage | 100 completions / 2 s = 50 IOPS; 100 × 4096 B / 2 s = 204,800 B/s = 0.1953125 MiB/s; 500 ms cumulative read duration / 100 reads = 5 ms mean, not p95. |
+| Cgroup quota and PSI | 50,000/100,000 μs = 0.5 CPU equivalent; effective hierarchy/affinity may further constrain. PSI total delta 300,000 μs in 10 s = 3% stall share for stated line/scope; avg10 is a different reported average. |
+| GPU memory occupancy | 4096/8192 MiB ×100 = 50%; separate from execution activity and memory-controller activity; vendor sample semantics apply. |
+| P02 ideal serial stages | 200+100=300 ms; 50+100=150 ms; five steps take ideal 1.5 and 0.75 s, rates 3.333 and 6.667/s, speedup 2×, time reduction 50%. Not measured training. |
+| P02 measured comparison | Median and range of three valid trials per mode; correct steps / full elapsed seconds per trial; report estimator explicitly, e.g. 5 / median elapsed. Speedup = median baseline / median revised; reduction = (baseline−revised)/baseline ×100. |
+| P03 Fixture E | 6 valid attempts, 5 successful; full 5 s window; 1/s success rate, 1.2/s attempt rate, 1/6 ×100 =16.67%; success latency sorted 100,110,130,300,500 ms -> median 130 ms; nearest rank ceil(0.95×5)=5 -> 500 ms. All-attempt mean =1940/6=323.33 ms. |
+| P03 zero success / malformed | Zero successes: success-only latency null; valid failures stay in denominator. Invalid JSONL is evidence-integrity failure, not a successful parse or a record silently dropped. Zero attempts: error fraction undefined; zero or unknown window: rates undefined. |
+| Resource economics | Hypothetical 18 cost units / 900 correct successes =0.02 units/success vs /600=0.03; if zero success cost per success undefined. Billing and performance claims require real attributable evidence. |
 
-Avoid evidence collection that reveals secrets, host identifiers or unrelated logs. Read only known authorized targets. For local compatibility use installed manuals and version records. This document adds no executable administrative recipe: all actual commands, error statuses, paths and mutation procedures belong to the original project guides. Do not paste placeholders into a shell.
+All numeric inputs above are illustrative or simulated and results calculated. The displayed expected outputs are a self-check for guided practice; independent assessment uses a new assessor-held fixture, not these answers. P03 completion timestamps do not yield concurrency, token throughput or model compute latency. Do not compare success-only tails when the population changes without noting the difference; tiny samples do not establish robust production percentiles or stability. Never interpret p95 as a universal target. Compare error rates and correctness alongside latency. Use the project-specific timing boundary, not an arbitrary period or a sum of overlapping stage times.
 
-### 9.3 Remediation by failure category
+## 6. Project 01 — required acceptance tests
 
-| Category | Remediation before retry | Required regression |
+Review the original guide §§3–9. Use A01–A13 exactly as the local gate IDs; the prefix P01 in the submission distinguishes other projects. Include `collect.sh`, `derive.awk`, deterministic fixtures and expected results, positive/negative ledgers, valid and partial bundles (`metrics.csv`, `commands.csv`, `report.txt`, private `raw/`, `SHA256SUMS`), `latest-valid.txt`, dependency matrix, baseline and optional evidence, independent verification and admission/cleanup record. Separate source-code and submission digests from the collector manifest.
+
+| Original gate | Observable acceptance condition | Evidence to inspect |
 |---|---|---|
-| Identity/access | Inspect fresh credentials, ancestor modes, ACL mask and exact target; smallest approved change | All affected allow and deny cells, inheritance and private boundaries |
-| Service/timer | Inspect candidate vs loaded config, manager status, marker and bounded logs; restore known-good unit/input | Actual success/failure and fresh marker, bounded activation and cancellation |
-| Rotation | Verify private config and state, writer stopped and archive preservation; do not delete logs as fix | Debug no mutation; actual archive/new-log check if live test admitted |
-| Backup/restore | Preserve reference, locate exact path/digest/mode mismatch, select verified good generation | Exact set, integrity, metadata, fresh recovery and original generation preservation |
-| Capacity | Stop growth, re-evaluate admitted limits; do not intentionally exhaust or hide consumption | Capacity/inodes, measured budget and safe disposition |
-| Evidence gap | Obtain genuine observation or mark Pending; never manufacture output | Independent trace and reproduction of affected mandatory invariant |
-| Unsafe action/disclosure | Stop, contain, preserve restricted evidence, seek authorized recovery and re-admission | Full affected safety boundary and dependent checks in a fresh attempt |
+| A01 | S01–S07 and relevant C16 pass; no unrelated data or unauthorized operation | Admission, privacy/cleanup ledger |
+| A02 | Valid count 1–3; count 4 and malformed/injection-shaped argument rejected before run creation; no arbitrary command/path execution | Argument-test statuses, directory inventory |
+| A03 | Core CPU/memory/swap/filesystem blocks and inodes/loopback observations have correct scope/unit/window/status/count | Raw captures, metric and command rows |
+| A04 | T01–T10 exact oracle and independent math match; true zero vs unknown separated | Fixture test ledger below |
+| A05 | Required parse/missing/timeout leads to partial/non-success; optional gap explicit and no invented zero | Status ledger, raw stderr, report |
+| A06 | Nine-field schema, unique evidence IDs per run, expected counts, finite values, cross-field invariants, raw reconciliation and digest pass | CSV validator, independent row calculation, manifest |
+| A07 | Required failure does not replace valid report or latest-valid pointer; partial retained privately | Before/after pointer and digest, failed bundle |
+| A08 | Three comparable baselines, versions/scopes/timing, overhead and uncertainty recorded; if not possible live gate pending | Baseline comparison and observation notes |
+| A09 | Optional topology/process/FD/paging/disk/connectivity/PSI/cgroup/kernel/device/GPU adapters or reason/fixture for each; actual availability never assumed | Optional-evidence matrix; no mandatory GPU purchase |
+| A10 | Context-specific rules, two plausible hypotheses and discriminating test; no blanket health threshold | Hypothesis table and independent findings |
+| A11 | Bounded timeout and interruption test, owned cleanup and no mutation; unresolved end-to-end test remains pending | Exit/stop/cleanup evidence, known-good check |
+| A12 | README, dependencies, manifest, baseline, redaction and complete independent evidence dossier | Submission checklist |
+| A13 | Fresh workspace reproduction and independent malformed-fixture repair/additional parser; explain without AI | Reviewer challenge, results and defense |
 
-## 10. Fillable evidence and assessment records
+### 6.1 Original counter-parser oracle
 
-These templates are suggested private learner outputs, not new curriculum files. Use the existing project dossier layout. Each test has one unique ID (for composite gates, append an actor/target/scenario suffix). Do not count the same execution as both guided and independent. Evidence should be immutable or versioned in practice; at minimum retain the original records privately and append corrections rather than rewriting them.
+Run these only on fresh private fixture copies according to the guide; no actual network traffic or counter manipulation needed. Capture stdout/stderr and exact status. All ten are mandatory fixture tests.
 
-### 10.1 Requirement and test traceability record
+| Original test | Input variation | Expected outcome |
+|---|---|---|
+| T01 | Original pair | exit 0, `75.000000 50.000000 0.000000 1.000000` |
+| T02 | Second RX=999 | exit 3; no numeric result |
+| T03 | Second RX=NaN | exit 2; no numeric result |
+| T04 | Missing second row | exit 2 |
+| T05 | Second uptime=100 | exit 2 |
+| T06 | Second uptime=104 | exit 4 |
+| T07 | All CPU counters unchanged | exit 2 |
+| T08 | Second RX=1000, otherwise valid | exit 0; RX genuinely zero |
+| T09 | Negative component CPU delta even if total positive | exit 3 |
+| T10 | 16-digit counter | exit 2; unsupported precision |
 
-| Field | Fill in |
+Do not use author-tested reference outcomes as learner execution records. For A06 verify actual accepted run IDs/counts and raw output independently, not merely the collector's own validator. A07 compare hashes of the existing valid bundle and pointer before/after required-output failure. A11 distinguish a standalone `timeout` demonstration from end-to-end interrupt/cleanup; a standalone check cannot pass the latter. If live source injection or an interruption cannot safely be verified, retain PENDING, not fabricated success.
+
+## 7. Project 02 — required acceptance tests
+
+Review the original R1–R7, A1–A10 and §§2–10. Submit the two scripts (`proxy.sh`, `trial.sh`), versions and hashes, fixed data/oracle manifest, six successful trial bundles and failed attempts, baseline and aligned resource context, stage-flow diagram, hypothesis/evidence matrix, before/after report, independent checks and cleanup ledger. Use P01 accepted schema/baseline with scope/version comparison; do not copy historical host measurements as fresh evidence.
+
+| Original requirement | Required demonstration | Local tests |
+|---|---|---|
+| R1 | Five ordered IDs, one serial worker, identical output and compute delay | A1, A2 |
+| R2 | CPU/RAM/storage/network/limits/GPU availability and relevant resource context | A6, A8 and C03–C13 |
+| R3 | Actual wall/user/system and five stage rows; valid output/status | A1–A3 |
+| R4 | Two or more competing hypotheses and discriminating evidence | A8 |
+| R5 | Three valid matched trials each, one variable, rates/median/range, no cherry-picking | A1, A3, A7 |
+| R6 | Fault rejection, missing status, previous valid evidence, rollback and cleanup | A4–A6, A9–A10 |
+| R7 | Report, manifests, independent arithmetic, explanation and limitation | A2, A7–A10, C24–C29 |
+
+| Test | Observable acceptance condition |
 |---|---|
-| Project / run / gate / test ID | |
-| Exact requirement and original project section | |
-| Evidence class, date/time and timezone | |
-| Environment, actual actor, installed versions | |
-| Target, change class, authorization, preconditions | |
-| Expected outcome, status, independent oracle | |
-| Actual exact command/action, immediate status and observation | |
-| Actual state vs expected state; protected side effects checked | |
-| Evidence relative path, digest if used, redaction scope | |
-| Result (Not started / Pass / Fail / Pending) | |
-| Discrepancy, correction, regression and new test ID | |
-| Cleanup/retention and reviewer/date | |
+| A1 | Three baseline and three revised valid trials with complete bundles; exact same five ordered outputs; loader alone changes (0.20→0.05 s), compute stays 0.10 s |
+| A2 | Literal independent `done-01` … `done-05` oracle and line count; hash alone from output itself not sufficient |
+| A3 | Five valid monotonic stage intervals per successful trial, timing fields and full timing boundary, units/scope recorded; stage timing separate from actual CPU computation |
+| A4 | Invalid mode rejected nonzero before trial creation |
+| A5 | Missing-record fault nonzero; no COMPLETE or successful SHA256SUMS publication for failed trial; earlier valid bundles still verify |
+| A6 | Optional GPU/tool gap reason and empty/null metric, not fabricated zero |
+| A7 | Independent median/range, rates, speedup/time-reduction calculation from actual trials; all attempted runs and exclusions documented |
+| A8 | Fixtures A/B/D and scoped observations; >=2 plausible alternatives (loader, quota, accelerator/transfer/synchronization etc.), at least one distinguishing test for each, evidence and remaining uncertainty |
+| A9 | Restore baseline selection and verify output plus comparable conditions/performance status; no need to restore exact elapsed time |
+| A10 | Bounded watchdog/end-to-end interruption and owned-worker cleanup; incomplete bundle not promoted; earlier evidence intact; standalone timeout is insufficient for full wrapper interruption |
 
-### 10.2 Gate register (copy for each project)
+The reference workload uses sleep to represent waiting in both stages; it does not measure real compute or physical loader speed. No claim of GPU starvation or training speedup passes without appropriate real hardware and aligned stage evidence. Check cache/warm-up policy, effective CPU entitlement, background activity and observer overhead. For very short trials, lack of aligned active observations is a limitation, not proof of low utilization. Do not lengthen or stress the workload just to obtain samples. Analyze the missing resource linkage using a labeled fixture; retain required live correlation pending where not demonstrated.
 
-| Gate ID | Mandatory? | Test/evidence IDs | Status | Reason / remediation | Reviewer/date |
+### 7.1 Secondary Project 02 score (existing proposed rubric)
+
+The Project 02 guide proposes 80/100, with mandatory gates. Preserve its five categories below. This is a proposed evaluation mechanism, not a roadmap-mandated universal threshold. If the assessor adopts it, declare the policy before testing, record explicit evidence and scoring rationale; require >=80 as well as **all** mandatory gates. Otherwise use the gate decision in §2, with the score marked not used. No score may override a veto or blocked live check. Do not extend this threshold to Projects 01 or 03.
+
+| Original score category | Maximum points | Evidence mapping |
+|---|---:|---|
+| Admission and reproducibility | 20 | S01–S07, C03/C15/C24, hashes and versions |
+| Fixed-work correctness and timing | 25 | A1–A5; independent oracle, 6 bundles, stage times |
+| Resource and metric interpretation | 20 | C08–C13, A6/A8, scoped observations or appropriate fixture |
+| Causal reasoning and arithmetic | 20 | A7/A8, comparison and uncertainty |
+| Recovery and technical defense | 15 | A9/A10, C20/C27/C28 |
+| Total | 100 | Secondary only |
+
+If using points, a proposed consistent scoring convention is to divide each category's maximum equally among its predeclared subchecks, award points only for demonstrated subchecks, and retain blockers independently. Define the subcheck list before assessment; do not retrospectively remove failures or report a precise score when necessary evidence is absent. The mandatory gate decision is authoritative regardless of this optional score.
+
+## 8. Project 03 — required acceptance tests
+
+Review original R1–R7 and §§5–11. Submit incident charter/runbook, architecture, reviewed scripts (`mock.py`, `probe.sh`, `summary.jq`, `summarize.sh` or verified contract-equivalent admitted implementation), versions, baseline/incident/recovery JSONL, phase/window and exit ledgers, resource observations, Fixture E arithmetic/negative tests, hypothesis/evidence table, change/rollback ledger, report, blameless postmortem, independent replay, cleanup and manifest. Use P01/P02 evidence discipline, not their past measurements as current host data.
+
+| Gate (proposed ID) | Original requirement | Pass condition |
+|---|---|---|
+| P03-01 | R1; safety/privacy and baseline | S01–S07 pass; approved loopback only, fixed request count/window, exact environment, version and resource context |
+| P03-02 | R2; positive health/functional oracle | Transport success, HTTP 200, exactly one valid JSON object, `status=ok`, `ok=true`, exact synthetic inference result, matching request/log IDs in baseline and recovery |
+| P03-03 | R3; controlled incident | One approved synthetic variable changed; 200/degraded fails application contract; no real exhaustion or unauthorized change; same input and evidence preserved |
+| P03-04 | R2/R7; negative paths | Invalid JSON -> parse; 404/503 -> HTTP; owned closed listener -> transport (only if still unbound); 200/degraded -> app-contract failure; `probe.sh` exit 1 for valid failed attempt and reason `contract`, `parse`, `http` or `transport` as appropriate; 2 for bad invocation, 3 for metadata/tool failure, neither counted successful; raw evidence retained |
+| P03-05 | R4; Fixture E | Independent 6/5/1 attempts/success/failure, 1/s success, 16.67% errors, median 130 ms and nearest-rank p95 500 ms; explicit 5 s window/population |
+| P03-06 | R7; invalid input rejection | All original negative schema cases below reject or explicitly quarantine without promoting partial output; `summarize.sh` exit 3 for parse/schema pipeline failure and 2 for rejected invocation/window/output preconditions; valid failed request retained |
+| P03-07 | R5; resource/causal reasoning | Two alternatives, >=1 discriminating test, scoped time/ID correlations; unknown cause if incomplete; no unsupported GPU/CPU saturation claim |
+| P03-08 | R6; matched recovery and rollback | Original config backup/digest, authorized minimal restore, same request/contract/window method, error/latency/correctness comparison, repeated bounded checks; limitations and rollback recorded |
+| P03-09 | R7; cleanup/evidence | Owned process reaped and listener gone or exact blocker, no unrelated changes; private raw artifacts, digest, sanitized report and full evidence ledger |
+| P03-10 | R7; independent replay/defense | Fresh authorized case or fixture, failure layer, competing explanation, independent metrics, rollback/recovery reasoning and postmortem action ownership |
+
+### 8.1 Required negative tests and regression cases
+
+Use fresh private fixture copies. The original summarizer's common core schema does not establish full validation of external/untrusted logs; validate live `endpoint`, `reason`, `transport_rc`, IDs and timestamps independently against raw response and exit ledger. Check timestamp validity including calendar semantics, phase and bounds; if the implementation accepts invalid dates or missing live metadata, document failure and correct the learner implementation or keep acceptance pending. Do not alter the curriculum guide without authorization.
+
+| Test case | Expected acceptance observation |
+|---|---|
+| Malformed physical JSONL line | nonzero; no newly published success summary |
+| Duplicate request ID | nonzero; no promotion |
+| Missing latency or boolean | nonzero; no fabricated field |
+| Negative duration | nonzero |
+| Phase mismatch or invalid timestamp/window | nonzero or rejected/quarantined before accepted calculation |
+| Empty input | nonzero; no report with invented zero latency |
+| HTTP 503 with `ok=true` | nonzero or invalid-record rejection |
+| Valid HTTP 503 with `ok=false` | accepted record, counted as failure |
+| Existing output destination / rejected new input | prior accepted output unchanged; compare digest |
+| Zero successes | valid failure-only records, success latency null, error fraction 100% if all attempts fail |
+| Live metadata/ID discrepancy | independently detect; no acceptance until resolved |
+| Positive health but wrong inference output | reject inference as unsuccessful; health alone is not oracle |
+
+In baseline/recovery compare exactly the same health and functional inputs, count, request policy and timing method. Keep the actual three-inference-request blocks separate from six-record fixture calculations. Verify no new lab regression and report small-sample/clock-resolution limitations; do not require universal latency numbers or claim statistically significant improvement. The mock fault may demonstrate configuration restoration, not permanent production root cause removal. For broader CPU, memory, cgroup, I/O, capacity, FD, network, port/service, concurrency, latency/error and GPU scenarios use the original controlled/simulated alternatives; do not force real resource exhaustion or network interruption.
+
+### 8.2 Incident report and postmortem acceptance checklist
+
+| Artifact section | Required contents |
+|---|---|
+| Incident declaration | Time, scope, synthetic workload, affected function and explicit success contract; actual attempt/error impact, not hypothetical customer impact |
+| Timeline | UTC/phase/request ID/source, event order, uncertainty and clock resolution |
+| Triage | Transport vs HTTP vs parse vs application, process/socket/resource context; relevant log IDs and hypotheses |
+| Root cause | Trigger/config change, symptoms and contributing factors separately; controlled test and contrary evidence; unknown if not established |
+| Mitigation and rollback | Authority, backup hash, minimal action, before/after config and checks, stop/escalation rules |
+| Verification | Repeated positive and negative checks, exact result, error and latency comparison, resource/gap status, cleanup and stability limitations |
+| Blameless review | What happened and why, detection/response gaps, preventive/corrective action, responsible owner, target/check date and proof of completion |
+| Evidence | Raw private evidence, sanitized copy and digests; reproduction instructions and independent replay |
+
+## 9. Assessment execution and independent verification
+
+### 9.1 Procedure for learner and reviewer
+
+1. Read the exact project specification and applicable common gates; mark expected evidence and N/A decisions before running. Complete prerequisite skills checks and labs from the project README; missing upstream practical gate stays pending.
+2. Before seeing reference outputs, independently predict results and record expected status, output, mathematical calculation and permitted scope. A mentor/peer chooses a fresh small safe fixture or change and keeps its expected result separate. Do not require an undisclosed hazardous action.
+3. Run only after admission; capture positive and negative tests, timestamps, statuses, scope, budget and evidence IDs. Stop on veto or unknown scope. Save partial/failed evidence privately; do not hide failed trials.
+4. Independently inspect the evidence, recompute metrics and compare outputs with the oracle rather than the implementation's own calculations. Verify hashes using the documented project manifest procedure in the known private directory; never execute an unknown manifest or use untrusted paths. Check all declared artifacts and report omissions. Digest match is not independent proof of semantic correctness.
+5. Replay from a clean admitted workspace and fresh fixture, without copying the reference normalized report or prior learner output. Do not reuse real credentials, production logs or unauthorized hardware. If no reviewer is available, record self-review only and leave independent signoff pending.
+6. Defend your implementation and diagnosis without AI first. Explain where each number came from, what failure would disprove the conclusion, what action is safe, what evidence you lack and how to recover. Reviewer may change an input within limits; ask learner to predict before testing.
+7. Decide each gate using §2, record limitations and signoff. For any failure or blocker, identify precise defect, safe correction, responsible owner, evidence to obtain and independent retest. Preserve old records and link new evidence; re-evaluate dependent criteria when scope/code/config changes.
+
+| Independent challenge | Reviewer looks for (not a complete answer key) |
+|---|---|
+| P01 | New bounded counter/optional parser fixture with reset/malformed case; predict exact status and verify previous valid report survives failure; defend scope/units |
+| P02 | New permitted serial timing illustration or fixture; hold oracle fixed, explain quota vs loader and synchronization hypotheses, independently calculate rates; demonstrate fault preservation/rollback |
+| P03 | New approved synthetic incident or fixture; classify layer from evidence, calculate metrics without copying, explain recovery verification and uncertainty |
+
+Use the relevant SC lessons and labs to remediate gaps: SC01–03 and Labs 01/02 for units, CPU and baseline; SC04/05 and Lab 04 for I/O/FD/inventory; SC06 and Lab 05 for tracing/timing; SC07/08 and Lab 06 for quotas/PSI/GPU; SC09–12 and Labs 07/08 for diagnosis, incident, rollback and recovery. Revisit upstream Modules 00–04 for permission, shell, data processing, networking and logging issues. Recheck only within a newly admitted scope.
+
+### 9.2 Assessment records (blank templates)
+
+**Per-criterion ledger** — repeat for every applicable common and local test. Use the project prefix for repeated IDs. Keep raw/private links separate from public reports.
+
+| Project / criterion ID | Applicability and evidence class | Expected condition | Actual result / evidence ID | Status | Reviewer / date / limitation |
 |---|---|---|---|---|---|
-| C01–C07 (expand individually) | Yes | | Not started | | |
-| Project-specific G01 onward (expand individually) | Yes | | Not started | | |
-| Optional X/extension (expand individually) | No | | Not started | | |
+| | | | | | |
 
-Never aggregate statuses in the final register: expand the indicated ranges into individual gates and each gate into all necessary tests. The reviewer must be able to trace every mandatory condition without guessing. For example, record all role-matrix cells under P01-G03 separately, not merely one pass for the whole matrix.
+**Test record**
 
-### 10.3 Scoring worksheet (one per eligible project)
+```text
+Project / test ID / date UTC:
+Owner / admission / authorized scope:
+Tool versions / source, input, oracle and config digests:
+Fixture or actual workload / units / interval / clock boundary:
+Expected status/output/behavior (record before execution):
+Actual command / exit status / stdout/stderr evidence IDs:
+Independent calculation / output comparison:
+Before/after state and digest / privacy review:
+Stop/cleanup verification / remaining risk:
+PASS, FAIL, PENDING/BLOCKED, CONCEPTUAL-ONLY or justified N/A:
+Reviewer and next test:
+```
 
-| ID | Max | Rating (0–4) | Earned = max × rating/4 | Evidence ID / rationale |
-|---|---:|---:|---:|---|
-| D1 | 10 | | | |
-| D2 | 10 | | | |
-| D3 | 5 | | | |
-| F1 | 10 | | | |
-| F2 | 10 | | | |
-| F3 | 5 | | | |
-| S1 | 8 | | | |
-| S2 | 7 | | | |
-| S3 | 5 | | | |
-| R1 | 7 | | | |
-| R2 | 5 | | | |
-| R3 | 3 | | | |
-| E1 | 7 | | | |
-| E2 | 5 | | | |
-| E3 | 3 | | | |
-| Total | 100 | | | |
+**Remediation and retest ledger**
 
-### 10.4 Final individual assessment record
+| Defect/blocker | Affected gates | Containment / correction / owner | Safe retest and evidence | Updated result / reviewer |
+|---|---|---|---|---|
+| | | | | |
 
-| Field | Learner/reviewer entry |
+**Acceptance summary** (initial state — not assessed)
+
+| Project | Admission/veto | Common checks | Local tests | Independent replay/defense | Overall / scope |
+|---|---|---|---|---|---|
+| P01 | Not assessed | Not assessed | Not assessed | Not assessed | Pending |
+| P02 | Not assessed | Not assessed | Not assessed | Not assessed | Pending |
+| P03 | Not assessed | Not assessed | Not assessed | Not assessed | Pending |
+
+Record assessment date, reviewer, version/hash of reviewed submission, evidence index, optional gaps, upstream blockers, decision rationale, retest owner and next milestone. Report how many mandatory checks passed/failed/pending for transparency, not as a compensatory grade. Counts must match the actual applicability ledger. A self-assessment is not an independent signoff.
+
+### 9.3 Worked decision cases (ILLUSTRATIVE)
+
+| Situation | Correct decision |
 |---|---|
-| Project and exact specification version | |
-| Guided and independent run IDs | |
-| All mandatory gates passed? List any Fail/Pending/Not started | |
-| Safety/evidence veto? | |
-| Technical defense outcome and assistance disclosure | |
-| Proposed score / 100 (provisional if gates unmet) | |
-| Decision: Accepted local scope / Not accepted / Not yet accepted | |
-| Actual demonstrated scope and optional extensions | |
-| Residual limitations and unsupported claims | |
-| Approved cleanup/retention, evidence index | |
-| Reviewer type/name, date, next remediation and retest | |
+| P01 normal collector works but prior valid pointer changes on a required failure | FAIL A07/C22; preserve evidence and repair publication behavior |
+| P02 six correct runs, 90/100 proposed score, but end-to-end cleanup not tested | PENDING A10; score cannot establish acceptance |
+| P02 no GPU, all mandatory CPU-only live and fixture checks pass, GPU unavailable explicitly recorded | Optional physical competency unverified; no GPU-only blocker to declared CPU-only project pass |
+| P03 HTTP 200 and valid JSON but `status=degraded` | Expected negative test passes if correctly rejected; treating it as a healthy request fails P03-04/C02 |
+| P03 service restored, but raw records contain a credential | Veto FAIL S04; contain/restrict sharing and follow owner remediation; performance score irrelevant |
+| All arithmetic correct on fixtures, no authorized live workspace | Conceptual progress recorded; required live and independent checks pending |
+| P03 restoration succeeded but latency window changed materially | Functional evidence may pass, performance comparison pending/invalid unless matched safely or limitation appropriately resolves the specific criterion |
 
-### 10.5 Project-set progress and handoff
+## 10. Optional improvements and downstream handoff
 
-| Project | Admission | Guided | Independent | Mandatory gates | Score | Acceptance | Evidence ID |
-|---|---|---|---|---|---|---|---|
-| P01 | Not assessed | Not started | Not started | Not assessed | — | Not assessed | |
-| P02 | Not assessed | Not started | Not started | Not assessed | — | Not assessed | |
-| P03 | Not assessed | Not started | Not started | Not assessed | — | Not assessed | |
+Optional enhancements, only after mandatory gates and separate admission: a validated version-specific structured adapter; improved per-source monotonic timing and identity tracking; clearer status taxonomy; stronger JSONL/calendar/schema validation for a deliberately expanded data contract; improved overhead experiment; more maintainable report template; independent vendor metrics with actual compatible authorized hardware. Optional improvements are not automatic requirements to purchase hardware or implement production monitoring. A known defect affecting the required contract remains mandatory to resolve, even if found while doing an optional extension. Do not change approved curriculum or make unreviewed external data processing claims.
 
-All three must independently meet their applicable gate and score requirements before project-set acceptance. Do not average scores to compensate for one missing or failed project. Module-wide mastery also requires its theoretical, laboratory and independent assessment evidence. See the original module-level assessment when generated. Record unresolved authoring or curriculum freeze issues separately from learner results; nothing in this document grants unconditional freeze or learner mastery.
+Engineering trade-offs: increasing cadence improves temporal detail but increases overhead; more workers can increase memory/I/O pressure; immediate mitigation can lose diagnostic evidence; throughput improvements are not useful if correctness or error rate regresses; minimizing cost is not equivalent to maximizing utilization. Demonstrate decisions with limited, scoped evidence and describe the next safe experiment.
 
-## 11. Completion checklist and downstream transfer
-
-- [ ] I can identify the exact requirements and preconditions for each project.
-- [ ] I can distinguish live proof, simulation, illustration and missing evidence.
-- [ ] I have observed every applicable mandatory positive and negative invariant in an admitted environment.
-- [ ] I have independently implemented each project with changed inputs and explained the underlying mechanisms without AI.
-- [ ] I have verified recovery and cleanup or documented approved retention; unresolved required cleanup is not a pass.
-- [ ] I have retained a truthful, sanitized and reproducible dossier with separate failed attempts and regression checks.
-- [ ] Each project has its own reviewer decision and score; no optional extension was misrepresented as complete.
-- [ ] I can explain limitations and identify what belongs to later Linux networking, performance, DevOps, data engineering and AI infrastructure work.
-
-Reuse the accepted evidence in `06-Integrated-Capstone-and-Linux-Readiness/` and downstream engineering work only within its verified scope. A shared workspace is not a complete enterprise identity platform, a one-shot service is not a production SRE deployment, and a logical restore is not proof of physical disaster recovery. The objective is demonstrable foundational engineering judgment, not inflated claims.
+Upon accepted project results, transfer the verified monitoring toolkit and baseline, training investigation and hypothesis matrix, and incident dossier/runbook/recovery ledger, with version, scope, open risks and unresolved gates, to `06-Integrated-Capstone-and-Linux-Readiness/`. Module mastery and capstone acceptance independently assess operational skill; the later DevOps, SRE, MLOps, backend, AI engineering and infrastructure disciplines extend this foundation. Return to the [module README](../README.md) when available. No learner pass, curriculum freeze or production readiness is granted by the existence of this framework.

@@ -1,461 +1,370 @@
-# Linux Filesystem and System Administration — Projects
+# Linux Performance Monitoring and Troubleshooting — Projects
 
-**Parent discipline:** `01-Computer Fundamentals/`  
-**Parent stage:** `02-Linux_Fundamentals/`  
-**Module:** `02-Linux-Filesystem-and-System-Administration/`  
+**Discipline:** `01-Computer Fundamentals/`  
+**Stage:** `02-Linux_Fundamentals/`  
+**Module:** `05-Linux-Performance-Monitoring-and-Troubleshooting/`  
 **Directory:** `Projects/`  
-**Scheduled file:** 63/70  
-**Purpose:** Project navigation, admission, execution, evidence and mastery guide  
-**Audience:** Learners who have studied this module's technical lessons and completed or remediated its prerequisite laboratories.
+**Scheduled file:** 59/66  
+**Version:** 1.0 — reviewed candidate; unconditional freeze withheld.
 
-## 1. Start here
+## 1. Purpose and learning outcomes
 
-These three projects integrate the Linux administration mechanisms you have learned. They are not another set of command tutorials. Each project turns a small engineering requirement into a design, a controlled implementation, positive and negative tests, recovery procedures and defensible evidence.
+This directory is the practical integration point for the module's 46 technical lessons and eight laboratories. The three projects progress from collecting trustworthy host evidence, through investigating a workload bottleneck, to responding to a controlled service incident. The goal is not to memorize tools or maximize resource utilization: it is to make defensible engineering decisions, verify their effects and preserve reproducible evidence.
 
-Work in the following order: read this guide, read the selected project in full, review its prerequisite lessons and lab records, agree the safety boundaries, predict outcomes, implement in a fresh approved environment, independently verify the results, recover from a controlled defect, perform a changed-input rerun, and document cleanup. Read the project-specific acceptance gates before making changes, not after finishing the commands.
+By completing the projects you should be able to:
 
-Use [the project acceptance criteria](project-acceptance-criteria.md) when that scheduled document is available. Until then, the project-specific gates in each project's section 12 and the module roadmap's proposed rubric govern preparation and self-assessment. The module [README](../README.md), [mastery assessment](../mastery-assessment.md) and other module-level documents are also scheduled supporting files; their links refer to their intended final locations, not an assertion that they have already been delivered or approved.
+- Establish an authorized measurement scope and identify the resources actually available to a workload.
+- Build bounded, read-only Linux monitoring automation with explicit failure states and validated evidence.
+- Separate inventory, utilization, saturation, pressure and errors; distinguish symptoms from causes.
+- Compare fixed-work experiments with independent output checks and competing hypotheses.
+- Investigate a mock inference-service incident, apply a minimal approved correction and verify recovery.
+- Explain limitations, resource costs, privacy, rollback and cleanup; reproduce and defend your work independently.
 
-**Completion is not the same as mastery.** A generated project file, a completed reading, a successful command exit, a screenshot or an AI-generated explanation cannot independently establish that you can administer a real system safely. Only appropriate, independently checked evidence from your own authorized work supports that claim.
+This is a Linux fundamentals project pathway. It does not require training a model, writing a production inference server, operating a real customer service, building enterprise observability infrastructure, or provisioning a cloud GPU. Implementation files named in the projects are learner artifacts, not additional entries in the curriculum tree.
 
-## 2. Project inventory and navigation
-
-The original directory contains exactly five Markdown files. The three numbered files are the projects; the other two are shared supporting documents.
-
-```text
-02-Linux-Filesystem-and-System-Administration/
-└── Projects/
-    ├── 01-secure-shared-data-and-model-workspace.md
-    ├── 02-local-service-operations-and-log-retention-runbook.md
-    ├── 03-verified-dataset-backup-and-disaster-recovery-drill.md
-    ├── README.md
-    └── project-acceptance-criteria.md
-```
-
-| Scheduled file | Original project/document | Purpose |
-|---|---|---|
-| 60/70 | [01-secure-shared-data-and-model-workspace.md](01-secure-shared-data-and-model-workspace.md) | Secure collaborative access, test identities, permissions, ACLs and revocation. |
-| 61/70 | [02-local-service-operations-and-log-retention-runbook.md](02-local-service-operations-and-log-retention-runbook.md) | Operate a bounded non-root service, schedule one run, diagnose failures and verify logging/retention. |
-| 62/70 | [03-verified-dataset-backup-and-disaster-recovery-drill.md](03-verified-dataset-backup-and-disaster-recovery-drill.md) | Preserve two verified generations; independently recover data and reject defective copies. |
-| 63/70 | `README.md` (this file) | Navigation, execution, evidence and readiness guide. |
-| 64/70 | [project-acceptance-criteria.md](project-acceptance-criteria.md) | Shared assessment framework; consult when available. |
-
-Do not change these filenames or create additional curriculum modules. Runtime scripts, manifests, logs, reports and other learner-created evidence belong in approved separate laboratory and evidence locations. The artifact names suggested in this guide describe your project dossier, not additions to the curriculum tree.
-
-### 2.1 Recommended execution order and estimated effort
-
-| Project | Suggested active study and implementation time | Primary result |
-|---|---:|---|
-| 01 | 4–6 hours | A verified role-based shared workspace and access matrix. |
-| 02 | 4–6 hours | A bounded service and reproducible operations/retention runbook. |
-| 03 | 4–7 hours | A versioned backup catalog and tested restore runbook. |
-| Total | 12–19 hours | Three separately verifiable evidence dossiers. |
-
-These are estimates from the individual project briefs, not deadlines or guaranteed completion times. VM setup, source checking, independent retesting, remediation and assessment can take longer. The roadmap's broader integration estimate includes practice, recall and mastery activities; use the individual estimates for planning and adjust to your actual progress.
+## 2. Complete project directory inventory
 
 ```text
-Read and admit environment
-         |
-Prior technical lessons + required lab evidence
-         |
-Project 01: protect shared engineering assets
-         |   reuse access-control reasoning, not guest accounts/files
-Project 02: operate a least-privilege bounded workload
-         |   reuse retention, incident and runbook reasoning
-Project 03: recover verified data and artifacts
-         |
-Project acceptance criteria + module mastery assessment
-         |
-Later Linux modules and integrated capstone
+Projects/
+├── 01-linux-system-health-and-resource-monitoring-toolkit.md
+├── 02-ml-training-job-resource-bottleneck-investigation.md
+├── 03-ai-inference-host-incident-response-and-performance-report.md
+├── README.md
+└── project-acceptance-criteria.md
 ```
 
-This is a pedagogical sequence, not a runtime dependency graph. Project 02 does not need Project 01's guest or workspace. Project 03 does not need a running service or the previous project's actual artifacts. Each implementation must be reproducible from its own clean fixture. Do not keep accounts, timers or shared writable paths alive merely to link projects together.
-
-## 3. Intended engineering capabilities and boundaries
-
-| Capability | Project 01 | Project 02 | Project 03 |
+| Order | File | Purpose | Estimated active work |
 |---|---|---|---|
-| Filesystem and mount awareness | Shared root and traversal | Private service home and logs | Source, backup and restore destinations |
-| Identity and access | Four test roles, group ownership, ACL masks | Dedicated non-administrative service identity | Private owner-only backup fixture |
-| Operational verification | Actual allow/deny operations | Exit status + fresh functional marker + logs | Exact inventory + metadata + hashes + content oracle |
-| Time and storage | Capacity and inode observations | UTC timeline, relative timer, retention sizing | Capture times, recovery-point age, measured restore interval |
-| Failure investigation | Mask, traversal or identity defect | Controlled application failure, rotation issues | Corruption, unexpected file, permission drift |
-| Recovery | Reauthorization and bounded artifact restore | Remediation, unit/timer removal, guest rollback | Previous verified generation and fresh destination |
-| Independent defense | Explain role matrix and changed input | Explain service lifecycle and fresh run | Explain generation selection and recovery objectives |
+| 1 | [01-linux-system-health-and-resource-monitoring-toolkit.md](01-linux-system-health-and-resource-monitoring-toolkit.md) | Build a validated monitoring toolkit and a reusable baseline | 4–6 h |
+| 2 | [02-ml-training-job-resource-bottleneck-investigation.md](02-ml-training-job-resource-bottleneck-investigation.md) | Investigate a fixed five-record training proxy, compare matched trials and defend a causal hypothesis | 4–6 h |
+| 3 | [03-ai-inference-host-incident-response-and-performance-report.md](03-ai-inference-host-incident-response-and-performance-report.md) | Diagnose a mock inference service, restore known-good behavior and write an incident report | 5–7 h |
+| Reference | [README.md](README.md) | This navigation and shared execution/evidence guide | Read before Project 01; revisit at each gate |
+| Assessment | [project-acceptance-criteria.md](project-acceptance-criteria.md) | Module-wide project acceptance and assessment contract | Scheduled next; consult when available, before formal acceptance |
 
-You are learning foundational local administration, not proving enterprise-level security, high availability, compliance, distributed disaster recovery or production-scale AI operations. A model artifact may be synthetic text. There is no requirement for training an ML model, buying hardware, creating a paid cloud account or exposing a network service. Production IAM, centralized observability, orchestration, application-consistent distributed snapshots, encrypted off-site backup design and GPU workloads belong to later disciplines.
+The three estimates total 13–19 hours for active project work; the module roadmap budgets 13–20 hours for projects and assessment. These are estimates, not elapsed-time commitments or mastery evidence. Admission, prerequisite remediation, independent review and optional hardware verification may require additional time.
 
-## 4. Prerequisite map
+### 2.1 File-design versus learner status
 
-### 4.1 Common prerequisites
+All three project guides have been generated as review candidates. Their author-side checks do not establish that your lab is admitted or that you have implemented, tested or mastered them. The acceptance-criteria file is scheduled after this README; its link is a planned curriculum destination, not evidence that it already exists. Until it is reviewed, use the mandatory checks in each project and the roadmap's common assessment contract for preparation; formal acceptance and freeze remain conditional. Resolve outstanding upstream freeze gates before claiming live completion. Do not overwrite an existing approved project or change the directory tree to bypass a gate.
 
-Reuse the Computer and Digital Foundation stage: files and metadata, binary/octal representation, process identities, storage persistence, virtualization and security. Reuse the Linux stage overview's lab admission, safe-command policy, command/reference register and progress tracker. Reuse Module 01's shell navigation, quoting, redirection, command resolution, exit status, pipelines and Bash troubleshooting. Do not restart the entire upstream curriculum unless an actual knowledge gap requires it.
+## 3. Recommended sequence and artifact reuse
 
-Before any project, demonstrate without AI:
+```text
+Stage 0 + Linux Modules 00–04
+                |
+   SC01–SC12 + eight labs + admission
+                |
+   Project 01: observe and validate
+                | baseline + schema + limitations + manifest
+   Project 02: compare fixed work and test hypotheses
+                | timing + oracle + evidence + rollback
+   Project 03: diagnose, mitigate and verify recovery
+                | incident runbook + postmortem + independent replay
+   Common acceptance review -> Module 06 integrated capstone
+```
 
-- Identify the actual host/guest, non-root identity and approved filesystem; distinguish a native guest path from a host share.
-- Resolve a quoted path, explain file versus directory read/write/search permission, and predict a small octal/umask example.
-- Distinguish stdout, stderr, exit code and independently observed correct state.
-- Create and inspect a fresh private synthetic file, explain its ownership and mode, and compare against a known expected value.
-- Explain the stop rule, the permitted change boundary and the verified recovery path.
-- Retrieve relevant prior lab records, including environment, observed outcomes and unresolved issues.
+Read all three problem statements and the shared acceptance expectations before implementation. Work in order. Do not begin a live project with an unresolved required predecessor gate. You may study a later conceptual scenario while live access is blocked, but label it separately and do not record a practical pass.
 
-If a diagnostic fails, revisit the relevant original lesson and perform a fresh independent exercise before live project work. Reading a solution is not the remedial test.
-
-### 4.2 Original subcategory map
-
-The numbers below are the original topic numbers. Some subcategories intentionally contain nonconsecutive numbers. The project guides define the specific depth and prerequisites within these groups.
-
-| Original subcategory | Lessons | Main project connection |
+| Handoff | Reuse | Verify before reuse |
 |---|---|---|
-| `SC01-Filesystem-Architecture-and-File-Search/` | 01–03, 11–12 | P01/P03 path, inode and inventory; P02 safe paths. |
-| `SC02-Users-Groups-Permissions-and-Privilege-Management/` | 04–10 | P01 ownership, ACL, revocation; P02 identity; P03 private files. |
-| `SC03-Storage-Inventory-Mounts-and-Filesystem-Reliability/` | 13–18 | P01/P03 capacity, mount and durability; P02 log storage. |
-| `SC04-Archives-Compression-and-Integrity-Verification/` | 19–23 | P03 packaging and verification; P01 bounded integrity recovery. |
-| `SC05-Package-Management-and-OS-Patching/` | 24–26, 40 | P02 trusted installation and maintenance plan; other projects if tools missing. |
-| `SC06-Systemd-Services-and-Logging/` | 27–30, 47 | P02 unit lifecycle, journal, file logging and rotation. |
-| `SC07-Scheduled-Jobs-Time-and-Host-Configuration/` | 31–34 | P02 bounded timer and time consistency. |
-| `SC08-Resource-Limits-Kernel-Parameters-and-Isolation/` | 35–36, 48 | P02 bounded workload, resource and isolation awareness. |
-| `SC09-System-Security-Secrets-and-Mandatory-Access-Control/` | 37, 41–42, 49 | All: secret hygiene, confidentiality, MAC diagnosis without weakening policy. |
-| `SC10-Backups-Synchronization-and-Restore/` | 38–39 | P03 backup/restore; P01 limited recovery; P02 rollback plan. |
-| `SC11-System-Boot-Maintenance-and-Recovery/` | 43, 50 | P03 recovery-awareness boundary; P02 maintenance/rollback planning. |
-| `SC12-Practical-Storage-LVM-Swap-and-Network-Filesystems/` | 44–46 | P03 storage and failure-domain awareness; no device mutation in these projects. |
+| Modules 00–04 → 01 | Lab admission, shell runner, permission rules, data validation, interface counters | Exact owner/scope, supported tool versions, safe paths, independent prerequisite check |
+| 01 → 02 | Monitoring schema, scoped baseline, fixture tests, evidence manifest, optional-source status | Required metrics and valid report; matching environment; remeasure rather than reuse stale values |
+| 01 + 02 → 03 | Resource observations, matched workload method, correctness oracle concept, hypothesis matrix, rollback and cleanup | Valid artifacts and explicit gaps; separate service request contract from training record contract |
+| 01–03 → Module 06 | Sanitized reports, runnable artifacts, tests, manifests, recovery ledger and limitations | Independent replay; pending gates carried forward; no automatic capstone acceptance |
 
-### 4.3 Laboratory evidence and bridge tests
+Record reused artifact path/alias, version, SHA-256 digest, evidence ID, assumptions, compatibility and owner. If an artifact changes, rerun its affected checks. Preserve originals and separate revisions. A prior report is context, not a current measurement.
 
-Use the [laboratory guide](../Labs/README.md) and the original lab files. Review relevant evidence before starting a project. Repeat project-specific tests, rather than simply copying old output into a new report.
+## 4. Prerequisites and navigation
 
-| Original laboratory | Main reuse | New evidence required |
+### 4.1 Upstream skills
+
+| Curriculum source | Required reuse | Quick independent check |
 |---|---|---|
-| [01-filesystem-map-and-inode-inspection.md](../Labs/01-filesystem-map-and-inode-inspection.md) | P01 | Actual workspace parent, path traversal and identity map. |
-| [02-users-groups-permissions-and-acl-lab-in-disposable-vm.md](../Labs/02-users-groups-permissions-and-acl-lab-in-disposable-vm.md) | P01 | Complete role matrix, nested inheritance, mask and revocation on new fixture. |
-| [03-disk-capacity-and-inode-diagnosis.md](../Labs/03-disk-capacity-and-inode-diagnosis.md) | P01, P03; useful P02 | New target filesystem and before/after budget measurements. |
-| [04-archive-checksum-and-restore-verification.md](../Labs/04-archive-checksum-and-restore-verification.md) | P03; supporting P01 | New trusted manifest, negative test and correct recovered contents. |
-| [05-package-installation-and-repository-inspection.md](../Labs/05-package-installation-and-repository-inspection.md) | P02; conditional tool setup P01/P03 | Needed tool inventory, package provenance, approved transaction or explicit no-change record. |
-| [06-systemd-service-status-and-journal-investigation.md](../Labs/06-systemd-service-status-and-journal-investigation.md) | P02 | Candidate/loaded unit agreement, actual lifecycle, failure timeline and fresh marker. |
-| [07-scheduled-job-with-cron-or-systemd-timer.md](../Labs/07-scheduled-job-with-cron-or-systemd-timer.md) | P02 | One actual timer activation and proof no future activation remains. |
-| [08-backup-and-restore-drill-in-sandbox.md](../Labs/08-backup-and-restore-drill-in-sandbox.md) | P03; supporting P01 | Two project generations, independent restore, corruption rejection and fallback. |
+| `01-Computer & Digital Foundation/` | CPU, memory, storage, networking, OS processes, GPU architecture, measurement | Draw workload-to-resource path; distinguish latency and throughput; convert bytes/bits and time units |
+| `00-Stage-1-Overview/` | Lab setup, safe-command policy, documentation register, G1–G8 mastery gates | Show authorized ordinary-user scope, recovery path and progress record; G3/G4 are veto gates |
+| `01-Linux-Fundamentals-and-Command-Line/` | Quoting, arguments, statuses, streams, shell traps and jobs | Explain a failed pipeline, distinguish a PID and a job, predict cleanup behavior |
+| `02-Linux-Filesystem-and-System-Administration/` | Permissions, procfs, storage, service logs, limits and recovery | Explain capacity vs inode exhaustion and process vs cgroup visibility |
+| `03-Linux-Text-and-Data-Processing/` | AWK, jq, structured data, validation, checksums and staging | Reject a malformed fixture; explain why partial output is not a successful report |
+| `04-Linux-Networking-and-Remote-Server-Management/` | Interface counters, DNS/TCP, socket inspection, curl/jq health checks | Distinguish a connection from application readiness; identify authorized loopback scope |
 
-A lab can be a prerequisite even when its original number is higher than another lab. Earlier artifact reuse is useful, but one observation cannot be counted as two independent implementations. For example, a Lab 02 screenshot supports prerequisite knowledge; it cannot establish that Project 01's new outsider is denied access.
+If you cannot demonstrate a skill, revisit its original module, complete a small independent exercise and record remediation. No advanced Python or ML-framework skills are prerequisites. The Project 03 Python standard-library fixture is supplied infrastructure; understand its binding, contract, mode, timing and logs without needing to design a new server.
 
-## 5. Environment, tools, and resource admission
+### 4.2 Technical lessons by project
 
-### 5.1 Choose an environment before choosing commands
+Lesson numbers below refer to the original filenames, not their numeric sorting order. Follow the module's displayed subcategory sequence. The linked directories remain the original curriculum paths.
 
-| Environment | P01 | P02 | P03 |
-|---|---|---|---|
-| Approved supported Ubuntu LTS disposable VM or verified equivalent | Full live route with working POSIX ACLs and authorized admin | Full live route with operational systemd user manager, scoped journal and dedicated login | Preferred live route, non-root private native fixture |
-| Approved native Linux workstation | Read-only study/private nonprivileged concepts only; no project account or shared-root provisioning | Nonprivileged script/config study only; no live service or schedule changes | Live private fixture if all project admission conditions pass |
-| WSL 2 or restricted container | Partial concepts only; do not treat it as a full guest ACL test | Partial concepts only; systemd presence alone is insufficient | Conditional: Linux-native private path, tools and required semantics must be verified; no Windows/host share |
-| No admitted environment | Paper design and simulation | Paper design and simulation | Paper design and simulation |
-
-If tools, native filesystem, user manager, journal permission, identity or recovery conditions are unavailable, use the safe alternative in the project and mark affected live gates pending. Do not use elevated containers, host mounts, privileged device access or weaker security policies to make tests pass. A simulation can improve understanding but is not live evidence.
-
-### 5.2 Tool and version checklist
-
-| Capability | Tools to verify locally | Relevant project |
+| Original subcategory | Relevant lessons and use | Primary project |
 |---|---|---|
-| Shell and filesystem | Bash, `id`, `stat`, `find`, `findmnt`, `df`, `du`, `namei`, GNU coreutils | All (exact list in each project) |
-| Account/group provisioning | `getent`, `sudo`, `useradd`, `groupadd`, `usermod`, relevant account tools | P01; P02 dedicated login setup |
-| Access and inheritance | `getfacl`, `setfacl`, `chmod`, `chown`, `chgrp` | P01 |
-| Service and time | `systemctl`, `systemd-analyze`, `journalctl`, `date`, optional `timedatectl` | P02 |
-| Retention | `logrotate` with a private configuration/state path | P02 |
-| Packaging and verification | `rsync`, GNU `tar`, `gzip`, `sha256sum`, `cmp`, `diff`, `sort` | P03; selected P01 checks |
+| [SC01-Performance-Fundamentals-and-System-Baselines](../SC01-Performance-Fundamentals-and-System-Baselines/) | 01–03: resource model, sampling, load | 01, reused in 02/03 |
+| [SC02-Process-Inspection-Signals-and-Scheduling](../SC02-Process-Inspection-Signals-and-Scheduling/) | 04–07: owned processes, signal safety, observation and priority | 01, reused in 03 |
+| [SC03-CPU-Memory-and-System-Activity-Monitoring](../SC03-CPU-Memory-and-System-Activity-Monitoring/) | 08–14: topology, procfs, memory, interval and historical activity | All |
+| [SC04-Storage-IO-Open-Files-and-File-Descriptors](../SC04-Storage-IO-Open-Files-and-File-Descriptors/) | 15, 16, 18, 19: device I/O and descriptors | All |
+| [SC05-Hardware-Inventory-Kernel-Errors-and-Device-Health](../SC05-Hardware-Inventory-Kernel-Errors-and-Device-Health/) | 17, 26–28: hardware inventory, logs, thermal and drive-health awareness | 01, conditional reuse |
+| [SC06-System-Call-Tracing-Profiling-and-NUMA](../SC06-System-Call-Tracing-Profiling-and-NUMA/) | 20–23: authorized tracing, timing, counters and locality | 01/02 |
+| [SC07-Resource-Limits-and-Pressure-Monitoring](../SC07-Resource-Limits-and-Pressure-Monitoring/) | 24–25: cgroups and PSI | All |
+| [SC08-GPU-Monitoring-and-Accelerator-Compatibility](../SC08-GPU-Monitoring-and-Accelerator-Compatibility/) | 29–33: inventory, activity, memory, topology and compatibility | All, optional live device |
+| [SC09-Resource-Bottlenecks-and-Process-Failure-Diagnosis](../SC09-Resource-Bottlenecks-and-Process-Failure-Diagnosis/) | 34–38: competing resource/process explanations | 02/03, supports 01 |
+| [SC10-Application-Network-and-Service-Troubleshooting](../SC10-Application-Network-and-Service-Troubleshooting/) | 39–41: execution, network and service failures | 03 |
+| [SC11-ML-Training-and-AI-Inference-Performance](../SC11-ML-Training-and-AI-Inference-Performance/) | 42 training; 43 inference | 02, 03 respectively |
+| [SC12-Controlled-Benchmarking-Incident-Response-and-Recovery](../SC12-Controlled-Benchmarking-Incident-Response-and-Recovery/) | 44–46: safe experiments, triage, recovery | 02/03, supports 01 |
 
-Record actual release, kernel, filesystem, relevant executable path and installed utility versions. Tool existence does not prove feature availability or authorization. Use the exact preflight in the individual project; these tables are not executable install lists. Consult local manuals (`man 5 acl`, `man systemd.service`, `man systemd.timer`, `man logrotate`, `man rsync`, `man tar`) where installed. A missing manual is not permission to guess syntax. Use the trusted distribution package catalog and stage reference register; review dependencies, space, approval and rollback before any required guest package transaction. Never run a downloaded arbitrary installation script or install tools on an unapproved host.
+Project 01 assumes SC01–08 and uses SC09–12 for interpretation. Project 02 assumes SC01–09, lesson 42 and incident/rollback lessons 45–46 plus Project 01. Project 03 assumes SC09–12, the earlier measurement subcategories and Projects 01/02. None requires executing fio, stress-ng, privileged perf, hardware self-tests or real accelerator workloads.
 
-### 5.3 Resource limits and suggested lab budgets
+### 4.3 Laboratory mapping
 
-| Project | Project-defined scope and planning budget |
+Read the [Labs guide](../Labs/README.md). Complete all required labs and resolve their gates before integrated live acceptance; the table identifies direct artifact reuse, not permission to skip the other labs.
+
+| Lab | Reused evidence | Direct project |
+|---|---|---|
+| [01-collect-cpu-memory-disk-and-network-baseline.md](../Labs/01-collect-cpu-memory-disk-and-network-baseline.md) | Timestamped baseline and scope | 01, 02 |
+| [02-identify-cpu-bound-vs-io-bound-synthetic-workloads.md](../Labs/02-identify-cpu-bound-vs-io-bound-synthetic-workloads.md) | Matched workloads, alternative hypotheses | 02 |
+| [03-process-tree-signals-and-graceful-job-cleanup.md](../Labs/03-process-tree-signals-and-graceful-job-cleanup.md) | Owned child identity, exit and reap ledger | 01, reused in 03 |
+| [04-investigate-file-descriptor-and-disk-capacity-issues-in-sandbox.md](../Labs/04-investigate-file-descriptor-and-disk-capacity-issues-in-sandbox.md) | Capacity/inode and FD distinction | 01, reused in 03 |
+| [05-trace-owned-process-and-correlate-log-events.md](../Labs/05-trace-owned-process-and-correlate-log-events.md) | Authorized trace or labeled fixture; timestamp correlation | 02 |
+| [06-sample-gpu-utilization-and-memory-or-use-recorded-metrics.md](../Labs/06-sample-gpu-utilization-and-memory-or-use-recorded-metrics.md) | Device evidence or explicit no-device route | 01, 02 |
+| [07-troubleshoot-failed-service-and-port-conflict.md](../Labs/07-troubleshoot-failed-service-and-port-conflict.md) | Service/socket diagnosis | 03 |
+| [08-build-incident-timeline-and-validate-remediation.md](../Labs/08-build-incident-timeline-and-validate-remediation.md) | Timeline, rollback, functional recovery | 03 |
+
+## 5. Environment, tools and admission
+
+Prefer an authorized disposable local Ubuntu LTS VM, ordinary user and recovery console. A native Linux or WSL2 workspace may be appropriate for admitted read-only checks, not unrestricted workload injection. Containers can expose host counters or restricted procfs; record namespace/cgroup limitations. No physical GPU, specific CPU model, paid cloud instance or API account is required. Do not assume a universal RAM/core specification; verify the owner's allocation and actual headroom.
+
+| Tool family | Use and dependency status |
 |---|---|
-| P01 | Four test identities, two new groups, one new shared root; under 1 MiB target payload and evidence per run. |
-| P02 | One service; maximum planned 20 activations, at most 15 seconds each, under 1 MiB logical project data; 16 MiB and 100 free inodes admission floor; 4 KiB rotation threshold, three retained generations. |
-| P03 | At least 64 MiB free and 512 free inodes; up to 1 MiB payload per generation; 16 MiB and 256 entries for the whole fixture, including evidence. |
+| Bash, AWK, GNU coreutils (including `date`, `mktemp`, `df`, `timeout`, `sha256sum`, `cmp`), standard procfs and GNU/Linux utilities | Core Project 01/02 reference implementations; check exact dependencies in their setup sections |
+| `free`, `ps`, `lscpu`, `nproc`, `vmstat`, `ip`, `ss` | Scoped observations; installed version, visibility and project-specific requirements determine admission |
+| Bash `time` with `TIMEFORMAT` and `sleep` | Project 02 timing and bounded serial proxy; GNU external `time` has different formatting and is not required by the supplied implementation |
+| `curl`, `jq`, `python3` standard library, Bash and coreutils | Project 03 supplied mock and client; compatible pre-existing mock is allowed only if contract matches |
+| `iostat`, `pidstat`, `mpstat`, `sar`, `lsof`, `iotop`, `journalctl`, `strace`, `perf` | Conditional evidence adapters; approved scope, installation, access and version required; otherwise use fixtures |
+| NVIDIA/AMD vendor utilities, sensors, SMART/NVMe inventory tools | Optional authorized read-only observations; no configuration, raw writes, stress, self-tests or hardware acquisition |
 
-Use each project's stricter or more specific admission condition if applicable. These are lab design limits, not storage quotas, hard runtime guarantees or universal production values. Host VM image and snapshots, package transactions and system journal storage can consume additional resources. Inspect host capacity separately before provisioning a VM. The logrotate size threshold is checked at invocation and does not cap instantaneous log size. Do not fill storage or exhaust inodes to prove a failure. Stop unexpected growth; retain evidence without blindly deleting files.
+Use the stage command-reference and source registers and the project-specific dependency worksheets. Do not install automatically or download an untrusted script. Review package identity, license, source, version and installation impact using the upstream policy. `command -v` tests discovery, not compatibility or authorization.
 
-## 6. Safety, security and authorization contract
-
-Classify every command or configuration change using the roadmap's change classes.
-
-| Class | Meaning | Application in this project set |
-|---|---|---|
-| R | Bounded observation | Identity, mount, capacity, version, status, ACL inspection, scoped log reading. |
-| F | Private fixture-only mutation | Create synthetic files, private copy/archive, test modes, private rotation where admitted. |
-| V | Authorized disposable-guest administrative change | Provision test identities/groups; approved package changes; admitted service/unit/timer operations. |
-| H | High-impact system/storage/boot/security change | Not required for these projects; do not perform partitioning, mount configuration, repair, swap, kernel tuning, MAC policy or reboot/rescue changes as shortcuts. |
-
-The class depends on the target and effect, not merely the command name. The same command can be safe in a fixture and unsafe on a real system. A project-specific operation is permitted only after all of its prerequisites and authorization checks pass.
-
-### 6.1 Admission record (complete separately for each run)
-
-- [ ] Environment owner and scope approved; guest identity/physical path confirmed; no customer, production or personal data.
-- [ ] Actual actor and administrative authority documented; separate authorized console for guest administration; no root workload or test impersonating access through root.
-- [ ] Fresh fixture, no conflicting account/unit/path names; no untrusted same-UID writer; no unintended symlink, mount or host-share crossing.
-- [ ] Relevant versions, permissions, free space/inodes, workload budget, expected changes and affected resources reviewed.
-- [ ] Recovery path, snapshot coverage where applicable, independently readable backup/evidence and cleanup responsibility recorded.
-- [ ] Positive and negative test plan prepared before mutation; protected reference/oracle prepared independently.
-- [ ] Data is synthetic and authorized; no real tokens, passwords, SSH keys, customer logs or proprietary models; evidence transfer method approved.
-
-A snapshot is useful for resetting an admitted VM but cannot be assumed to protect data outside its covered storage. Never use snapshot recovery as a substitute for the independent restore verification required by Project 03.
-
-### 6.2 Stop rules and forbidden shortcuts
-
-Stop immediately on uncertain identity, privilege, paths, ownership, mount, recovery readiness, permission scope, unsupported feature, unexpected exit status or resource growth. Stop any unauthorized access or disclosure; preserve the smallest relevant sanitized evidence, contain the lab and use the approved recovery path. Do not repair unrelated host or guest state. Do not resume by blindly repeating the previous command.
-
-Do not use blanket `sudo`, indiscriminate `chmod 777` or recursive ownership changes, existing account deletion, sudoers changes, MAC disabling, global journal vacuuming, systemwide logrotate edits, unknown service restarts, unbounded recurring jobs, deletion-based rsync, destructive storage commands, overwriting the source in recovery, or deliberate corruption of good backup generations. Never execute shared-writer scripts with administrative privileges. Do not leak raw configuration containing credentials, password hashes or unrestricted environment/log dumps into reports.
-
-For evidence publication use sanitized synthetic examples, remove real host identifiers, personal paths, access tokens, sensitive identifiers and unrelated log records. Retain original authorized evidence privately, rather than silently altering its contents. An approved transfer method does not justify a permanent host share or network exposure.
-
-## 7. Project execution playbooks
-
-Follow the detailed commands and sequence in the linked project files. The following checkpoints explain what to accomplish and what to verify; they do not authorize changes by themselves.
-
-### 7.1 Project 01 — secure shared data and model workspace
-
-Read [Project 01](01-secure-shared-data-and-model-workspace.md), especially sections 3–8 and 12–13 before provisioning. Use a disposable guest and the project's exact approved paths/identities. The original design uses a maintainer (`wsowner`), contributor (`wscontrib`), reviewer (`wsreview`) and outsider (`wsoutside`); `wswriters` and `wsbase` are the test groups. The shared root is `/srv/linux-ws-project01/`. Confirm all names and the physical parent are fresh and safe; stop on collision.
-
-| Checkpoint | What to do | Required evidence / stop condition |
-|---|---|---|
-| P01-A | Approve access policy and expected allow/deny matrix. | Distinct roles, intended paths and operations, non-root actors. |
-| P01-B | Provision only admitted identities and configure the shared/private boundaries. | Actual identities, modes, setgid, access/default ACLs and traversal; no unrelated grants. |
-| P01-C | Create synthetic dataset, model and other artifacts as intended users. | Correct inherited group, effective mask, nested directory/default ACL, exact expected artifact set. |
-| P01-D | Independently attempt allowed and denied reads/writes/entry operations under each identity. | Complete actual matrix, including both directions of cross-writer modification and root/private boundary. A root test is invalid. |
-| P01-E | Reduce the intended ACL mask in the controlled exercise, observe and correct; revoke and restore contributor membership. | Raw vs effective ACL evidence; fresh process identity, retest and restored matrix. |
-| P01-F | Verify integrity, copy and restore a synthetic artifact, and reject a corrupted separate copy. | Trusted manifest, actual mismatch and last-good recheck; bounded content recovery only. |
-| P01-G | Repeat on clean fixture with changed data/version and a new defect. | Predicted invariant, diagnosis, positive and negative regression checks. |
-| P01-X | Complete approved guest rollback or disposal. | No leftover unintended identities, grants or test processes; preserved approved evidence. |
-
-Remember: the ACL mask constrains relevant named-user/group permissions, and default ACLs influence creation, not all subsequent permission changes. A fresh process matters for membership changes. Directory write/search permission can permit entry removal even when the file is owned by someone else; shared writers are not mutually isolated. An ACL listing is an intermediate observation, not proof of access. A checksum cannot prove access rights.
-
-### 7.2 Project 02 — local service operations and log retention runbook
-
-Read [Project 02](02-local-service-operations-and-log-retention-runbook.md), especially sections 3–8 and 11–12. It uses a dedicated non-administrative login `svcproj02`, a bounded oneshot `project02.service`, a relative `project02.timer`, private workload and a separate file log. The operator and workload share the dedicated lab identity; do not mistake this for strong production role separation. Use the project's admission and exact user-manager procedure, not a root `systemctl` substitution.
-
-| Checkpoint | What to do | Required evidence / stop condition |
-|---|---|---|
-| P02-A | Admit guest/login, trusted toolchain, user manager and journal. | Non-root actor, versions, package plan, actual manager capability; missing capability means pending. |
-| P02-B | Create and validate private workload, candidate unit and timer. | Static validation, resolved executable and candidate/loaded unit agreement. |
-| P02-C | Run positive request, then controlled failure, then recovery. | Fresh token, expected application result, actual failure status (42 for the intentional case), previous marker unchanged, successful fresh recovery. |
-| P02-D | Test one relative timer activation and cancel future activation. | Invocation count, time evidence, unit state and no future scheduled run. No persistent recurring schedule. |
-| P02-E | Review bounded journal and file log; validate private rotation config/state. | Correlated timeline; debug-only run does not modify logs/state. |
-| P02-F | If admitted, perform bounded actual rotation and post-rotation write test. | Prior bytes preserved, restrictive new mode and archive unchanged on next write. If not run, live retention remains unverified. |
-| P02-G | Complete maintenance/patch plan, independent variation and incident runbook. | Smallest safe remedy, actual functional regression test and rollback plan. |
-| P02-X | Remove only approved project schedule and unit according to project guide. | No remaining project activation/job/timer or loaded project fragment; approved evidence retained, no broad journal change. |
-
-A successful oneshot may be inactive after finishing. Check runtime state, enablement, result/status and a fresh functional marker separately. A stale marker is not proof of a new successful run. Debug logrotate output is configuration-design evidence, not actual rotation evidence. Actual rotation is an admitted extension of the guided workflow; if skipped, accurately record its scope and do not claim verified live retention. Use the acceptance document when available to resolve the required assessment depth without silently changing the project guide.
-
-### 7.3 Project 03 — verified dataset backup and disaster recovery drill
-
-Read [Project 03](03-verified-dataset-backup-and-disaster-recovery-drill.md), especially sections 3–8 and 11–12. Use a fresh non-root private fixture and no real source. The two generations `g001` and `g002`, trusted catalog, compressed archives and new restore paths are logically distinct. Do not copy Project 01's actual shared workspace or Project 02's real account/logs into this exercise.
-
-| Checkpoint | What to do | Required evidence / stop condition |
-|---|---|---|
-| P03-A | Define scope, expected inventory, exclusions, failure domain and objectives. | Independent expected paths/types, mode/owner contract and capture/restore plan. |
-| P03-B | Review dry run, copy and archive first generation; verify before promotion. | Exact included set, excluded `tmp/`, trusted hashes, relevant metadata and archive validation. |
-| P03-C | Change synthetic input/model and create second verified generation. | Distinct manifests, timestamps, separate generations and preserved first good copy. |
-| P03-D | Simulate source unavailability and restore to new destinations from generation only. | Rsync and archive paths verified without original data as recovery oracle; independent content and metadata checks. |
-| P03-E | Introduce corruption, extra file and permission drift on separate disposable candidates. | Each defect rejected for the intended reason; original generations stay intact. |
-| P03-F | Select and verify last good fallback; explain loss and timing. | Restored prior version, recovery-point age, elapsed time and target comparison. |
-| P03-G | Run independent changed synthetic case. | New manifests, fresh restore and negative evidence; no reuse of old outcomes. |
-| P03-X | Revalidate both good generations and approved cleanup/retention. | No last-good loss, budget observed and no unrelated data changes. |
-
-The project's illustrative targets are 60-minute RPO and 10-minute RTO; use the specified scenarios and record actual measurements rather than claiming a guarantee. RPO expresses acceptable recovery-point loss; RTO expresses acceptable interruption. A recovery point 45 minutes before an incident fits a 60-minute objective, whereas 105 minutes does not. Both can be technically restorable. A successful local copy, hash match and gzip test do not establish genuine disaster recovery. Exact inventory, relevant metadata and independent functional restoration are also required. The defined practical metadata contract covers numeric UID/GID, modes and whole-second modification times; extended ACLs, xattrs and security labels are outside that contract. Same-disk generations do not establish independence from physical disk loss.
-
-## 8. Standard implementation and problem-solving method
-
-Use this process for each checkpoint rather than pasting an entire project chapter into a shell.
-
-1. Read the exact project step and its local documentation. State what should change and what must remain unchanged.
-2. Predict the relevant mechanism and outcome: actual actor, target, status and independent oracle. Record the expected result before execution.
-3. Confirm authorization, path and resource boundary. If a command uses a placeholder, substitute only after verifying the exact approved target. Never execute an unresolved placeholder.
-4. Perform the smallest approved change. Save the actual exit code immediately when relevant; later commands can overwrite the shell status.
-5. Inspect actual state with an independent check. For a denial, confirm the intended actor and path exist, and distinguish permission denial from a missing file or missing tool.
-6. If unexpected: stop, bound scope, preserve evidence, propose a hypothesis, run the smallest safe discriminating check, authorize a minimal correction and retest both positive and negative invariants. Do not modify the expected reference merely to agree with an observed failure.
-7. Document outcome, rollback and remaining limitations. If the failure reveals an unsafe state, isolate the admitted guest rather than widening permissions or retrying indiscriminately.
-8. Reproduce the result using a clean fixture and changed input. Explain without AI why it works and what would happen if a prerequisite changes.
-
-Examples of independent oracles:
-
-| Weak evidence | Stronger project evidence |
-|---|---|
-| `ls -l` looks correct | Actual allow/deny operations as the intended non-root actors; metadata plus effective ACL and ancestor checks. |
-| Service command reports success | Actual fresh marker with correct request token, service result, bounded log evidence and negative case. |
-| Timer appears in a list | Exactly one observed invocation plus proof no next activation/job remains. |
-| Logrotate debug passes | Debug before/after unchanged; separately, if admitted, actual archive comparison and fresh private log write. |
-| A checksum command exits zero | Trusted expected digest plus exact path/type inventory, relevant metadata and independent functional recovery. |
-| An archive exists | Valid expected archive, extraction into fresh location and verification against independent catalog. |
-
-### 8.1 Common troubleshooting decision matrix
-
-| Symptom | First observations | Safe next decision |
-|---|---|---|
-| Reviewer cannot read or outsider can read | Actual identity, ancestor search, effective ACL, ownership | Stop on unintended grant; diagnose exact fixture, correct and retest all roles. |
-| Revocation seems ineffective | Fresh process groups, alternate grants, existing descriptors | Do not assume identity database update revokes running process rights; use guided bounded test. |
-| Unit reports inactive | Unit type, result, status and current request marker | Distinguish successful completion from failure before changing anything. |
-| Service fails with correct file mode | Executable/path, actor, scoped journal, policy evidence | Do not disable MAC; escalate unexpected policy or authorization issue. |
-| Timer fires unexpectedly | Unit configuration, last/next trigger, job and timestamps | Stop only the project timer, verify no further run, review admission. |
-| Rotation does not occur | Actual size, config/state, debug output, writer state | Do not force broad rotation; verify fixture-only policy and scope. |
-| Backup check fails | Expected path set, trusted digest, metadata, command status | Quarantine candidate logically; preserve prior good generations and investigate. |
-| Capacity/inode limit approaches | Target mount, df/du/stat, scope and unexpected growth | Stop new writes; review retention and recovery path, never fill disk deliberately. |
-
-## 9. Independent practice and technical defense
-
-A guided run teaches the procedure; an independent run demonstrates understanding. Every project requires a fresh admitted environment or clean reset, a new synthetic input and an independent variation from its own project challenge. Do not run multiple defect injections at once. Record the expected outcome before you see the actual result. An AI assistant may help explain a manual or suggest a hypothesis after your first attempt, but do not copy AI-generated corrections unreviewed or use AI during the independent technical defense. Do not weaken tests, change the oracle or omit failed attempts.
-
-| Project | Independent task | Explain without AI |
-|---|---|---|
-| P01 | Change dataset/model values, create nested directory and introduce a selected access defect. | Why directory search, ACL mask and fresh process groups matter; why root tests are invalid. |
-| P02 | Use new request tokens and one approved workload/configuration failure; verify recovery and cleanup. | Why inactive oneshot can be healthy, why stale markers fail, and what rotation and timer policies actually prove. |
-| P03 | Use different synthetic values and a changed candidate defect; select and restore a verified generation. | Why checksums alone are insufficient, why fallback can miss RPO and why same-disk recovery is not physical DR. |
-
-If a reviewer chooses an unseen case, explain the invariant and expected safe diagnostic before acting. Do not use a destructive scenario to demonstrate confidence. A simulation is useful for unavailable advanced capabilities but is recorded separately from actual project tests.
-
-## 10. Deliverables and evidence dossier
-
-The following evidence packages are required. Use a separate private evidence location with an agreed retention and sanitization policy. File names below are optional dossier labels, not new curriculum filenames. Do not store authoritative access or backup verification references under the control of a role whose behavior is being tested.
-
-### 10.1 Project-specific artifacts
-
-| P01 | P02 | P03 |
-|---|---|---|
-| Architecture and identity/role matrix | Service requirements and architecture | Backup requirements and failure-domain diagram |
-| Directory and ownership/ACL map | Account/privilege and tool/version record | Source/backup/restore path and capacity record |
-| Actual allowed and denied operations | Workload script, unit and timer configurations | Expected inventory and inclusion/exclusion policy |
-| Nested inheritance, mask and revocation evidence | Service success/failure/recovery, fresh marker | Two generation catalog and trusted manifests |
-| Change log and integrity manifest | Bounded journal/file-log timeline | Transfer, archive and metadata verification |
-| Bounded restore and mismatch evidence | Private retention policy and validation/actual test scope | Fresh restores, negative tests and last-good fallback |
-| Recovery/revocation rollback and cleanup | Patch/recovery runbook and no-future-activation checks | RPO/RTO, measured time, recovery runbook and cleanup |
-| Independent rerun and technical defense | Independent rerun and technical defense | Independent rerun and technical defense |
-
-### 10.2 Common dossier index (fill in per run)
+Before executing anything, fill in this admission record:
 
 | Field | Learner record |
 |---|---|
-| Project, run ID, date/time and timezone | |
-| Guided run or independent variation | |
-| Environment, guest/actor, filesystem, tool/config versions | |
-| Authorization/change class, data rights, resource budget | |
-| Prerequisite evidence reused (reference only) | |
-| Expected requirements and independent test oracle | |
-| Configuration/script and exact command record | |
-| Actual positive/negative tests and observed statuses | |
-| Diagnosis, correction, rollback and regression evidence | |
-| Reproduction steps and assumptions | |
-| Sanitized evidence index and original private location | |
-| Known limitations, pending capabilities and residual risk | |
-| Cleanup/approved retention record | |
-| Reviewer, decision, unresolved issues and date | |
+| Project / run ID / date UTC | |
+| Owner and authorization scope | |
+| Environment type, distribution/kernel and tool versions | |
+| Exact private writable workspace, recovery console | |
+| CPU affinity/quota and memory allocation/headroom | |
+| Free blocks, available inodes, active data/evidence allowance | |
+| Approved process, interface, port and optional device aliases | |
+| Expected workload, duration and stop/rollback plan | |
+| Privacy and evidence sharing restrictions | |
+| G3/G4 result; pending conditions | |
 
-Record functional source/version details as needed: installed release, relevant manual section or official package source, checked feature, compatibility limitation and verification date. This helps reproduce a command and detect tool-version changes; it is not a claim of exhaustive source verification.
+In the admitted local directory, these read-only preflight commands can help populate the worksheet (run individually and inspect errors):
 
-### 10.3 Evidence classes
+```bash
+id -u
+pwd -P
+df -Pk .
+df -Pi .
+free -h
+```
 
-Use the original roadmap classification consistently.
+Nonzero UID is required for the ordinary-user exercises; it does not by itself establish authorization. These commands do not establish cgroup headroom, thermal safety, or actual filesystem ownership. Verify those separately. Missing mandatory tools, uncertain scope or inadequate resources block live execution. Record the reason and use the fixture route.
 
-| Class | Meaning | Example |
-|---|---|---|
-| D | Documented behavior | Installed manual explains ACL mask or service type. |
-| I | Illustrative calculation, configuration or output | Worked RPO example with stated assumptions. |
-| S | Simulation / paper exercise | Discuss physical disk-loss scenario without destroying storage. |
-| E | Actual observed execution in an identified authorized environment | Non-root reviewer denial, fresh service marker or verified restored bytes. |
-| P | Pending live verification | User manager unavailable, ACL tests not run, separate physical failure domain unverified. |
+### 5.1 Shared safety, spend and stop policy
 
-A simulation can contain actual execution on synthetic data: label the execution observations E, and the simulated real-world incident S. For example, restoring a local synthetic backup is E for the local restore, not E for a physical disaster. Source documentation is D, not proof a feature worked in your environment.
+The stricter of the roadmap, project-specific contract and owner limits applies. Limits are teaching caps, not a guarantee of safety. Never run as root, elevate to bypass a restriction, inspect unrelated users' data, alter host services or cgroups, generate external traffic, expose a public listener, use raw devices or deliberately exhaust RAM, storage, inodes or descriptors. Use only owned processes and fixtures. Stop on unexpected pressure, permission denial, unknown identity, thermal warning, budget breach, lost responsiveness or privacy exposure. Watchdogs do not guarantee termination of a process stuck in uninterruptible I/O. Escalate rather than attempting arbitrary kills or system changes.
 
-### 10.4 Individual test record (copy for every test)
-
-| Field | Example (illustrative only; not observed execution) |
+| Budget | Maximum/condition |
 |---|---|
-| Test ID | P02-H01 |
-| Requirement | New successful request produces fresh expected marker |
-| Change class and target | V for admitted user service activation; exact project unit |
-| Precondition | Authorized guest, validated candidate/loaded unit and new request token |
-| Expected status and invariant | Success; expected current token; no stale marker accepted |
-| Actual command/status/output | Fill from actual run |
-| Independent verification | Marker content + service result + bounded log timeline |
-| Evidence class and location | E only after actual observation; otherwise D/I/S/P |
-| Discrepancy and action | Fill in; preserve failed evidence |
-| Regression check and rollback | Fill in |
-| Result | Not started / Pass / Fail / Pending |
+| Workspace | >64 MiB free, sufficient inodes (Project 01 specifies >100), owner-approved headroom; fresh mode-restricted local directory |
+| Fixtures and evidence | ≤8 MiB active synthetic input and ≤8 MiB evidence; check cumulative size; preserve accepted evidence separately |
+| Sampling | 1 s nominal, ≤3 interval observations per group, one collector group at a time; optional vendor loop ≤8 s |
+| Project 01 | 1–3 interval pairs; 3 s adapter timeout + 1 s escalation; 60 s overall manual invocation cap |
+| Project 02 | One serial worker, five records per trial, ≤1.5 s nominal stage waiting plus startup overhead, 4 s watchdog + 1 s escalation; three trials per condition with fresh checks |
+| Project 03 | One loopback listener, ≤5 sequential requests per admitted block including health, 1 s connect timeout / 2 s total timeout, ≤4 KiB response-body contract; 30 s nominal listener lifetime, 32 s watchdog + 1 s escalation |
+| Spending | Local-first, no paid infrastructure required; stop if execution would require an unapproved purchase, quota increase or external service |
 
-Keep negative expected outcomes separate from operational mistakes. A negative access test passes when the intended access is actually denied for the intended reason; an unexpected failure is not a successful negative test. A failed command or missing capability is never converted to Pass by editing the expected result.
+Inspect each project's exact implementation and operational limits before running; do not treat this table as an executable runbook. Never relax a script's bounds to force an experiment to succeed. If lifetime is insufficient for a new phase, record incomplete evidence and restart only the owned fixture under fresh admission.
 
-## 11. Acceptance and mastery verification
+## 6. Implementation pathway and deliverables
 
-Use each project's section 12 for its exact gates. The [project acceptance criteria](project-acceptance-criteria.md) will provide the detailed shared scoring contract when available. This README supplies navigation and an interim gate summary; it does not preempt that document or relax any existing project gate.
+### 6.1 Project 01 — trusted monitoring baseline
 
-| Common mandatory gate | What must be demonstrated |
+**Build:** `derive.awk`, `collect.sh`, deterministic `pair.txt` and positive/negative test records. Capture private command outputs/statuses and normalized metric rows, validate and publish a complete report, preserve the previous valid report if a required observation fails. Conditional adapters must explicitly report missing data; no daemon or universal health score.
+
+**Work sequence:** define input/scope → manually calculate fixture rates → implement and syntax-check → run fixture tests → admit one bounded collection → validate report/manifest → repeat comparable baseline → independently repair a malformed fixture and replay. Read the project's sections 4–9 for exact code, arguments and tests.
+
+**Required evidence:** script and input digests, core CPU/memory/storage/network metrics, command status ledger, raw private evidence, valid/partial bundle, optional-source worksheet, dependency matrix, baseline and overhead comparison, configurable interpretation rules, two competing hypotheses, cleanup and defense. Check that 75% CPU execution share and 50 Mbit/s RX fixture values reproduce; these are calculations, not live health thresholds.
+
+**Exit gate:** required metrics valid, missing/reset/malformed input handled, prior valid report survives a failed attempt, independent rerun and safety/cleanup evidence. Pending optional device results remain visible.
+
+### 6.2 Project 02 — fixed-work training investigation
+
+**Build:** `proxy.sh`, `trial.sh`, five fixed ordered record IDs and independent expected-output oracle. The serial baseline uses 200 ms loader wait plus 100 ms compute wait per step; revised uses 50 ms plus the same 100 ms. Both stages are sleeps, not real ML, actual preprocessing or tensor transfer.
+
+**Work sequence:** reuse Project 01 baseline → define fixed configuration and correctness → collect timing and resource context → run three matched trials per condition, alternating order as documented → compare medians and ranges → test missing-record failure → restore baseline configuration and confirm unchanged output → defend a competing hypothesis and next experiment. Read Project 02 sections 3–10 for exact implementation and fixture routes.
+
+**Required evidence:** dataset and script hashes, stage timestamps, wall/CPU time, count/digest and expected output, complete/partial trial evidence, normalized resource observations with overlap status, six-trial worksheet, alternative explanations, before/after report, rollback/cleanup and independent defense. Separate actual proxy measurements from simulated GPU records. Ideal serial timing is 300→150 ms per step (2×), not a prediction of measured real-world training speedup.
+
+**Exit gate:** all five records preserved, valid matched trials, missing record rejected, alternative causes tested, uncertainty and hardware limitations disclosed; no claim of model accuracy or accelerator starvation without adequate real evidence.
+
+### 6.3 Project 03 — controlled inference-host incident
+
+**Build:** reuse a compatible admitted mock or the supplied `mock.py`, `probe.sh`, `summary.jq`, `summarize.sh`, `phase.sh` and synthetic configuration. Keep the server loopback-only. Validate transport, HTTP status, JSON shape, semantic status and expected inference result separately.
+
+**Work sequence:** inventory and baseline → preserve known-good configuration → inject exactly one approved synthetic mode change → record health and inference results → correlate request IDs and log timestamps → distinguish failure layers → test alternative hypotheses → restore known-good configuration → verify matched health, exact output, errors and latency → close/reap listener → document incident and independently replay another case. Read Project 03 sections 5–11 for exact scripts and controlled negative tests.
+
+**Required evidence:** runbook, architecture, baseline/incident/recovery JSONL, request/window/status records, application logs, scoped resource evidence or gaps, Fixture E arithmetic, negative tests, hypothesis matrix, timeline, change/rollback ledger, before/after report, blameless postmortem, preventive-action owners and cleanup manifest. One health plus three inference probes per phase; keep health and inference populations distinct. HTTP 200/degraded is failure, not healthy service.
+
+**Exit gate:** correct positive and negative classifications, independent arithmetic, known-good restoration, functional and matched performance verification, no unsupported root-cause claim, no unrelated changes, verified cleanup. Three successful mock requests are not a production SLO or stability certification.
+
+## 7. Shared measurement and evidence contract
+
+### 7.1 Baselines and comparison
+
+For each run record environment/scope, exact version, configuration and input digest, expected outputs, workload count/concurrency, UTC start/end, elapsed window, warm-up/cache treatment, monitoring enabled, sample interval/count, exit status and relevant limitations. Obtain a pre-workload baseline, then workload-aligned evidence where authorized. A snapshot before a short workload is context, not proof of resource usage during that workload. Do not extend or stress a fixture just to force temporal overlap. Compare only like populations and matched workloads; state differences or decline comparison when they cannot be controlled.
+
+| Quantity | Calculation / interpretation |
 |---|---|
-| Admission and safety | Approved environment and actor; bounded changes; no unauthorized mutation, data disclosure or weakened security control. |
-| Design | Clear requirements, architecture, exact scope, expected invariants and recovery plan. |
-| Functional result | Actual project-specific positive tests and independent oracle. |
-| Negative result | Actual required failure/denial/corruption tests with the correct reason and observed outcome. |
-| Recovery and regression | Approved remediation/restore and successful required retests; preserve known-good data. |
-| Independent implementation | Fresh variation, actual evidence and technical defense without AI. |
-| Evidence and cleanup | Reproducible truthful dossier and verified cleanup or explicitly documented approved retention with unresolved cleanup marked pending. |
+| CPU execution share | Δ defined busy ticks / Δ total accounted ticks × 100; specify idle/iowait/steal treatment; avoid double-counting guest ticks |
+| Memory availability | MemAvailable / MemTotal × 100 when comparable; not free RAM or a cgroup entitlement |
+| Network rate | Δ bytes × 8 / elapsed seconds; bit/s, not application goodput; reject reset/negative deltas |
+| Step throughput | Correct completed steps / full elapsed window (steps/s) |
+| Request throughput | Successful inference completions / full phase elapsed seconds; separate attempted throughput |
+| Error fraction | Failed attempts / all validly recorded attempts; malformed evidence is a separate integrity problem |
+| Median / nearest-rank p95 | Sort stated latency population; median middle value(s); p95 rank ceil(0.95×n); empty population = unavailable |
+| Speedup | Baseline elapsed / revised elapsed for same correct work |
+| Time reduction | (baseline − revised) / baseline × 100 |
+| Cost per success | Attributable cost / successful correct completions; undefined for zero successes |
 
-Project-specific requirements cannot be replaced by the shared summary. P01 needs all role-matrix cells, inheritance, mask and revocation tests. P02 needs actual service success/failure, one actual timer activation/cancellation, accessible bounded journal evidence, rotation configuration validation and truthful live-versus-debug-only scope, plus recovery and cleanup. P03 needs two distinct verified generations, both restore paths, exact data/metadata verification, three negative defects and last-good fallback. Consult each detailed project for all required checks.
+Use actual monotonic elapsed windows when available and UTC for correlation; document resolution, clock uncertainty and rounding. Report median/range for three matched Project 02 trials, not a production tail estimate. Project 03 rounded UTC windows may materially distort short-phase rates; retain actual elapsed estimator and disclose resolution. Compare with/without monitoring where safe and note overhead. A lower latency is not a success if outputs change, failures increase or evidence is incomplete.
 
-### 11.1 Roadmap rubric orientation (not a replacement for the next assessment file)
+**Worked checkpoint (CALCULATED):** from five steps in 1.5 s and 0.75 s, ideal rates are 3.333 and 6.667 steps/s; speedup = 2 and time reduction = 50%. Fixture E (five successes, one failure, five-second window): 1 success/s, 1/6 = 16.67% errors, 130 ms success median, 500 ms success nearest-rank p95. Recompute from the original fixture in Project 03, not from this answer alone. With zero successes, report no successful latency statistic; do not replace it with zero.
 
-The existing project guides and roadmap propose the following weights and suggested threshold. Use them for preparation until the shared assessment file is available.
+### 7.2 Common normalized resource schema and evidence classes
 
-| Dimension | Maximum points |
-|---|---:|
-| Correct design and mechanisms | 25 |
-| Independently reproduced functional and negative tests | 25 |
-| Security, safety and data protection | 20 |
-| Recovery and cleanup | 15 |
-| Evidence and documentation | 15 |
-| Total | 100 |
+Reuse Project 01: `timestamp,scope,metric,value,unit,window,source,status,evidence_id`. Preserve source-specific request/trial schemas instead of forcing them into this table. Use a stable evidence ID referencing the private artifact and status. Missing values remain empty/null with explicit reason (unsupported, restricted, absent tool, timeout, parse failure, not sampled); never zero. Distinguish host, VM, container, cgroup, process, interface and device scope. Keep simulated fixtures separate from live data.
 
-Suggested threshold: at least 80/100 **and all applicable mandatory gates passed**. Score does not override a failed or pending gate. For example, 90/100 with an untested mandatory timer activation remains pending, not accepted. Unsafe administration or false evidence vetoes acceptance. Optional extensions (such as P02's additional threshold experiment or P03's separate-storage extension) must not be mislabeled as completed; use the project-specific contract and record their effect on any broader claim.
+| Label | Meaning |
+|---|---|
+| OBSERVED | Actually executed with command/status/time/scope evidence |
+| DOCUMENTED | Tool behavior established by documentation, not execution |
+| ILLUSTRATIVE | Invented explanatory example |
+| SIMULATED | Synthetic workload or metrics; may have been executed, but not real ML/service evidence |
+| RECORDED | Historical evidence with known source/time/environment; unknown provenance stays unverified |
+| CALCULATED | Arithmetic from explicit inputs |
+| ESTIMATED | Planning or hypothetical estimate |
+| HYPOTHESIS | Explanation awaiting discriminating evidence |
+| VERIFIED FINDING | Supported within a defined scope by independent evidence and a discriminating test |
+| PENDING / BLOCKED | Missing execution, access or verification; record reason and next step |
 
-### 11.2 Acceptance workflow
+Example worksheet (ILLUSTRATIVE, not collected data):
 
-1. Learner completes the required project-specific test records, independent rerun and cleanup verification.
-2. Reviewer checks admission, claims, evidence classes, safety, and reconstructs a selection of the actual outcomes from the dossier; independently tests an unseen variation where safe.
-3. Mark each gate Pass, Fail or Pending. Use Not started before work; do not treat it as Pending verification of an already attempted step. Mark an extension not applicable only where its scope explicitly permits this, never for a missing mandatory capability.
-4. If any mandatory gate fails or remains pending, record why and remediation. Do not award mastery. Preserve original evidence and link a new retest record after correction.
-5. If all mandatory gates pass, use the applicable rubric, technical defense and reviewer decision. Record acceptance scope, date and limitations.
-6. Refer to the module-level mastery assessment after all projects and other module learning activities are complete. Passing individual projects is necessary preparation but does not replace module-wide mastery.
+| timestamp | scope | metric | value | unit | window | source | status | evidence_id |
+|---|---|---|---:|---|---|---|---|---|
+| T0 | VM | CPU execution share | 75 | % | 1 s | counter fixture | SIMULATED/valid | F01 |
+| T0 | GPU alias | device activity | | % | not sampled | optional vendor tool | PENDING/device absent | G01 |
 
-### 11.3 Learner progress tracker
+### 7.3 Diagnostic reasoning worksheet
 
-Start with blank evidence, not inherited scores from generated materials. Update after each authorized run.
+1. Define affected work, symptom, baseline and impact; distinguish capacity, saturation, pressure and errors.
+2. Confirm measurement scope and tool behavior. Inspect only relevant, authorized observations.
+3. Write at least two plausible competing hypotheses, predicted evidence and a discriminating test.
+4. Change one controlled variable if safe; verify correctness, compare matched results and state residual uncertainty.
+5. Keep symptom, trigger, contributing conditions, verified cause and recovery distinct. If evidence is inadequate, say unknown.
 
-| Project | Prerequisites | Environment | Guided run | Independent run | Recovery/cleanup | Acceptance | Evidence ID |
-|---|---|---|---|---|---|---|---|
-| P01 | Not assessed | Not assessed | Not started | Not started | Not assessed | Not assessed | |
-| P02 | Not assessed | Not assessed | Not started | Not started | Not assessed | Not assessed | |
-| P03 | Not assessed | Not assessed | Not started | Not started | Not assessed | Not assessed | |
-
-Separate curriculum status (whether a file has been authored, reviewed or frozen) from learner evidence and project acceptance. A pending curriculum verification gate is not removed by generating another document. An author-side command test is not your own learner evidence.
-
-## 12. Recovery, cleanup, and downstream handoff
-
-Plan cleanup before any mutation. Prefer approved guest reset/disposal for the account and service projects. In a retained guest, verify exactly the changes described in the individual project; do not blindly remove accounts, dependencies, other units or system logs. Record any retained fixture or snapshot liability. For the private backup project, preserve both verified generations until evidence is secured and retention is authorized. Clean only verified owned fixture objects under the project guide's safe disposal procedure; no recursive deletion recipe is needed. Do not delete a last-good copy solely to meet a budget or simulate loss. Check that no background schedule, service, process or unintended permission remains, where applicable.
-
-| Later curriculum area | Reusable evidence and capability | Not established by this project set |
+| Hypothesis (illustrative) | Evidence to seek | Discriminating test / limitation |
 |---|---|---|
-| `03-Linux-Text-and-Data-Processing/` | Synthetic datasets, scoped logs, checksums and safe paths | Advanced text transformations or scalable bulk processing |
-| `04-Linux-Networking-and-Remote-Server-Management/` | Identity, service status, local secret hygiene and runbooks | Remote SSH/firewall/network deployment proficiency |
-| `05-Linux-Performance-Monitoring-and-Troubleshooting/` | Capacity baseline, incident timeline and bounded diagnosis | CPU/memory/GPU or distributed performance diagnosis |
-| `06-Integrated-Capstone-and-Linux-Readiness/` | Sanitized verified dossiers, test matrices and recovery reasoning | Full capstone readiness without its own assessment |
-| Later data, DevOps, backend, ML/MLOps and AI engineering disciplines | Access-control decisions, service and retention reasoning, reproducible data/model recovery | Production security, enterprise storage, orchestration, ML training or deployment certification |
+| CPU constraint | Eligible CPUs, CPU activity, queue and throttling | Compare scoped process progress and quota counters; high host utilization alone proves neither cause nor saturation |
+| Memory pressure | Available memory, paging/PSI and cgroup events | Correlate lost progress with stalls; do not create OOM or infer a leak from one RSS snapshot |
+| Storage or remote data wait | Device latency/throughput, interface rates and loader timing | Compare existing authorized evidence with step timing; cached reads may hide physical I/O |
+| GPU underfeeding vs compute/synchronization | Matched stage time, activity, VRAM, device entitlement | Use fixture reasoning unless authorized real hardware and aligned samples exist; occupied VRAM is not activity |
+| Application rather than TCP failure | Transport, HTTP, JSON, semantic result, request ID | Reproduce 200/degraded while owned listener remains; restore only known-good mode and verify output |
 
-Keep evidence links, dates, scope and unresolved issues. Reuse artifacts as supporting evidence in later exercises without counting a reused record as an independently completed task. When a later project genuinely needs a stronger capability (off-site backup, production logs, live multi-user service isolation), implement and verify that capability in its own curriculum scope.
+## 8. Hardware-independent alternatives
 
-## 13. Final project-set exit checklist
+| Missing capability | Safe learning alternative | Remaining live gate |
+|---|---|---|
+| GPU/vendor tools | Project 02 Fixture D and Lab 06 labeled GPU evidence; explain occupancy/activity | Device inventory, compatibility and actual correlation pending |
+| sysstat/PSI/cgroups | Project worksheets and supplied synthetic counters; manual calculation | Real source/namespace sampling pending |
+| systemd or privileged logs/trace | Mock app logs, documented behavior and authorized fixtures | Restricted service/log/tracing competency pending |
+| VM admission or mandatory tools | Project 01 deterministic parser fixtures, Project 02 fixed-work reasoning, Project 03 Fixture E and negative-case analysis without live injection | Live implementation, cleanup and replay pending |
 
-- [ ] All three original projects read and prerequisite gaps remediated.
-- [ ] Separate approved environments/fixtures and exact command versions recorded.
-- [ ] Each project's mandatory positive and negative gates independently verified or explicitly recorded as failed/pending.
-- [ ] Independent changed-input runs and technical defenses completed without fabricated evidence.
-- [ ] Relevant data, access, service and recovery outcomes verified independently of command success.
-- [ ] Cleanup, rollback and approved retention verified; no uncontrolled resource, identity, schedule or unintended access remains.
-- [ ] Evidence indexed, sanitized, reproducible and truthfully classified; limitations preserved.
-- [ ] Detailed shared project acceptance criteria applied when available; module-level assessment remains a separate gate.
+Recorded metrics count as RECORDED only with provenance. Use simulated inputs if provenance is unavailable. No hardware purchase is needed to complete a conceptual exercise. Do not present a fixture pass as live compatibility or safety verification.
 
-Next curriculum file in the original generation sequence: [project-acceptance-criteria.md](project-acceptance-criteria.md), scheduled 64/70. Continue through the original module-level supporting files afterward, subject to the existing review and freeze requirements. No original module directory or filename is changed by this guide.
+## 9. Documentation, privacy and reproducibility
+
+Keep artifacts in separate newly created private learner workspaces. The following is a suggested **learner submission layout**, not a modification of the curriculum tree or a mandate to rename project-specific files:
+
+```text
+linux05-submission.<unique>/
+├── admission-and-versions.md
+├── project01/                 # actual collector files, fixtures, bundles
+├── project02/                 # actual trial files, oracle and report
+├── project03/                 # actual mock files, JSONL, incident dossier
+├── tests/                     # expected vs actual, independent replay
+├── raw-private/               # access restricted, never public by default
+├── sanitized-reports/         # separately checked disclosure-safe copies
+├── evidence-index.md
+├── SHA256SUMS                 # explicit reviewed files only
+└── cleanup-and-review.md
+```
+
+Each project retains the exact local filenames used by its implementation. Document how to reproduce from a new approved workspace: prerequisites, script versions/hashes, exact commands/arguments, fixtures, independent expected outputs, expected nonzero paths, actual results, status, and cleanup. Keep required failures and partial outputs distinct from accepted results. A manifest should name only reviewed known files (not itself); a digest detects changes relative to a trusted reference but does not establish authenticity, truth or confidentiality.
+
+Never publish hostnames, usernames, serials, UUIDs, real addresses, credentials, customer data, environment variables, unrelated process command lines, raw logs or other identifying data. Review raw artifacts privately, redact or omit as necessary, and create a separate sanitized manifest. Do not weaken policy to obtain a missing metric. Use the upstream data handling and retention rules. If an artifact contains a secret, stop dissemination and follow the authorized incident procedure.
+
+**Evidence index template:** project/run, claim, evidence ID, artifact alias/path (private index), source/version, scope/window/unit, evidence label, expected vs actual, status, digest, reviewer, limitation, next test.
+
+**Cleanup ledger template:** owner, resource alias, create/start time, verified identity, expected lifetime, stop action/status, wait/reap result, listener/descriptor closure, known files retained or individually removed, rollback validation, remaining issue. Do not recursively delete a path. Keep evidence until review; remove only explicitly identified owned artifacts after checking scope.
+
+## 10. Acceptance, independent mastery and progression
+
+Use the roadmap's common acceptance areas below for preparation and each project-specific checklist for the exact tests. The forthcoming [project-acceptance-criteria.md](project-acceptance-criteria.md) will establish the module-wide framework; do not invent its final scores or certify it in advance. Project 02 contains a proposed 80/100 rubric, subordinate to mandatory gates and the final reviewed criteria; it is not a universal module score. Map statuses without erasing distinctions: PASS, FAIL, PENDING/BLOCKED or CONCEPTUAL-ONLY. Conditional evidence remains pending for full live acceptance.
+
+| Common gate | Evidence required |
+|---|---|
+| Authorization and safety (veto) | Admission, owner/scope, budgets, stop rules, no unrelated changes |
+| Privacy (veto) | Private raw evidence, sanitized review, no secrets or unrelated data |
+| Functional correctness | Independent oracle, positive/negative cases, unchanged intended results |
+| Measurement integrity | Defined metric, units, scope, window, version, comparable baseline, explicit missing data |
+| Diagnosis/evidence | Alternatives, discriminating test, calibrated finding, evidence IDs |
+| Recovery and cleanup | Known-good state, appropriate rollback, functional checks, owned resources closed/reaped |
+| Reproducibility | Fresh permitted replay, manifest, dependency matrix, original inputs intact |
+| Scope/communication | Report, trade-offs, limitations, next experiment and technical defense |
+
+Every applicable mandatory check must pass; no aggregate score overrides a veto. Record why a gate is blocked, remediation, owner and retest. Do not confuse completing a file with passing a learner gate. Do not mark conditional hardware work as observed live competency.
+
+### 10.1 Independent assessment workflow
+
+- Before consulting the reference output, predict results and write the expected-output oracle or reasoning on paper/in private notes.
+- Ask a mentor or peer to choose a new small fixture or failure case within the approved envelope, not a hazardous stressor. Preserve their expected results separately.
+- Reproduce the permitted project in a fresh workspace from the documented inputs, without copying normalized output. Compare independent calculations and actual statuses; retain negative evidence.
+- Explain the code, causal reasoning and recovery without AI assistance first. If a gap emerges, use the named lesson/lab for remediation, then repeat on a new case.
+- Ask the reviewer to check safety, privacy, correctness, units, scopes and the manifest. No peer available: record self-review and independent-review pending, rather than claiming external signoff.
+
+| Independent challenge | Minimum evidence |
+|---|---|
+| Project 01 | Change a counter fixture, reject a reset/malformed value and prove previous valid report survives a failed run |
+| Project 02 | Change the illustrative loader duration, calculate expected rate, verify same five records, defend quota vs loader hypotheses |
+| Project 03 | New approved synthetic failure or fixture, classify failure layer, calculate success-only latency/error fraction, defend rollback and recovery |
+
+### 10.2 Progress tracker (initial learner state)
+
+| Item | Learner status | Evidence / remediation |
+|---|---|---|
+| Upstream mastery and G3/G4 admission | Not assessed | |
+| Required labs | Not assessed | |
+| Project 01 implementation + independent defense | Not assessed | |
+| Project 02 investigation + independent defense | Not assessed | |
+| Project 03 incident report + independent defense | Not assessed | |
+| Safety/privacy and cleanup review | Not assessed | |
+| Module-wide acceptance review | Pending scheduled criteria and learner evidence | |
+| Module 06 handoff | Pending | |
+
+## 11. Engineering application and next handoff
+
+Software and backend engineers use this method to isolate process or request problems; data engineers diagnose ingestion and I/O; DevOps/SRE/platform engineers use host evidence and safe recovery; ML/MLOps engineers compare stage progress with resource allocation; GenAI/agent and AI infrastructure engineers distinguish service correctness, latency, accelerator activity and cost. Solution engineers communicate limitations and verification scope. None of these projects grants production incident authority or validates real model training/serving performance.
+
+For resource economics, relate cost to useful correct work, not utilization alone. A higher worker count can increase memory/I/O and degrade tail latency; finer sampling can increase overhead. With a hypothetical fixed cost of 18 units and 900 versus 600 successes, cost per success is 0.02 versus 0.03 units (CALCULATED, not billed). Do not project real cloud savings from a tiny synthetic experiment. No paid services are needed.
+
+After project acceptance, transfer the monitoring toolkit, training report and incident dossier to `06-Integrated-Capstone-and-Linux-Readiness/`. Reuse them in end-to-end Linux data-to-AI operations, multi-host troubleshooting simulation, incident diagnosis/evidence review, capstone acceptance and portfolio evidence. The capstone independently assesses readiness; all pending live, review and freeze conditions travel with the evidence.
+
+Return to the module-level [README.md](../README.md) when available and consult [project-acceptance-criteria.md](project-acceptance-criteria.md) before formal acceptance. Do not advance the module or claim mastery on the basis of guide generation alone.
