@@ -1,113 +1,117 @@
-# Linux Filesystem and System Administration — Module README
+# Linux Performance Monitoring and Troubleshooting — Module README
 
 **Discipline:** `01-Computer Fundamentals/`  
-**Stage:** `02-Linux_Fundamentals/` (Stage 1)  
-**Module:** `02-Linux-Filesystem-and-System-Administration/`  
-**Location:** module root — `README.md`  
-**Scheduled file:** 65/70  
-**Version:** 1.0 — reviewed navigation candidate; unconditional freeze withheld  
-**Audience:** beginner progressing from Linux command-line foundations toward engineering readiness.
+**Stage:** `02-Linux_Fundamentals/`  
+**Module:** `05-Linux-Performance-Monitoring-and-Troubleshooting/`  
+**Directory:** Module root  
+**Scheduled file:** 61/66  
+**Version:** 1.0 — reviewed candidate; unconditional freeze withheld.
 
-## 1. Start here — purpose and scope
+## 1. Purpose, learning outcomes and boundaries
 
-This module turns command-line fluency into safe foundational system administration. You will learn to understand and inspect filesystem objects, identity and access decisions, storage layers, trusted packages, local services, schedules, isolation controls, security and recovery. The goal is not to memorize root commands. It is to predict system behavior, choose the smallest authorized operation, independently verify the resulting state and recover when a change fails.
+This is the central navigation and learning guide for the last specialist module of Linux Fundamentals. A command collection is not a performance engineering method. The goal is to explain what is slow or failing, identify the resource and scope involved, test competing explanations, and demonstrate recovery without harming the system. Read this guide before SC01 and return to it at each checkpoint. The schedule for authoring files is different from your learning order: the README is authored as file 61 but read first.
 
-Read this README before starting and again before the exit assessment. Read the Stage 1 overview and safety policy first. Then use the learning sequence below, the individual lesson files, [Labs/README.md](Labs/README.md), [Projects/README.md](Projects/README.md) and [Projects/project-acceptance-criteria.md](Projects/project-acceptance-criteria.md). Review the relevant acceptance criteria **before** execution. Consult installed-version documentation before each state-changing action. Scheduled supporting-file links describe the intended final repository; they do not assert that every target is present or frozen.
+By the end you should independently be able to:
 
-### 1.1 Outcomes
+- Map application demand to CPU, memory, storage, network and accelerators; distinguish capacity, utilization, saturation, contention, errors and pressure.
+- Collect comparable timestamped baselines and select metrics, units, windows and tools with known limitations.
+- Inspect owned processes and interpret CPU scheduling, memory accounting, paging, I/O, descriptors, kernel logs, hardware and GPU visibility.
+- Explain effective cgroup resource limits, pressure and how VM/container scope differs from host capacity.
+- Investigate slow training and inference proxies using stage/request progress and competing resource hypotheses, not utilization alone.
+- Plan bounded experiments, preserve evidence, select safe remediation and rollback, and independently verify functional and performance recovery.
+- Produce a reproducible toolkit, investigation report and incident runbook suitable for the integrated Linux capstone.
 
-After actual independent mastery, you should be able to:
+The advanced depth is foundational Linux performance and incident diagnosis. This module does not confer production incident authority or teach kernel development, eBPF, advanced PMU tuning, NUMA placement, distributed training/serving, CUDA/ROCm programming, inference-engine optimization, enterprise observability platforms or Kubernetes. Those are downstream disciplines. A simulated workload executed on Linux is real execution of a simulation, not evidence of model performance.
 
-- Explain the directory namespace, virtual filesystems, inode/link relationships and search boundaries.
-- Design and test non-root identities, ownership, modes, ACL inheritance and least-privilege access; distinguish policy configuration from effective authorization.
-- Inventory storage, interpret allocated blocks and inodes, reason about mount and durability risks, and recognize when recovery requires escalation.
-- Create trusted archives, verify checksums and compare restored content; use approved software repositories and maintenance plans.
-- Configure and verify bounded local systemd workloads, logs and scheduled jobs; interpret lifecycle, activation and functional health as different observations.
-- Inspect resource limits and isolation, protect synthetic secrets and diagnose mandatory access denials without bypassing protections.
-- Preserve versioned backups, restore into fresh targets and measure recovery against stated objectives; document limitations honestly.
+## 2. Original project tree and inventory
 
-This is not an enterprise administrator certification, a production SRE deployment, a complete security program or a distributed storage course. No paid cloud account, GPU or real model training is required. Advanced shell text processing, networking and remote operations, detailed CPU/memory/I/O/GPU investigation, enterprise orchestration and distributed recovery are downstream topics. Awareness and plan-only topics do not authorize actual high-impact changes.
+The original displayed order is authoritative; do not renumber lessons when their filenames are not ascending. The counts below describe curriculum entries, not verified instructional bodies or completed learning.
 
-## 2. Original module project tree (verbatim)
+| Component | Count |
+|---|---:|
+| Technical subcategories | 12 |
+| Technical lesson files | 46 |
+| Guided and independent labs | 8 |
+| Lab navigation file | 1 |
+| Practical project files | 3 |
+| Project supporting files | 2 |
+| Module-root supporting/assessment files | 6 |
+| **Total Markdown files** | **66** |
 
 ```text
-02-Linux-Filesystem-and-System-Administration/
-├── SC01-Filesystem-Architecture-and-File-Search/
-│   ├── 01-linux-filesystem-hierarchy-bin-etc-var-home-opt-tmp-usr.md
-│   ├── 02-proc-sys-dev-and-virtual-filesystems.md
-│   ├── 03-file-types-inodes-links-and-directory-entries.md
-│   ├── 11-find-by-name-type-size-time-owner-and-permissions.md
-│   └── 12-locate-updatedb-and-search-index-awareness.md
-├── SC02-Users-Groups-Permissions-and-Privilege-Management/
-│   ├── 04-users-groups-uids-gids-and-id-groups-getent.md
-│   ├── 05-passwd-useradd-usermod-userdel-and-group-management.md
-│   ├── 06-ownership-chown-chgrp-and-permissions-chmod.md
-│   ├── 07-symbolic-and-octal-permissions-and-umask.md
-│   ├── 08-setuid-setgid-sticky-bit-and-security-implications.md
-│   ├── 09-access-control-lists-getfacl-and-setfacl.md
-│   └── 10-sudo-su-least-privilege-and-safe-visudo-concepts.md
-├── SC03-Storage-Inventory-Mounts-and-Filesystem-Reliability/
-│   ├── 13-df-du-filesystem-capacity-and-inode-usage.md
-│   ├── 14-lsblk-blkid-findmnt-and-storage-device-inventory.md
-│   ├── 15-mount-umount-fstab-and-safe-read-only-mounts.md
-│   ├── 16-partitions-filesystems-lvm-and-raid-awareness.md
-│   ├── 17-filesystem-checks-fsck-and-offline-recovery-awareness.md
-│   └── 18-sync-buffered-writes-and-data-durability.md
-├── SC04-Archives-Compression-and-Integrity-Verification/
-│   ├── 19-tar-archive-creation-listing-and-safe-extraction.md
-│   ├── 20-gzip-gunzip-zcat-bzip2-xz-and-zstd.md
-│   ├── 21-zip-unzip-and-archive-integrity.md
-│   ├── 22-sha256sum-sha512sum-and-checksum-verification.md
-│   └── 23-cmp-diff-and-file-integrity-comparison.md
-├── SC05-Package-Management-and-OS-Patching/
-│   ├── 24-apt-apt-cache-dpkg-and-debian-package-management.md
-│   ├── 25-dnf-rpm-and-other-distribution-package-managers.md
-│   ├── 26-package-repositories-signatures-updates-and-pinning.md
-│   └── 40-os-patching-service-restart-and-rollback-planning.md
-├── SC06-Systemd-Services-and-Logging/
-│   ├── 27-systemd-service-units-and-systemctl-status-start-stop.md
-│   ├── 28-systemctl-enable-disable-restart-and-daemon-reload.md
-│   ├── 29-journalctl-filtering-boot-unit-time-and-priority.md
-│   ├── 30-var-log-logs-logrotate-and-retention.md
-│   └── 47-custom-systemd-service-unit-configuration.md
-├── SC07-Scheduled-Jobs-Time-and-Host-Configuration/
-│   ├── 31-cron-crontab-and-scheduling-syntax.md
-│   ├── 32-systemd-timers-at-and-time-based-job-management.md
-│   ├── 33-system-time-timedatectl-and-chrony-awareness.md
-│   └── 34-hostnamectl-localectl-and-host-configuration.md
-├── SC08-Resource-Limits-Kernel-Parameters-and-Isolation/
-│   ├── 35-ulimit-prlimit-and-resource-limits.md
-│   ├── 36-cgroups-namespaces-and-container-resource-awareness.md
-│   └── 48-kernel-parameters-and-sysctl-awareness.md
-├── SC09-System-Security-Secrets-and-Mandatory-Access-Control/
-│   ├── 37-ssh-key-file-permissions-and-local-secrets-hygiene.md
-│   ├── 41-filesystem-encryption-and-secret-storage-awareness.md
-│   ├── 42-selinux-apparmor-and-mandatory-access-control-awareness.md
-│   └── 49-selinux-and-apparmor-denial-diagnosis.md
-├── SC10-Backups-Synchronization-and-Restore/
-│   ├── 38-backup-copy-rotation-restore-and-verification.md
-│   └── 39-rsync-local-backups-dry-run-and-exclude.md
-├── SC11-System-Boot-Maintenance-and-Recovery/
-│   ├── 43-system-boot-shutdown-reboot-and-safe-maintenance.md
-│   └── 50-systemd-targets-rescue-mode-and-boot-recovery.md
-├── SC12-Practical-Storage-LVM-Swap-and-Network-Filesystems/
-│   ├── 44-gpt-partitions-filesystems-and-lvm-practical-basics.md
-│   ├── 45-swap-configuration-and-persistent-uuid-based-mounts.md
-│   └── 46-nfs-network-filesystems-and-automount-awareness.md
+05-Linux-Performance-Monitoring-and-Troubleshooting/
+├── SC01-Performance-Fundamentals-and-System-Baselines/
+│   ├── 01-resource-model-cpu-memory-storage-network-and-accelerators.md
+│   ├── 02-measurement-baselines-units-sampling-and-observer-overhead.md
+│   └── 03-uptime-w-load-average-and-linux-pressure.md
+├── SC02-Process-Inspection-Signals-and-Scheduling/
+│   ├── 04-ps-process-tree-pstree-and-process-states.md
+│   ├── 05-pgrep-pkill-kill-signals-and-graceful-termination.md
+│   ├── 06-top-htop-and-per-process-resource-observation.md
+│   └── 07-nice-renice-and-cpu-scheduling-priority.md
+├── SC03-CPU-Memory-and-System-Activity-Monitoring/
+│   ├── 08-lscpu-nproc-and-cpu-topology.md
+│   ├── 09-proc-cpuinfo-meminfo-and-process-status.md
+│   ├── 10-free-available-memory-page-cache-and-swap.md
+│   ├── 11-vmstat-memory-paging-run-queue-and-io-wait.md
+│   ├── 12-pidstat-per-process-cpu-memory-and-io.md
+│   ├── 13-mpstat-per-core-utilization-and-cpu-imbalance.md
+│   └── 14-sar-system-activity-and-historical-metrics.md
+├── SC04-Storage-IO-Open-Files-and-File-Descriptors/
+│   ├── 15-iostat-device-latency-utilization-and-throughput.md
+│   ├── 16-iotop-and-per-process-disk-io.md
+│   ├── 18-lsof-open-files-deleted-files-and-descriptors.md
+│   └── 19-proc-pid-fd-and-file-descriptor-exhaustion.md
+├── SC05-Hardware-Inventory-Kernel-Errors-and-Device-Health/
+│   ├── 17-lsblk-lspci-lsusb-and-hardware-inventory.md
+│   ├── 26-dmesg-journalctl-kernel-and-hardware-errors.md
+│   ├── 27-sensors-temperature-and-thermal-throttling-awareness.md
+│   └── 28-smartctl-nvme-smart-log-and-drive-health-awareness.md
+├── SC06-System-Call-Tracing-Profiling-and-NUMA/
+│   ├── 20-strace-system-call-tracing-on-owned-processes.md
+│   ├── 21-time-real-user-system-and-repeatable-measurements.md
+│   ├── 22-perf-stat-and-hardware-counter-awareness.md
+│   └── 23-numactl-lstopo-and-numa-locality-awareness.md
+├── SC07-Resource-Limits-and-Pressure-Monitoring/
+│   ├── 24-cgroup-resource-limits-cpu-memory-and-oom-events.md
+│   └── 25-proc-pressure-cpu-memory-io-and-pressure-stall-information.md
+├── SC08-GPU-Monitoring-and-Accelerator-Compatibility/
+│   ├── 29-nvidia-smi-gpu-inventory-utilization-memory-and-temperature.md
+│   ├── 30-nvidia-smi-processes-query-gpu-and-sampling.md
+│   ├── 31-nvidia-smi-topology-and-gpu-interconnect-awareness.md
+│   ├── 32-rocm-smi-amd-smi-and-vendor-specific-gpu-tool-awareness.md
+│   └── 33-gpu-driver-runtime-compatibility-and-device-visibility.md
+├── SC09-Resource-Bottlenecks-and-Process-Failure-Diagnosis/
+│   ├── 34-cpu-bound-memory-bound-io-bound-and-network-bound-workloads.md
+│   ├── 35-out-of-memory-swap-thrashing-and-memory-leak-symptoms.md
+│   ├── 36-disk-full-inode-full-and-deleted-open-file-incidents.md
+│   ├── 37-high-load-low-cpu-and-blocked-io-diagnosis.md
+│   └── 38-stuck-processes-zombies-orphans-and-signal-diagnosis.md
+├── SC10-Application-Network-and-Service-Troubleshooting/
+│   ├── 39-permission-denied-path-not-found-and-executable-errors.md
+│   ├── 40-port-conflicts-dns-failures-and-connection-timeouts.md
+│   └── 41-systemd-failed-service-and-log-correlated-troubleshooting.md
+├── SC11-ML-Training-and-AI-Inference-Performance/
+│   ├── 42-training-job-slowdown-gpu-starvation-and-data-loading-bottlenecks.md
+│   └── 43-inference-latency-throughput-and-resource-saturation-basics.md
+├── SC12-Controlled-Benchmarking-Incident-Response-and-Recovery/
+│   ├── 44-controlled-benchmarking-with-fio-and-stress-ng-awareness.md
+│   ├── 45-incident-triage-hypothesis-evidence-and-root-cause-analysis.md
+│   └── 46-safe-remediation-rollback-verification-and-postmortems.md
 ├── Labs/
-│   ├── 01-filesystem-map-and-inode-inspection.md
-│   ├── 02-users-groups-permissions-and-acl-lab-in-disposable-vm.md
-│   ├── 03-disk-capacity-and-inode-diagnosis.md
-│   ├── 04-archive-checksum-and-restore-verification.md
-│   ├── 05-package-installation-and-repository-inspection.md
-│   ├── 06-systemd-service-status-and-journal-investigation.md
-│   ├── 07-scheduled-job-with-cron-or-systemd-timer.md
-│   ├── 08-backup-and-restore-drill-in-sandbox.md
+│   ├── 01-collect-cpu-memory-disk-and-network-baseline.md
+│   ├── 02-identify-cpu-bound-vs-io-bound-synthetic-workloads.md
+│   ├── 03-process-tree-signals-and-graceful-job-cleanup.md
+│   ├── 04-investigate-file-descriptor-and-disk-capacity-issues-in-sandbox.md
+│   ├── 05-trace-owned-process-and-correlate-log-events.md
+│   ├── 06-sample-gpu-utilization-and-memory-or-use-recorded-metrics.md
+│   ├── 07-troubleshoot-failed-service-and-port-conflict.md
+│   ├── 08-build-incident-timeline-and-validate-remediation.md
 │   └── README.md
 ├── Projects/
-│   ├── 01-secure-shared-data-and-model-workspace.md
-│   ├── 02-local-service-operations-and-log-retention-runbook.md
-│   ├── 03-verified-dataset-backup-and-disaster-recovery-drill.md
+│   ├── 01-linux-system-health-and-resource-monitoring-toolkit.md
+│   ├── 02-ml-training-job-resource-bottleneck-investigation.md
+│   ├── 03-ai-inference-host-incident-response-and-performance-report.md
 │   ├── README.md
 │   └── project-acceptance-criteria.md
 ├── README.md
@@ -118,469 +122,416 @@ This is not an enterprise administrator certification, a production SRE deployme
 └── practice-questions.md
 ```
 
-**Inventory:** 12 technical subcategories, 50 numbered lessons, eight numbered labs, three numbered projects and nine supporting files (including this README): 70 Markdown entries in 14 subdirectories, excluding the module root. Original lesson numbers are identifiers, not an instruction to sort the files numerically.
+## 3. Curriculum context and admission prerequisites
 
-## 3. Complete file navigation and purpose
+The parent discipline has two stages: `01-Computer & Digital Foundation/` and `02-Linux_Fundamentals/`. The latter runs from Module 00 through Module 06. Reuse Stage 0 knowledge of bits/bytes and arithmetic; CPU execution and cores; memory hierarchy, virtual memory, paging and swap; storage and filesystems; OS processes and signals; runtimes and system calls; networking; virtualization; GPU architecture; security; terminal operation; and system-performance measurement. In particular, `17-System-Performance-Measurement-and-Troubleshooting/` supplies the measurement concepts that this module applies to Linux. Revisit the relevant original Stage 0 lesson rather than repeat the entire stage.
 
-The tables follow the original tree. For each lesson, read the detailed file, use its specific prerequisites and examples, and record one independent mastery check. The descriptions below state intended scope; they are not replacements for the individual material.
-
-### SC01-Filesystem-Architecture-and-File-Search/
-
-Build the filesystem mental model and safe search habits.
-
-| Lesson file | Purpose |
+| Stage 1 module (original name) | Reuse and independent entry check |
 |---|---|
-| [01-linux-filesystem-hierarchy-bin-etc-var-home-opt-tmp-usr.md](SC01-Filesystem-Architecture-and-File-Search/01-linux-filesystem-hierarchy-bin-etc-var-home-opt-tmp-usr.md) | Map the rooted namespace, standard directory roles and distribution differences; choose suitable locations for data, configurations and logs. |
-| [02-proc-sys-dev-and-virtual-filesystems.md](SC01-Filesystem-Architecture-and-File-Search/02-proc-sys-dev-and-virtual-filesystems.md) | Distinguish kernel-exposed procfs, sysfs and device interfaces from persistent storage; inspect only known read-only targets. |
-| [03-file-types-inodes-links-and-directory-entries.md](SC01-Filesystem-Architecture-and-File-Search/03-file-types-inodes-links-and-directory-entries.md) | Relate directory entries, inode identity, metadata, file types and hard/symbolic links; explain link removal and open-file lifetime. |
-| [11-find-by-name-type-size-time-owner-and-permissions.md](SC01-Filesystem-Architecture-and-File-Search/11-find-by-name-type-size-time-owner-and-permissions.md) | Choose scoped find predicates for names, types, sizes, times, ownership and permissions; verify matches without destructive actions. |
-| [12-locate-updatedb-and-search-index-awareness.md](SC01-Filesystem-Architecture-and-File-Search/12-locate-updatedb-and-search-index-awareness.md) | Explain indexed search, staleness and visibility; confirm indexed results against the live filesystem. |
+| `00-Stage-1-Overview/` | Show your lab admission, progress record, safe-command policy and installation/reference matrix. Existing G1–G8 apply; Stage 00 G3 safety and G4 live-lab admission are veto gates. |
+| `01-Linux-Fundamentals-and-Command-Line/` | Explain a failed pipeline, quoted argument, PID versus job, exit status, trap and cleanup of an owned child. |
+| `02-Linux-Filesystem-and-System-Administration/` | Distinguish files, inodes and descriptors; explain permissions, storage, systemd/journal, limits and recovery. |
+| `03-Linux-Text-and-Data-Processing/` | Validate a small AWK/JSONL fixture, preserve exit statuses, stage an output, check its count and digest. |
+| `04-Linux-Networking-and-Remote-Server-Management/` | Explain DNS versus TCP versus HTTP/application health; read scoped interface counters; verify authorized local/remote scope. |
+| `05-Linux-Performance-Monitoring-and-Troubleshooting/` | Integrate the above into safe evidence collection and diagnosis. |
+| `06-Integrated-Capstone-and-Linux-Readiness/` | Reuse accepted evidence and independently defend skills; no automatic pass. |
 
-### SC02-Users-Groups-Permissions-and-Privilege-Management/
+Before live work, explain CPU time versus wall time, RSS versus virtual memory, page cache, inode versus FD, signal delivery versus exit, read-only versus state-changing commands, status propagation, UTC timestamps, application readiness and why a container's resource capacity may differ from the host's. Demonstrate a tiny admitted command and its status/cleanup. Record prerequisite gaps in your existing stage tracker and remediate before the affected live activity. Conceptual study may proceed where appropriate, but an unresolved mandatory upstream practical gate blocks unconditional live mastery.
 
-Manage identity, ownership and least-privilege access.
+## 4. Study sequence and time plan
 
-| Lesson file | Purpose |
+Follow SC01–SC12 and each directory's displayed order. In particular 18/19 precede 17, 26–28 precede 20; the group structure, not integer sorting, is the learning sequence. Refer ahead to awareness topics only as needed and revisit them later. Start each lesson by predicting a result, consult the installed tool documentation, explain its mechanism, practice on admitted scope or a labeled fixture, verify the result independently, then record gaps and mastery evidence. Read the lab and project navigation guides before practical work, even though their authored positions are later.
+
+| Block | Intended capability | Proposed checkpoint | Estimated hours |
+|---|---|---|---:|
+| SC01 (3 lessons) | Build the shared resource and measurement vocabulary. | G1 | 4–6 |
+| SC02 (4 lessons) | Inspect and safely control owned processes. | G2 | 5–8 |
+| SC03 (7 lessons) | Interpret CPU, RAM and system activity at the right scope. | G3 | 8–12 |
+| SC04 (4 lessons) | Distinguish storage performance, capacity and descriptor constraints. | G4 | 5–8 |
+| SC05 (4 lessons) | Recognize hardware visibility, health and escalation boundaries. | G5 | 4–6 |
+| SC06 (4 lessons) | Learn timing, authorized tracing, profiling and locality awareness. | G6 | 5–8 |
+| SC07 (2 lessons) | Separate effective resource entitlement from system-wide availability. | G7 | 3–5 |
+| SC08 (5 lessons) | Read supported accelerator observations and compatibility boundaries. | G8 | 5–8 |
+| SC09 (5 lessons) | Build and test competing resource and process hypotheses. | G9 | 6–9 |
+| SC10 (3 lessons) | Diagnose execution, transport and service failures in layers. | G10 | 4–6 |
+| SC11 (2 lessons) | Apply measurement reasoning to training and inference proxies. | G11 | 4–6 |
+| SC12 (3 lessons) | Plan safe experiments, triage and evidence-backed recovery. | G12 | 5–8 |
+| Eight labs | Guided work and independent replay | Lab evidence | 12–18 |
+| Three projects and assessment | Integrated implementation, review and defense | G13 | 13–20 |
+| **Total** | **46 lessons, 8 labs, 3 projects and assessment** | | **83–128** |
+
+These are roadmap estimates, not deadlines or measured study times; setup and prerequisite remediation are additional. Do not advance because a time estimate elapsed. Use the readiness gate, not the calendar.
+
+## 5. Technical lesson navigation — all 46 files
+
+Each link identifies the exact original file and its intended role. A topic title is not proof of its instructional content. Study the referenced lesson for detailed mechanisms, commands, options, examples, and independent exercises; this index deliberately avoids reteaching them.
+
+
+### SC01-Performance-Fundamentals-and-System-Baselines
+
+Build the shared resource and measurement vocabulary. Checkpoint: **G1**.
+
+| Original lesson | Purpose |
 |---|---|
-| [04-users-groups-uids-gids-and-id-groups-getent.md](SC02-Users-Groups-Permissions-and-Privilege-Management/04-users-groups-uids-gids-and-id-groups-getent.md) | Resolve UID/GID, primary and supplementary groups, account lookup and process identity; compare NSS results with actual credentials. |
-| [05-passwd-useradd-usermod-userdel-and-group-management.md](SC02-Users-Groups-Permissions-and-Privilege-Management/05-passwd-useradd-usermod-userdel-and-group-management.md) | Plan and verify lifecycle changes for disposable accounts and groups without changing real users or exposing credentials. |
-| [06-ownership-chown-chgrp-and-permissions-chmod.md](SC02-Users-Groups-Permissions-and-Privilege-Management/06-ownership-chown-chgrp-and-permissions-chmod.md) | Interpret owner/group/other modes, path traversal and safe scoped chmod/chown/chgrp operations. |
-| [07-symbolic-and-octal-permissions-and-umask.md](SC02-Users-Groups-Permissions-and-Privilege-Management/07-symbolic-and-octal-permissions-and-umask.md) | Calculate octal and symbolic modes and bitwise umask; explain the influence of default ACLs on new objects. |
-| [08-setuid-setgid-sticky-bit-and-security-implications.md](SC02-Users-Groups-Permissions-and-Privilege-Management/08-setuid-setgid-sticky-bit-and-security-implications.md) | Distinguish setuid, setgid and sticky bits; use safe shared-directory inheritance and recognize privileged-executable risk. |
-| [09-access-control-lists-getfacl-and-setfacl.md](SC02-Users-Groups-Permissions-and-Privilege-Management/09-access-control-lists-getfacl-and-setfacl.md) | Read and configure access/default ACLs; predict effective mask-limited permissions and test real non-root access. |
-| [10-sudo-su-least-privilege-and-safe-visudo-concepts.md](SC02-Users-Groups-Permissions-and-Privilege-Management/10-sudo-su-least-privilege-and-safe-visudo-concepts.md) | Separate authorization from authentication, explain sudo/su and validate candidate policy without weakening real sudoers. |
+| [01-resource-model-cpu-memory-storage-network-and-accelerators.md](SC01-Performance-Fundamentals-and-System-Baselines/01-resource-model-cpu-memory-storage-network-and-accelerators.md) | Describe CPU, memory, storage, network and accelerator demand, contention and bottlenecks. |
+| [02-measurement-baselines-units-sampling-and-observer-overhead.md](SC01-Performance-Fundamentals-and-System-Baselines/02-measurement-baselines-units-sampling-and-observer-overhead.md) | Establish repeatable baselines, correct units, sample windows and observer-overhead checks. |
+| [03-uptime-w-load-average-and-linux-pressure.md](SC01-Performance-Fundamentals-and-System-Baselines/03-uptime-w-load-average-and-linux-pressure.md) | Read uptime, sessions and load averages; distinguish runnable/blocked demand from CPU use. |
 
-### SC03-Storage-Inventory-Mounts-and-Filesystem-Reliability/
 
-Understand capacity, storage layers, mounting and durability.
+### SC02-Process-Inspection-Signals-and-Scheduling
 
-| Lesson file | Purpose |
+Inspect and safely control owned processes. Checkpoint: **G2**.
+
+| Original lesson | Purpose |
 |---|---|
-| [13-df-du-filesystem-capacity-and-inode-usage.md](SC03-Storage-Inventory-Mounts-and-Filesystem-Reliability/13-df-du-filesystem-capacity-and-inode-usage.md) | Reconcile filesystem block usage, file allocation and inode usage; investigate discrepancies within the approved boundary. |
-| [14-lsblk-blkid-findmnt-and-storage-device-inventory.md](SC03-Storage-Inventory-Mounts-and-Filesystem-Reliability/14-lsblk-blkid-findmnt-and-storage-device-inventory.md) | Relate devices, partitions, filesystem identifiers and mount targets using read-only inventory. |
-| [15-mount-umount-fstab-and-safe-read-only-mounts.md](SC03-Storage-Inventory-Mounts-and-Filesystem-Reliability/15-mount-umount-fstab-and-safe-read-only-mounts.md) | Explain mount lifecycle and fstab configuration; plan exact-target read-only access and rollback with filesystem-specific cautions. |
-| [16-partitions-filesystems-lvm-and-raid-awareness.md](SC03-Storage-Inventory-Mounts-and-Filesystem-Reliability/16-partitions-filesystems-lvm-and-raid-awareness.md) | Distinguish partitions, filesystem formatting, LVM and RAID layers and their capacity/failure implications. |
-| [17-filesystem-checks-fsck-and-offline-recovery-awareness.md](SC03-Storage-Inventory-Mounts-and-Filesystem-Reliability/17-filesystem-checks-fsck-and-offline-recovery-awareness.md) | Recognize filesystem-specific offline consistency checks, prerequisites and escalation; no generic repair execution. |
-| [18-sync-buffered-writes-and-data-durability.md](SC03-Storage-Inventory-Mounts-and-Filesystem-Reliability/18-sync-buffered-writes-and-data-durability.md) | Explain buffered writes, writeback and the difference between sync and application-level durability. |
+| [04-ps-process-tree-pstree-and-process-states.md](SC02-Process-Inspection-Signals-and-Scheduling/04-ps-process-tree-pstree-and-process-states.md) | Inspect owned PIDs, process trees and process states without confusing snapshots with samples. |
+| [05-pgrep-pkill-kill-signals-and-graceful-termination.md](SC02-Process-Inspection-Signals-and-Scheduling/05-pgrep-pkill-kill-signals-and-graceful-termination.md) | Select exact owned targets and demonstrate graceful signal delivery, exit verification and cleanup. |
+| [06-top-htop-and-per-process-resource-observation.md](SC02-Process-Inspection-Signals-and-Scheduling/06-top-htop-and-per-process-resource-observation.md) | Observe per-process CPU and memory, sorting, refresh intervals and multicore normalization. |
+| [07-nice-renice-and-cpu-scheduling-priority.md](SC02-Process-Inspection-Signals-and-Scheduling/07-nice-renice-and-cpu-scheduling-priority.md) | Explain scheduling niceness, permissions and why priority is not a CPU guarantee. |
 
-### SC04-Archives-Compression-and-Integrity-Verification/
 
-Package and verify data without losing originals.
+### SC03-CPU-Memory-and-System-Activity-Monitoring
 
-| Lesson file | Purpose |
+Interpret CPU, RAM and system activity at the right scope. Checkpoint: **G3**.
+
+| Original lesson | Purpose |
 |---|---|
-| [19-tar-archive-creation-listing-and-safe-extraction.md](SC04-Archives-Compression-and-Integrity-Verification/19-tar-archive-creation-listing-and-safe-extraction.md) | Create and inspect trusted tar archives and extract into fresh private destinations with path checks. |
-| [20-gzip-gunzip-zcat-bzip2-xz-and-zstd.md](SC04-Archives-Compression-and-Integrity-Verification/20-gzip-gunzip-zcat-bzip2-xz-and-zstd.md) | Compare compression tools, integrity tests, decompression costs and safe streaming of small synthetic inputs. |
-| [21-zip-unzip-and-archive-integrity.md](SC04-Archives-Compression-and-Integrity-Verification/21-zip-unzip-and-archive-integrity.md) | Inspect ZIP members and validate archive integrity before controlled extraction. |
-| [22-sha256sum-sha512sum-and-checksum-verification.md](SC04-Archives-Compression-and-Integrity-Verification/22-sha256sum-sha512sum-and-checksum-verification.md) | Generate and verify trusted SHA-256/SHA-512 manifests; distinguish integrity from authenticity. |
-| [23-cmp-diff-and-file-integrity-comparison.md](SC04-Archives-Compression-and-Integrity-Verification/23-cmp-diff-and-file-integrity-comparison.md) | Compare bytes and text with cmp/diff and interpret difference versus execution error. |
+| [08-lscpu-nproc-and-cpu-topology.md](SC03-CPU-Memory-and-System-Activity-Monitoring/08-lscpu-nproc-and-cpu-topology.md) | Distinguish sockets, cores, logical CPUs, affinity, topology and available capacity. |
+| [09-proc-cpuinfo-meminfo-and-process-status.md](SC03-CPU-Memory-and-System-Activity-Monitoring/09-proc-cpuinfo-meminfo-and-process-status.md) | Read selected procfs fields with scope, units, visibility and version limitations. |
+| [10-free-available-memory-page-cache-and-swap.md](SC03-CPU-Memory-and-System-Activity-Monitoring/10-free-available-memory-page-cache-and-swap.md) | Interpret available memory, reclaimable cache and swap without diagnosing OOM from low free memory. |
+| [11-vmstat-memory-paging-run-queue-and-io-wait.md](SC03-CPU-Memory-and-System-Activity-Monitoring/11-vmstat-memory-paging-run-queue-and-io-wait.md) | Read run queues, blocked tasks, paging and CPU fields using the correct interval. |
+| [12-pidstat-per-process-cpu-memory-and-io.md](SC03-CPU-Memory-and-System-Activity-Monitoring/12-pidstat-per-process-cpu-memory-and-io.md) | Correlate per-process CPU, memory and I/O activity with workload progress. |
+| [13-mpstat-per-core-utilization-and-cpu-imbalance.md](SC03-CPU-Memory-and-System-Activity-Monitoring/13-mpstat-per-core-utilization-and-cpu-imbalance.md) | Recognize per-core imbalance, aggregate utilization and activity categories. |
+| [14-sar-system-activity-and-historical-metrics.md](SC03-CPU-Memory-and-System-Activity-Monitoring/14-sar-system-activity-and-historical-metrics.md) | Use historical activity records when collection exists; identify retention and missing intervals. |
 
-### SC05-Package-Management-and-OS-Patching/
 
-Use trusted distribution packages and controlled maintenance plans.
+### SC04-Storage-IO-Open-Files-and-File-Descriptors
 
-| Lesson file | Purpose |
+Distinguish storage performance, capacity and descriptor constraints. Checkpoint: **G4**.
+
+| Original lesson | Purpose |
 |---|---|
-| [24-apt-apt-cache-dpkg-and-debian-package-management.md](SC05-Package-Management-and-OS-Patching/24-apt-apt-cache-dpkg-and-debian-package-management.md) | Inspect Debian package metadata, approved repositories and transaction plans; verify authorized package changes in the guest. |
-| [25-dnf-rpm-and-other-distribution-package-managers.md](SC05-Package-Management-and-OS-Patching/25-dnf-rpm-and-other-distribution-package-managers.md) | Recognize DNF/RPM equivalents and distribution-specific package lifecycle differences without assuming interchangeability. |
-| [26-package-repositories-signatures-updates-and-pinning.md](SC05-Package-Management-and-OS-Patching/26-package-repositories-signatures-updates-and-pinning.md) | Explain authenticated repository metadata, candidate versions, updates and pinning; refuse untrusted repositories. |
-| [40-os-patching-service-restart-and-rollback-planning.md](SC05-Package-Management-and-OS-Patching/40-os-patching-service-restart-and-rollback-planning.md) | Plan approved patch transactions, affected consumers, maintenance windows, validation and realistic rollback options. |
+| [15-iostat-device-latency-utilization-and-throughput.md](SC04-Storage-IO-Open-Files-and-File-Descriptors/15-iostat-device-latency-utilization-and-throughput.md) | Interpret device throughput, IOPS, await, queueing and utilization without equating busy with saturation. |
+| [16-iotop-and-per-process-disk-io.md](SC04-Storage-IO-Open-Files-and-File-Descriptors/16-iotop-and-per-process-disk-io.md) | Attribute permitted process I/O while accounting for privileges, buffering and writeback. |
+| [18-lsof-open-files-deleted-files-and-descriptors.md](SC04-Storage-IO-Open-Files-and-File-Descriptors/18-lsof-open-files-deleted-files-and-descriptors.md) | Relate open files, deleted-open files and descriptor references to capacity discrepancies. |
+| [19-proc-pid-fd-and-file-descriptor-exhaustion.md](SC04-Storage-IO-Open-Files-and-File-Descriptors/19-proc-pid-fd-and-file-descriptor-exhaustion.md) | Inspect owned descriptors and limits; distinguish process and system-wide exhaustion. |
 
-### SC06-Systemd-Services-and-Logging/
 
-Operate and diagnose bounded local services and logs.
+### SC05-Hardware-Inventory-Kernel-Errors-and-Device-Health
 
-| Lesson file | Purpose |
+Recognize hardware visibility, health and escalation boundaries. Checkpoint: **G5**.
+
+| Original lesson | Purpose |
 |---|---|
-| [27-systemd-service-units-and-systemctl-status-start-stop.md](SC06-Systemd-Services-and-Logging/27-systemd-service-units-and-systemctl-status-start-stop.md) | Inspect and operate a named laboratory systemd service; distinguish loaded, active and failed states. |
-| [28-systemctl-enable-disable-restart-and-daemon-reload.md](SC06-Systemd-Services-and-Logging/28-systemctl-enable-disable-restart-and-daemon-reload.md) | Distinguish enablement, runtime start/stop/restart and manager daemon-reload; check effects independently. |
-| [29-journalctl-filtering-boot-unit-time-and-priority.md](SC06-Systemd-Services-and-Logging/29-journalctl-filtering-boot-unit-time-and-priority.md) | Filter authorized journal records by unit, boot, time and priority; interpret missing logs without assuming no failure. |
-| [30-var-log-logs-logrotate-and-retention.md](SC06-Systemd-Services-and-Logging/30-var-log-logs-logrotate-and-retention.md) | Distinguish file logs and journal storage; plan bounded rotation and verify retention without changing global policy. |
-| [47-custom-systemd-service-unit-configuration.md](SC06-Systemd-Services-and-Logging/47-custom-systemd-service-unit-configuration.md) | Construct and validate a narrowly scoped laboratory unit with least-privilege execution and bounded behavior. |
+| [17-lsblk-lspci-lsusb-and-hardware-inventory.md](SC05-Hardware-Inventory-Kernel-Errors-and-Device-Health/17-lsblk-lspci-lsusb-and-hardware-inventory.md) | Inventory visible block, PCI and USB devices without assuming physical host visibility. |
+| [26-dmesg-journalctl-kernel-and-hardware-errors.md](SC05-Hardware-Inventory-Kernel-Errors-and-Device-Health/26-dmesg-journalctl-kernel-and-hardware-errors.md) | Correlate authorized kernel messages and journal records with a scoped timeline. |
+| [27-sensors-temperature-and-thermal-throttling-awareness.md](SC05-Hardware-Inventory-Kernel-Errors-and-Device-Health/27-sensors-temperature-and-thermal-throttling-awareness.md) | Interpret available sensors and thermal warnings; avoid universal thresholds and hardware changes. |
+| [28-smartctl-nvme-smart-log-and-drive-health-awareness.md](SC05-Hardware-Inventory-Kernel-Errors-and-Device-Health/28-smartctl-nvme-smart-log-and-drive-health-awareness.md) | Read permitted SMART/NVMe health information and recognize predictive limitations. |
 
-### SC07-Scheduled-Jobs-Time-and-Host-Configuration/
 
-Schedule bounded jobs and understand time and host settings.
+### SC06-System-Call-Tracing-Profiling-and-NUMA
 
-| Lesson file | Purpose |
+Learn timing, authorized tracing, profiling and locality awareness. Checkpoint: **G6**.
+
+| Original lesson | Purpose |
 |---|---|
-| [31-cron-crontab-and-scheduling-syntax.md](SC07-Scheduled-Jobs-Time-and-Host-Configuration/31-cron-crontab-and-scheduling-syntax.md) | Read cron schedules, environment and account context; design one bounded laboratory job and remove it. |
-| [32-systemd-timers-at-and-time-based-job-management.md](SC07-Scheduled-Jobs-Time-and-Host-Configuration/32-systemd-timers-at-and-time-based-job-management.md) | Distinguish timers and one-time jobs; verify activation and service outcome separately. |
-| [33-system-time-timedatectl-and-chrony-awareness.md](SC07-Scheduled-Jobs-Time-and-Host-Configuration/33-system-time-timedatectl-and-chrony-awareness.md) | Separate UTC/timezone representation from synchronization and clock accuracy; inspect safely. |
-| [34-hostnamectl-localectl-and-host-configuration.md](SC07-Scheduled-Jobs-Time-and-Host-Configuration/34-hostnamectl-localectl-and-host-configuration.md) | Inspect hostname and locale and explain downstream configuration effects without host changes. |
+| [20-strace-system-call-tracing-on-owned-processes.md](SC06-System-Call-Tracing-Profiling-and-NUMA/20-strace-system-call-tracing-on-owned-processes.md) | Trace a newly launched owned command, interpret errno and protect trace data. |
+| [21-time-real-user-system-and-repeatable-measurements.md](SC06-System-Call-Tracing-Profiling-and-NUMA/21-time-real-user-system-and-repeatable-measurements.md) | Distinguish wall, user and system time; compare repeatable runs with explicit boundaries. |
+| [22-perf-stat-and-hardware-counter-awareness.md](SC06-System-Call-Tracing-Profiling-and-NUMA/22-perf-stat-and-hardware-counter-awareness.md) | Interpret permitted hardware-counter observations and IPC; identify unsupported events and overhead. |
+| [23-numactl-lstopo-and-numa-locality-awareness.md](SC06-System-Call-Tracing-Profiling-and-NUMA/23-numactl-lstopo-and-numa-locality-awareness.md) | Read topology and explain memory locality without changing NUMA policy. |
 
-### SC08-Resource-Limits-Kernel-Parameters-and-Isolation/
 
-Understand process constraints, resource control and isolated views.
+### SC07-Resource-Limits-and-Pressure-Monitoring
 
-| Lesson file | Purpose |
+Separate effective resource entitlement from system-wide availability. Checkpoint: **G7**.
+
+| Original lesson | Purpose |
 |---|---|
-| [35-ulimit-prlimit-and-resource-limits.md](SC08-Resource-Limits-Kernel-Parameters-and-Isolation/35-ulimit-prlimit-and-resource-limits.md) | Inspect process limits; demonstrate bounded subshell constraints and distinguish soft and hard limits. |
-| [36-cgroups-namespaces-and-container-resource-awareness.md](SC08-Resource-Limits-Kernel-Parameters-and-Isolation/36-cgroups-namespaces-and-container-resource-awareness.md) | Explain cgroup resource accounting/control versus namespaces and container-visible state. |
-| [48-kernel-parameters-and-sysctl-awareness.md](SC08-Resource-Limits-Kernel-Parameters-and-Isolation/48-kernel-parameters-and-sysctl-awareness.md) | Inspect approved kernel parameters and distinguish runtime values from persistent settings; avoid host tuning. |
+| [24-cgroup-resource-limits-cpu-memory-and-oom-events.md](SC07-Resource-Limits-and-Pressure-Monitoring/24-cgroup-resource-limits-cpu-memory-and-oom-events.md) | Map workload cgroups, CPU quota, memory limits and OOM events; distinguish host capacity. |
+| [25-proc-pressure-cpu-memory-io-and-pressure-stall-information.md](SC07-Resource-Limits-and-Pressure-Monitoring/25-proc-pressure-cpu-memory-io-and-pressure-stall-information.md) | Interpret pressure stall information, time windows and stall-time deltas; distinguish pressure from use. |
 
-### SC09-System-Security-Secrets-and-Mandatory-Access-Control/
 
-Protect secrets and diagnose mandatory access decisions without weakening controls.
+### SC08-GPU-Monitoring-and-Accelerator-Compatibility
 
-| Lesson file | Purpose |
+Read supported accelerator observations and compatibility boundaries. Checkpoint: **G8**.
+
+| Original lesson | Purpose |
 |---|---|
-| [37-ssh-key-file-permissions-and-local-secrets-hygiene.md](SC09-System-Security-Secrets-and-Mandatory-Access-Control/37-ssh-key-file-permissions-and-local-secrets-hygiene.md) | Protect synthetic credential files with restrictive permissions; recognize remaining secret-exposure paths. |
-| [41-filesystem-encryption-and-secret-storage-awareness.md](SC09-System-Security-Secrets-and-Mandatory-Access-Control/41-filesystem-encryption-and-secret-storage-awareness.md) | Explain at-rest encryption and key/secret storage limitations; no real disk encryption experiment. |
-| [42-selinux-apparmor-and-mandatory-access-control-awareness.md](SC09-System-Security-Secrets-and-Mandatory-Access-Control/42-selinux-apparmor-and-mandatory-access-control-awareness.md) | Distinguish discretionary permissions from SELinux/AppArmor mandatory policy enforcement. |
-| [49-selinux-and-apparmor-denial-diagnosis.md](SC09-System-Security-Secrets-and-Mandatory-Access-Control/49-selinux-and-apparmor-denial-diagnosis.md) | Investigate scoped SELinux/AppArmor denials while retaining existing security controls. |
+| [29-nvidia-smi-gpu-inventory-utilization-memory-and-temperature.md](SC08-GPU-Monitoring-and-Accelerator-Compatibility/29-nvidia-smi-gpu-inventory-utilization-memory-and-temperature.md) | Inventory supported NVIDIA devices, memory, activity and temperature; protect identifiers. |
+| [30-nvidia-smi-processes-query-gpu-and-sampling.md](SC08-GPU-Monitoring-and-Accelerator-Compatibility/30-nvidia-smi-processes-query-gpu-and-sampling.md) | Collect bounded vendor GPU samples and relate device/process observations to time. |
+| [31-nvidia-smi-topology-and-gpu-interconnect-awareness.md](SC08-GPU-Monitoring-and-Accelerator-Compatibility/31-nvidia-smi-topology-and-gpu-interconnect-awareness.md) | Recognize GPU interconnects, PCIe/NVLink and locality without assuming throughput. |
+| [32-rocm-smi-amd-smi-and-vendor-specific-gpu-tool-awareness.md](SC08-GPU-Monitoring-and-Accelerator-Compatibility/32-rocm-smi-amd-smi-and-vendor-specific-gpu-tool-awareness.md) | Distinguish supported AMD monitoring interfaces, vendor semantics and compatibility. |
+| [33-gpu-driver-runtime-compatibility-and-device-visibility.md](SC08-GPU-Monitoring-and-Accelerator-Compatibility/33-gpu-driver-runtime-compatibility-and-device-visibility.md) | Separate driver, runtime, toolkit, permissions, device exposure and application functionality. |
 
-### SC10-Backups-Synchronization-and-Restore/
 
-Build independently verifiable backups and restore procedures.
+### SC09-Resource-Bottlenecks-and-Process-Failure-Diagnosis
 
-| Lesson file | Purpose |
+Build and test competing resource and process hypotheses. Checkpoint: **G9**.
+
+| Original lesson | Purpose |
 |---|---|
-| [38-backup-copy-rotation-restore-and-verification.md](SC10-Backups-Synchronization-and-Restore/38-backup-copy-rotation-restore-and-verification.md) | Design versioned copies, retention, restore and independent verification; distinguish backup from availability. |
-| [39-rsync-local-backups-dry-run-and-exclude.md](SC10-Backups-Synchronization-and-Restore/39-rsync-local-backups-dry-run-and-exclude.md) | Use local rsync dry runs and scoped exclusions; verify actual copies and restored content without deletion-based synchronization. |
+| [34-cpu-bound-memory-bound-io-bound-and-network-bound-workloads.md](SC09-Resource-Bottlenecks-and-Process-Failure-Diagnosis/34-cpu-bound-memory-bound-io-bound-and-network-bound-workloads.md) | Compare plausible CPU, memory, I/O, network and accelerator constraints with progress evidence. |
+| [35-out-of-memory-swap-thrashing-and-memory-leak-symptoms.md](SC09-Resource-Bottlenecks-and-Process-Failure-Diagnosis/35-out-of-memory-swap-thrashing-and-memory-leak-symptoms.md) | Distinguish OOM, active swap pressure, legitimate cache growth and suspected leaks. |
+| [36-disk-full-inode-full-and-deleted-open-file-incidents.md](SC09-Resource-Bottlenecks-and-Process-Failure-Diagnosis/36-disk-full-inode-full-and-deleted-open-file-incidents.md) | Differentiate byte, inode and deleted-open-file capacity incidents with safe evidence. |
+| [37-high-load-low-cpu-and-blocked-io-diagnosis.md](SC09-Resource-Bottlenecks-and-Process-Failure-Diagnosis/37-high-load-low-cpu-and-blocked-io-diagnosis.md) | Explain high load with low CPU and discriminate blocked I/O from other causes. |
+| [38-stuck-processes-zombies-orphans-and-signal-diagnosis.md](SC09-Resource-Bottlenecks-and-Process-Failure-Diagnosis/38-stuck-processes-zombies-orphans-and-signal-diagnosis.md) | Diagnose stuck, zombie and orphan processes; use safe ownership-aware recovery. |
 
-### SC11-System-Boot-Maintenance-and-Recovery/
 
-Understand maintenance, boot targets and recovery boundaries.
+### SC10-Application-Network-and-Service-Troubleshooting
 
-| Lesson file | Purpose |
+Diagnose execution, transport and service failures in layers. Checkpoint: **G10**.
+
+| Original lesson | Purpose |
 |---|---|
-| [43-system-boot-shutdown-reboot-and-safe-maintenance.md](SC11-System-Boot-Maintenance-and-Recovery/43-system-boot-shutdown-reboot-and-safe-maintenance.md) | Plan maintenance, shutdown and reboot with recovery access and before/after evidence; never reboot the host for practice. |
-| [50-systemd-targets-rescue-mode-and-boot-recovery.md](SC11-System-Boot-Maintenance-and-Recovery/50-systemd-targets-rescue-mode-and-boot-recovery.md) | Explain systemd targets, rescue/emergency context and recovery access; rehearse only authorized guest recovery. |
+| [39-permission-denied-path-not-found-and-executable-errors.md](SC10-Application-Network-and-Service-Troubleshooting/39-permission-denied-path-not-found-and-executable-errors.md) | Distinguish permission, path, interpreter and executable failures before correcting a fixture. |
+| [40-port-conflicts-dns-failures-and-connection-timeouts.md](SC10-Application-Network-and-Service-Troubleshooting/40-port-conflicts-dns-failures-and-connection-timeouts.md) | Isolate DNS, listener, transport and application failures in authorized local tests. |
+| [41-systemd-failed-service-and-log-correlated-troubleshooting.md](SC10-Application-Network-and-Service-Troubleshooting/41-systemd-failed-service-and-log-correlated-troubleshooting.md) | Correlate owned service status, exit reasons and logs; verify readiness separately. |
 
-### SC12-Practical-Storage-LVM-Swap-and-Network-Filesystems/
 
-Apply storage concepts only on appropriate disposable resources; recognize remote dependencies.
+### SC11-ML-Training-and-AI-Inference-Performance
 
-| Lesson file | Purpose |
+Apply measurement reasoning to training and inference proxies. Checkpoint: **G11**.
+
+| Original lesson | Purpose |
 |---|---|
-| [44-gpt-partitions-filesystems-and-lvm-practical-basics.md](SC12-Practical-Storage-LVM-Swap-and-Network-Filesystems/44-gpt-partitions-filesystems-and-lvm-practical-basics.md) | Relate GPT, filesystems and LVM; practice only on positively identified disposable virtual storage when admitted. |
-| [45-swap-configuration-and-persistent-uuid-based-mounts.md](SC12-Practical-Storage-LVM-Swap-and-Network-Filesystems/45-swap-configuration-and-persistent-uuid-based-mounts.md) | Explain swap and UUID-based mount persistence; validate plans and avoid changing host swap or fstab. |
-| [46-nfs-network-filesystems-and-automount-awareness.md](SC12-Practical-Storage-LVM-Swap-and-Network-Filesystems/46-nfs-network-filesystems-and-automount-awareness.md) | Recognize NFS identity, connectivity and automount dependencies; defer remote configuration depth. |
+| [42-training-job-slowdown-gpu-starvation-and-data-loading-bottlenecks.md](SC11-ML-Training-and-AI-Inference-Performance/42-training-job-slowdown-gpu-starvation-and-data-loading-bottlenecks.md) | Investigate training stages, data supply, quota and potential GPU starvation without training a model. |
+| [43-inference-latency-throughput-and-resource-saturation-basics.md](SC11-ML-Training-and-AI-Inference-Performance/43-inference-latency-throughput-and-resource-saturation-basics.md) | Define request latency, throughput, errors and saturation for bounded inference proxies. |
 
-### Labs/
 
-| File | Purpose |
+### SC12-Controlled-Benchmarking-Incident-Response-and-Recovery
+
+Plan safe experiments, triage and evidence-backed recovery. Checkpoint: **G12**.
+
+| Original lesson | Purpose |
 |---|---|
-| [01-filesystem-map-and-inode-inspection.md](Labs/01-filesystem-map-and-inode-inspection.md) | Produce an actual filesystem and inode/search map; compare expected link identity and traversal results. |
-| [02-users-groups-permissions-and-acl-lab-in-disposable-vm.md](Labs/02-users-groups-permissions-and-acl-lab-in-disposable-vm.md) | Use disposable guest identities to test positive/negative permission and ACL invariants, inheritance and cleanup. |
-| [03-disk-capacity-and-inode-diagnosis.md](Labs/03-disk-capacity-and-inode-diagnosis.md) | Inspect capacity, allocated space, inodes and mount boundaries without intentionally exhausting resources. |
-| [04-archive-checksum-and-restore-verification.md](Labs/04-archive-checksum-and-restore-verification.md) | Create trusted small archives, verify manifests, restore separately and detect a controlled mismatch. |
-| [05-package-installation-and-repository-inspection.md](Labs/05-package-installation-and-repository-inspection.md) | Inspect repository candidates and perform only the admitted guest transaction with pre/post checks. |
-| [06-systemd-service-status-and-journal-investigation.md](Labs/06-systemd-service-status-and-journal-investigation.md) | Operate the named test service, correlate success/failure with scoped journal evidence and recover. |
-| [07-scheduled-job-with-cron-or-systemd-timer.md](Labs/07-scheduled-job-with-cron-or-systemd-timer.md) | Schedule one bounded job, verify actual activation and outcome, then remove the schedule. |
-| [08-backup-and-restore-drill-in-sandbox.md](Labs/08-backup-and-restore-drill-in-sandbox.md) | Restore a synthetic copy into a fresh target and verify hashes and expected inventory; preserve the source. |
-| [README.md](Labs/README.md) | Navigate laboratory admission, execution, evidence and cleanup. |
+| [44-controlled-benchmarking-with-fio-and-stress-ng-awareness.md](SC12-Controlled-Benchmarking-Incident-Response-and-Recovery/44-controlled-benchmarking-with-fio-and-stress-ng-awareness.md) | Plan safe reproducible fio/stress-ng awareness exercises; never require resource exhaustion. |
+| [45-incident-triage-hypothesis-evidence-and-root-cause-analysis.md](SC12-Controlled-Benchmarking-Incident-Response-and-Recovery/45-incident-triage-hypothesis-evidence-and-root-cause-analysis.md) | Define impact, timeline, testable hypotheses, discriminating evidence and confidence. |
+| [46-safe-remediation-rollback-verification-and-postmortems.md](SC12-Controlled-Benchmarking-Incident-Response-and-Recovery/46-safe-remediation-rollback-verification-and-postmortems.md) | Plan minimal authorized remediation, rollback, independent verification and a blameless postmortem. |
 
-### Projects/
 
-| File | Purpose |
-|---|---|
-| [01-secure-shared-data-and-model-workspace.md](Projects/01-secure-shared-data-and-model-workspace.md) | Implement a role-based workspace with actual allow/deny, inheritance, mask and revocation tests. |
-| [02-local-service-operations-and-log-retention-runbook.md](Projects/02-local-service-operations-and-log-retention-runbook.md) | Operate a bounded non-root service with independent health, timer, logging and recovery evidence. |
-| [03-verified-dataset-backup-and-disaster-recovery-drill.md](Projects/03-verified-dataset-backup-and-disaster-recovery-drill.md) | Retain two verified generations and restore independently using rsync and compressed archives; reject corrupt copies. |
-| [README.md](Projects/README.md) | Navigate the three projects and their shared evidence and safety workflow. |
-| [project-acceptance-criteria.md](Projects/project-acceptance-criteria.md) | Apply common and project-specific mandatory gates and proposed numerical rubric; record independent reviewer decisions. |
+## 6. Laboratory and project navigation
 
-### Module root
+### 6.1 Laboratories — guided practice followed by independent replay
 
-| File | Purpose |
-|---|---|
-| [README.md](README.md) | Central orientation, navigation, dependency and exit guide (this document). |
-| [command-cheat-sheet.md](command-cheat-sheet.md) | Version-aware command reference by intent, privileges, safety class, preconditions and verification. |
-| [command-recall-and-troubleshooting-drills.md](command-recall-and-troubleshooting-drills.md) | Closed-notes command selection, hypothesis-driven diagnosis and safe independent practice. |
-| [learning-notes.md](learning-notes.md) | Mechanism diagrams, predictions, results, errors, remediation, glossary and revision tracking. |
-| [mastery-assessment.md](mastery-assessment.md) | Summative conceptual, command, practical and safety-defense assessment with mandatory gates. |
-| [practice-questions.md](practice-questions.md) | Formative retrieval questions and answer checks; revisit gaps before mastery. |
+Use [Labs/README.md](Labs/README.md) for admission, tools, prerequisites and evidence tracking. For each lab: review the prerequisites, state the intended scope and caps, predict an outcome, run the permitted guided exercise, repeat with a changed synthetic input independently, validate results, stop and clean up owned resources, and document unresolved limitations. Preserve private evidence outside the curriculum source tree. The suggested checkpoints below follow the roadmap; exact lab instructions remain authoritative. All eight lab records are required for integrated mastery, even if individual tools are optional.
 
-## 4. Curriculum context and admission
-
-### 4.1 Upstream knowledge
-
-The preceding `01-Computer & Digital Foundation/` stage supplies number representation, binary masks, hardware and storage, processes and memory, file formats, virtualization, security, troubleshooting and workstation readiness. Reuse these concepts rather than relearning the whole stage. In Stage 1, use [00-Stage-1-Overview](../00-Stage-1-Overview/README.md) and [01-Linux-Fundamentals-and-Command-Line](../01-Linux-Fundamentals-and-Command-Line/README.md) for lab admission, shell navigation, quoting, command lookup, streams, exit statuses, safe file operations, job control, Bash functions, traps and error handling.
-
-| Reference from Stage 1 overview | When to use |
-|---|---|
-| [Prerequisites and lab setup](../00-Stage-1-Overview/SC01-Learning-Planning-Prerequisites-and-Stage-Transition/prerequisites-and-linux-lab-setup.md) | Before choosing a VM or changing anything |
-| [Learning plan](../00-Stage-1-Overview/SC01-Learning-Planning-Prerequisites-and-Stage-Transition/learning-plan.md) | Before allocating study time |
-| [Stage transition](../00-Stage-1-Overview/SC01-Learning-Planning-Prerequisites-and-Stage-Transition/stage-0-to-stage-1-transition.md) | Resolve upstream readiness gaps |
-| [Command and installation matrix](../00-Stage-1-Overview/SC02-Command-References-and-Safe-Execution/command-reference-and-installation-matrix.md) | Before selecting or installing tools |
-| [Official reference register](../00-Stage-1-Overview/SC02-Command-References-and-Safe-Execution/official-linux-reference-and-documentation-register.md) | Before verifying a technical claim |
-| [Safe-command execution policy](../00-Stage-1-Overview/SC02-Command-References-and-Safe-Execution/safe-command-execution-policy.md) | Before every live lab or project |
-| [Progress and mastery gates](../00-Stage-1-Overview/SC03-Progress-Mastery-and-Role-Readiness/progress-tracker-and-mastery-gates.md) | Record real learning progress |
-| [Role-wise skill map](../00-Stage-1-Overview/SC03-Progress-Mastery-and-Role-Readiness/role-wise-linux-skill-map.md) | Connect evidence to engineering roles |
-
-### 4.2 Entry diagnostic (all six required before live work)
-
-| Diagnostic | Independent demonstration | Remediation if missing |
+| Original lab | When to attempt / relevant prerequisite | Expected evidence |
 |---|---|---|
-| Host/guest and identity | Identify the actual environment and non-root identity, not just the shell prompt. | Revisit virtualization and Linux lab setup. |
-| Paths and fixture | Create a private synthetic fixture; explain absolute vs relative paths and establish absence of host shares. | Revisit navigation, quoting and file creation. |
-| Command selection | Predict quoted arguments and locate the installed help or manual. | Revisit syntax, expansion and help. |
-| Outcomes | Distinguish stdout, stderr, status and independently verified success. | Revisit command composition and exit status. |
-| Error handling | Write a small safe script with error checks and no secret exposure. | Revisit Bash and secure automation. |
-| Safety and rollback | Explain the permitted target, stop condition, backup and recovery plan. | Revisit stage safety policy and recovery concepts. |
+| [01-collect-cpu-memory-disk-and-network-baseline.md](Labs/01-collect-cpu-memory-disk-and-network-baseline.md) | SC01–03; lesson 15 awareness; Module 04 network counters | Timestamped CPU/RAM/capacity/interface baseline and repeated comparison; explicit scope and rate. |
+| [02-identify-cpu-bound-vs-io-bound-synthetic-workloads.md](Labs/02-identify-cpu-bound-vs-io-bound-synthetic-workloads.md) | Lessons 01–16, 21 and 34; complete required concepts first | Matched bounded compute/waiting or tiny I/O proxy, timing, alternative hypotheses and independent interpretation. |
+| [03-process-tree-signals-and-graceful-job-cleanup.md](Labs/03-process-tree-signals-and-graceful-job-cleanup.md) | SC02 | Owned process tree, verified identity, TERM/exit/wait evidence and cleanup. |
+| [04-investigate-file-descriptor-and-disk-capacity-issues-in-sandbox.md](Labs/04-investigate-file-descriptor-and-disk-capacity-issues-in-sandbox.md) | Lessons 15, 18, 19 and 36; Module 02 storage/limits | Descriptor lifecycle and capacity/inode diagnosis without filling storage; fixture cleanup. |
+| [05-trace-owned-process-and-correlate-log-events.md](Labs/05-trace-owned-process-and-correlate-log-events.md) | Lessons 20–22, 26 and 39; Module 03 log processing | Authorized launched-command trace or labeled alternative, errno and correlated timeline. |
+| [06-sample-gpu-utilization-and-memory-or-use-recorded-metrics.md](Labs/06-sample-gpu-utilization-and-memory-or-use-recorded-metrics.md) | SC05, SC07 and SC08 | Supported vendor samples or simulated/recorded metrics with explicit availability; occupancy versus activity. |
+| [07-troubleshoot-failed-service-and-port-conflict.md](Labs/07-troubleshoot-failed-service-and-port-conflict.md) | SC10; Modules 02 service/rollback, 03 jq and 04 loopback/health | Owned listener/service diagnosis; transport versus application contract; recovery/cleanup. |
+| [08-build-incident-timeline-and-validate-remediation.md](Labs/08-build-incident-timeline-and-validate-remediation.md) | SC09–12; Labs 01–07; Module 03 evidence | Incident timeline, competing hypotheses, minimal fix, rollback and independent recovery evidence. |
+| [Labs/README.md](Labs/README.md) | Before first lab; revisit every lab | Lab navigation, admission and evidence index. |
 
-Retrieve prior module evidence. Record pass/fail/pending for each diagnostic; a generated file or a prior author test is not learner evidence. A missing VM or unsupported tool means the affected live work stays pending, not waived. Continue safe theoretical study where possible.
+Lab 01 should precede baseline-dependent projects. Lab 02 waits until lesson 34, Lab 04 until lesson 36 and Lab 05 until lesson 39; do not treat earlier awareness as completion of those prerequisites. Lab 03 can follow SC02 even though its directory number is later than Lab 02. Do not run a practical exercise that depends on material or approval you have not yet obtained.
 
-## 5. Recommended study sequence
+### 6.2 Projects — integration and engineering defense
 
-Follow subcategory order and the planned safety previews; never renumber or move a lesson. Read Lab README before the first lab. Preview lesson 10 before account changes in lesson 05. Preview lesson 38's recovery contract before storage changes, mounts or patching; preview service inspection before any patch execution. Lesson 40 is initially a plan; perform an approved actual patch only after relevant service and backup gates are satisfied. Lesson 47 is studied with service units, lesson 48 with limits, lesson 49 with security, and lesson 50 with boot recovery.
+Read [Projects/README.md](Projects/README.md) and [Projects/project-acceptance-criteria.md](Projects/project-acceptance-criteria.md) before implementation. Complete Projects 01–03 in order after the required labs and mastery checks. Reuse the artifacts rather than construct competing collectors or new frameworks. The following links are the actual project contracts; do not replace their acceptance tests with this summary.
 
-| Block | Lesson order (original identifiers) | Suggested active hours | Checkpoint |
-|---|---|---:|---|
-| Admission + SC01 | 01–03, 11–12 | 5–8 | Lab 01 |
-| SC02 | 04, safety preview 10, 05–09, full 10 | 8–12 | Lab 02 |
-| SC03 | 13–18 with backup preview | 8–12 | Lab 03 |
-| SC04 | 19–23 | 6–9 | Lab 04 |
-| SC05 | 24–26, 40 plan only initially | 5–8 | Lab 05 (admitted guest) |
-| SC06 | 27–30, 47 | 7–11 | Lab 06 |
-| SC07 | 31–34 | 5–8 | Lab 07 |
-| SC08 | 35–36, 48 | 4–7 | Bounded limits and isolation observation |
-| SC09 | 37, 41–42, 49 | 5–8 | Secret/MAC diagnostic |
-| SC10 | 38–39, revisit mount/patch plans | 5–8 | Lab 08 |
-| SC11 | 43, 50 | 3–5 | Recovery plan; guest only if admitted |
-| SC12 | 44–46 | 5–8 | Scratch storage and NFS awareness |
-| Integration | Projects 01–03, practice, recall and mastery | 12–20 | Exit evidence portfolio |
-| **Total** | | **78–124** | Setup and remediation extra |
-
-The project guides estimate 12–19 hours for the three projects alone (4–6, 4–6, 4–7). This overlaps the integration block; do not add the whole project estimate twice. The roadmap estimate is a planning range, not a deadline or guaranteed fit; independent reassessment can extend it.
-
-### 5.1 Per-lesson learning loop
-
-1. Read the purpose, prerequisite and safety class; consult only relevant prior lessons.
-2. Draw the mechanism and predict the result and status before looking at sample output.
-3. Confirm exact syntax against the installed implementation and manual; identify permission, environment and target requirements.
-4. Run only the admitted bounded example; record status immediately after the command, and verify independent state.
-5. Make a small independent variation using synthetic data; explain what changed and why.
-6. Record evidence, errors and cleanup; revisit the original lesson and retry if any invariant fails.
-
-For awareness-only topics, use an annotated design, risk analysis and valid recovery plan instead of unauthorized experiments. If a live requirement is mandatory, a paper exercise is not a replacement.
-
-## 6. Lab environment, tools and resource admission
-
-| Environment | Appropriate activity | Boundary |
+| Original file | Purpose and prerequisites | Submission / verification |
 |---|---|---|
-| Supported Ubuntu LTS disposable VM | Primary full local track, actual systemd, test accounts, packages, supported ACLs | Hypervisor console, snapshot plus separately recoverable backup as appropriate; no host shares or disk passthrough. |
-| Fedora/RHEL-compatible disposable VM | Optional distribution-specific RPM/DNF/SELinux comparison | Verify exact release and authorized image; not required as a second environment. |
-| Existing native Linux | Non-root private fixture and bounded read-only inspection | No account, service, boot, storage or policy mutations on host. |
-| WSL 2 | Authorized Linux-home fixture and supported observations | Windows-mounted filesystem permissions differ; no /mnt/c lab, host/WSL config changes or disk operations; cannot substitute for required guest exercises. |
-| Restricted container | Bounded non-root file/backup exercises when supported | No privileged container, host mounts/sockets or assumptions about PID 1, journals, ACLs and devices. |
-| No admitted live environment | Mechanism diagrams, documented output, simulated incident and recovery plans | Actual required live gates remain pending. |
+| [01-linux-system-health-and-resource-monitoring-toolkit.md](Projects/01-linux-system-health-and-resource-monitoring-toolkit.md) | SC01–08; Labs 01/03/04/06, Module 01 shell, Module 03 validation and Module 04 counters; use SC09–12 for interpretation | Bash toolkit, valid metric schema, bounded baseline, fixtures, explicit optional status, counter reset rejection, report staging/preservation, evidence manifest, A01–A13 and T01–T10. |
+| [02-ml-training-job-resource-bottleneck-investigation.md](Projects/02-ml-training-job-resource-bottleneck-investigation.md) | SC01–09, lesson 42, lessons 45–46, Labs 01/02/05/06, accepted Project 01 | Five deterministic records, matched baseline/revised trials, stage times, correctness count/hash, competing hypotheses, before/after report, rollback, R1–R7 and A1–A10. |
+| [03-ai-inference-host-incident-response-and-performance-report.md](Projects/03-ai-inference-host-incident-response-and-performance-report.md) | SC09–12 plus earlier measurement topics, Labs 07/08, Module 04 API/log skills, Projects 01/02 | Bounded mock API, health and inference contracts, request evidence, timeline, negative cases, remediation/rollback, recovery report, postmortem and independent replay. |
+| [Projects/README.md](Projects/README.md) | Read before project admission | Detailed sequence, scope, tool matrix, deliverables and cross-project reuse. |
+| [Projects/project-acceptance-criteria.md](Projects/project-acceptance-criteria.md) | Read before implementation and again at acceptance | Common veto gates, measurable mandatory criteria, project-specific tests, independent replay, assessment decision and remediation templates. |
 
-Choose a supported distribution version using the existing source register. Record distribution/release, kernel, architecture, filesystem/mount type, identity, Bash and relevant tool version; verify the actual user manager and journal availability for applicable exercises. Do not infer VM isolation from a directory name. A directory is not a sandbox against malicious code. Keep only one guest and one bounded workload active at a time when learning; account for VM images, snapshots, guest package installations and host free space. Thin allocation does not guarantee free host space.
+Project 01 produces trusted observations; Project 02 adds controlled experimentation; Project 03 adds incident response and recovery. Project 02 uses sleep-based waiting proxies rather than real compute or model training. Project 03 supplies a small Python standard-library mock; no Python design or ML framework prerequisite is added. A successful HTTP status alone is not successful inference. Preserve original inputs, expected outputs and previous valid reports. Required negative tests must actually reject invalid evidence. No paid service, actual model or GPU is required for the core projects.
 
-### 6.1 Tools by purpose (inventory, not an installation script)
+## 7. Environment, tooling and hardware
 
-| Group | Tools or mechanisms | Check first |
-|---|---|---|
-| Files and search | GNU coreutils, findutils, optional locate implementation | Command availability, provider, traversal boundary |
-| Identity and permissions | shadow-utils or distribution equivalent, sudo, acl (`getfacl`, `setfacl`) | Test accounts, filesystem ACL support, authorization |
-| Storage | util-linux (`lsblk`, `findmnt`, `blkid`), filesystem-specific tools | Guest/device identity; high-impact work separately admitted |
-| Archives and integrity | tar, gzip, bzip2, xz, zstd, zip/unzip, sha256sum/sha512sum, diffutils | Trusted synthetic inputs, format support and space |
-| Package management | apt/apt-cache/dpkg or dnf/rpm | Distribution and approved repositories, preview/rollback |
-| Service and scheduling | systemd/systemctl/journalctl, cron or at as relevant, logrotate | Correct manager/account, bounded test unit/job |
-| Time and resources | timedatectl, optional chrony tooling, ulimit/prlimit, cgroups/namespaces, sysctl observation | Exact version, scope and permission |
-| Security | MAC status/diagnostic utilities, encryption awareness | Installed policy and permitted evidence; do not disable protection |
-| Backup | rsync, tar, hash utilities | Source/destination identity, exclusion and restore capacity |
-| Storage extensions | LVM, swap and NFS-related tools when applicable | Awareness by default; separate approved scratch guest for live storage work |
+### 7.1 Choose the environment before running anything
 
-Use `command -v` to check availability and the local manual to confirm behavior. Install only the necessary package from a trusted distribution repository in an admitted guest; record version, source, dependencies, size and approval. Do not install every optional package or bypass signature verification. No fixed latest version is asserted here. Refer to the individual lesson or project for exact tool requirements.
-
-### 6.2 Project-specific budget and environment (from existing project guides)
-
-| Project | Admission and design limits |
+| Environment | Permitted use / limitation |
 |---|---|
-| P01 | Disposable ACL-capable guest; four synthetic identities, two groups, one new shared root; target under 1 MiB payload/evidence per run. Check identity/path collisions and actual group credentials. |
-| P02 | Admitted systemd user manager/journal, one non-root account, one service/timer, max planned 20 activations and 15 seconds/workload; under 1 MiB logical data, 16 MiB free and 100 free inodes admission floor; private 4 KiB threshold and three rotated generations. |
-| P03 | Private non-root fixture; at least 64 MiB free and 512 free inodes; max 1 MiB payload/generation, 16 MiB and 256 entries whole fixture; retain two verified generations. |
+| Disposable local Ubuntu LTS VM (preferred) | Ordinary-user baseline, owned fixtures and approved bounded changes; snapshot and recovery console for admitted change/benchmark work. |
+| Native Linux | Read-only or tiny authorized owned fixtures; no deliberate high load, privileged mutation or service disruption on the primary workstation. |
+| WSL 2 | Private Linux-side workspace; report guest/host visibility; systemd, sensors and GPU access depend on installed configuration. |
+| Container | Only explicit owner permission and scope; visible procfs/sysfs may be host or namespaced; cgroup hierarchy, PID1, counters and devices can be restricted. |
+| Remote/cloud/shared | Not required. Do not treat login as consent. Reuse Module 04 verified identity, scope and authorization; no paid resources or unauthorized load. Prefer fixtures. |
+| No admitted live environment | Perform documented conceptual exercises and labeled fixtures; required live capabilities remain pending. |
 
-These are project-specific planning limits, not enforced quotas. Measure actual allocated space and inode/entry usage. Apply the stricter project contract, including any admission requirements in the full specification. Do not remove recovery evidence to make a budget appear satisfied. No intentional disk/inode exhaustion or stress testing.
+No universal CPU/RAM specification is imposed: choose a lab with documented effective CPU entitlement, memory/cgroup headroom, private writable space and recovery capability. Confirm >64 MiB free and adequate inodes before tiny file exercises (Project 01 requires >100 inodes); these are admission floors, not a promise of safety. Do not purchase a GPU, SSD or cloud instance merely to complete a conceptual exercise. If available, use only authorized already-supported NVIDIA/AMD hardware and vendor read-only queries. Do not install drivers, adjust power or bypass visibility restrictions for this module.
 
-## 7. Safe-command and administrative authorization contract
+### 7.2 Tool inventory and capability checks
 
-| Class | Allowed scope | Examples / conditions |
+Check actual binary identity, version and help/man page before use; installation guidance belongs to the upstream command-reference and package-management lessons. Missing commands are not automatic installation requests. Use the stricter owner and project-specific constraints. Ordinary examples are GNU/Linux-oriented; BusyBox, BSD-like, distribution and vendor differences require local verification.
+
+| Tool group | Examples | Role / admission |
 |---|---|---|
-| R — observation | Non-root, named authorized resource, bounded output | stat, id, df, bounded du, findmnt, package queries; redact sensitive metadata. |
-| F — fixture modification | New private owned synthetic fixture, no symlink or mount crossing | Scoped mode change, archive/copy, bounded subshell resource limit; verify before/after. |
-| V — guest administrative change | Authorized disposable guest only, reviewed exact target, recovery access | Test accounts, approved package transaction, named user service or schedule; snapshot/backup as appropriate. |
-| H — high impact | Separately admitted guest and dedicated disposable virtual resources where required; plan only unless all conditions satisfied | Partition/format, mount/fstab, LVM/swap, repair, kernel/MAC settings, reboot/rescue; no generic destructive recipe. |
+| Shell and evidence | Bash, date, awk, sha256sum, mktemp, timeout, df, jq | Core scripting, validation, time/status and bounded execution; check exact version. |
+| Process/system | procps: uptime, w, ps, top, free, vmstat, pgrep/pkill; psmisc: pstree; htop | Read scoped observations; signals only to verified owned child; interactive tools not mandatory. |
+| Capacity and topology | util-linux: lscpu, lsblk, renice; coreutils: nproc, nice, df; procfs/sysfs | Read only selected fields; priority changes only allowed owned fixtures. |
+| Interval monitoring | sysstat: pidstat, mpstat, sar, iostat | Optional live utility availability; history requires configured collection; label missing results. |
+| I/O and descriptors | iotop/iotop-c, lsof, `/proc/PID/fd` | Restricted capability/permission; no unrelated file/process scanning. |
+| Hardware | pciutils, usbutils, lm-sensors, smartmontools, nvme-cli | Authorized read-only observations; no self-test or device mutation. |
+| Logs/service | journalctl, dmesg, systemctl | Scoped authorized records or private mock; never change a real service. |
+| Profiling/topology | strace, perf, numactl, hwloc/lstopo, Bash time | Optional restricted observations; owned command only; no policy workaround. |
+| Limits/pressure | procfs, cgroup v1/v2 mapping, PSI | Inspect only visible workload scope; no writes. |
+| Accelerator | nvidia-smi, amd-smi, rocm-smi | Conditional on vendor/hardware/driver support; N/A is not zero. |
+| Network/API/mock | ip, ss, curl, jq, Python 3 standard library for supplied mock | Authorized loopback or admitted host; distinguish transport and app contract. |
+| Benchmark awareness | fio, stress-ng | VM-only admission if actually used; never raw devices or deliberate exhaustion; verify executable identity. |
 
-Before V/H, record owner, exact target, scope, expected change and downstream consumer, expected output/status, independent test, resource budget, approved window, rollback and usable recovery access. Check backup readability and failure domains: snapshots may not include secondary storage. Verify both positive and negative invariants. Stop and preserve evidence if a condition is ambiguous or unexpected.
+### 7.3 Hardware-independent alternatives
 
-**Stop immediately** for unknown target/identity, unknown mount or host share, unapproved privilege prompt, real secrets/customer data, unknown package source, unexpected output/status, inadequate free resources, unverified recovery path, unsupported feature or an unrelated service/account/device. Diagnose first, do not blindly retry with sudo. No broad recursive chmod/chown, indiscriminate 777, arbitrary service restarts, global journal changes, disabling MAC, trial `mount -a`, forced unmount, generic automated repair, destructive synchronization or deletion of originals. No actual host boot/storage/security changes to prove a lesson.
+Use the module's labeled fixtures A (resource and progress), B (cgroup/PSI), C (service/hardware), D (GPU/training), E (request log) where permitted. They are available in the module roadmap and relevant exercises. No genuine GPU recording is supplied by the roadmap; if you obtain authorized historical data, preserve provenance and mark RECORDED only when source/time/environment are known. A correct fixture explanation can satisfy a conceptual check. It cannot satisfy a required live task or establish physical hardware competency. Optional physical GPU work can be N/A with reason; record required fixture reasoning. Restricted tracing, perf, logs, SMART or systemd must remain pending where the corresponding live gate is required. Do not evade permissions or manufacture data.
 
-Use only synthetic files, dummy credentials, known private paths and exact bounded operations. Never paste placeholders such as DEVICE or PACKAGE into a shell. Record credentials/paths privately only when needed; redact sensitive identifiers, full logs and environment dumps in shared evidence. If a guest must be retained for diagnosis, stop schedules and workloads, record retention authorization, protect evidence and complete cleanup before final acceptance where required.
+## 8. Shared measurement and evidence standard
 
-### 7.1 Change record (copy before any admitted mutation)
+Use the resource model from SC01 and project evidence contract. An isolated host counter is not automatically a workload counter. A baseline without the learner's task is not proof the whole host is idle. Record workload, expected correctness, configuration, version, effective limits, cache/warm-up, UTC and actual elapsed time; match the scope and workload for comparisons. For counter rates use comparable samples and actual monotonic interval; a reset or invalid delta is an invalid measurement. Separate cumulative first reports from interval reports where applicable. Compare three small matched trials with median and range; record noise and observer overhead. Never make a production SLO claim from three or five mock requests.
 
-| Field | Learner entry |
+| Measurement | What to record / common trap |
 |---|---|
-| Attempt ID / date / lesson or project | |
-| Environment and approved target | |
-| Safety class, authorization and change window | |
-| Known baseline and expected result/status | |
-| Resource ceiling and consumer impact | |
-| Backup, recovery access and rollback method | |
-| Independent positive/negative checks | |
-| Stop conditions and cleanup plan | |
-| Actual result, status and evidence ID | |
+| CPU | Accounted-time delta, denominator, categories and scope. Load average is not CPU%; process percentages may exceed 100% with one-core normalization. |
+| Memory and pressure | Bytes/KiB/MiB, available estimate, process RSS, swap activity, quota/events and PSI scope. Used swap is not proof of thrashing; low free is not proof of OOM. |
+| Storage | Capacity/inodes separately from IOPS, throughput, queue and latency; compare device and application scopes. Busy time alone does not prove saturation. |
+| Network | Interface and direction, byte deltas and seconds, resets; distinguish link traffic from application goodput. |
+| GPU | Device and sampling window, compute activity versus memory occupancy, supported field; record N/A without substituting 0. |
+| Workload | Fixed work, validated successful outputs, elapsed time, request/step population, error count; distinguish all attempts from successful latency population. |
+| Incident | Timestamp/request identity, status, symptoms, supporting and conflicting evidence, independent confirmation and residual uncertainty. |
 
-## 8. Theory, labs and project integration
+Quick arithmetic checkpoint (ILLUSTRATIVE / CALCULATED): 750 execution ticks out of 1,000 total accounted ticks = 75% under the stated execution-time convention (not double-counting guest fields; record iowait/steal treatment); 12,500,000 bytes received in two seconds × 8 = 50 Mbit/s; 1,000 completed 4 KiB requests in two seconds = 500 IOPS and 1.953125 MiB/s; 3 valid completions out of 5 attempts = 60% success, 40% error if the other two are failures. Recompute independently; see SC01, SC03–04 and SC11 for detailed definitions. If a numerator, denominator or scope is absent, do not compute a misleading metric.
 
-The following checkpoints connect mechanisms to evidence; the individual files govern their exact tasks and live requirements. Read [Labs/README.md](Labs/README.md) before the first laboratory. Every lab needs a baseline, a guided attempt, an independent variation, verified outcomes and cleanup. Do not count a reused lab artifact as a second independent demonstration simply because it appears in a project.
+### Evidence labels (mandatory)
 
-| Lab | Primary lesson blocks | Independent evidence checkpoint |
-|---|---|---|
-| 01 | SC01 | Filesystem map and verified inode/link/search observations |
-| 02 | SC02 | Actual test-user allow/deny matrix; ACL mask and inheritance |
-| 03 | SC03 | Device/mount map and block/inode capacity reasoning |
-| 04 | SC04 | Archive restore and controlled mismatch detection |
-| 05 | SC05; service and backup previews | Trusted repository/candidate, approved guest transaction and before/after verification |
-| 06 | SC06 | Bounded service success/failure and scoped journal correlation |
-| 07 | SC07 | Exactly bounded scheduled activation and outcome, followed by removal |
-| 08 | SC10 + SC03/04 | Independent restore and integrity comparison; original preserved |
-
-SC08/09/11/12 also require their relevant independent lesson mastery checks: bounded limits/namespace/sysctl observations, secrets/MAC diagnosis, safe recovery and scratch-storage reasoning. Actual supported MAC evidence and scratch-storage demonstrations are required where the original exercise makes them mandatory; where an activity is awareness-only, demonstrate sound planning rather than mutation. Do not claim a lab covers an entire subcategory without checking individual lesson evidence.
-
-### 8.1 Three independent projects
-
-Follow the original project sequence. The projects reuse concepts, not one another's running accounts, services, timers or storage. Each must run independently from its own clean admitted fixture.
-
-| Project | Required prior blocks/labs (roadmap) | Essential deliverables | Mandatory outcome summary |
-|---|---|---|---|
-| P01 — Secure shared workspace | SC01–03, SC09; Labs 01–03 | Role/access matrix, account and path map, command log, ACL/status evidence, trusted manifest, revocation and recovery | Real non-root allowed and denied operations match policy; effective mask/inheritance and fresh-session revocation verified; no private disclosure. |
-| P02 — Local service operations | SC05–08, SC09; Labs 05–07 | Unit/timer, versions, independent functional marker, success/failure status, sanitized journal, rotation policy, patch/recovery runbook | Bounded non-root execution; fresh success marker, controlled failure, one timer activation, runtime/enablement separate, cleanup. Debug-only rotation is design evidence, not actual rotation. |
-| P03 — Backup and recovery | SC03–04, SC10–12; Labs 03,04,08 | Generation catalog, trusted manifests/inventory, copy/archive/restore evidence, measured time and fallback/runbook | Two intact verified generations, fresh rsync and archive restores independent of source, content/extra-file/mode negative tests, last-good recovery. Logical restore does not prove physical disaster survival. |
-
-Read [Projects/README.md](Projects/README.md) for detailed project preparation and [Projects/project-acceptance-criteria.md](Projects/project-acceptance-criteria.md) for the shared assessment contract. All individual project-specific gates remain authoritative; if a mismatch is discovered, record it and stop affected assessment rather than silently changing requirements. Do not substitute author testing for learner evidence.
-
-## 9. Evidence and engineering documentation
-
-Evidence classification from the roadmap:
-
-| Code | Meaning | Use |
-|---|---|---|
-| D | Documented behavior, checked against applicable version | Technical explanation, not runtime proof |
-| I | Illustrative output, calculation or example | Prediction and reasoning |
-| S | Simulated incident/paper scenario | Scenario reasoning; not proof of real incident |
-| E | Actual execution in identified authorized environment | Required for mandatory live tests; include independent oracle |
-| P | Pending live verification | Explicit blocker; no live pass |
-
-A simulated storage-loss scenario can be S while an actual local restore is E. A successful exit code, screenshot, AI-generated explanation or example output is not sufficient evidence by itself. A nonzero status may be correct for an intentional failure. Record the observed status immediately; distinguish intended denial from unrelated execution errors. Independent verification can use actual non-root access, an expected file set and trusted hash, fresh marker/token, timestamped journal correlation or fresh restore comparison as appropriate.
-
-### 9.1 Evidence record (copy per attempt)
-
-| Field | Entry |
+| Label | Meaning |
 |---|---|
-| Exact curriculum path / attempt ID / date | |
-| Environment, implementation/version and approved scope | |
-| Safety class, source-register ID, authorization | |
-| Requirement / predicted result and status | |
-| Command/configuration and sanitized actual observation/status | |
-| Independent oracle and actual comparison | |
-| Evidence class D/I/S/E/P and evidence location | |
-| Discrepancy, cause, correction and regression result | |
-| Rollback / cleanup evidence | |
-| Reviewer, decision, scope and unresolved limits | |
+| OBSERVED | Actual admitted execution with command, timestamp, status, scope and evidence. |
+| DOCUMENTED | Versioned manual behavior, not an execution result. |
+| ILLUSTRATIVE | Teaching example, not measured. |
+| SIMULATED | Synthetic workload or fixture; actual execution can also be OBSERVED at proxy scope. |
+| RECORDED | Historical evidence with known source/environment/time; otherwise unverified. |
+| CALCULATED | Derived from stated inputs and assumptions. |
+| ESTIMATED | Planning estimate, not measured performance. |
+| HYPOTHESIS | Testable explanation, not confirmed cause. |
+| VERIFIED FINDING | Independent scoped evidence and discriminating test, with uncertainty. |
+| PENDING / BLOCKED | Missing, unsafe or unsupported evidence; record alternative and next verification step. |
 
-Keep records in an approved evidence location separate from curriculum source and collaborative writers where necessary. Use synthetic artifact names, sanitized logs and reference IDs; retain failed attempts and append new evidence rather than overwriting prior results. Record where a lab artifact is reused and what additional independent test proves project mastery. Suggested dossier labels are organizational aids, not new required curriculum files.
+Use the original Stage 00 documentation register and exact tool versions for functional reference. Keep a private evidence index with stable ID, evidence class, UTC, scope, command/parameters, tool version, stdout/stderr or private pointer, exit status, unit/window, validation result and sanitized report pointer. Never publish raw process args, environment variables, identifiers, personal paths, credentials or real logs. Hashes verify integrity against a known digest, not authenticity, authorization or correctness by themselves.
 
-## 10. Supporting files, revision and assessment
+## 9. Safety, resource and cost policy
 
-Use the cheat sheet as a quick recall aid after understanding a mechanism, not a script to paste. Use the command recall drills without notes first, then verify using installed help and admitted practice. Maintain learning notes after each lesson and lab; revisit them at the next session, after the lab, before a project and before the exit assessment. Attempt practice questions before consulting their answer checks. Remediate gaps with the relevant original lesson, not just memorized answers.
+### 9.1 Authorization tiers
 
-| Assessment component | Proposed roadmap mechanism | Required evidence |
-|---|---|---|
-| Lesson checks | 50 individual mastery records | Explanation, prediction, independent verification or justified awareness-only task |
-| Formative questions | Suggested 80% and all safety questions correct | First attempt, corrections and retry |
-| Command recall drills | Suggested at least 15/18 correct and all safety-critical cases correct | Reasoned selection, scope, expected status and verification |
-| Labs | 8 individually accepted | Admitted practice, actual required positive/negative evidence and cleanup |
-| Projects | 3 individually accepted | Common + specific mandatory gates, independent defense and proposed 80/100 each |
-| Module mastery assessment | Proposed 80/100 plus all mandatory gates | Independent concept, command, project/practical and safety defense evidence |
-
-The exact remaining assessment documents are generated separately. Do not claim their final detailed content has been verified merely because the roadmap describes it. Proposed thresholds are curriculum assessment designs, not an industry certification standard. The current project assessment rubric is 25 design/mechanisms, 25 independent functional/negative testing, 20 security/safety/data protection, 15 recovery/cleanup, 15 evidence/documentation. Every project must meet its own gates and score; no average can compensate for a failed or pending project.
-
-### 10.1 Proposed module mastery weighting (distinct from project scoring)
-
-| Dimension | Weight |
-|---|---:|
-| Closed-notes conceptual questions | 20 |
-| Independent command selection and diagnosis | 25 |
-| Permissions, service and backup practical artifacts | 35 |
-| Safety, rollback and evidence defense | 20 |
-| Total | 100 |
-
-The roadmap proposes at least 80/100, all mandatory gates and independent reviewer or fresh rerun. The final mastery document will specify detailed assessment tasks. A missing mandatory live result, unsafe action, false claim or failed access/recovery invariant cannot be offset by marks. Do not perform a hazardous action to satisfy an assessment. Stop, document and remediate or leave the gate pending.
-
-### 10.2 Learner progress register (blank by design)
-
-| Component | Required | Completed / accepted | Evidence ID or pending capability |
-|---|---:|---|---|
-| Entry diagnostics | 6 | Not assessed | |
-| SC01 lessons | 5 | Not assessed | |
-| SC02 lessons | 7 | Not assessed | |
-| SC03 lessons | 6 | Not assessed | |
-| SC04 lessons | 5 | Not assessed | |
-| SC05 lessons | 4 | Not assessed | |
-| SC06 lessons | 5 | Not assessed | |
-| SC07 lessons | 4 | Not assessed | |
-| SC08 lessons | 3 | Not assessed | |
-| SC09 lessons | 4 | Not assessed | |
-| SC10 lessons | 2 | Not assessed | |
-| SC11 lessons | 2 | Not assessed | |
-| SC12 lessons | 3 | Not assessed | |
-| Labs | 8 | Not assessed | |
-| Projects | 3 | Not assessed | |
-| Formative practice and recall | As specified | Not assessed | |
-| Mastery assessment | 1 | Not assessed | |
-
-Record Not started, Pass, Fail, Pending or justified N/A for an explicitly optional/out-of-scope criterion. Never mark a mandatory live gate N/A because the environment is unavailable. This is a learner tracker; curriculum file generation and freeze status are separate.
-
-## 11. Module exit and downstream handoff
-
-Before completing this module, confirm all applicable items independently:
-
-- [ ] All six entry diagnostics and 50 lesson-level records are present, including the distinction between awareness and required live execution.
-- [ ] Eight lab records include independent checks, actual required execution, safe rollback and cleanup.
-- [ ] All three projects individually meet their specific and shared mandatory gates and proposed score/defense requirements.
-- [ ] I can explain identity, modes, ACL masks, path traversal, storage layers, inode/block usage, archive integrity and durability without notes.
-- [ ] I can independently select safe service, schedule, log, package and storage observations, distinguish health from status and explain failures before fixing them.
-- [ ] I can demonstrate the applicable access-denial, service-failure, archive mismatch and independent backup restoration tests; at least one unexpected safe negative test per project.
-- [ ] I can explain resource limits and isolation, preserve secret confidentiality and diagnose MAC without disabling protections.
-- [ ] I can justify a safe recovery plan and produce applicable guest/scratch-storage evidence; no unauthorized host operations.
-- [ ] I have completed formative practice, recall and independent module mastery assessment with all safety-critical requirements satisfied.
-- [ ] I have preserved truthful, sanitized and reproducible evidence, documented unresolved capabilities and verified cleanup.
-
-| Exit report field | Learner entry |
+| Tier | Scope and stop boundary |
 |---|---|
-| Coverage (50 lessons / 8 labs / 3 projects) | |
-| Assessment score and mandatory gates | |
-| Environment and verified scope | |
-| Failed/pending requirements and remediation | |
-| Evidence IDs and independent reviewer/fresh rerun | |
-| Decision (ready / conditional / blocked) | |
-| Next permitted learning activity and revisit plan | |
+| A | Ordinary-user bounded read-only observations; no unrelated processes or secrets. |
+| B | Tiny owned synthetic files, children and loopback fixtures; private workspace, identity, lifecycle and cleanup. |
+| C | Restricted observation (trace, perf, kernel logs, iotop, hardware/GPU) only with existing authorization; fallback fixtures if denied. |
+| D | Explicitly admitted disposable VM change/benchmark; snapshot, console, resource envelope, exact test target, rollback and watchdog. |
+| Prohibited | Deliberate OOM, swap thrash, disk/inode/FD exhaustion, fork bombs, arbitrary kill, production mutation, raw device writes, policy bypass, cgroup/sysctl writes, firmware/power/clock changes, external load tests. |
 
-If mandatory live evidence is missing, do not claim overall live readiness. Proceed to a downstream topic only when that topic's prerequisites are satisfied; return to unresolved module gates when an appropriate environment is available. Conditional learning progress is not unconditional module mastery.
+Do not run basic exercises as root or use sudo just to get metrics. Before execution: verify owner and scope, ordinary-user identity, known local workspace, available capacity, effective resource restrictions, bounded commands, stopping conditions, data-handling plan and recovery. Create a unique private working directory following Stage 00/Module 02 procedures (umask 077). Never reuse an arbitrary environment variable as a deletion target. Only stop/reap the verified owned child; PID reuse is possible. Use approved tools rather than executing arbitrary strings. Inspect before removing individually owned files; no recursive deletion of unknown paths.
 
-### 11.1 Linux stage handoffs
+### 9.2 Limits and project-specific envelope
 
-| Next module | What this module supplies | What the next module owns |
-|---|---|---|
-| `03-Linux-Text-and-Data-Processing/` | Safe files/logs, compressed inputs, integrity and search boundary evidence | Advanced grep/regex, sed, awk, structured formats, bulk processing |
-| `04-Linux-Networking-and-Remote-Server-Management/` | Local identity, service/log/time/secrets and NFS awareness | Networking, SSH, secure transfers, firewalls and remote operations |
-| `05-Linux-Performance-Monitoring-and-Troubleshooting/` | Capacity, resource controls, service/boot evidence | Detailed process, CPU, memory, I/O, tracing and accelerator diagnosis |
-| `06-Integrated-Capstone-and-Linux-Readiness/` | Verified project dossiers, runbooks and recovery evidence | Integrated incident assessment and role readiness |
+These are conservative teaching ceilings, not universal safe values. Apply stricter owner rules. If admission cannot be demonstrated, use a fixture. Project-specific limits below mirror the shared acceptance guide; refer there and to the exact project instructions for execution details.
 
-### 11.2 Engineering discipline handoffs
+| Scope | Limit |
+|---|---|
+| Shared ordinary sampling | 1 s nominal, up to 3 interval observations per collector group, optional vendor loop ≤8 s; one group at a time, at most three short repeated trials. |
+| Synthetic data and evidence | ≤8 MiB active synthetic files plus ≤8 MiB evidence; confirm >64 MiB free and adequate inodes; no filling. |
+| Shared owned compute | One small worker/thread, ≤3 s nominal and ≤5 s watchdog where applicable; only admitted VM; no memory stress or forced swap. |
+| Project 01 | 1–3 interval pairs, 3 s per-adapter timeout + 1 s escalation, 60 s manual invocation cap, optional owned worker within shared envelope. |
+| Project 02 | 1 serial worker, 5 records; baseline nominal stage wait ≤1.5 s plus overhead; 4 s watchdog + 1 s escalation, 3 trials per mode; fresh admission for negative/rollback tests. |
+| Project 03 | 1 private loopback listener, ≤5 sequential requests per admitted block including health, no concurrency, 1 s connect/2 s total request timeout, ≤4 KiB body contract; 30 s nominal listener, 32 s watchdog + 1 s escalation; separate admitted blocks. |
+| Budget | No required cloud spend, paid API, GPU purchase or unapproved quota increase. |
 
-Python/software engineering uses safe workspaces, configuration and permission reasoning. Data engineering uses dataset inventory, ownership, integrity, scheduling and reproducible restores. DevOps/SRE/platform engineering reuses controlled release/patch plans, service operations, logging and recovery. ML/MLOps and AI infrastructure reuse model/checkpoint protection, storage budgets, resource constraints and artifact recovery. Backend/full-stack/cloud engineering reuses local service and configuration patterns while moving into networking, distributed systems and cloud security in their own curricula. Solution engineering, product strategy, portfolios and agentic workflow work reuse truthful claims, safety admission, cost awareness and independently verified outcomes. These are intended conceptual handoffs, not assertions of verified contents or completion of downstream courses.
+A watchdog does not guarantee termination of uninterruptible I/O. Stop on unexpected pressure, lost responsiveness, permission or identity failure, thermal warning, unknown target, resource breach, unexpected timeout, or evidence disclosure. Do not extend a cap to force completion. Escalate unresolved process/device problems to the owner. No universal health threshold or temperature number applies across workloads and hardware. If safe thermal limits or headroom are unknown, skip load experiments. For approved Tier D work record original state, snapshot/console, change plan, owner, rollback and independent validation. If an action cannot be safely reversed, do not perform it for training.
 
-## 12. Curriculum status and change control
+### 9.3 Resource efficiency and trade-offs
 
-This README is a navigation candidate aligned to the supplied project tree, original roadmap and available project documents. At its scheduled position, five remaining root supporting files are still scheduled. Consult the roadmap and existing project contracts until their respective detailed files are delivered. Do not interpret a relative link, generated document, author-side validation or a proposed rubric as evidence of learner mastery or final curriculum freeze.
+Evaluate useful completed work, errors and latency alongside resource demand. Higher utilization can be useful or harmful; higher throughput can increase queueing, memory use or tail latency. Finer monitoring improves temporal detail but may perturb the workload. More training workers may increase memory and disk contention. A lower elapsed time does not prove reduced cost unless the billing/entitlement boundary and correctness are comparable. Prefer local fixtures and existing equipment; document optional costs as estimates, never fabricate provider charges or savings.
 
-Outstanding roadmap freeze conditions remain: confirm the intended historical source version where required, complete release-specific technical verification, review all individual lesson and laboratory files for consistency, and validate remaining required guest procedures in authorized environments. Project 01 multi-user ACL tests and Project 02 live systemd user-manager/timer/journal tests remain outstanding in the authoring evidence. Project 02 full rotation-generation enforcement is not established; debug-only design evidence cannot be claimed as live rotation. Project 03 local logical recovery does not establish independent physical disaster recovery; the latter is not a mandatory local-project scope extension. Preserve these distinctions and record actual learner evidence separately.
+## 10. Supporting documents and revision workflow
 
-No original files or directory structures are changed by this document. Do not modify an approved file without explicit authorization; record later issues and request controlled correction. A module-wide freeze decision requires the full set of 70 files, applicable individual review gates and the final consistency review. Revisit this README at module exit.
+| Original module-root file | How and when to use |
+|---|---|
+| [README.md](README.md) | This central orientation, directory inventory, study path and progress/handoff guide; revisit each gate. |
+| [command-cheat-sheet.md](command-cheat-sheet.md) | Recall command purpose, syntax, scope, units, privileges and safety; consult exact installed version before use. |
+| [command-recall-and-troubleshooting-drills.md](command-recall-and-troubleshooting-drills.md) | Practice selecting tools and interpreting evidence without copying answers; repeat changed synthetic scenarios independently. |
+| [learning-notes.md](learning-notes.md) | Maintain concept explanations, predictions, actual/labeled alternative evidence, mistakes, revisions and remediation. |
+| [mastery-assessment.md](mastery-assessment.md) | Complete conceptual, practical and independent diagnostic gates; verify authorization and acceptance before final defense. |
+| [practice-questions.md](practice-questions.md) | Closed-book formative questions across all topics, calculations, diagnostics and safety; check after attempting. |
+
+Do not confuse file generation with learner completion. For a linked file not yet present in your working copy, consult the curriculum roadmap for intended scope and obtain the actual lesson/lab/assessment before claiming its content or completion. The original file paths are not placeholders to rename. This guide does not supply answers to future independent assessments. Use your existing stage tracker rather than creating a competing curriculum record.
+
+## 11. Module-level mastery and progression
+
+The following G0–G13 are the roadmap's proposed module checkpoints; they do not replace Stage 00 G1–G8. The final `mastery-assessment.md` defines the detailed assessment when available. Safety, privacy, evidence integrity and critical project acceptance are vetoes regardless of any score. An optional physical GPU gap is not a requirement to buy hardware. Required live or independent evidence missing means pending, not pass.
+
+| Gate | Required evidence and blocking condition |
+|---|---|
+| G0 admission | Stage 00 gates, upstream diagnostic, ordinary-user scope, versions, limits, recovery; unknown permission/recovery → no live work. |
+| G1 SC01 | Explain resource model/load vs CPU, baseline and three rate calculations; incorrect scope/units → remediate. |
+| G2 SC02 | Owned PID/tree, TERM and wait, scheduling reasoning; unsafe target or signal → veto. |
+| G3 SC03 | Topology, memory and interval report, per-core/process interpretation; optional sysstat missing explicitly marked. |
+| G4 SC04 | Capacity, descriptor lifecycle and I/O interpretation; disk filling or arbitrary truncation → veto. |
+| G5 SC05 | Hardware visibility, kernel/thermal/SMART reasoning and escalation; unsupported diagnosis or mutation → stop. |
+| G6 SC06 | Real/user/sys, trace errno, IPC/NUMA and overhead; restricted live trace/perf pending where required. |
+| G7 SC07 | Quota/PSI fixture and accessible scope mapping; missing fields explicit; no controller changes. |
+| G8 SC08 | Vendor definitions, memory occupancy, sampling and compatibility; physical GPU optional, conceptual interpretation mandatory. |
+| G9 SC09 | Resource hypotheses, OOM/disk/load/zombie cases; single-metric causal claim or unsafe exhaustion → remediate/veto. |
+| G10 SC10 | Owned path/permission correction, loopback health and service evidence; no production restart. |
+| G11 SC11 | Fixed-work comparison and latency/rate/error arithmetic; proxy not model benchmark; validate output. |
+| G12 SC12 | Bounded benchmark plan, incident timeline and independent recovery check; no execution if VM/owner/budget absent. |
+| G13 integration | Eight lab records, all three projects, mandatory acceptance tests, cleanup, independent rerun and defense; required pending evidence blocks unconditional mastery. |
+
+The roadmap proposes 25% each for theory/arithmetic, command and metric interpretation, labs/evidence, and projects/diagnostic defense, with ≥80% overall and ≥70% per section. These are proposed study thresholds, not an original immutable scoring contract. The final assessment document must explicitly resolve their use. Neither they nor Project 02's separate proposed 80/100 rubric override mandatory gates. See [Projects/project-acceptance-criteria.md](Projects/project-acceptance-criteria.md) for the project decision procedure. No scoring rule is imposed on Projects 01/03 here.
+
+### 11.1 Independent assessment method
+
+1. Attempt theory and calculations without looking at worked answers; explain each denominator and scope.
+2. Demonstrate a permitted task independently, select tools from local help, predict outputs, and justify why they are safe.
+3. Diagnose an unseen synthetic case with at least two plausible explanations. Collect scoped evidence, select a discriminating test, distinguish confirmed cause from uncertainty, and plan minimal correction/rollback.
+4. Independently verify correctness, health, performance and cleanup; retain both failure and success evidence. Use fresh fixtures and assessor-controlled checks rather than rehearsing a supplied answer. Start technical defense without AI assistance; later review any AI-generated claims against execution evidence.
+5. Review against required gates, correct identified weaknesses and repeat a fresh test. If a live capability cannot be safely assessed, record conceptual-only and pending required live work separately.
+
+### 11.2 Progress worksheet (copy to private stage tracker)
+
+| Block / gate | Prerequisites | Conceptual outcome | Live outcome / scope | Evidence IDs | Blocker, remediation and next check | Reviewer/date |
+|---|---|---|---|---|---|---|
+| G0 | | | | | | |
+| SC / Lab / Project ID | | | | | | |
+| G13 | | | | | | |
+
+Permitted outcome labels: PASS, FAIL, PENDING/BLOCKED, CONCEPTUAL-ONLY, N/A for explicitly optional requirements with justification. Unknown admission is not PASS. Track file-design/freeze state separately from learning, practical verification, project acceptance and capstone readiness. A generated or reviewed file is not an observed learner result.
+
+## 12. Capstone and downstream engineering handoff
+
+The next module is `06-Integrated-Capstone-and-Linux-Readiness/`. Export sanitized accepted artifacts, evidence manifests, limitations, runbooks and remediation records. Preserve exact origin, versions, scope and acceptance state. The following paths are relative to this module and point to the original curriculum destinations; obtain the actual files before assessment.
+
+| Capstone file | Reuse or verification |
+|---|---|
+| [01-end-to-end-linux-data-to-ai-workload-operations.md](../06-Integrated-Capstone-and-Linux-Readiness/SC01-Integrated-Capstone-Projects-and-Evidence/01-end-to-end-linux-data-to-ai-workload-operations.md) | Monitoring toolkit, workload timings, validated outputs. |
+| [02-multi-host-troubleshooting-and-recovery-simulation.md](../06-Integrated-Capstone-and-Linux-Readiness/SC01-Integrated-Capstone-Projects-and-Evidence/02-multi-host-troubleshooting-and-recovery-simulation.md) | Incident timeline and recovery ledger; no real remote authority implied. |
+| [07-capstone-acceptance-rubric.md](../06-Integrated-Capstone-and-Linux-Readiness/SC01-Integrated-Capstone-Projects-and-Evidence/07-capstone-acceptance-rubric.md) | Independent integrated acceptance. |
+| [08-portfolio-evidence-and-runbook-template.md](../06-Integrated-Capstone-and-Linux-Readiness/SC01-Integrated-Capstone-Projects-and-Evidence/08-portfolio-evidence-and-runbook-template.md) | Evidence classification, reproducibility, sanitized runbooks. |
+| [03-command-line-practical-examination.md](../06-Integrated-Capstone-and-Linux-Readiness/SC02-Practical-Examinations-and-Incident-Assessment/03-command-line-practical-examination.md) | Independent command selection and safe use. |
+| [04-bash-scripting-practical-examination.md](../06-Integrated-Capstone-and-Linux-Readiness/SC02-Practical-Examinations-and-Incident-Assessment/04-bash-scripting-practical-examination.md) | Independent shell implementation and error handling. |
+| [05-incident-diagnosis-and-evidence-review.md](../06-Integrated-Capstone-and-Linux-Readiness/SC02-Practical-Examinations-and-Incident-Assessment/05-incident-diagnosis-and-evidence-review.md) | Competing hypotheses and independent diagnosis. |
+| [06-engineering-role-readiness-checklist.md](../06-Integrated-Capstone-and-Linux-Readiness/SC03-Engineering-Readiness-and-Stage-Transition/06-engineering-role-readiness-checklist.md) | Role-specific gaps and evidence of capability. |
+| [09-next-stage-transition-and-revision-plan.md](../06-Integrated-Capstone-and-Linux-Readiness/SC03-Engineering-Readiness-and-Stage-Transition/09-next-stage-transition-and-revision-plan.md) | Remediation and readiness decisions. |
+| [Module 06 README](../06-Integrated-Capstone-and-Linux-Readiness/README.md) | Integrated capstone navigation. |
+| Subsequent original discipline | What to reuse; depth deferred |
+|---|---|
+| `02-Python Programming & DSA/` | Timing, correctness, errors, bounded execution; advanced coding and algorithms belong there. |
+| `03-Data Engineering & Architecture/` | Data movement, I/O, pipeline progress and validation; distributed pipelines belong there. |
+| `04-DevOps/` | Host monitoring, incident evidence and rollback; SRE, platform, CI/CD and fleet-level operations belong there. |
+| `05-Machine Learning Foundation/` | Training/inference resource context and reproducibility; actual ML/DL and MLOps belong there. |
+| `06-Machine Learning Specialization/` | Bottleneck methodology and accelerator awareness; deep optimization and specialized ML systems belong there. |
+| `07-Backend & Distributed Systems/` | Service latency, throughput, socket/health and failure-layer reasoning; distributed architecture belongs there. |
+| `08-Full Stack AI Engineering/` | Application health and user-facing performance evidence; full-stack product construction belongs there. |
+| `09-Cloud AI Services for Enterprise/` | Resource entitlement, visibility, costs and recovery; managed cloud services and governance belong there. |
+| `10-Solution Engineering and Customer Delivery/` | Scoped evidence and technical acceptance; customer delivery and production signoff belong there. |
+| `11-AI Product & Business Strategy/` | Useful-work/cost comparisons and uncertainty; commercial economics and product validation belong there. |
+| `12-Shipped Projects Portfolio/` | Reproducible, truthful artifacts; independently verified release maturity belongs there. |
+| `13-Agentic Workflow Integration Supplement/` | Bounded workflow operation, safe changes and incident evidence; enterprise agentic integration belongs there. |
+| `14-AI-Assisted Software Engineering & Coding Agent Workflows/` | Independent verification, safe command execution and review of generated claims; professional coding-agent workflows belong there. |
+
+The later disciplines need different depths of Linux skill; this module is a foundation, not a universal mandatory sequence through every specialization. Before claiming capstone readiness, check all required upstream, module and project gates, obtain independent review, and preserve outstanding blockers. Do not infer that generated learning documents or synthetic tests establish production competence.
