@@ -1,1187 +1,533 @@
 # Project 01 — Personal Expense Ledger CLI
 
-**Stage:** Stage 1 — Programming & Computational Thinking  
-**Prerequisite modules:** 01–07 (computational thinking, core types, control flow, collections, files/CSV/CLI, packaging/tooling, testing/debugging)  
-**Estimated effort:** 15–25 focused hours  
-**Project type:** Single-user local CLI; standard library at runtime, `pytest`/`ruff`/`mypy` for development  
-**Status:** Reference implementation and audit notes; run the complete quality gate in your own environment before marking complete.
+**Discipline:** `02-Python Programming & DSA/`  
+**Stage:** `01-Programming & Computational Thinking/`  
+**Category:** `C01-Programming and Computational Thinking Foundations/`  
+**Module:** `00-Stage-1-Overview/`  
+**Project repository:** [`01-personal-expense-ledger-cli/`](01-personal-expense-ledger-cli/)  
+**Level:** Foundation → introductory software engineering  
+**Project type:** Local, single-user, command-line application  
+**Learning status:** Preview during Module 00; implement after the prerequisite modules.  
+**Specification revision:** 1.0 (proposed contract; confirm with the repository before implementation)
 
-> **Source alignment.** This guide follows the supplied Stage 1 `learning-plan.md`: `src/` package layout, Python 3.12+, `uv`, `argparse`, integer minor units for money, UTF-8 CSV, pure domain logic, atomic writes, deterministic output, meaningful exit codes, tests with `pytest`, and synthetic data only. The supplied `Roadmap_ptree.md` confirms this project lives at `Stage 1 — Programming & Computational Thinking/00-Stage-1-Overview/Projects/01-personal-expense-ledger-cli.md`.
->
-> **Repository-access note.** The two supplied references were available in this conversation, but the actual repository directory and its pre-existing project brief were not attached or mounted. Therefore this is a complete replacement guide based on the supplied learning plan and project-tree reference; it has not been written back into your remote/local repository. Copy this file to the requested repository path when ready.
+## 1. Project overview
 
----
+Build a Python application that records synthetic personal expenses, persists them to a local file, lists saved records and calculates exact spending totals by category. A command-line interface (CLI) is a program that receives instructions as terminal arguments and prints results.
 
-## 1. Project objective
+Imagine someone recording fictional purchases in a notebook. A notebook works for a few entries, but manually adding amounts, finding categories and checking mistakes becomes repetitive. The ledger automates these operations while protecting previously saved records against invalid input and ordinary write failures.
 
-Build an installable command-line application that records personal expenses in a local CSV file and can list, summarize, import, and export those expenses. The project is deliberately small: it exercises the engineering habits that later data pipelines depend on—strict input validation, exact numeric representation, safe persistence, deterministic processing, explicit failure behavior, and tests.
+The primary engineering problem is not merely adding numbers. It is turning an informal need into a precise contract, representing data correctly, separating responsibilities, handling errors and demonstrating correctness with independent tests.
 
-### Learning outcomes
+**Success scenario:** Record two expenses of 125 and 250 minor units. Exit the program, start a fresh process and retrieve both records. The total must be exactly 375 minor units. An invalid subsequent expense or malformed stored record must not silently destroy or replace valid data.
 
-By completion, you should be able to:
+This is a learning application, not a production accounting product, banking integration, investment tool or regulated financial system. Use only invented data.
 
-- decompose requirements into inputs, invariants, outputs, failure modes, and tests;
-- explain why `float` is unsuitable for money and why integer cents are used;
-- model an expense as an immutable dataclass with a deterministic identity;
-- validate both user input and existing persisted data;
-- keep domain logic separate from filesystem and terminal I/O;
-- implement CSV handling with explicit UTF-8 and `newline=""`;
-- perform atomic file replacement and explain its limits;
-- implement a CLI with `argparse`, `stdout`, `stderr`, and documented exit codes;
-- test boundary conditions, corrupt data, duplicates, Unicode, and round trips;
-- document the architecture and known limitations honestly.
+## 2. Learning objectives and industry relevance
 
-### Explicit non-goals
+By the end, independently:
 
-No database, web interface, authentication, multi-user access, concurrent-writer coordination, currency conversion, bank integration, encryption, pandas, or external runtime dependency. This is a learning project, not a financial product. Do not commit real bank statements or personal financial records.
+- Translate a user story into requirements, data constraints, state transitions and test cases.
+- Represent money with integer minor units; explain why binary floating point is inappropriate for exact monetary totals.
+- Use strings, integers, lists, dictionaries, sets, conditionals, loops and small functions for record processing.
+- Separate the CLI, business logic, validation and persistence layers.
+- Parse input, handle foreseeable errors, preserve data during failed updates and verify restart behavior.
+- Install an application with a `src/` layout, run automated tests and document a reproducible environment.
+- Diagnose a failing case, correct its root cause and demonstrate a fresh variation without AI.
 
-## 2. Requirements and contract
+These skills transfer to data ingestion, expense reconciliation, transaction validation, AI usage/cost metering and operational tooling. The transferable pattern is **validate → transform → aggregate → persist → verify**, not a claim that this application is suitable for financial or AI production workloads.
 
-| Area | Required behavior |
+## 3. Prerequisites and learning sequence
+
+Reading the brief requires basic computer and arithmetic literacy. Implementing the complete project requires the following modules, in dependency order. Do not confuse early access to the project specification with readiness to build the repository.
+
+| Module | Relevant skills and evidence |
 |---|---|
-| Add | `ledger add 12.50 food --date 2026-01-05 --note "lunch"`; date defaults to the local system date when omitted. |
-| Money | Positive finite amount; at most two decimal places; maximum `10,000,000.00` ledger units; no binary floating-point arithmetic. |
-| Category | Trim whitespace and normalize to lowercase; reject empty values. |
-| Identity | Deterministic ID from date, integer cents, normalized category, and description. |
-| Duplicate handling | Exact duplicate is ignored, message goes to `stderr`, exit code is `0`. |
-| List | Stable chronological order; optional category and inclusive `--from`/`--to` filters. |
-| Summary | Totals per category and grand total; optional `--month YYYY-MM`; deterministic category ordering; text or JSON output. |
-| Import | Import CSV columns `date,amount,category,description`; valid rows are kept when other rows are invalid; report each rejected row with line number. Re-importing does not add duplicates. |
-| Export | CSV or JSON; deterministic ordering; atomic destination replacement. |
-| Storage | One UTF-8 CSV ledger with a fixed header; validate the header, row fields, IDs, dates, amounts, and duplicates while loading. |
-| Errors | CLI syntax errors use `argparse` exit `2`; data/domain/setup errors print a concise message to `stderr` and return `1`; success returns `0`. Unexpected programming defects are not swallowed by a catch-all. |
-| Repeatability | Re-running the same operation does not duplicate entries; serialized ledger order and bytes are stable for the same logical input. |
+| 01 — Computational Thinking and Program Design | Requirements, input–process–output, decomposition, pseudocode, dry runs, state, pre/postconditions, invariants and debugging. Produce a handwritten trace. |
+| 02 — Python Core Language and Data Types | Interpreter, console I/O, numeric representations and precision (05–08), strings (09–10), lists (11–12), dictionaries and sets (15–18), conversions and built-ins (19–23). Explain exact minor-unit arithmetic. |
+| 03 — Control Flow and Iteration | Guards, Boolean logic, loops, iteration utilities and termination (01–06, 09). Trace valid and invalid inputs. |
+| 04 — Functions, Scope, and Functional Programming | Function contracts, argument binding, side effects, composition and assertions (01–05, 13–17). Write a calculation without file I/O. |
+| 05 — Problem-Solving, Collections, and Algorithmic Habits | Filtering, aggregation, grouping, data-structure selection and cost reasoning (01–04, 07–08, 10). Group a small synthetic dataset manually and in Python. |
+| `06-Exceptions-Validation-and-Resource-Management/` | Handle expected failures without hiding defects. |
+| `07-Text-Files-Structured-Data-and-CLI-Programs/` | Read/write CSV, use context managers, command-line arguments and safe paths. |
+| `08-Modules-Packages-Dependencies-and-Code-Quality/` | Import modules, configure the package, install in an isolated environment. |
+| `09-Testing-and-Systematic-Debugging/` | Unit, CLI and persistence tests; negative cases; independent expected results. |
+| `17-Secure-Python-Coding/` and `18-Production-Habits-for-Python-Programs/` (revisit) | Harden input/resource boundaries, failure recovery and operational documentation. |
 
-### Exit-code contract
+Before the integrated build, demonstrate: navigate to a project directory; run a Python script; write a function that sums `[125, 250]`; explain why an empty list totals zero; catch a known input-conversion failure; read a temporary CSV file; run a small test. If blocked, revisit the owning module. No requirement to learn OOP, async programming, databases or formal DSA before this project.
 
-- `0` — successful operation, including an ignored duplicate.
-- `1` — invalid amount/domain value, malformed ledger, unreadable file, or import completed with rejected rows.
-- `2` — invalid CLI syntax or argument parsing failure (provided by `argparse`).
+The stage overview documents govern progress, acceptance and AI verification:
 
-For import, valid rows are persisted even if other rows are rejected; the process returns `1` if at least one row was rejected. This is intentional so scripts can detect partial-quality input.
+- [Prerequisites and learning sequence](../SC01-Learning-Planning-Prerequisites-and-Progress/prerequisite-and-learning-sequence.md)
+- [Progress tracker](../SC01-Learning-Planning-Prerequisites-and-Progress/progress-tracker.md)
+- [AI-assisted coding verification](../SC02-Engineering-Verification-Sources-and-Completion/ai-assisted-coding-verification-rules.md)
+- [Project acceptance and evidence](../SC02-Engineering-Verification-Sources-and-Completion/project-acceptance-and-evidence-standard.md)
+- [Source and version register](../SC02-Engineering-Verification-Sources-and-Completion/source-and-version-register.md)
+- [Stage completion gates](../SC02-Engineering-Verification-Sources-and-Completion/stage-completion-gates.md)
 
-## 3. Design before coding (Milestone 1)
+Use these documents once available in your curriculum checkout; do not infer their contents from their names.
 
-Create `design-notes.md` before implementing. Use the following checklist and pseudocode as your starting point; rewrite it in your own words.
+## 4. Requirements and scope
 
-### Inputs, outputs, invariants
+### 4.1 User stories
 
-- **Inputs:** command-line arguments, optional ledger CSV, optional import CSV.
-- **Outputs:** ledger CSV, optional export file, human-readable terminal output, errors on `stderr`, exit status.
-- **Money invariant:** stored as a positive integer number of minor units; no `float` enters the money path.
-- **Category invariant:** non-empty, trimmed, lowercase string.
-- **Identity invariant:** ID is derived from normalized business fields, not from row number or current time.
-- **Storage invariant:** one exact header; each row is valid and ID matches its contents.
-- **Ordering invariant:** date ascending, then stable ID ascending.
-- **Atomicity invariant:** write to a temporary file in the destination directory and replace the destination only after successful flush and `fsync`.
-- **Import invariant:** one bad data row must not discard other valid rows.
+- As a learner, I can record a fictional expense with an amount, date, category and description.
+- I can list expenses in insertion order and see the total and category subtotals.
+- I can close the program and retrieve the same records later.
+- I receive a clear diagnostic when input or stored data is invalid, without losing my earlier records.
 
-### Core pseudocode: `add`
+### 4.2 Functional requirements
 
-```text
-parse CLI arguments
-load and validate current ledger
-parse amount into integer cents
-normalize category and description
-construct validated Expense
-if its deterministic ID already exists:
-    report duplicate on stderr; return success
-save all entries using atomic replacement
-print new ID; return success
+| ID | Requirement |
+|---|---|
+| FR-01 | Provide `add`, `list`, `summary` and help commands. Validate command syntax before accessing the ledger. |
+| FR-02 | Validate all expense fields at input and storage boundaries. Reject invalid values; never round or silently repair them. |
+| FR-03 | Store positive integer minor-unit amounts in a single currency (INR); compute exact integer totals. |
+| FR-04 | Assign a unique positive integer ID to each successful addition; preserve insertion order and allow legitimate repeated purchases. |
+| FR-05 | Persist records to a UTF-8 CSV file and restore them in a fresh process. Missing file is an empty ledger; header-only file is also empty. |
+| FR-06 | List all expenses; summarize count, total and category totals, with categories in alphabetical order. |
+| FR-07 | Reject malformed stored files as a whole; do not skip bad rows, reset the ledger or rewrite damaged data. |
+| FR-08 | Write through a same-directory temporary file and replace only after successful validation and writing; failed pre-replacement operations leave the original intact. |
+| FR-09 | Use documented exit statuses and separate stdout from stderr; no success message before the write commits. |
+| FR-10 | Respect file, row and field bounds. Treat capacity exhaustion as a failure, without replacing the existing ledger. |
+
+### 4.3 Non-functional requirements
+
+| ID | Requirement |
+|---|---|
+| NFR-01 | Correctness: exact amount arithmetic; sum of category totals equals grand total. |
+| NFR-02 | Maintainability: calculation functions have no terminal or file side effects; no business calculations in CLI. |
+| NFR-03 | Reproducibility: documented interpreter, dependency versions, installation and test steps; no network at runtime. |
+| NFR-04 | Safety and privacy: synthetic data, controlled workspace, no secrets or writes outside the approved workspace. |
+| NFR-05 | Reliability: fail closed on malformed storage and preserve previous bytes on pre-commit failures; demonstrate recovery using a disposable backup. |
+| NFR-06 | Usability: discoverable help, deterministic plain-text reports, actionable diagnostics and no reliance on color. |
+| NFR-07 | Bounded resources: local CPU only; enforce input caps and record an exploratory scaling observation. |
+| NFR-08 | Testability: unit and process-level tests, isolated files and independent expected results. |
+
+### 4.4 Non-goals and assumptions
+
+One user, one process operating at a time, local filesystem, single currency, positive expenses only. No income, refunds, edits, deletions, imports from bank statements, currency conversions, tax calculations, synchronization, authentication, encryption, web UI, databases, concurrency, distributed transactions, Docker, cloud or AI services. No guarantee of exactly-once writes, power-loss durability or safe use in an adversarial shared directory. A repeated valid `add` is a new expense, not an idempotent retry.
+
+## 5. Technology stack and environment
+
+| Tool | Use |
+|---|---|
+| CPython 3.12.x | Conservative project baseline; use a supported patch and record exact version. Other interpreter versions are not automatically qualified. |
+| `argparse` | CLI subcommands, required options and help. |
+| `csv`, `pathlib`, `datetime` | Structured persistence, local paths and calendar-date validation. |
+| `tempfile`, `os` | Temporary file, flush/sync and replacement. |
+| `re` or explicit character checks | Narrow ASCII amount/date grammar and category validation. |
+| `pytest` | Development-only test runner, parameterized cases and temporary fixtures. |
+| `venv`, `pip`, setuptools build backend | Isolated environment and package installation. |
+| Git, plain-text editor | Change history, review and documentation. |
+
+Use Python standard-library modules at runtime; no third-party runtime dependencies. Use an ordinary laptop, an authorized writable local workspace and a terminal. No GPU, cloud account or paid API. Record the chosen compatible setuptools, pip and pytest versions and exact resolved dependencies in the repository documentation/evidence; actual package versions and install compatibility must be verified when `pyproject.toml` is implemented. No implied lockfile.
+
+Use a dedicated local clone or disposable directory. The setup below assumes the complete repository and its build metadata exist and that you are already in that repository root. It is not an instruction to run a nonexistent application now.
+
+Linux/macOS/WSL:
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -e ".[test]"
+.venv/bin/python -m pytest -q
+.venv/bin/python -m ledger.cli --help
 ```
 
-### Core pseudocode: `summary`
+Windows PowerShell:
 
-```text
-parse and validate optional YYYY-MM month
-load and validate ledger
-for each entry matching the month (or all entries):
-    add integer cents to its category total and grand total
-sort category keys
-render text or JSON with stable ordering
-return success
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[test]"
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m ledger.cli --help
 ```
 
-### Edge-case matrix to expand
+Install only approved packages from a trusted index (or approved offline wheelhouse); installation may require network access and must be authorized. Record exact versions with `python --version`, `python -m pip --version`, `python -m pip freeze` and `python -m pytest --version` using the virtual-environment interpreter. For reproducibility, use the reviewed recorded dependency versions on a fresh setup. Never use administrator privileges or modify global packages.
 
-| Input case | Expected behavior | Evidence/test |
-|---|---|---|
-| Empty or whitespace amount | Reject with clear error | `test_parse_amount_invalid` |
-| `0`, negative amount, `NaN`, infinity | Reject | `test_parse_amount_invalid` |
-| More than two decimal places | Reject, even if extra digits are zero | `test_parse_amount_invalid` |
-| Valid thousands grouping `1,200.00` | Parse to `120000` cents | `test_parse_amount_valid` |
-| Invalid grouping `12,00` | Reject | `test_parse_amount_invalid` |
-| Leap day `2028-02-29` / invalid `2026-02-29` | Accept valid date; reject invalid date | Add a focused CLI date test as an extension |
-| Missing ledger file | Treat as empty ledger | `test_missing_file_is_empty` |
-| Header-only ledger | Treat as empty ledger | `test_header_only_is_empty` |
-| Corrupt date/cents/ID/header | Error with path and line where applicable; no traceback | `test_corrupt_row_has_path_and_line` plus extensions |
-| Notes with commas, quotes, Unicode, or newlines | Round-trip via CSV quoting | `test_round_trip_and_deterministic_order` |
-| Duplicate entry | No second row written | `test_duplicate_is_idempotent`, CLI test |
-| Two entries on same date | Stable ID tie-break ordering | storage round-trip test |
-| Import with mixed valid/invalid rows | Keep valid rows, report bad line, return `1` | `test_import_keeps_good_rows_and_reports_bad_rows` |
-| Start date after end date | Report data/domain error | Add a focused CLI test as an extension |
-| Two concurrent writers | Known limitation: last replacement may win | Document; do not claim locking support |
-
-## 4. Project folder layout
-
-Create this project inside the separate Stage 1 practice repository described in the learning plan. The expected repository-level layout is:
+## 6. Architecture and original repository structure
 
 ```text
-stage-1-projects/
-├── README.md
+01-personal-expense-ledger-cli/
+├── .env.example
 ├── .gitignore
-├── 01-expense-ledger/
-│   ├── pyproject.toml
-│   ├── uv.lock                  # generate and commit with `uv lock`
-│   ├── README.md
-│   ├── design-notes.md          # write in Milestone 1
-│   ├── learning-notes.md        # expected / actual / evidence / root cause / fix / next time
-│   ├── src/
-│   │   └── ledger/
-│   │       ├── __init__.py
-│   │       ├── money.py
-│   │       ├── models.py
-│   │       ├── storage.py
-│   │       ├── service.py
-│   │       └── cli.py
-│   ├── tests/
-│   │   ├── test_money.py
-│   │   ├── test_storage.py
-│   │   ├── test_service.py
-│   │   └── test_cli.py
-│   └── data/
-│       └── sample-import.csv     # synthetic fixture only
-├── 02-logscope/
-├── 03-dqpipe/
-└── 04-riskreview/
+├── README.md
+├── acceptance-criteria.md
+├── architecture-and-decisions.md
+├── data/
+│   └── README.md
+├── learning-notes.md
+├── pyproject.toml
+├── src/
+│   └── ledger/
+│       ├── __init__.py
+│       ├── cli.py
+│       ├── ledger.py
+│       ├── storage.py
+│       └── validation.py
+└── tests/
+    ├── test_cli.py
+    ├── test_ledger.py
+    └── test_storage.py
 ```
 
-The full code for every project file used in this guide is included in Section 8. `design-notes.md` and `learning-notes.md` are learner-authored evidence, not source modules; templates are provided in Section 6.
+The specification sits beside the repository, not inside it. The generated `data/ledger.csv`, temporary files, virtual environment and caches are runtime artifacts, not additions to the original curriculum inventory.
 
-## 5. Tooling and setup
+### 6.1 Component diagram
 
-Use Python 3.12+ and `uv`. Run commands from the `01-expense-ledger/` directory.
-
-```bash
-uv init --package ledger-cli
-# If starting from the generated skeleton, rename src/ledger_cli/ to src/ledger/
-# and update imports / package name as needed. Alternatively, create the layout in Section 4 directly.
-uv add --dev pytest ruff mypy
+```text
+User / terminal
+       |
+       v
+    cli.py  -----> validation.py (input contract)
+       |
+       +---------> storage.py ---> CSV on local disk
+       |                |
+       |                +--------> validation.py (stored rows)
+       |                +--------> ledger.py (whole-ledger invariants)
+       |
+       +---------> ledger.py ----> validation.py
+       |
+       v
+stdout (success/report) or stderr (diagnostic) + exit status
 ```
 
-Use the `pyproject.toml` in Section 8 as the target configuration. It includes an explicit build system and package mode so the `ledger` console entry point is installed. After saving all files, generate and commit the lock file, then install from it:
+This is a dependency diagram: `cli` orchestrates; `ledger` depends on `validation`; `storage` depends on `ledger` and `validation`; none imports `cli`. Validation is independent of all other project modules. No circular imports. The same business rules apply to input, stored records and candidate updates.
 
-```bash
-uv lock
-uv sync
-uv run ledger --help
-```
+### 6.2 Proposed interface contract
 
-**Lock-file rule:** commit the generated `uv.lock`. Do not hand-author a fake lock file or omit it from the real repository. A lock file could not be generated in the preparation environment because package-index network access was unavailable; generate it on your machine with working package-index access.
+The signatures describe the intended boundary, not delivered source code. `Record` below means a dictionary with the five fields in Section 7, not a required class. `Summary` means a dictionary with `count`, `total_minor`, and `by_category` (mapping category to integer total). Use simple collections; type aliases or annotations can be added when learned.
 
-## 6. Step-by-step implementation plan
+| File | Responsibility and interface |
+|---|---|
+| `validation.py` | `parse_amount(text) -> int`; `validate_date(text) -> str`; `validate_category(text) -> str`; `validate_description(text) -> str`; `validate_record(record) -> Record`. Normalize CLI text as specified; validate canonical stored records strictly. Raise `ValueError` for domain violations. |
+| `ledger.py` | `validate_ledger(records) -> None` checks all records, ordering, IDs and row bound; `add_expense(records, *, date, category, amount_minor, description) -> list[Record]` returns a new valid list with the next ID, without mutating input; `summarize(records) -> Summary` returns a fresh result. These functions do not print, read files or inspect environment variables. |
+| `storage.py` | `load_ledger(path) -> list[Record]`; `save_ledger(path, records) -> None`. Validate controlled path and stored schema; decode/encode CSV, validate complete data, and publish via replacement. Propagate expected `OSError` for I/O and `ValueError` for bad stored content/capacity, with safe context. Path policy violations detected during configuration are status 2; the storage layer also rechecks path policy as defense in depth. |
+| `cli.py` | `main(argv=None) -> int` parses commands, resolves configuration and handles expected errors, calls domain/storage operations, renders stdout/stderr. A module-entry guard exits with its return status. `argparse` may raise `SystemExit` for help or syntax errors; test such cases through a real process. |
+| `__init__.py` | Package marker; import is inert. No file creation, CLI execution or external work on import. |
 
-Do the milestones in order. Do not copy all code blindly: type it, explain it, and add tests before implementing each behavior.
+For `validate_record`, require exact keys and canonical values; return a fresh validated record (not the original mutable object). For `add_expense`, copy existing flat records when returning a new list so the result does not alias caller-owned dictionaries. `validate_ledger` may reject noncanonical inputs instead of normalizing them. Use `ValueError` for anticipated invalid domain data, not a blanket `except Exception` that converts bugs to success.
 
-### M1 — Decompose and specify (1–2 hours)
+### 6.3 Repository supporting documents
 
-1. Read the requirements in Section 2.
-2. Create `design-notes.md` using the inputs/outputs/invariants and edge-case matrix from Section 3.
-3. Draw the data flow: `argv → cli → domain/service → storage → filesystem`; for reports, `storage.load → pure aggregation → cli output`.
-4. Write pseudocode for `add`, `list`, `summary`, and import.
-5. Identify which errors are argument syntax (`2`) versus data/domain errors (`1`).
-6. Commit: `docs(ledger): define requirements and edge cases`.
+| File | Required content |
+|---|---|
+| `README.md` | Setup, invocation, configuration, worked examples, error handling, recovery, limitations and test instructions. |
+| `acceptance-criteria.md` | Traceability from FR/NFR and test IDs to actual evidence; no unexecuted pass claims. |
+| `architecture-and-decisions.md` | Architecture and decision records for money, CSV, single-writer and duplicate policy, including consequences. |
+| `data/README.md` | Canonical schema, synthetic fixture generation, expected totals, corruption fixtures and cleanup. |
+| `learning-notes.md` | Manual reasoning, implementation choices, errors, corrective tests and independent learning. |
+| `pyproject.toml` | Build system, package discovery from `src`, Python requirement, optional `test` dependency group, relevant test configuration. |
+| `.env.example`, `.gitignore` | Non-secret example configuration and exclusions for local environment, generated data, temporary files and caches; retain `data/README.md`. |
 
-**Gate:** explain how a duplicate is recognized, why money uses integer cents, and what atomic replacement does and does not guarantee.
+## 7. Data contract and exact money representation
 
-### M2 — Money boundary (2–3 hours)
+### 7.1 Money
 
-1. Implement `MoneyError`, `parse_amount`, and `format_cents` in `money.py`.
-2. Use `Decimal` only at the text parsing boundary; never construct it from a float.
-3. Reject non-finite values, invalid grouping, scientific notation, signs, non-positive values, excess precision, and values over the ceiling.
-4. Write parametrized valid/invalid tests before adding the next feature.
-5. Run `uv run pytest tests/test_money.py -q` and the quality gate.
-6. Commit: `feat(ledger): parse money exactly in integer cents`.
+For the chosen currency, 100 paise = 1 rupee. Convert the decimal text entered by the user into integer paise before arithmetic. Store `125` for INR 1.25, not `1.25` as a floating-point value. Display with exactly two decimal places by integer division and remainder.
 
-**Gate:** demonstrate why `0.1 + 0.2` is not an acceptable money representation and explain how the parser avoids that problem.
+Allowed input grammar: one to seven ASCII digits before an optional decimal point followed by one or two ASCII digits. No sign, surrounding whitespace, thousands separator, exponent, Unicode digits, `NaN`, infinity or trailing decimal point. Leading zeroes are permitted in CLI amount text. The resulting integer must be 1–100,000,000 inclusive (INR 0.01–1,000,000.00). A stored amount is canonical ASCII decimal digits, no leading zeroes, and the same range.
 
-### M3 — Domain model and persistence (3–4 hours)
+Examples:
 
-1. Implement immutable `Expense` and deterministic `expense_id` in `models.py`.
-2. Implement `load` and `save` in `storage.py`.
-3. Validate the fixed header, row field count, date, integer cents, category invariant, deterministic ID, and duplicate IDs on read.
-4. Write UTF-8 CSV with `newline=""`, explicit `lineterminator`, sorted rows, a same-directory temporary file, flush, `fsync`, and `os.replace`.
-5. Test missing file, header-only file, round-trip, embedded commas/quotes/newlines, deterministic bytes, and corrupted rows.
-6. Commit: `feat(ledger): add validated atomic CSV storage`.
+| CLI text | Minor units or rejection |
+|---|---|
+| `1.25` | 125 |
+| `2.5` | 250 |
+| `10` | 1000 |
+| `0.01` | 1 |
+| `1000000.00` | 100000000 |
+| `0`, `-1`, `1.005`, `1e3`, `1,000`, `NaN` | Reject |
+| `1000000.01` | Reject (range) |
 
-**Gate:** explain why a temporary file must be in the same directory and why atomic replacement is not a concurrency lock.
+Guided reasoning: split the text at the decimal point after validating its grammar, pad a single fractional digit with a zero, then combine `whole × 100 + fractional`. No rounding. Python integers represent these amounts exactly; explicitly reject Boolean values when validating an in-memory integer field, because `bool` is a subtype of `int`.
 
-### M4 — CLI core (3–4 hours)
+### 7.2 Record schema (version 1)
 
-1. Implement `build_parser()` and `main(argv)` in `cli.py`.
-2. Add `add`, `list`, and `summary` commands.
-3. Put parsing and presentation in the CLI; keep aggregation and duplicate handling in `service.py`.
-4. Route expected data/domain failures to concise `stderr` messages and return `1`.
-5. Use `argparse` for invalid syntax (`2`); do not catch every exception.
-6. Test commands using `main([...])`, `capsys`, and `tmp_path` rather than spawning subprocesses unnecessarily.
-7. Commit: `feat(ledger): implement add list and summary commands`.
+| Field | Internal type | Stored representation and constraints |
+|---|---|---|
+| `id` | `int` | Positive canonical ASCII decimal integer; 1–10,000; unique and contiguous in file order, starting at 1. |
+| `date` | `str` | Exactly `YYYY-MM-DD` with ASCII digits and real Gregorian calendar date (years 0001–9999). Validate both shape and calendar; no automatic current date. |
+| `category` | `str` | `food`, `travel`, `utilities`, `other`. CLI strips outer whitespace and lowercases; stored values must already be canonical. |
+| `amount_minor` | `int` | Exact positive paise integer; range above; no Boolean. |
+| `description` | `str` | 1–120 Unicode characters after trimming outer whitespace in CLI; reject control characters (including CR/LF/TAB and other Unicode category `C` characters), Unicode line/paragraph separators U+2028/U+2029, and empty text. Stored value must already be trimmed. |
 
-**Gate:** show that CLI tests can run without touching the real working directory or real ledger.
+For the CLI description, reject prohibited characters **before** trimming, so a trailing newline is not silently removed. Do not use terminal escape characters or real names/account information. Currency is fixed by the schema; there is no per-row currency field.
 
-### M5 — Filters, import, export (3–5 hours)
+Canonical header: `id,date,category,amount_minor,description`. UTF-8 without BOM, comma delimiter, double-quote quoting, doubled embedded quotes, no blank records or extra/missing columns. Writer uses standard CSV quoting and LF row endings; reader accepts LF or CRLF record endings and quoting recognized by the standard-library CSV reader with `strict=True` (not a general RFC-conformance guarantee). Use `newline=""` for text CSV I/O. Validate field count explicitly (including blank rows); strict CSV parsing alone is not a complete schema validator. Decode errors, malformed quoting, missing/duplicate headers, invalid data, duplicate/gapped/out-of-order IDs or excess data reject the entire ledger. A zero-byte existing file is malformed; a missing file alone represents an uninitialized ledger.
 
-1. Implement category and inclusive date filters in `service.py`.
-2. Validate `--month` as a real `YYYY-MM` value.
-3. Implement import from `date,amount,category,description`; report malformed rows with line numbers while retaining valid rows.
-4. Deduplicate imported rows against both the existing ledger and earlier rows in the same import.
-5. Implement CSV and JSON export using a temporary sibling and atomic replacement.
-6. Test mixed-quality imports, re-import idempotency, JSON validity, and CSV quoting.
-7. Commit: `feat(ledger): add filters and idempotent CSV import export`.
-
-**Gate:** importing the same file twice does not add duplicate expenses; malformed rows are visible and the process exits `1`.
-
-### M6 — Hardening and regression (2–4 hours)
-
-1. Add regression tests for any discovered bug before applying the fix.
-2. Verify invalid ledger headers, bad dates, non-integer cents, ID mismatch, duplicate stored IDs, malformed UTF-8, empty/header-only files, Unicode descriptions, and date-range inversion.
-3. Check all filesystem errors become concise CLI errors without hiding unexpected programming errors.
-4. Review deterministic sorting and output; verify writes do not leave temp files on failure where practical.
-5. Run all tests and inspect the diff.
-6. Commit: `test(ledger): cover corrupt data and edge cases`.
-
-**Gate:** each bug fixed has a regression test and no expected data error leaks a traceback.
-
-### M7 — Package, documentation, audit (2–3 hours)
-
-1. Generate `uv.lock` and commit it.
-2. Install with `uv sync`; verify the console script `uv run ledger` works.
-3. Complete README examples with actual output generated from synthetic data.
-4. Complete `learning-notes.md` with expected/actual/evidence/root cause/fix/next time.
-5. Run the complete quality gate in Section 9.
-6. Review every acceptance criterion in Section 10 and commit: `docs(ledger): document usage and limitations`.
-7. Tag completion only after every gate passes: `git tag project-1-done`.
-
-## 7. Architecture and design decisions
-
-### Responsibilities
-
-- `money.py`: parsing and formatting monetary values; no file I/O or printing.
-- `models.py`: domain invariants and stable identity.
-- `storage.py`: CSV schema, validation of persisted records, load/save, atomic replacement.
-- `service.py`: pure duplicate, filtering, and aggregation functions.
-- `cli.py`: argument parsing, orchestration, terminal output, and exit-code mapping.
-
-### Key decisions and trade-offs
-
-1. **Integer cents rather than float:** binary floating point cannot represent many decimal fractions exactly. Integer cents make addition and equality exact for a two-decimal currency. The current design assumes a single currency and does not encode currency metadata.
-2. **`Decimal` only at input:** text is parsed directly as `Decimal`; no float conversion occurs. The domain and CSV use integer cents.
-3. **Frozen dataclass:** entries cannot be mutated after construction; equality is value-based and the model validates its own invariants.
-4. **Content-derived ID:** identical normalized fields produce the same ID, which supports idempotent import. This is not a security signature and should not be used as an authorization mechanism.
-5. **Full-file rewrite:** appropriate for a small personal ledger and simpler than in-place mutation. Cost grows with file size.
-6. **Atomic replacement:** prevents readers from observing a partially written target file under normal local-filesystem semantics. It does not prevent lost updates from concurrent writers and does not guarantee durability of directory metadata on every filesystem/platform.
-7. **CSV storage:** human-readable and easy to inspect. `storage.py` isolates persistence so a later project can replace it with SQLite/PostgreSQL.
-8. **Functional core, imperative shell:** service functions can be tested without the filesystem or terminal; the CLI is the side-effect boundary.
-9. **No catch-all exception handling:** known data/domain errors are mapped to exit `1`; programming defects remain visible during development rather than being silently hidden.
-10. **No real data:** synthetic fixtures protect privacy and keep the repository safe to share.
-
-## 8. Complete reference implementation
-
-Create each file at the path shown. These snippets form one coherent implementation.
-
-### `pyproject.toml`
-
-```toml
-[build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
-
-[tool.uv]
-package = true
-
-[project]
-name = "ledger-cli"
-version = "0.1.0"
-description = "A reliable local personal expense ledger CLI"
-readme = "README.md"
-requires-python = ">=3.12"
-dependencies = []
-
-[project.scripts]
-ledger = "ledger.cli:main"
-
-[dependency-groups]
-dev = ["pytest", "ruff", "mypy"]
-
-[tool.ruff]
-line-length = 100
-
-[tool.ruff.lint]
-select = ["E", "F", "I", "B", "UP", "SIM", "C4", "RUF"]
-
-[tool.mypy]
-strict = true
-
-[tool.pytest.ini_options]
-testpaths = ["tests"]
-```
-
-### `.gitignore`
-
-```gitignore
-.venv/
-__pycache__/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-*.py[cod]
-*.tmp
-.env
-ledger.csv
-```
-
-### `src/ledger/__init__.py`
-
-```python
-"""Personal expense ledger package."""
-
-__version__ = "0.1.0"
-```
-
-### `src/ledger/money.py`
-
-```python
-"""Exact money parsing and formatting using integer minor units."""
-
-from decimal import Decimal, InvalidOperation
-
-MAX_CENTS = 1_000_000_000  # 10,000,000.00 in the chosen ledger currency
-
-
-class MoneyError(ValueError):
-    """Raised when an amount is not a valid positive monetary value."""
-
-
-def parse_amount(text: str) -> int:
-    """Parse a positive amount with at most two decimal places into integer cents.
-
-    Commas are accepted only as thousands separators in groups of three. Scientific
-    notation and signed values are rejected to keep the CLI input unambiguous.
-    """
-    cleaned = text.strip()
-    if not cleaned:
-        raise MoneyError("amount is required")
-    if cleaned.startswith(("+", "-")) or "e" in cleaned.lower():
-        raise MoneyError(f"invalid amount: {text!r}")
-    if "," in cleaned:
-        import re
-
-        if re.fullmatch(r"\d{1,3}(,\d{3})+(\.\d{1,2})?", cleaned) is None:
-            raise MoneyError(f"invalid comma grouping: {text!r}")
-        cleaned = cleaned.replace(",", "")
-    try:
-        value = Decimal(cleaned)
-    except InvalidOperation:
-        raise MoneyError(f"not a number: {text!r}") from None
-    if not value.is_finite():
-        raise MoneyError(f"amount must be finite: {text!r}")
-    if value <= 0:
-        raise MoneyError("amount must be greater than zero")
-    fractional = value.as_tuple().exponent
-    if fractional < -2:
-        raise MoneyError("amount must have no more than two decimal places")
-    cents_decimal = value * 100
-    if cents_decimal != cents_decimal.to_integral_value():
-        raise MoneyError("amount must have no more than two decimal places")
-    cents = int(cents_decimal)
-    if cents > MAX_CENTS:
-        raise MoneyError(f"amount exceeds the maximum of {format_cents(MAX_CENTS)}")
-    return cents
-
-
-def format_cents(cents: int) -> str:
-    """Format integer cents as a comma-grouped decimal string."""
-    sign = "-" if cents < 0 else ""
-    whole, fraction = divmod(abs(cents), 100)
-    return f"{sign}{whole:,}.{fraction:02d}"
-```
-
-### `src/ledger/models.py`
-
-```python
-"""Validated, immutable domain model for ledger entries."""
-
-import hashlib
-import json
-from dataclasses import dataclass
-from datetime import date
-
-
-class ExpenseError(ValueError):
-    """Raised when an expense violates domain invariants."""
-
-
-@dataclass(frozen=True, slots=True)
-class Expense:
-    """One expense in a single, user-defined currency."""
-
-    expense_date: date
-    amount_cents: int
-    category: str
-    description: str = ""
-
-    def __post_init__(self) -> None:
-        if self.amount_cents <= 0:
-            raise ExpenseError("amount_cents must be positive")
-        if self.amount_cents > 1_000_000_000:
-            raise ExpenseError("amount_cents exceeds the supported maximum")
-        if not self.category or self.category != self.category.strip().lower():
-            raise ExpenseError("category must be non-empty, trimmed, and lowercase")
-        if "\x00" in self.category or "\x00" in self.description:
-            raise ExpenseError("category and description must not contain NUL characters")
-
-    @property
-    def expense_id(self) -> str:
-        """Return a stable digest derived from the normalized business fields."""
-        canonical = json.dumps(
-            [self.expense_date.isoformat(), self.amount_cents, self.category, self.description],
-            ensure_ascii=False,
-            separators=(",", ":"),
-        )
-        return hashlib.sha256(canonical.encode("utf-8")).hexdigest()[:16]
-```
-
-### `src/ledger/storage.py`
-
-```python
-"""CSV persistence with validation and atomic replacement."""
-
-import csv
-import os
-import tempfile
-from datetime import date
-from pathlib import Path
-
-from .models import Expense, ExpenseError
-
-FIELDS = ["expense_id", "date", "amount_cents", "category", "description"]
-
-
-class LedgerDataError(ValueError):
-    """Raised when the on-disk ledger is malformed or violates invariants."""
-
-
-def load(path: Path) -> list[Expense]:
-    """Load and validate a ledger. A missing file means an empty ledger."""
-    if not path.exists():
-        return []
-    try:
-        with path.open("r", newline="", encoding="utf-8") as handle:
-            reader = csv.DictReader(handle)
-            if reader.fieldnames is None:
-                raise LedgerDataError(f"{path}: missing CSV header")
-            if reader.fieldnames != FIELDS:
-                raise LedgerDataError(
-                    f"{path}: expected header {','.join(FIELDS)!r}, "
-                    f"found {','.join(reader.fieldnames)!r}"
-                )
-            expenses: list[Expense] = []
-            seen_ids: set[str] = set()
-            for line_number, row in enumerate(reader, start=2):
-                try:
-                    if None in row:
-                        raise ValueError("wrong number of columns")
-                    expense_id = row.get("expense_id")
-                    row_date = row.get("date")
-                    amount_cents = row.get("amount_cents")
-                    category = row.get("category")
-                    description = row.get("description")
-                    if any(value is None for value in (expense_id, row_date, amount_cents, category, description)):
-                        raise ValueError("missing required column value")
-                    assert expense_id is not None
-                    assert row_date is not None
-                    assert amount_cents is not None
-                    assert category is not None
-                    assert description is not None
-                    expense = Expense(
-                        expense_date=date.fromisoformat(row_date),
-                        amount_cents=int(amount_cents),
-                        category=category,
-                        description=description,
-                    )
-                    if expense_id != expense.expense_id:
-                        raise ValueError("expense_id does not match row contents")
-                    if expense.expense_id in seen_ids:
-                        raise ValueError("duplicate expense_id")
-                    seen_ids.add(expense.expense_id)
-                    expenses.append(expense)
-                except (ValueError, TypeError, ExpenseError) as exc:
-                    raise LedgerDataError(f"{path}:{line_number}: invalid row: {exc}") from exc
-            return expenses
-    except UnicodeDecodeError as exc:
-        raise LedgerDataError(f"{path}: file is not valid UTF-8") from exc
-    except csv.Error as exc:
-        raise LedgerDataError(f"{path}: invalid CSV: {exc}") from exc
-    except OSError as exc:
-        raise LedgerDataError(f"cannot read {path}: {exc}") from exc
-
-
-def save(path: Path, expenses: list[Expense]) -> None:
-    """Write a deterministic CSV atomically; clean up temporary files on failure."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    fd, temp_name = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
-    try:
-        with os.fdopen(fd, "w", newline="", encoding="utf-8") as handle:
-            writer = csv.DictWriter(handle, fieldnames=FIELDS, lineterminator="\n")
-            writer.writeheader()
-            for expense in sorted(expenses, key=lambda item: (item.expense_date, item.expense_id)):
-                writer.writerow(
-                    {
-                        "expense_id": expense.expense_id,
-                        "date": expense.expense_date.isoformat(),
-                        "amount_cents": expense.amount_cents,
-                        "category": expense.category,
-                        "description": expense.description,
-                    }
-                )
-            handle.flush()
-            os.fsync(handle.fileno())
-        os.replace(temp_name, path)
-    except BaseException:
-        try:
-            os.unlink(temp_name)
-        except FileNotFoundError:
-            pass
-        raise
-```
-
-### `src/ledger/service.py`
-
-```python
-"""Pure filtering, duplicate detection, and aggregation operations."""
-
-from collections import defaultdict
-from datetime import date
-
-from .models import Expense
-
-
-def add_if_new(expenses: list[Expense], candidate: Expense) -> tuple[list[Expense], bool]:
-    """Return a new list and whether candidate was inserted."""
-    if any(item.expense_id == candidate.expense_id for item in expenses):
-        return list(expenses), False
-    return [*expenses, candidate], True
-
-
-def filter_expenses(
-    expenses: list[Expense],
-    *,
-    category: str | None = None,
-    start: date | None = None,
-    end: date | None = None,
-) -> list[Expense]:
-    """Filter entries inclusively by category and date bounds, in stable order."""
-    normalized_category = category.strip().lower() if category is not None else None
-    selected = [
-        item
-        for item in expenses
-        if (normalized_category is None or item.category == normalized_category)
-        and (start is None or item.expense_date >= start)
-        and (end is None or item.expense_date <= end)
-    ]
-    return sorted(selected, key=lambda item: (item.expense_date, item.expense_id))
-
-
-def summarize(expenses: list[Expense], month: str | None = None) -> tuple[dict[str, int], int]:
-    """Return sorted category totals and grand total, optionally for YYYY-MM."""
-    totals: dict[str, int] = defaultdict(int)
-    grand_total = 0
-    for item in expenses:
-        if month is None or item.expense_date.strftime("%Y-%m") == month:
-            totals[item.category] += item.amount_cents
-            grand_total += item.amount_cents
-    return dict(sorted(totals.items())), grand_total
-```
-
-### `src/ledger/cli.py`
-
-```python
-"""Argument parsing and command-line presentation for the ledger."""
-
-import argparse
-import csv
-import json
-import sys
-from datetime import date
-from pathlib import Path
-from collections.abc import Sequence
-
-from . import storage
-from .models import Expense
-from .money import format_cents, parse_amount
-from .service import add_if_new, filter_expenses, summarize
-
-EXIT_OK = 0
-EXIT_DATA = 1
-
-
-def _date_arg(value: str) -> date:
-    try:
-        return date.fromisoformat(value)
-    except ValueError as exc:
-        raise argparse.ArgumentTypeError("date must be a real date in YYYY-MM-DD format") from exc
-
-
-def _month_arg(value: str) -> str:
-    try:
-        parsed = date.fromisoformat(f"{value}-01")
-    except ValueError as exc:
-        raise argparse.ArgumentTypeError("month must use YYYY-MM format") from exc
-    if parsed.strftime("%Y-%m") != value:
-        raise argparse.ArgumentTypeError("month must use YYYY-MM format")
-    return value
-
-
-def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="ledger", description="Personal expense ledger")
-    parser.add_argument("--file", type=Path, default=Path("ledger.csv"), help="ledger CSV path")
-    commands = parser.add_subparsers(dest="command", required=True)
-
-    add = commands.add_parser("add", help="record an expense")
-    add.add_argument("amount", help="positive amount, up to two decimal places")
-    add.add_argument("category")
-    add.add_argument("--date", type=_date_arg, default=None)
-    add.add_argument("--note", default="", help="optional description")
-
-    listing = commands.add_parser("list", help="list expenses")
-    listing.add_argument("--category")
-    listing.add_argument("--from", dest="start", type=_date_arg)
-    listing.add_argument("--to", dest="end", type=_date_arg)
-
-    summary = commands.add_parser("summary", help="summarize expenses by category")
-    summary.add_argument("--month", type=_month_arg)
-    summary.add_argument("--format", choices=("text", "json"), default="text")
-
-    importer = commands.add_parser("import-csv", help="import expenses from a CSV file")
-    importer.add_argument("source", type=Path)
-
-    exporter = commands.add_parser("export", help="export the ledger")
-    exporter.add_argument("destination", type=Path)
-    exporter.add_argument("--format", choices=("csv", "json"), default="csv")
-    return parser
-
-
-def _import_rows(source: Path) -> tuple[list[Expense], list[str]]:
-    """Parse an import CSV with date, amount, category, description columns."""
-    accepted: list[Expense] = []
-    rejected: list[str] = []
-    required = {"date", "amount", "category", "description"}
-    try:
-        with source.open("r", newline="", encoding="utf-8") as handle:
-            reader = csv.DictReader(handle)
-            if reader.fieldnames is None or not required.issubset(reader.fieldnames):
-                raise storage.LedgerDataError(
-                    f"{source}: import header must contain date,amount,category,description"
-                )
-            for line_number, row in enumerate(reader, start=2):
-                try:
-                    if None in row or any(row.get(key) is None for key in required):
-                        raise ValueError("wrong number of columns")
-                    category = (row["category"] or "").strip().lower()
-                    if not category:
-                        raise ValueError("category is required")
-                    accepted.append(
-                        Expense(
-                            expense_date=date.fromisoformat((row["date"] or "").strip()),
-                            amount_cents=parse_amount(row["amount"] or ""),
-                            category=category,
-                            description=(row["description"] or "").strip(),
-                        )
-                    )
-                except ValueError as exc:
-                    rejected.append(f"line {line_number}: {exc}")
-    except (OSError, UnicodeDecodeError, csv.Error) as exc:
-        raise storage.LedgerDataError(f"cannot import {source}: {exc}") from exc
-    return accepted, rejected
-
-
-def _write_export(destination: Path, expenses: list[Expense], output_format: str) -> None:
-    """Export to a temporary sibling then atomically replace the destination."""
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    if output_format == "json":
-        payload = [
-            {
-                "expense_id": item.expense_id,
-                "date": item.expense_date.isoformat(),
-                "amount_cents": item.amount_cents,
-                "amount": format_cents(item.amount_cents),
-                "category": item.category,
-                "description": item.description,
-            }
-            for item in sorted(expenses, key=lambda item: (item.expense_date, item.expense_id))
-        ]
-        text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
-        _atomic_text(destination, text)
-        return
-    # Reuse storage's schema and deterministic ordering via an isolated temporary ledger.
-    _atomic_csv_export(destination, expenses)
-
-
-def _atomic_text(destination: Path, content: str) -> None:
-    import os
-    import tempfile
-
-    fd, temp_name = tempfile.mkstemp(prefix=f".{destination.name}.", suffix=".tmp", dir=destination.parent)
-    try:
-        with os.fdopen(fd, "w", encoding="utf-8", newline="") as handle:
-            handle.write(content)
-            handle.flush()
-            os.fsync(handle.fileno())
-        os.replace(temp_name, destination)
-    except BaseException:
-        try:
-            os.unlink(temp_name)
-        except FileNotFoundError:
-            pass
-        raise
-
-
-def _atomic_csv_export(destination: Path, expenses: list[Expense]) -> None:
-    import os
-    import tempfile
-
-    fd, temp_name = tempfile.mkstemp(prefix=f".{destination.name}.", suffix=".tmp", dir=destination.parent)
-    try:
-        with os.fdopen(fd, "w", newline="", encoding="utf-8") as handle:
-            writer = csv.DictWriter(handle, fieldnames=storage.FIELDS, lineterminator="\n")
-            writer.writeheader()
-            for item in sorted(expenses, key=lambda item: (item.expense_date, item.expense_id)):
-                writer.writerow({
-                    "expense_id": item.expense_id,
-                    "date": item.expense_date.isoformat(),
-                    "amount_cents": item.amount_cents,
-                    "category": item.category,
-                    "description": item.description,
-                })
-            handle.flush()
-            os.fsync(handle.fileno())
-        os.replace(temp_name, destination)
-    except BaseException:
-        try:
-            os.unlink(temp_name)
-        except FileNotFoundError:
-            pass
-        raise
-
-
-def _print_expenses(expenses: list[Expense]) -> None:
-    print("DATE        AMOUNT       CATEGORY       DESCRIPTION")
-    for item in expenses:
-        print(f"{item.expense_date.isoformat()}  {format_cents(item.amount_cents):>10}  {item.category:<14} {item.description}")
-
-
-def main(argv: Sequence[str] | None = None) -> int:
-    parser = build_parser()
-    args = parser.parse_args(argv)
-    try:
-        expenses = storage.load(args.file)
-        if args.command == "add":
-            category = args.category.strip().lower()
-            if not category:
-                raise ExpenseError("category must not be empty")
-            candidate = Expense(
-                expense_date=args.date or date.today(),
-                amount_cents=parse_amount(args.amount),
-                category=category,
-                description=args.note.strip(),
-            )
-            updated, inserted = add_if_new(expenses, candidate)
-            if not inserted:
-                print(f"duplicate ignored: {candidate.expense_id}", file=sys.stderr)
-                return EXIT_OK
-            storage.save(args.file, updated)
-            print(f"added {candidate.expense_id}")
-            return EXIT_OK
-        if args.command == "list":
-            if args.start is not None and args.end is not None and args.start > args.end:
-                raise ValueError("--from must be on or before --to")
-            _print_expenses(filter_expenses(expenses, category=args.category, start=args.start, end=args.end))
-            return EXIT_OK
-        if args.command == "summary":
-            totals, grand_total = summarize(expenses, args.month)
-            if args.format == "json":
-                print(json.dumps({"month": args.month, "categories": {k: format_cents(v) for k, v in totals.items()}, "grand_total": format_cents(grand_total)}, ensure_ascii=False, sort_keys=True))
-            else:
-                for category, cents in totals.items():
-                    print(f"{category:<15}{format_cents(cents):>12}")
-                print(f"{'GRAND TOTAL':<15}{format_cents(grand_total):>12}")
-            return EXIT_OK
-        if args.command == "import-csv":
-            imported, rejected = _import_rows(args.source)
-            updated = list(expenses)
-            seen = {item.expense_id for item in updated}
-            added_count = 0
-            for item in imported:
-                if item.expense_id not in seen:
-                    updated.append(item)
-                    seen.add(item.expense_id)
-                    added_count += 1
-            if added_count:
-                storage.save(args.file, updated)
-            print(f"imported {added_count} new expense(s); rejected {len(rejected)} row(s)")
-            for message in rejected:
-                print(message, file=sys.stderr)
-            return EXIT_DATA if rejected else EXIT_OK
-        if args.command == "export":
-            _write_export(args.destination, expenses, args.format)
-            print(f"exported {len(expenses)} expense(s) to {args.destination}")
-            return EXIT_OK
-        parser.error("unsupported command")
-    except (OSError, ValueError) as exc:
-        print(f"error: {exc}", file=sys.stderr)
-        return EXIT_DATA
-    return EXIT_OK
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())
-```
-
-### `tests/test_money.py`
-
-```python
-import pytest
-
-from ledger.money import MoneyError, format_cents, parse_amount
-
-
-@pytest.mark.parametrize(
-    ("text", "expected"),
-    [("12.5", 1250), ("0.01", 1), ("1,200.00", 120000), (" 3 ", 300), ("5.", 500), (".5", 50)],
-)
-def test_parse_amount_valid(text: str, expected: int) -> None:
-    assert parse_amount(text) == expected
-
-
-@pytest.mark.parametrize(
-    "text",
-    ["", "abc", "NaN", "Infinity", "-5", "+5", "0", "1.234", "1e3", "12,00", "10000000.01"],
-)
-def test_parse_amount_invalid(text: str) -> None:
-    with pytest.raises(MoneyError):
-        parse_amount(text)
-
-
-def test_format_cents() -> None:
-    assert format_cents(123456) == "1,234.56"
-    assert format_cents(5) == "0.05"
-    assert format_cents(-5) == "-0.05"
-```
-
-### `tests/test_storage.py`
-
-```python
-from datetime import date
-
-import pytest
-
-from ledger.models import Expense
-from ledger.storage import LedgerDataError, load, save
-
-
-def test_round_trip_and_deterministic_order(tmp_path) -> None:
-    path = tmp_path / "nested" / "ledger.csv"
-    late = Expense(date(2026, 2, 1), 250, "food", "tea, coffee")
-    early = Expense(date(2026, 1, 1), 125, "transport", 'quote " test\nnext line')
-    save(path, [late, early])
-    assert load(path) == [early, late]
-    first_bytes = path.read_bytes()
-    save(path, [late, early])
-    assert path.read_bytes() == first_bytes
-
-
-def test_missing_file_is_empty(tmp_path) -> None:
-    assert load(tmp_path / "missing.csv") == []
-
-
-def test_header_only_is_empty(tmp_path) -> None:
-    path = tmp_path / "empty.csv"
-    path.write_text("expense_id,date,amount_cents,category,description\n", encoding="utf-8")
-    assert load(path) == []
-
-
-def test_corrupt_row_has_path_and_line(tmp_path) -> None:
-    path = tmp_path / "bad.csv"
-    path.write_text("expense_id,date,amount_cents,category,description\nbad,not-a-date,x,food,\n", encoding="utf-8")
-    with pytest.raises(LedgerDataError, match=r"bad.csv:2"):
-        load(path)
-```
-
-### `tests/test_service.py`
-
-```python
-from datetime import date
-
-from ledger.models import Expense
-from ledger.service import add_if_new, filter_expenses, summarize
-
-
-def test_duplicate_is_idempotent() -> None:
-    expense = Expense(date(2026, 1, 1), 100, "food", "lunch")
-    same = Expense(date(2026, 1, 1), 100, "food", "lunch")
-    updated, inserted = add_if_new([expense], same)
-    assert not inserted
-    assert updated == [expense]
-
-
-def test_filter_and_summary() -> None:
-    expenses = [
-        Expense(date(2026, 1, 1), 100, "food"),
-        Expense(date(2026, 1, 2), 200, "transport"),
-        Expense(date(2026, 2, 1), 300, "food"),
-    ]
-    assert len(filter_expenses(expenses, category=" FOOD ", start=date(2026, 1, 1), end=date(2026, 1, 31))) == 1
-    totals, grand = summarize(expenses, "2026-01")
-    assert totals == {"food": 100, "transport": 200}
-    assert grand == 300
-```
-
-### `tests/test_cli.py`
-
-```python
-import csv
-import json
-
-from ledger.cli import main
-
-
-def test_add_duplicate_and_summary(tmp_path, capsys) -> None:
-    path = tmp_path / "ledger.csv"
-    assert main(["--file", str(path), "add", "12.50", "Food", "--date", "2026-01-05", "--note", "lunch"]) == 0
-    assert main(["--file", str(path), "add", "12.50", "food", "--date", "2026-01-05", "--note", "lunch"]) == 0
-    captured = capsys.readouterr()
-    assert "duplicate ignored" in captured.err
-    assert main(["--file", str(path), "summary", "--month", "2026-01"]) == 0
-    assert "12.50" in capsys.readouterr().out
-
-
-def test_bad_amount_is_data_error(tmp_path, capsys) -> None:
-    assert main(["--file", str(tmp_path / "ledger.csv"), "add", "abc", "food"]) == 1
-    assert "error:" in capsys.readouterr().err
-
-
-def test_import_keeps_good_rows_and_reports_bad_rows(tmp_path, capsys) -> None:
-    source = tmp_path / "input.csv"
-    with source.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=["date", "amount", "category", "description"])
-        writer.writeheader()
-        writer.writerow({"date": "2026-01-01", "amount": "2.50", "category": "Food", "description": "lunch, tea"})
-        writer.writerow({"date": "bad", "amount": "3.00", "category": "food", "description": "invalid date"})
-    ledger = tmp_path / "ledger.csv"
-    assert main(["--file", str(ledger), "import-csv", str(source)]) == 1
-    captured = capsys.readouterr()
-    assert "imported 1 new" in captured.out
-    assert "line 3" in captured.err
-    assert main(["--file", str(ledger), "list"]) == 0
-    assert "lunch, tea" in capsys.readouterr().out
-
-
-def test_json_summary_and_export(tmp_path, capsys) -> None:
-    ledger = tmp_path / "ledger.csv"
-    main(["--file", str(ledger), "add", "4.25", "food", "--date", "2026-01-01"])
-    capsys.readouterr()
-    assert main(["--file", str(ledger), "summary", "--format", "json"]) == 0
-    assert json.loads(capsys.readouterr().out)["grand_total"] == "4.25"
-    output = tmp_path / "out.json"
-    assert main(["--file", str(ledger), "export", str(output), "--format", "json"]) == 0
-    assert json.loads(output.read_text(encoding="utf-8"))[0]["amount"] == "4.25"
-```
-
-### `data/sample-import.csv`
+Example fictional persisted content:
 
 ```csv
-date,amount,category,description
-2026-01-05,12.50,Food,lunch
-2026-01-06,3.25,transport,metro
-not-a-date,4.00,food,intentionally invalid row
+id,date,category,amount_minor,description
+1,2026-01-10,food,125,Tea
+2,2026-01-11,travel,250,"Bus, local"
 ```
 
-### `README.md`
+The file is a private application format; do not open untrusted CSV in spreadsheet software or treat quoting as formula-injection protection. Spreadsheet export is out of scope.
 
-```markdown
-# Personal Expense Ledger CLI
+### 7.3 State and invariants
 
-A small local command-line ledger for learning reliable Python engineering. It stores synthetic/local entries in UTF-8 CSV, uses integer cents, validates persisted rows, and writes atomically.
+| State | Meaning | Allowed transition |
+|---|---|---|
+| Missing | No ledger file, logically zero records | Successful add creates valid file; read-only commands leave it missing. |
+| Valid | Header-only or all rows valid and sequential | Successful add replaces with a valid snapshot; read-only commands leave bytes unchanged. |
+| Invalid/unreadable | Corrupt schema, bad encoding, denied access or other load failure | Reject operations; preserve bytes; human reviews or restores a verified backup. |
 
-## Requirements and setup
+For a valid ledger with `n` records, IDs are exactly 1 through `n`, every amount is positive and valid, and `n <= 10,000`. Each successful add appends precisely one row with ID `n + 1`. Failed operations must not change existing records prior to successful replacement. Two identical purchases may represent separate events; repeated IDs are invalid. Do not infer that a failed or interrupted output means a write did not occur: inspect saved records before retrying.
 
-Python 3.12+ and `uv` are required.
+## 8. Command contract and examples
+
+Use the installed package from the repository root. The commands below use `python` as shorthand for the selected virtual-environment interpreter. Global `--file` appears **before** the subcommand.
 
 ```bash
-uv sync
-uv run ledger --help
-uv run pytest -q
-uv run ruff format --check .
-uv run ruff check .
-uv run mypy --strict src
+python -m ledger.cli --file data/ledger.csv add --date 2026-01-10 --category food --amount 1.25 --description "Tea"
+python -m ledger.cli --file data/ledger.csv add --date 2026-01-11 --category travel --amount 2.50 --description "Bus, local"
+python -m ledger.cli --file data/ledger.csv list
+python -m ledger.cli --file data/ledger.csv summary
 ```
 
-## Examples
+Start these examples with a missing ledger in a fresh disposable workspace. Never run them against your only copy of existing data. Each command is a fresh process.
 
-```bash
-uv run ledger --file data/ledger.csv add 12.50 food --date 2026-01-05 --note "lunch"
-uv run ledger --file data/ledger.csv list --category food --from 2026-01-01 --to 2026-01-31
-uv run ledger --file data/ledger.csv summary --month 2026-01
-uv run ledger --file data/ledger.csv export data/export.json --format json
-```
-
-## Data format
-
-The ledger CSV header is `expense_id,date,amount_cents,category,description`. Import CSV expects `date,amount,category,description`. The amount is assumed to use one configured-but-not-enforced currency; currency conversion and currency metadata are out of scope.
-
-## Architecture
-
-- `money.py`: strict decimal parsing and integer-cent formatting.
-- `models.py`: immutable domain object and deterministic ID.
-- `storage.py`: CSV schema validation and atomic persistence.
-- `service.py`: pure duplicate, filtering, and summary logic.
-- `cli.py`: argument parsing, output, exit codes, import/export wiring.
-
-## Exit codes
-
-- `0`: success (including duplicate ignored).
-- `1`: malformed data or domain/input error discovered after parsing arguments.
-- `2`: invalid CLI syntax/arguments (`argparse`).
-
-## Limitations
-
-No multi-writer locking: concurrent writers can overwrite each other's changes. Atomic replacement protects against partially written files, not lost updates. No authentication, database, currency conversion, or encrypted storage. Treat local ledger files as sensitive and do not commit real financial data.
-```
-
-## 9. Quality gate and practical commands
-
-Run from the project directory:
-
-```bash
-uv lock                         # generate/update the reproducible lock file
-uv sync                         # install exact locked dependencies
-uv run ruff format .            # format source and tests
-uv run ruff check .             # lint
-uv run mypy --strict src        # strict static type check
-uv run pytest -q                # tests
-uv run ledger --help            # installed console script
-```
-
-Useful end-to-end examples (all use synthetic data):
-
-```bash
-uv run ledger --file data/ledger.csv add 12.50 food --date 2026-01-05 --note "lunch"
-uv run ledger --file data/ledger.csv add 3.25 transport --date 2026-01-06 --note "metro"
-uv run ledger --file data/ledger.csv list --from 2026-01-01 --to 2026-01-31
-uv run ledger --file data/ledger.csv list --category food
-uv run ledger --file data/ledger.csv summary --month 2026-01
-uv run ledger --file data/ledger.csv summary --month 2026-01 --format json
-uv run ledger --file data/ledger.csv import-csv data/sample-import.csv
-uv run ledger --file data/ledger.csv export data/export.csv --format csv
-uv run ledger --file data/ledger.csv export data/export.json --format json
-```
-
-For a malformed input check, pass an amount such as `abc` or import `data/sample-import.csv` (which deliberately contains an invalid date). Do not interpret the sample fixture as real financial data.
-
-## 10. Universal acceptance checklist (adapted from the learning plan)
-
-- [ ] `uv lock` has generated a real `uv.lock`, and it is committed.
-- [ ] `uv sync` succeeds from a clean checkout.
-- [ ] The documented `uv run ledger ...` console-script commands work exactly as written.
-- [ ] `uv run ruff format --check .` passes after formatting.
-- [ ] `uv run ruff check .` passes with no unexplained suppressions.
-- [ ] `uv run mypy --strict src` passes.
-- [ ] `uv run pytest -q` passes.
-- [ ] Invalid CLI syntax returns `2`; malformed data/domain input returns `1` with a concise `stderr` message and no traceback.
-- [ ] Duplicate add and repeated import have no duplicate side effects.
-- [ ] Storage rejects invalid headers/rows rather than silently skipping corruption.
-- [ ] Round-trip tests cover CSV commas, quotes, embedded newlines, Unicode, and deterministic ordering.
-- [ ] Summary totals use integers and are sorted deterministically.
-- [ ] Atomic write behavior is implemented and the concurrent-writer limitation is documented.
-- [ ] README has actual output copied from a run against synthetic data.
-- [ ] `design-notes.md` and `learning-notes.md` contain learner-authored reasoning and evidence.
-- [ ] No real personal or financial data is committed.
-- [ ] A final review confirms every module has one clear responsibility.
-
-## 11. Detailed engineering audit report
-
-### 11.1 Audit scope
-
-The audit compared this implementation against the supplied Stage 1 learning-plan standards: package layout, Python 3.12+, standard-library runtime, integer cents, dataclasses, deterministic identity and output, validated CSV, atomic writes, functional-core/imperative-shell separation, meaningful exit codes, CLI tests, and synthetic data. It also executed the available tests and Python bytecode compilation in the preparation environment.
-
-### 11.2 Findings and remediation
-
-| Severity | Finding/risk | Resolution in this guide | Verification status |
-|---|---|---|---|
-| High | Floating-point money can introduce rounding errors | Domain storage uses integer cents; input parsing uses `Decimal` from text | Unit tests passed for accepted/rejected values |
-| High | Corrupt persisted rows could leak raw `ValueError`/`KeyError` | `LedgerDataError` includes file path and row number; fixed header and ID checks are enforced | Corrupt-row test passed; add more header/UTF-8 regression tests before release |
-| High | Direct writes can truncate the ledger if interrupted | Storage and export write a same-directory temp file, flush, `fsync`, then `os.replace` | Code reviewed; no crash-injection test executed |
-| High | Import may abort at first bad row or partially duplicate records | Import records rejected lines, retains valid rows, and deduplicates by deterministic ID | Mixed valid/invalid import test passed |
-| Medium | A monolithic CLI mixes business logic and I/O | Domain model, money, storage, service, and CLI responsibilities are separated | Structure reviewed; tests exercise service and CLI |
-| Medium | Output order may vary and make diffs/tests flaky | Entries sort by date/ID; categories sort lexically; CSV uses explicit line terminators | Deterministic storage byte test passed |
-| Medium | CLI failures may have ambiguous status | Exit-code contract is documented; `argparse` handles syntax errors; known data/domain errors return `1` | Bad amount test passed; argument exit code should also be tested via subprocess as an extension |
-| Medium | Packaging script may not install if build configuration is missing | Explicit build-system and `[tool.uv] package = true` are included | Packaging could not be installed in this environment due package-index network failure |
-| Medium | A generated lock file is needed for reproducible clean installs | Instructions explicitly require generating and committing `uv.lock` | Not generated: `mypy`/`ruff` were not cached and package-index network access was unavailable |
-| Medium | Two concurrent writers can lose updates | Limitation is explicitly documented; concurrency is out of scope per the learning plan | Known limitation, not a defect against project scope |
-| Low | Date range inversion could otherwise silently return no rows | CLI detects `--from` later than `--to` and reports a domain error | Code path reviewed; add a dedicated test |
-| Low | CSV schema is implicit unless documented | Ledger and import headers are specified in code and README | Code reviewed |
-
-### 11.3 Executed checks in the preparation environment
-
-- **Python syntax/bytecode compilation:** passed (`python -m compileall -q src tests`).
-- **Pytest:** passed, **28 tests** (`PYTHONPATH=src python -m pytest -q`).
-- **Ruff:** not executed; Ruff was not installed in the environment and network access to package indexes failed.
-- **Mypy strict:** not executed; mypy was not installed/cached and network access to package indexes failed.
-- **`uv sync` / installed console entry point / lockfile:** not fully verified because the environment could not fetch development/build dependencies. The project configuration includes a build system and package mode, but the clean-install acceptance item remains open until run in a network-enabled environment.
-
-Do not report the project as fully release-verified until Ruff, mypy, lockfile generation, clean `uv sync`, and the installed console script have all passed on your machine.
-
-### 11.4 Remaining known limitations and recommended next fixes
-
-1. **Single-writer only:** atomic replacement is not a lock. If concurrent use becomes a requirement, add cross-platform file locking or move to SQLite with transactions.
-2. **Currency is implicit:** all amounts are assumed to be in one currency. Do not mix currencies until the model and reports include an explicit currency code.
-3. **Date default uses local system date:** this is appropriate for this personal CLI; for scheduled services, inject a clock and define timezone behavior explicitly.
-4. **Filesystem durability is platform-dependent:** `fsync` is applied to the temporary file; directory metadata durability is not guaranteed uniformly across operating systems.
-5. **More tests recommended:** malformed header, invalid UTF-8, duplicate ID in stored file, missing amount/category columns in import, date-range inversion, invalid month, invalid CLI syntax exit code, and temp-file cleanup after a simulated write failure should receive focused regression tests before calling the project production-ready.
-6. **Scale:** every mutation rewrites the full ledger. This is intentionally acceptable for a small personal file; measure before optimizing and use a transactional store if scale/concurrency changes.
-
-### 11.5 Audit conclusion
-
-The architecture and implementation align with the learning plan's intended engineering practices, and the available test suite plus syntax compilation passed. The code is a strong educational baseline, but it should be described as **validated in part**, not fully production-certified, until the unavailable static-analysis and packaging checks are run and the remaining focused tests are added. The project is intentionally not a multi-user financial system.
-
-## 12. Git workflow and learning evidence
-
-Suggested commits:
+Expected stdout (first and second successful add respectively):
 
 ```text
-docs(ledger): define requirements and edge cases
-feat(ledger): parse money exactly in integer cents
-feat(ledger): add validated atomic CSV storage
-feat(ledger): implement add list and summary commands
-feat(ledger): add filters and idempotent CSV import export
-test(ledger): cover corrupt data and edge cases
-docs(ledger): document usage and limitations
+Added expense 1
+Added expense 2
 ```
 
-Create `learning-notes.md` with one entry for each meaningful issue:
+Expected `list` stdout:
 
-```markdown
-## YYYY-MM-DD — Short issue title
-- Expected:
-- Actual:
-- Evidence (command/test/output):
-- Root cause:
-- Fix:
-- Regression test:
-- What I will do differently next time:
+```text
+1 | 2026-01-10 | food | INR 1.25 | Tea
+2 | 2026-01-11 | travel | INR 2.50 | Bus, local
 ```
 
-Before tagging, inspect `git status`, review the diff, confirm only synthetic sample data is tracked, run the quality gate, and then tag `project-1-done`.
+A description may contain `|`; this output is human-readable, not a machine serialization format. Empty `list` prints `No expenses.`
 
-## 13. Definition of completion
+Expected `summary` stdout:
 
-The project is complete when Section 10 is fully checked, the code is understood well enough to explain the major trade-offs without reading the guide, and the audit report's open checks have been resolved or explicitly accepted. Then proceed to Project 02 — Log Investigation & Reliability CLI; do not skip the acceptance gate.
+```text
+Count: 2
+food: INR 1.25
+travel: INR 2.50
+Total: INR 3.75
+```
+
+Only present categories are printed, sorted alphabetically. Empty summary is:
+
+```text
+Count: 0
+Total: INR 0.00
+```
+
+All successful lines end in a newline. Error text can vary but must include the field or operation and a useful reason, without dumping file contents. All outputs here are **expected**, not observed executions.
+
+| Status | Meaning | Stream and side effects |
+|---|---|---|
+| 0 | Successful command or help | stdout, no stderr; only `add` may write. |
+| 2 | CLI syntax, invalid expense input or invalid configuration path | stderr, no success output, no write. |
+| 1 | Stored-file error, I/O failure, capacity exhaustion or unexpected operational failure | stderr, no success claim; preserve original on pre-commit failure. |
+
+For a foreseeable failure, no raw traceback is shown by default. Unexpected programming defects must not be swallowed or converted to success; diagnose in development. An unexpected exception can exit nonzero with traceback in development. If reporting success fails *after* replacement, the record may already be committed. A user must inspect the ledger rather than blindly retry.
+
+## 9. Configuration, path safety and resource limits
+
+Configuration precedence: explicit `--file` > `LEDGER_FILE` environment variable (if set) > `data/ledger.csv`. Empty configured path is invalid, not a silent fallback. Resolve relative paths from the repository/workspace root (current working directory at launch). Require the destination and its existing parent to be within that authorized directory; reject paths escaping it, symlinks in the path, directories as files, and non-regular existing files. Tests use a fresh temporary directory as their working root. An existing parent is required; do not create arbitrary directories automatically. Assume a trusted private workspace without concurrent filesystem changes; these checks are not a defense against adversarial path races.
+
+`.env.example` documents `LEDGER_FILE=data/ledger.csv` only. Python does not load it automatically; set an environment variable explicitly if using configuration. No credentials, real data or personal absolute paths.
+
+Limits for this learning implementation:
+
+- At most 10,000 records; reject another add at capacity.
+- At most 4 MiB (4,194,304 bytes) of stored data, both on read and candidate write. Bound the actual read/write, not only a prior metadata check. Stop parsing when exceeding row or field bounds. A bounded byte read followed by strict UTF-8 decoding is acceptable; for file-style CSV use a text wrapper preserving newline behavior.
+- Each record and field meets Section 7 bounds. Keep the CSV parser's field limit at a documented safe value (for example 512 characters) rather than raising it to an unbounded value; do not leave global parser state altered in tests.
+- Use one local process at a time. Use no remote calls; no data upload or paid services.
+
+These limits are chosen exercise constraints, not industry benchmarks. A dataset can hit the byte limit before the row limit, particularly with Unicode. Both constraints apply. Test both separately using synthetic data; use injected low limits for focused boundary tests only if the implementation supports such a seam, and retain at least one check of the real configured limit.
+
+## 10. Algorithm and correctness reasoning
+
+### 10.1 Add — input, process, output
+
+Preconditions: valid CLI inputs, authorized path, load succeeds (missing allowed), available capacity. Postcondition: exactly one new record persisted with next ID, all previous logical records preserved. No success before replacement.
+
+```text
+parse arguments and validate expense fields
+resolve and validate destination
+load existing ledger (validate every record)
+if record count is at limit: fail
+derive next ID from count + 1
+create a new list and append validated new record
+validate entire candidate, including schema and resource limits
+write candidate to temporary file beside destination
+flush, sync, close, and replace destination
+only after replacement succeeds, report added ID
+```
+
+A rejected input never reaches the save operation. A load failure never leads to an empty replacement. If writing, flushing, syncing, closing or replacement fails before commit, close and remove only the temporary file owned by this operation, report failure, and keep original bytes. If cleanup itself fails, report the residual temporary file without overwriting the original error; remove it later only after confirming ownership. Use a unique securely created temp file, not a fixed `.tmp` path; close before replacement for portability. `os.replace` provides replacement semantics when successful on supported local filesystems. Flushing and syncing the temp file reduces risk but does not prove crash/power-loss durability of the directory entry. Full durability and concurrent-writer controls are deferred.
+
+### 10.2 Summary — a guided dry run
+
+```text
+count = 0; total = 0; category_totals = empty map
+for each validated expense:
+    add its amount to total
+    add its amount to the corresponding category subtotal
+    increment count
+return count, total, category_totals
+```
+
+| Records processed | Count | Food (paise) | Travel (paise) | Total (paise) |
+|---:|---:|---:|---:|---:|
+| 0 | 0 | 0 | 0 | 0 |
+| 1 | 1 | 125 | 0 | 125 |
+| 2 | 2 | 125 | 250 | 375 |
+
+Loop invariant: after processing `i` records, the count is `i`, the total is the sum of the first `i` amounts and the category totals partition that sum. Initialization holds for zero records. Each step adds exactly the next record to the grand total and one category. At termination (`i = n`), the result describes the entire ledger. Iterating a finite collection terminates if no loop appends to that collection during iteration.
+
+### 10.3 Complexity and trade-offs
+
+For `n` records, `k` distinct categories (here at most 4), and `B` file bytes, assume bounded fields and monetary amounts. Loading is O(B + n) time and O(B + n) space for a bounded in-memory read; writing a snapshot is O(B' + n) time and O(B' + n) peak additional space in a buffered implementation, with `B'` the new snapshot size. Summary is O(n) time, O(k) auxiliary space under ordinary dictionary operations, and O(k log k) sorting for rendering. Listing is O(n) plus text output; the add operation copies records and rewrites the snapshot, so it is not an O(1) persistent append. A series of n separate adds can entail quadratic row-processing work. With the fixed bounds, these are useful scaling models, not measured timings or unbounded promises.
+
+CSV is inspectable and has no runtime dependency, but lacks transactions, locking, indexes and native types. Integer paise avoids float errors and makes equality tests straightforward; Decimal would be suitable for more complex monetary rounding policies. A database would become appropriate when querying or multi-writer requirements justify it. Don't add it here.
+
+## 11. Guided implementation plan
+
+The project is deliberately not accompanied by a copy-paste complete solution in this brief. Use the repository implementation as a later reference only after your independent attempt.
+
+| Milestone | Build activity | Checkpoint before continuing |
+|---|---|---|
+| A — Design | Write user story, data schema, three input examples, invalid cases, state diagram and manual totals. | Explain money representation and what a failed update must preserve. |
+| B — Domain | Write amount/date/category/description validators; implement add and summary over in-memory records. | Run focused tests, including empty ledger and invalid input; no I/O in domain. |
+| C — Persistence | Implement CSV reader and writer; test round trip; add atomic replacement and bounded I/O. | Fresh load equals saved records; malformed data and failed write preserve bytes. |
+| D — CLI | Connect `argparse` commands and configuration; format output; map expected errors. | Run separate processes for add/list/summary and check statuses. |
+| E — Integration | Install package in clean environment; execute all tests and end-to-end scenario. | Confirm imports inert, persistence correct, expected failures visible. |
+| F — Review | Examine diff, document decisions, reproduce setup, independently modify or debug. | Evidence-linked acceptance and technical defense. |
+
+Guided activities:
+
+1. On paper, convert `2.5` to minor units and back. Compare with `1.005`, which must be rejected rather than rounded. Derive the conversion using whole and fractional text.
+2. Construct two dictionaries matching the data contract. Trace the grouping loop manually using the table in Section 10, then implement it without file I/O. Add a third fictional expense of 75 minor units in `food`; the expected total is 450, food is 200, travel is 250.
+3. In a temporary directory, save a one-row CSV and reload it. Make a separate corrupt copy with an invalid amount, then predict and verify the failure before connecting the CLI.
+4. In an isolated test, force replacement to fail after the candidate is written. Compare bytes before/after, check for an owned leftover temp file, and verify no success output.
+
+Independent tasks (no AI-generated implementation):
+
+- Derive an unseen synthetic dataset with at least three categories, including two identical purchases. Write expected results by hand, then implement tests and explain why IDs differ.
+- Implement a new report function that filters one category and returns a count and exact total; keep it outside the mandatory CLI contract unless explicitly approved as an extension. Demonstrate it without altering existing behavior.
+- Diagnose a mentor-supplied defect (for example, a missing update to one subtotal or an invalid record accepted on reload). Reproduce, identify root cause, fix and run the full suite.
+- Defend one design trade-off and explain when it would cease to be suitable.
+
+Do the independent work before consulting reference solutions. If a variation has been seen, request a fresh one for assessment.
+
+## 12. Testing and independent oracle
+
+An oracle is an independently known expected result. Derive it from the requirement and fixture, not by calling the function being tested. Use parameterized tests for repeated input cases and isolated `tmp_path` or `TemporaryDirectory` for storage and process tests. Each case should arrange inputs, act, assert observable behavior and clean up.
+
+| Test ID | File | Scenario and expected result | Requirement |
+|---|---|---|---|
+| T01 | `test_ledger.py` | Empty summary: count 0, total 0, empty map. | FR-06 |
+| T02 | `test_ledger.py` | 125 food + 250 travel = 375, correct category totals; input unchanged. | FR-03/06, NFR-01/02 |
+| T03 | `test_ledger.py` | Amount grammar/range examples in Section 7, including one paise, maximum, zero, negative, excess precision and Unicode digits; exact accepted values. | FR-02/03 |
+| T04 | `test_ledger.py` | Real leap date `2028-02-29` accepted; `2026-02-29`, `20260110` rejected; bad category, blank/oversized/control-character description and Boolean amount rejected. | FR-02 |
+| T05 | `test_ledger.py` | Repeated identical purchases produce different sequential IDs; corrupted IDs rejected; returned records do not alias original records. | FR-04 |
+| T06 | `test_storage.py` | Missing and header-only load empty; no read-only creation. Zero-byte existing file rejected. | FR-05/07 |
+| T07 | `test_storage.py` | Round trip Unicode, comma and quote in allowed description; restored logical values and order match independent fixture. | FR-05 |
+| T08 | `test_storage.py` | Wrong header, missing/extra field, blank row, invalid UTF-8, malformed quote, noncanonical amount, bad ID and invalid date each reject whole file; original bytes unchanged. | FR-07 |
+| T09 | `test_storage.py` | Inject pre-replacement write/flush or replace error; original bytes identical and temporary resource cleaned up; original absent stays absent. | FR-08, NFR-05 |
+| T10 | `test_storage.py` | Exact row limit accepted if under byte cap; extra row rejected. Oversized file/read and candidate write rejected, prior bytes unchanged. | FR-10, NFR-07 |
+| T11 | `test_cli.py` | Help succeeds; unknown command/missing required option fails with status 2; no write. | FR-01/09 |
+| T12 | `test_cli.py` | Separate add, add, list, summary processes reproduce Section 8 expected output and persisted data. | FR-04/05/06/09 |
+| T13 | `test_cli.py` | Bad amount/category/date: status 2, stderr, no success stdout, unchanged file. | FR-02/08/09 |
+| T14 | `test_cli.py` | Corrupt file and simulated I/O error: status 1 and no success; read-only operations never rewrite storage. | FR-07/09 |
+| T15 | `test_cli.py` | Explicit path overrides environment; environment overrides default; empty/escaping path, directory and symlink rejected, no outside writes. | NFR-04 |
+| T16 | `test_cli.py` | Import all package modules in isolated working directory, no new ledger files or unexpected output. | NFR-02/03 |
+| T17 | `test_ledger.py` | Reorder valid amounts with appropriately reassigned IDs; summary unchanged; category sum equals total. | NFR-01 |
+
+Run CLI processes with an argument list, not shell interpolation, using the test interpreter; capture both streams and status, impose a reasonable timeout (e.g. 10 seconds for small local fixtures). Set a controlled environment (clear or set `LEDGER_FILE` intentionally) and working directory. Symlink tests may require platform capability; record an explicit blocked test and validate on a supported platform rather than silently skipping required evidence. Simulate deterministic I/O failure with a narrowly scoped test double; retain real filesystem round trips and process tests. Do not mock away the logic whose correctness is being asserted.
+
+Use real file comparison for preservation tests, not only a record count. Test both a pre-existing valid file and a missing target. For a bad row in a multi-row file, check that the operation does not return partial data or overwrite any row.
+
+## 13. Performance and operational safety
+
+Measure only after correctness. Use synthetic files of 100, 1,000 and (if within byte cap) 10,000 small records. Generate fixtures directly rather than repeatedly running `add` for fixture generation. Time load + summary for the same invocation method with `time.perf_counter`, three runs per size, record individual values and median, interpreter/OS, fixture bytes and record count. Verify totals after each run. Observe, do not assert an unsupported latency or throughput SLO. For any performance anomaly record input and environment; do not increase caps or resource use without review.
+
+Resource budget: local disk only, keep disposable fixtures and temp files small (target under 50 MiB total for test artifacts, excluding virtual environment); stop if space or process responsiveness becomes a problem. Run one project process at a time except the parent test runner and its sequential child processes. Do not run unbounded stress tests. Remove only files generated and owned by this exercise after confirming the path; preserve review evidence and backup needed for the recovery drill.
+
+Security and recovery checklist:
+
+- Use synthetic records; do not expose real account details, bank statements, environment secrets or personal file paths in screenshots, source code or prompts.
+- Validate both syntax and business meaning at trust boundaries; do not use `eval`, shell interpolation or assertions as input validation.
+- Never trust an existing ledger solely because the file has a `.csv` extension. Reject malformed content; do not automatically delete it.
+- Restrict paths and use ordinary user privileges. Do not store the ledger in a shared/public folder.
+- Use a controlled temporary file and publish after validation; do not open the destination for truncating writes.
+- Before experimenting with storage, make a separate verified copy of the synthetic ledger. Corrupt only a disposable copy. Demonstrate that an error preserves its bytes, then restore a known valid backup using a deliberate human action in that workspace and rerun summary.
+- If a write appears interrupted, inspect the ledger and compare with the expected record before retrying. A same-directory replacement is not a backup, a transaction manager or a concurrency guarantee.
+- Ignore `.venv`, caches, `.env`, generated data and temp artifacts; inspect tracked files separately, because ignore rules do not remove previously tracked data.
+
+## 14. Reproducibility, deliverables and acceptance
+
+Use the corresponding shared standards in the parent stage: project README, architecture decision, coding exercise, test plan, code review, security and completion-evidence templates. Their original locations are under [`00-Shared_Standards_and_Templates/`](../../../00-Shared_Standards_and_Templates/). Apply the actual approved copies when available, and reconcile any conflict before changing the contract.
+
+Deliver all 16 original repository files shown in Section 6 (five Python package files, three Python test files and eight documentation/configuration files). The project brief remains separate. Record actual results in the repository's acceptance and learning documents; do not create extra mandatory curriculum files.
+
+| Gate | Required evidence |
+|---|---|
+| G1 — Design | Requirements and independent examples, field contract, state/invariants, architecture decisions. FR/NFR traceable to tests. |
+| G2 — Functional | All applicable T01–T17 cases pass with exact known outcomes, including 125 + 250 = 375 and restart persistence. |
+| G3 — Safety | Invalid inputs, corrupted storage, capacity and failed pre-commit write tests pass; no out-of-workspace writes, no leaked sensitive data. Backup recovery demonstrated. |
+| G4 — Reproducibility | Clean environment install, import check, full suite output, interpreter/tool versions, commands, source commit or snapshot hash. Actual platform limitations recorded. |
+| G5 — Engineering | Review confirms clear boundaries, no circular imports, no unnecessary runtime dependencies, documented errors and scaling observations. |
+| G6 — Independent mastery | Learner passes unseen manual trace, independent coding variation, failure diagnosis and technical explanation without AI. |
+
+All gates are mandatory for declaring the **learner's project complete**. No percentage score compensates for a failed correctness, safety or evidence-integrity gate. Mark a test pending/blocked if not executed; correct and rerun any failed required case before marking accepted. A completed specification, a verified reference repository and independent mastery are different milestones.
+
+Evidence record (fill only after running):
+
+| Field | Learner entry |
+|---|---|
+| Date, platform, interpreter and tools | Pending |
+| Commit or source snapshot identifier | Pending |
+| Test ID and requirement ID | Pending |
+| Fixture and independent expected result | Pending |
+| Exact command, actual result and exit status | Pending |
+| Pass/fail/blocked and artifact location | Pending |
+| Defect, correction and rerun evidence | Pending |
+| Assistance used and independent defense | Pending |
+
+Record redacted text logs or screenshots if useful. Preserve failing test evidence before fixes. Do not claim an actual run from a sample output, and do not mark a curriculum progress tracker verified merely because the brief exists.
+
+### AI-assisted coding rules
+
+Attempt decomposition, pseudocode, core function and independent test oracle manually first. AI may explain a concept or review a bounded diff after the attempt. Inspect each changed line, confirm APIs against versioned documentation and execute the tests yourself. Never share credentials, real transactions or hidden evaluation cases. Do not allow an agent to delete, weaken or replace failing tests, loosen validation, fake output, install packages without approval or run destructive commands. Keep holdout cases separate from generated implementation and rerun the full suite after review. A learner must be able to make and defend a fresh change without AI.
+
+## 15. Common mistakes and debugging guide
+
+| Symptom | Likely cause | Diagnostic/remediation |
+|---|---|---|
+| Incorrect exact sum | Converted amount through `float` or wrong fractional padding | Trace `1.25`, `2.5`, `0.01` in minor units; assert integer values. |
+| `True` accepted as amount | Used `isinstance(value, int)` alone | Enforce exact integer type for stored in-memory values. |
+| Wrong category count | Overwrote subtotal instead of adding | Hand-trace two expenses in same category. |
+| Lost original records | Truncated target before validation or treated corrupt file as missing | Check file bytes before/after failing operation; use temp replacement. |
+| CSV fields shift | Used `.split(",")` instead of CSV parser | Test a comma and a quoted description. |
+| Unexpected duplicate behavior | Confused repeated purchase with repeated ID | Test two identical purchases and deliberate duplicate stored ID. |
+| Tests pass only from source directory | Incorrect package installation/import assumptions | Install from project root and run in a clean environment. |
+| Invalid command appears successful | Swallowed exception or printed success too early | Assert stderr/status and byte preservation. |
+| Report says "passed" with no logs | Confused expected and actual outputs | Run command; save actual evidence and mark unknowns. |
+
+## 16. Mastery review and handoff
+
+Without reading your implementation, explain:
+
+1. What is the distinction between an expense's CLI representation, domain representation and storage representation?
+2. Why must two costs of 125 and 250 total exactly 375? Why not use binary floating point?
+3. What happens when a stored amount is malformed, and why is skipping the row dangerous?
+4. Why is the CLI not the right place for business calculations? What makes summary testable?
+5. What can same-directory replacement guarantee under the documented assumptions, and what can it not guarantee?
+6. Why can two identical purchases both be valid? What evidence proves they persisted?
+7. What is the asymptotic cost of one add and of a series of adds? What would motivate changing storage?
+8. How would you prove an AI-written fix didn't hide a defect by changing the test?
+
+Remediation: revisit the owning module for each failed answer, implement a small fresh example, rerun relevant tests and repeat the defense with unseen inputs. A successful learner can now transfer this pattern to the next stage-level project, `02-log-investigation-and-reliability-cli.md`, where parsing, filtering and reliability diagnostics become the focus. That project has its own prerequisite gate; do not begin it solely because this brief has been read.
+
+Return to the [Projects index](README.md) and [Stage 1 overview](../README.md) when available to select the next eligible learning activity.

@@ -1,1325 +1,636 @@
-# Project 02 — Log Investigation & Reliability CLI
+# Project 02 — Log Investigation and Reliability CLI
 
-**Stage:** Stage 1 — Programming & Computational Thinking  
-**Project folder in the learning roadmap:** `Stage 1 — Programming & Computational Thinking/00-Stage-1-Overview/Projects/02-log-investigation-and-reliability-cli.md`  
-**Implementation repository:** `stage-1-projects/02-logscope/`  
-**Expected effort:** 15–25 focused hours  
-**Prerequisites:** Stage 1 modules 01–07 and Module 09 (iterators/generators, datetime, `Counter`, `deque`)  
-**Status:** Implementation guide and audit specification
+**Discipline:** `02-Python Programming & DSA/`  
+**Stage:** `01-Programming & Computational Thinking/`  
+**Category:** `C01-Programming and Computational Thinking Foundations/`  
+**Module:** `00-Stage-1-Overview/`  
+**Project repository:** [`02-log-investigation-and-reliability-cli/`](02-log-investigation-and-reliability-cli/)  
+**Level:** Foundation → introductory reliability engineering  
+**Project type:** Local, read-only, single-file command-line analysis  
+**Learning status:** Preview in Module 00; implement after prerequisite readiness.  
+**Specification revision:** 1.0 — proposed implementation contract; reconcile with approved standards before implementation.
 
-> This guide follows the supplied `learning-plan.md` Project 2 scope and engineering standard. It is a project brief plus a build plan: implement one milestone at a time, run the tests and quality gates, and record mistakes in `learning-notes.md`. Do not skip to the final code without understanding each module.
+## 1. Project overview
 
----
+### Problem statement
 
-## 1. Project outcome
+A fictional application emits a log record whenever a request succeeds, fails, or another event occurs. When an application stops behaving as expected, an engineer needs to answer questions such as: How many errors occurred? Which events occurred during a particular time window? How many records could not be interpreted? Opening a file and searching for the word `ERROR` is not reliable: that word might appear inside an ordinary message, and a malformed row might otherwise go unnoticed.
 
-Build `logscope`, a reliable command-line tool that investigates application logs. It must stream large files, tolerate malformed lines and undecodable bytes, summarize severity and service failures, detect bursts of errors, trace request IDs, filter by time, and emit human-readable or JSON reports.
+Build a Python command-line interface (CLI) that reads a small, authorized synthetic application log, converts each physical line to a validated record or a classified rejection, filters valid records, and produces a deterministic summary. A CLI receives arguments from the terminal and communicates through standard output, standard error, and a process exit status.
 
-This is a learning project that models common on-call and data-platform investigations. It is not a production log aggregation service.
+A **log record** describes an observed event in a system. Its timestamp, severity and event identifier are separate structured fields; its message is free-form text. A **malformed record** violates the declared input contract. It is not necessarily evidence of a service failure. Conversely, a syntactically valid `ERROR` record is an event reported by the source, not proof of a root cause.
 
-### Success criteria
+**Success scenario:** Three valid synthetic lines contain two `ERROR` records and one `INFO` record. A fourth line is malformed. The tool reports two errors and one rejected line, keeps the original input bytes unchanged, and makes its incomplete-data policy visible. Repeating the same run on the same input and options produces identical output. Fatal file errors return nonzero and never yield a misleading success report.
 
-By completion, you can explain and demonstrate:
+This is a teaching tool, not an incident-response platform, forensic evidence collector, production log monitor, or security audit system. Never use confidential production logs, even if you think you can redact them afterwards.
 
-- Why a generator is appropriate for line-by-line input and where memory still grows.
-- How a named-group regular expression defines a small log grammar.
-- How to parse timestamps into timezone-aware UTC datetimes.
-- How `Counter` and `deque` simplify frequency analysis and sliding windows.
-- How malformed data differs from setup failures and how exit codes communicate outcomes.
-- Why multi-file ordering is a design choice rather than an assumption.
-- How deterministic synthetic data creates a reproducible incident for regression tests.
-- How to test pure analysis separately from filesystem and CLI behaviour.
+## 2. Learning objectives and industry relevance
 
-## 2. Scope and explicit non-goals
+By the end, you should independently be able to:
 
-### In scope
+- Convert an ambiguous operational question into a precise input, transformation, output and failure contract.
+- Explain the difference between physical lines, parsed records, selected records, and aggregated results.
+- Interpret a small documented log grammar, validate timestamp syntax and calendar values, and handle UTF-8 explicitly.
+- Compose exact-match and time-window predicates without matching accidental substrings of message text.
+- Accumulate severity counts and rejection counts, prove their reconciliation, and explain empty input correctly.
+- Separate pure parsing/filtering/report logic from file and terminal I/O.
+- Choose record-level recovery versus fatal failure; distinguish an application's logged severity from the analyzer's exit status.
+- Test malformed data, boundary timestamps, read-only behavior, data leakage, reproducibility and resource limits.
+- Diagnose a deliberately introduced bug and modify a small feature without AI assistance.
 
-1. Read one or more UTF-8 log files as streams.
-2. Parse a documented log-line format using one anchored regular expression with named groups.
-3. Ignore blank lines; count malformed nonblank lines; replace invalid UTF-8 bytes and count affected lines.
-4. Count levels, report top repeated error messages, and calculate per-service error counts/rates.
-5. Detect error bursts with a configurable time window and threshold.
-6. Trace a request ID and return matching events in timestamp order.
-7. Apply inclusive `--since` and `--until` time filters.
-8. Provide `summary`, `bursts`, and `trace` commands with text and JSON output.
-9. Fail clearly for missing/unreadable files and enforce `--max-malformed-rate` (default 5%).
-10. Generate seeded synthetic logs containing a planted `payments` incident and malformed rows.
-11. Package as a `uv` project with tests, Ruff, and strict mypy.
+| Engineering context | Transferable skill |
+|---|---|
+| Software/backend engineering | Structured event parsing and deterministic diagnostics. |
+| DevOps/SRE | Triage by severity and time; distinguish missing or malformed telemetry from zero incidents. |
+| Data engineering | Schema validation, reject accounting, safe ingestion and reconciliation. |
+| ML/MLOps | Inspect synthetic training/job failures, inference errors and batch execution diagnostics. |
+| AI/agent engineering | Review synthetic tool execution events without exposing prompt contents, credentials or user data. |
 
-### Out of scope
+These are transferable foundations. This project does not compute service availability, incident causality, latency percentiles, SLO compliance, model quality or agent success. An error count alone is not an error rate over requests or a reliability measurement without a suitable denominator and coverage evidence.
 
-Real-time tailing, distributed search, log shipping, dashboards, cloud storage, authentication, alert delivery, and concurrent log ingestion. Those are later-stage concerns.
+## 3. Prerequisites and learning sequence
 
-### Data and privacy
+Reading this specification now is orientation, not proof of readiness. Reuse the previous expense ledger's input validation, pure functions, package layout, test isolation and CLI discipline; do not assume that repository has been implemented or accepted.
 
-Use synthetic logs only. Do not commit real production logs, credentials, tokens, IP addresses, personal data, or customer identifiers.
+| Curriculum owner | Required knowledge and preparation |
+|---|---|
+| 01 — Computational Thinking and Program Design | Requirements, decomposition, state, pseudocode, traces, invariants and counterexamples. Hand-trace four rows. |
+| 02 — Python Core Language and Data Types | Strings and slicing, lists, dictionaries, sets, integer counters, conversions, equality, `None`, Unicode. Distinguish bytes from decoded text. |
+| 03 — Control Flow and Iteration | Guard conditions, loops, Boolean predicates, short-circuit evaluation, termination. |
+| 04 — Functions, Scope, and Functional Programming | Arguments, return contracts, scope, pure functions, composition and side effects. |
+| 05 — Problem-Solving, Collections, and Algorithmic Habits | Filtering/grouping, complexity, parsing and regex basics (SC04). |
+| `06-Exceptions-Validation-and-Resource-Management/` | Specific exceptions, context managers, boundary validation and fail-fast versus recovery (01, 03–05, 07–08). |
+| `07-Text-Files-Structured-Data-and-CLI-Programs/` | Text I/O, paths, JSON, encodings, CLI, streams, environment configuration, bounded reads (01–02, 04–10, 12). |
+| `08-Modules-Packages-Dependencies-and-Code-Quality/` | Imports, main guard, src layout, environments, dependencies and documentation. |
+| `09-Testing-and-Systematic-Debugging/` | Unit/integration/CLI tests, parameterization, temporary files, regression and independent oracles. |
+| `14-Standard-Library-Toolkit/` | UTC timestamps (01), duration measurement (05), path portability (17), collections as needed. |
+| `17-Secure-Python-Coding/` | Input boundaries, safe paths, resource exhaustion, safe diagnostics (01, 03, 10–11). |
+| `18-Production-Habits-for-Python-Programs/` | Configuration and exit codes, safe logging, repeatability, measurement and documentation (01–04, 06, 08, 10, 12). |
 
----
+Computer Fundamentals prerequisites: file/directory navigation, regular files versus special devices, process execution and exit status, UTF-8 versus bytes, memory versus disk, basic terminal commands and user permissions. Revisit the owning lessons rather than re-learning all of them here. No OOP framework, advanced DSA, network service or parallel processing is needed.
 
-## 3. Contract before code
+### Readiness check (before coding)
 
-### 3.1 Accepted log grammar
+1. Split `2026-01-01T09:00:00Z|INFO|START|started` by the first three separators and identify each field.
+2. On paper, distinguish an INFO message containing `ERROR` from a record whose severity is ERROR.
+3. Explain why an invalid date such as February 30 must fail even if it has the right number of digits.
+4. Write a small function that counts values in a list without printing or modifying the list.
+5. Read a synthetic file in a context manager and explain what happens when it is closed.
+6. Describe a test that fails when a filter incorrectly includes its upper time boundary.
 
-A nonblank valid line follows this shape:
+If unable to answer or implement these independently, revisit the relevant lesson and try a fresh example. Do not skip the readiness gate by copying a full solution.
 
-```text
-2026-03-01T08:00:01Z INFO api req=r000001 request ok
-2026-03-01T08:00:02Z ERROR payments req=r000002 db timeout
-2026-03-01T08:00:03Z WARN worker started
-```
+## 4. Requirements and scope
 
-Grammar:
+### 4.1 User stories
 
-- Timestamp: UTC RFC-3339-like subset `YYYY-MM-DDTHH:MM:SSZ` (no fractional seconds or offsets in this first version).
-- Level: `DEBUG`, `INFO`, `WARN`, `ERROR`, or `CRITICAL`.
-- Service: one or more letters, digits, underscores, dots, or hyphens.
-- Request ID: optional `req=<identifier>` field immediately after service.
-- Message: the remaining text; it may be empty.
-- Blank/whitespace-only lines are ignored and do not affect the malformed rate.
-- A nonblank line that fails the grammar or has an impossible calendar timestamp is malformed.
-- Input is decoded as UTF-8 with `errors="replace"`. A line containing U+FFFD replacement characters is counted as an undecodable line and is also malformed rather than being silently accepted.
+- As a learner investigating a synthetic failure, I want an exact severity filter, so a word in a message cannot change the result.
+- As a reliability engineer in training, I want a half-open UTC time window, so adjacent windows partition events without double counting.
+- As a reviewer, I want invalid records counted even when filters exclude valid records, so filtering cannot conceal input quality.
+- As an operator, I want deterministic output, safe diagnostics and a nonzero fatal-error status, so automation can distinguish results from failures.
 
-The grammar is deliberately narrower than every possible logging format. State this limitation in the README.
+### 4.2 Functional requirements
 
-### 3.2 Time-filter semantics
-
-- Parse `--since` and `--until` as ISO-8601 timestamps.
-- Require timezone-aware values; normalize them to UTC.
-- Both bounds are inclusive.
-- If `since > until`, treat it as invalid command input (exit 2).
-- Parse and account for all nonblank input lines before applying event-time filters, so the malformed-rate gate describes the input files, not only the selected time window.
-
-### 3.3 Exit-code contract
-
-| Code | Meaning |
-|---:|---|
-| `0` | Command succeeded and malformed rate is within the configured limit |
-| `1` | Expected operational/data failure: missing/unreadable input, malformed-rate threshold exceeded, or no trace matches |
-| `2` | Invalid arguments or invalid option values (`argparse` convention) |
-
-Unexpected programming errors must not be swallowed. Reports go to `stdout`; warnings and diagnostics go to `stderr`. JSON on stdout must remain valid JSON even when a warning is emitted.
-
-### 3.4 Important scalability decision
-
-A generator keeps ingestion memory proportional to the current line/event and the analysis state, not the full input file. However, `trace` must retain matching events and deterministic top-N/reporting keeps bounded summary state. `bursts` keeps a sliding deque and returns detected burst summaries. This implementation processes files sequentially; it does **not** globally merge interleaved timestamps across files. For burst analysis, input must be timestamp-ordered within each file and files must be supplied in chronological order. If that assumption cannot be guaranteed, use the stretch-goal `heapq.merge` design or explicitly sort events (with higher memory cost).
-
----
-
-## 4. Architecture and project tree
-
-Create this independent project inside the practice repository described in `learning-plan.md`.
-
-```text
-stage-1-projects/
-├── README.md
-├── .gitignore
-└── 02-logscope/
-    ├── pyproject.toml
-    ├── uv.lock
-    ├── README.md
-    ├── design-notes.md
-    ├── learning-notes.md
-    ├── data/
-    │   └── .gitkeep
-    ├── tools/
-    │   └── make_logs.py
-    ├── src/
-    │   └── logscope/
-    │       ├── __init__.py
-    │       ├── parser.py
-    │       ├── analysis.py
-    │       ├── report.py
-    │       └── cli.py
-    └── tests/
-        ├── test_parser.py
-        ├── test_analysis.py
-        ├── test_reports.py
-        └── test_cli.py
-```
-
-### Module responsibilities
-
-| File | Responsibility | Must not do |
+| ID | Required behavior | Acceptance link |
 |---|---|---|
-| `parser.py` | Grammar, event model, streaming input, parse statistics, time parsing | Print reports or choose exit codes |
-| `analysis.py` | Pure counts, top-N, service rates, burst detection, trace filtering | Open files or print |
-| `report.py` | Convert a report dictionary to deterministic text/JSON | Read files or inspect CLI arguments |
-| `cli.py` | `argparse`, orchestration, stdout/stderr, exit codes | Contain core parsing/analysis algorithms |
-| `tools/make_logs.py` | Seeded synthetic log generation | Generate or access real logs |
-| `tests/` | Unit, integration, boundary, regression, and CLI tests | Depend on the current working directory or wall-clock time |
+| FR01 | Resolve one approved synthetic `.log` file; open read-only; enforce file and line limits. | T10–T13, T20 |
+| FR02 | Interpret exactly the declared v1 log grammar and extract UTC timestamp, severity and event. | T01–T05 |
+| FR03 | Classify each physical line as valid or rejected with one stable reason; count blanks as rejected. | T02–T06 |
+| FR04 | Apply optional exact `--level` and `--event` filters using AND semantics. | T07–T08 |
+| FR05 | Apply optional inclusive `--since` and exclusive `--until` UTC limits, validating order. | T08–T09 |
+| FR06 | Summarize physical, valid, rejected, selected and filtered-out counts and all five severity buckets. | T06–T09, T14 |
+| FR07 | Count every rejection by reason and retain at most five safe examples in file order. | T05–T06, T15 |
+| FR08 | Default to recover-and-report for record errors; offer strict mode that withholds stdout if any rejection exists. | T06, T16 |
+| FR09 | Map invalid options, path errors, I/O errors and malformed-record policy to documented exit statuses and channels. | T09–T13, T16–T17 |
+| FR10 | Provide deterministic JSON output and a discoverable `--help`; package executable as a Python module. | T14, T17–T18 |
+| FR11 | Do not emit source messages, raw invalid lines, untrusted arguments or source paths in normal output or expected-error diagnostics. | T15, T19 |
+| FR12 | Never modify the source; preserve input bytes on success, strict rejection and fatal failures. | T13, T16, T20 |
 
----
+### 4.3 Non-functional requirements
 
-## 5. Milestone 1 — Decompose the problem
+| ID | Quality attribute | Measurable condition |
+|---|---|---|
+| NFR01 | Correctness | All reconciliation equations in §7 hold, and hand-derived oracles agree exactly. |
+| NFR02 | Reliability | Expected errors do not emit a traceback; fatal errors have empty stdout before publication; no success status on I/O failure. |
+| NFR03 | Privacy | Synthetic inputs only; no message body or raw rejected data in output, diagnostics or retained evidence. |
+| NFR04 | Resource bounds | File ≤ 1,048,576 bytes; logical line payload ≤ 4,096 bytes; only five rejection samples; no unbounded read. |
+| NFR05 | Reproducibility | Same input bytes, arguments and compatible environment produce the same canonical report and warning. |
+| NFR06 | Maintainability | Separate components, no circular imports, no external work on import, pure functions tested directly. |
+| NFR07 | Portability | Explicit UTF-8, LF/CRLF handling, module invocation and platform-aware paths; record actually tested platforms. |
+| NFR08 | Testability | Real subprocess CLI tests and isolated unit tests, protected independent oracle and failure drills. |
+| NFR09 | Cost | Local CPU-only; no service credentials, subscription, GPU, paid API or remote processing. |
 
-Before implementation, create `design-notes.md`. Start with this checklist and add your own examples.
+### 4.4 Non-goals and assumptions
 
-### Inputs
+One static file in an isolated, learner-owned workspace. No concurrent writer, log rotation, tailing, remote log server, compressed input, multi-line stack traces, wildcard expansion, arbitrary paths, offset conversion, leap seconds, locale-dependent dates, user-defined regex, raw-record export, dashboard or automatic remediation. Full streaming architecture belongs to Project 08. There is no guarantee of forensic integrity, authentication of source events, complete redaction of arbitrary production data, or protection against a malicious process that changes paths concurrently. Treat every permitted input as untrusted data for validation, not executable instructions.
 
-- One or more log paths.
-- Command (`summary`, `bursts`, or `trace`).
-- Optional inclusive UTC time bounds.
-- `--format text|json`.
-- For `summary`: top-N count.
-- For `bursts`: positive window in seconds and positive error threshold.
-- For `trace`: request ID.
-- Maximum malformed-line rate in the inclusive range 0–1.
+## 5. Technology stack and environment
 
-### Outputs
+| Technology | Use and rationale |
+|---|---|
+| CPython 3.12.x | Conservative baseline shared with Project 01; confirm installed supported patch and record actual version. |
+| `argparse` | Explicit CLI arguments, choices, help and usage contract; override unsafe default error text as specified. |
+| `pathlib`, `os`, `stat` | Controlled local paths, file metadata and regular-file checks. |
+| `datetime` | Parse a narrow UTC grammar into timezone-aware values and compare instants. |
+| `re`, `str`, `bytes` | Full field grammar checks, delimiter splitting and strict UTF-8 decoding. |
+| `dict`, `list`, `json` | Fixed-size aggregation, bounded rejection samples and canonical output. |
+| `time.perf_counter`, `statistics` | Elapsed time and median for a controlled experiment. |
+| `pytest`, `tempfile`/pytest `tmp_path`, `subprocess` | Development-only verification, isolated fixtures, real process tests. |
+| `venv`, `pip`, setuptools | Isolated package installation; record compatible dependencies, not an implied lockfile. |
+| Git and text editor | Small reviewable changes and evidence records. |
 
-- Summary counts by level.
-- Top repeated error messages.
-- Per-service total events, error count, and error rate.
-- Burst windows (start, end, number of errors).
-- Matching request trace in timestamp order.
-- Input/parse statistics: nonblank lines, valid events, malformed lines, undecodable lines, malformed rate.
-- Operational warnings on stderr and documented exit code.
+No third-party runtime dependencies. Use an ordinary laptop and a learner-owned writable local workspace. Network is unnecessary for normal execution and tests. Installing the approved build/test tools may require network access; use a trusted index or approved offline wheelhouse. Do not install globally or with administrative privileges. Choose exact compatible package versions when implementing `pyproject.toml`; do not equate a `pyproject.toml` declaration with locked transitive dependencies.
 
-### Pseudocode
+The following commands apply only after the repository is implemented. From its root:
+
+Linux/macOS/WSL:
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -e ".[test]"
+.venv/bin/python -m loginspect.cli --help
+.venv/bin/python -m pytest -q
+```
+
+Windows PowerShell:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[test]"
+.\.venv\Scripts\python.exe -m loginspect.cli --help
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+Record `--version`, `-m pip --version`, `-m pip freeze`, and `-m pytest --version` using the actual virtual-environment interpreter. Verify package import in a clean environment. Test a reviewed noneditable install before claiming installation portability. Setup instructions do not assert that code already exists.
+
+## 6. Architecture and original repository structure
 
 ```text
-parse CLI arguments
-validate time bounds and numeric thresholds
-initialize ParseStats
-for each input path:
-    stream nonblank lines
-    count every nonblank line
-    decode with replacement and flag replacement characters
-    parse line into an event or count malformed
-    keep event state needed by selected command
-apply inclusive time filter to valid events
-build the selected report
-write deterministic text or JSON to stdout
-write diagnostics to stderr
-return exit 1 if an operational/data gate failed; otherwise 0
+02-log-investigation-and-reliability-cli/
+├── .env.example
+├── .gitignore
+├── README.md
+├── acceptance-criteria.md
+├── architecture-and-decisions.md
+├── data/
+│   └── README.md
+├── learning-notes.md
+├── pyproject.toml
+├── src/
+│   └── loginspect/
+│       ├── __init__.py
+│       ├── cli.py
+│       ├── filters.py
+│       ├── parser.py
+│       └── report.py
+└── tests/
+    ├── test_cli.py
+    ├── test_parser.py
+    └── test_report.py
 ```
 
-### Edge-case table to complete
+This companion specification sits beside the repository. `data/demo.log`, generated fixtures, `.venv` and caches are local runtime artifacts, not extra curriculum entries. Keep the original three test filenames; predicate unit tests belong in `test_report.py` (with clear naming) and integration tests in `test_cli.py`.
 
-| Case | Expected behaviour |
+### 6.1 Data flow and dependency direction
+
+```text
+CLI arguments / environment
+          |
+          v
+cli.py — validate configuration, safe path, bounded read
+          |
+          v
+parser.py — frame physical lines → valid Record OR Rejection
+          |
+          v
+filters.py — select only valid records
+          |
+          v
+report.py — reconcile counts → summary → JSON
+          |
+          v
+cli.py — apply strict policy, publish stdout/stderr + exit status
+```
+
+The diagram shows runtime data flow, not mutual imports. `cli.py` imports the other modules. `filters.py` may import `parse_timestamp` from `parser.py`; `report.py` may import parser constants and `matches` from `filters.py`. Neither parser nor filters imports report or CLI. `__init__.py` performs no I/O. Keep all non-CLI functions independent of filesystem, process environment and terminal.
+
+### 6.2 Proposed component interfaces
+
+The signatures are design boundaries, not complete source code. `Record`, `Rejection`, `FilterSpec` and `Summary` are descriptive names for dictionaries; you may introduce type aliases after learning annotations. No class framework is required.
+
+| File | Interface and responsibility |
 |---|---|
-| Empty file | Valid zero-event report, exit 0 |
-| Whitespace-only file | Zero nonblank lines, malformed rate 0 |
-| Only malformed nonblank lines | Report still produced; threshold normally fails |
-| Invalid calendar timestamp such as month 13 | Count malformed; do not crash |
-| Invalid UTF-8 bytes | Replacement decoding; affected line counted malformed |
-| Missing file | Clear stderr diagnostic, exit 1 |
-| Same timestamp on several events | Stable order preserved by input order |
-| Exactly at `--since` or `--until` | Included |
-| `since > until` | Invalid usage, exit 2 |
-| Exactly threshold errors within exactly window duration | Burst detected (inclusive window) |
-| Threshold 1 | Each isolated error qualifies; bursts are grouped according to the documented state rule |
-| Request ID not found | Clear stderr diagnostic, exit 1 |
-| Multi-file timestamps overlap | Behaviour follows documented input-order assumption; add merge support as stretch goal |
-| Very long single line | Parser should remain linear/simple; test a 200 KB line |
-| Unicode in message | Preserved in UTF-8 output |
+| `parser.py` | `iter_lines(data: bytes)` yields `(line_number, payload_bytes)` pairs using §7 framing. `parse_timestamp(text: str)` returns an aware UTC `datetime` or raises `ValueError` for invalid timestamp. `parse_line(line_number: int, payload: bytes)` returns exactly one `Record` or `Rejection` (§7), never prints. It converts expected input defects into reason codes. |
+| `filters.py` | `build_filter(*, level=None, event=None, since=None, until=None)` validates and returns `FilterSpec` or raises `ValueError`. `matches(record, spec) -> bool` tests a valid record; missing filter values mean unrestricted. It never modifies the record. |
+| `report.py` | `summarize(outcomes, spec) -> Summary` consumes the outcome iterable once, calls `matches` for valid records, updates counters and bounded samples; `render(summary) -> str` returns canonical JSON plus final newline. No file access or printing. |
+| `cli.py` | `resolve_input(raw_path, workspace_root)` returns a validated path or raises an expected configuration error. `read_input(path) -> bytes` uses a context manager and enforces size/regular-file checks; raises `OSError` for I/O or a documented capacity/input error. `main(argv=None) -> int` validates args, configures filters, calls other modules, maps errors, handles publication; module guard exits with returned status. |
+| `__init__.py` | Inert regular package marker; importing it or other modules does not parse arguments, read files or run the analyzer. |
 
----
+`iter_lines` takes an already bounded bytes object; it is not responsible for file permissions or opening files. Use `ValueError` for malformed user options in the filter builder, not for every programming error. `parse_line` catches only specific expected conversion errors. Don't convert an unexpected coding defect into a valid empty report. Keep the reason code vocabulary centralized in the parser and stable ordering in report.
 
-## 6. Milestone 2 — Create the package and tooling
+### 6.3 Supporting document responsibilities
 
-From the `stage-1-projects` root:
+| File | Required content |
+|---|---|
+| `README.md` | Problem, setup, sample fixture reproduction, CLI contract, commands, exit codes, safe operation and limitations. |
+| `acceptance-criteria.md` | FR/NFR to test and evidence traceability; record expected results independently before implementation, then actual results. |
+| `architecture-and-decisions.md` | Data flow, interfaces and ADRs for format, UTC, recovery/strict policy, bounded read and data-minimal output. |
+| `data/README.md` | Synthetic provenance, exact encoding/framing, generator/fixture instructions, hand-derived oracles, cleanup. |
+| `learning-notes.md` | Manual traces, reasoning, independent changes, debugging and remaining gaps. |
+| `pyproject.toml` | Build metadata, package discovery, supported Python, optional `test` extra and test configuration; verify installation. |
+| `.env.example` | Harmless `LOGINSPECT_FILE=data/demo.log`; never a token or real path. |
+| `.gitignore` | Ignore virtual environment, cache, local `.env`, generated logs and other private local outputs; retain `data/README.md`. Check tracked files separately. |
 
-```bash
-uv init --package logscope
-cd logscope
-uv add --dev pytest ruff mypy
+## 7. Data contract (version 1)
+
+### 7.1 Input framing and schema
+
+The source is a bounded sequence of bytes, interpreted as UTF-8 one physical line at a time. No header, no comments, no UTF-8 BOM. LF (`0A`) terminates a line; a CR (`0D`) immediately before that LF is part of a CRLF terminator. Accept a last nonempty line without LF. Strip only that terminator, not arbitrary whitespace. A lone CR elsewhere is invalid control text. Empty file has zero lines; a final LF does not invent an extra blank line; an actual blank physical line is a rejection.
+
+Each logical payload must have at most 4,096 bytes after terminator removal. Strictly decode UTF-8; do not use `errors='ignore'` or replacement characters for invalid byte sequences. Reject a BOM (U+FEFF) anywhere in a payload; `str.isprintable()` also excludes it. Reject other nonprintable characters anywhere (tabs, terminal escape, control characters, Unicode line/paragraph separators). This is a narrow teaching format, not a universal log grammar.
+
+```text
+YYYY-MM-DDTHH:MM:SSZ|LEVEL|EVENT|MESSAGE
 ```
 
-Adjust the generated project metadata so the import package is `logscope` and the console command is `logscope`. Keep the generated `[build-system]` table from `uv` unless you know why it must change.
+| Field | Contract |
+|---|---|
+| `timestamp` | Exactly 20 ASCII characters; `YYYY-MM-DDTHH:MM:SSZ`; four-digit year 0001–9999, valid Gregorian date, 00–23 hours, 00–59 minutes and seconds. UTC only, no fractional seconds or offsets. |
+| `level` | Exact uppercase `DEBUG`, `INFO`, `WARNING`, `ERROR`, `CRITICAL`. No normalization of log text. |
+| `event` | ASCII `[A-Z][A-Z0-9_]{0,31}` (full match); symbolic synthetic event, not user identifier. |
+| `message` | Nonempty, not solely spaces; all characters printable. `|` may occur here. Do not trim or interpret it; validate and discard it immediately. |
 
-Use this `pyproject.toml` shape (retain a compatible build-system table generated by `uv`):
+Split at the first three literal `|` delimiters (e.g., `split('|', 3)`). Four fields must result. A fifth delimiter belongs to message text. Use a full match against the timestamp shape `[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z`, then `datetime.fromisoformat` to validate the actual date/time. The shape guard is necessary because `fromisoformat` also supports other ISO-style representations. The trailing `Z` creates an aware UTC value in Python 3.12. Reject leap seconds and year 0000; do not silently convert naive dates to local time.
 
-```toml
-[project]
-name = "logscope"
-version = "0.1.0"
-description = "Streaming log investigation and reliability CLI"
-requires-python = ">=3.12"
-dependencies = []
+### 7.2 Parsed data and rejection policy
 
-[project.scripts]
-logscope = "logscope.cli:main"
+`Record` has exact keys `kind` (literal `record`), `line_number` (positive int), `timestamp` (aware UTC datetime), `level` (allowed str), `event` (validated str). Message text is deliberately absent: this analysis does not need it. `Rejection` has exact keys `kind` (literal `rejection`), `line_number` (positive int), `reason` (one fixed code below). These are mutually exclusive outcomes.
 
-[dependency-groups]
-dev = ["pytest", "ruff", "mypy"]
+Check each payload in this order; first failing rule wins, giving one reason even if several defects exist:
 
-[tool.ruff]
-line-length = 100
+| Priority | Reason code | Condition |
+|---:|---|---|
+| 1 | `LINE_TOO_LONG` | Payload exceeds 4,096 bytes. |
+| 2 | `BAD_UTF8` | Strict UTF-8 decoding fails. |
+| 3 | `BLANK` | Empty decoded string or only ASCII spaces. |
+| 4 | `UNSAFE_TEXT` | Any nonprintable character, including BOM or residual CR. |
+| 5 | `FIELD_COUNT` | Fewer than three delimiters. |
+| 6 | `BAD_TIMESTAMP` | Timestamp shape or calendar/time invalid. |
+| 7 | `BAD_LEVEL` | Severity not in the exact set. |
+| 8 | `BAD_EVENT` | Event does not full-match its grammar. |
+| 9 | `BAD_MESSAGE` | Message empty or all spaces. |
 
-[tool.ruff.lint]
-select = ["E", "F", "I", "B", "UP", "SIM", "C4", "RUF"]
+No raw line, message, path, exception text or extracted event ID goes into the output report. For a file with only rejected rows, the selected count is zero, but `rejected > 0` prevents treating the file as an ordinary empty log. Duplicate valid lines count separately; this counts records, not unique incidents or deduplicated requests. Do not drop repeated errors.
 
-[tool.mypy]
-python_version = "3.12"
-strict = true
-mypy_path = "src"
+### 7.3 Filter contract
 
-[tool.pytest.ini_options]
-testpaths = ["tests"]
-addopts = "-ra"
+`FilterSpec` contains `level`, `event`, `since`, `until`. Missing value means `None`; timestamps are aware UTC datetimes. Validate level/event options with the same exact rules as record fields. `since` and `until` use the timestamp grammar. If both are given, require `since < until`; equal or reversed bounds are invalid configuration, not an empty query. The result is true only when every supplied predicate holds:
+
+```text
+(level missing OR record.level == level)
+AND (event missing OR record.event == event)
+AND (since missing OR record.timestamp >= since)
+AND (until missing OR record.timestamp < until)
 ```
 
-After configuring the project, run:
+An event exactly at `since` is included; one exactly at `until` is excluded. No substring matching, severity threshold, case-folding or timestamp sorting. All rejections are counted before selection, including records whose malformed timestamp would have been outside a window. Malformed data cannot be reliably time-filtered.
 
-```bash
-uv sync
-uv run python --version
-uv run pytest
-uv run ruff check .
-uv run ruff format --check .
-uv run mypy --strict src
+### 7.4 Output schema, state and invariants
+
+`Summary` is a dictionary with these exact keys: `schema_version` (integer 1), `physical_lines`, `valid`, `rejected`, `selected`, `filtered_out` (all nonnegative integers), `by_level` (five fixed severity keys, counts of selected records), `rejected_by_reason` (all nine fixed keys, counts), `rejection_samples` (at most five dictionaries with exact keys `line_number` and `reason`, first rejections in ascending physical line order). All counters include zero values. No generated timestamp, input path, event name or message. `render` uses `json.dumps(summary, sort_keys=True, indent=2, ensure_ascii=True, allow_nan=False)` plus a final newline. The CLI writes ASCII report bytes with LF on all platforms (binary stdout for module invocation, or explicitly controlled newline translation). Tests compare bytes; this is not a claim of general-purpose canonical JSON standard conformance.
+
+For every processed prefix and at completion:
+
+- `physical_lines = valid + rejected`.
+- `valid = selected + filtered_out`.
+- `sum(by_level.values()) = selected`.
+- `sum(rejected_by_reason.values()) = rejected`.
+- `len(rejection_samples) = min(5, rejected)` and samples are the first rejected line numbers in file order.
+- Every input physical line receives exactly one outcome; every valid outcome is selected once or filtered once; every rejected outcome increments exactly one reason bucket.
+
+Initialize counters to zero. Return fresh dictionaries/lists. Do not change the source, mutate inputs, compute percentages with a zero denominator, or claim that the selected count measures actual service health.
+
+## 8. Command contract and worked examples
+
+Use `python -m loginspect.cli` with the isolated interpreter from the repository root. The command is single-purpose; no subcommands are necessary.
+
+| Argument | Meaning |
+|---|---|
+| `--file PATH` | Optional controlled relative path; precedence in §9. |
+| `--level LEVEL` | Optional exact severity. |
+| `--event EVENT` | Optional exact synthetic event token. |
+| `--since UTC` | Optional inclusive lower bound. |
+| `--until UTC` | Optional exclusive upper bound. |
+| `--strict` | Reject whole analysis if any physical line is malformed. |
+| `-h`, `--help` | Static usage/help, exit 0 without reading config or files. |
+
+Disable long-option abbreviations (`allow_abbrev=False`). Repeated value options follow normal argparse last-value-wins semantics; repeated `--strict` is true. No positional arguments. Standard argparse may echo an invalid value or unknown argument; implement a small safe parser error override that prints only a fixed diagnostic plus static usage, exits 2, and does not interpolate the rejected token. CLI/configuration parsing follows the documented contract even on malformed options. Help text is not a data report.
+
+### 8.1 Synthetic sample fixture
+
+Save exactly the following four lines as UTF-8 without BOM, LF separators and a final LF in `data/demo.log`. This is invented text. The malformed line is intentional.
+
+```text
+2026-01-01T09:00:00Z|INFO|START|job started
+2026-01-01T09:01:00Z|ERROR|REQUEST_FAILED|simulated timeout
+2026-01-01T09:02:00Z|ERROR|REQUEST_FAILED|simulated connection error
+malformed record
 ```
 
-Commit `uv.lock`. Do not commit `.venv`, caches, generated logs, or real log files.
-
----
-
-## 7. Milestone 3 — Implement the parser and streaming reader
-
-### `src/logscope/__init__.py`
-
-```python
-"""Logscope: a small, streaming log investigation CLI."""
-
-__version__ = "0.1.0"
-```
-
-### `src/logscope/parser.py`
-
-```python
-"""Log grammar, event model, streaming reader, and parse statistics."""
-
-from __future__ import annotations
-
-import re
-from collections.abc import Iterable, Iterator
-from dataclasses import dataclass
-from datetime import UTC, datetime
-from pathlib import Path
-
-LINE_RE = re.compile(
-    r"^(?P<ts>\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z)\s+"
-    r"(?P<level>DEBUG|INFO|WARN|ERROR|CRITICAL)\s+"
-    r"(?P<service>[\w.-]+)"
-    r"(?:\s+req=(?P<request_id>[\w.-]+))?"
-    r"(?:\s+(?P<message>.*))?$"
-)
-REPLACEMENT_CHARACTER = "\ufffd"
-
-
-@dataclass(frozen=True, slots=True)
-class LogEvent:
-    """One valid log event; timestamps are always timezone-aware UTC."""
-
-    timestamp: datetime
-    level: str
-    service: str
-    request_id: str | None
-    message: str
-
-
-@dataclass(slots=True)
-class ParseStats:
-    """Counts used to calculate input quality and enforce the malformed-rate gate."""
-
-    total_nonblank: int = 0
-    valid_events: int = 0
-    malformed: int = 0
-    undecodable_lines: int = 0
-
-    @property
-    def malformed_rate(self) -> float:
-        """Return malformed / nonblank lines; an empty input has rate zero."""
-        if self.total_nonblank == 0:
-            return 0.0
-        return self.malformed / self.total_nonblank
-
-
-def parse_line(line: str) -> LogEvent | None:
-    """Parse a single line, returning None for malformed syntax or impossible dates."""
-    match = LINE_RE.fullmatch(line.rstrip("\r\n"))
-    if match is None:
-        return None
-
-    try:
-        timestamp = datetime.strptime(match["ts"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
-    except ValueError:
-        return None
-
-    return LogEvent(
-        timestamp=timestamp,
-        level=match["level"],
-        service=match["service"],
-        request_id=match["request_id"],
-        message=match["message"] or "",
-    )
-
-
-def read_events(paths: Iterable[Path], stats: ParseStats) -> Iterator[LogEvent]:
-    """Yield valid events line by line; malformed nonblank lines are counted, not raised.
-
-    File-open errors intentionally propagate to the CLI, which can report an operational
-    failure with the path. Input paths are processed in the order supplied.
-    """
-    for path in paths:
-        with path.open("r", encoding="utf-8", errors="replace", newline=None) as handle:
-            for raw_line in handle:
-                if not raw_line.strip():
-                    continue
-
-                stats.total_nonblank += 1
-                has_decode_replacement = REPLACEMENT_CHARACTER in raw_line
-                event = None if has_decode_replacement else parse_line(raw_line)
-
-                if event is None:
-                    stats.malformed += 1
-                    if has_decode_replacement:
-                        stats.undecodable_lines += 1
-                    continue
-
-                stats.valid_events += 1
-                yield event
-
-
-def parse_time(value: str) -> datetime:
-    """Parse an ISO-8601 timestamp and require an explicit timezone offset."""
-    normalized = value.strip()
-    if normalized.endswith("Z"):
-        normalized = f"{normalized[:-1]}+00:00"
-    try:
-        parsed = datetime.fromisoformat(normalized)
-    except ValueError as exc:
-        raise ValueError(f"invalid ISO-8601 timestamp: {value!r}") from exc
-    if parsed.tzinfo is None or parsed.utcoffset() is None:
-        raise ValueError("timestamp must include a timezone, for example 2026-03-01T08:00:00Z")
-    return parsed.astimezone(UTC)
-```
-
-### Parser tests — `tests/test_parser.py`
-
-```python
-from datetime import UTC, timedelta
-from pathlib import Path
-
-import pytest
-
-from logscope.parser import ParseStats, parse_line, parse_time, read_events
-
-
-def test_parse_line_with_request_id() -> None:
-    event = parse_line("2026-03-01T10:00:00Z ERROR api req=abc-1 db timeout")
-    assert event is not None
-    assert event.request_id == "abc-1"
-    assert event.message == "db timeout"
-    assert event.timestamp.tzinfo is UTC
-
-
-def test_parse_line_without_request_id_and_empty_message() -> None:
-    event = parse_line("2026-03-01T10:00:01Z INFO worker")
-    assert event is not None
-    assert event.request_id is None
-    assert event.message == ""
-
-
-@pytest.mark.parametrize(
-    "line",
-    [
-        "garbage",
-        "2026-13-45T10:00:00Z ERROR api broken",
-        "2026-03-01T10:00:00Z error api lower-case-level",
-        "2026-03-01T10:00:00 ERROR api missing-z",
-    ],
-)
-def test_malformed_lines_return_none(line: str) -> None:
-    assert parse_line(line) is None
-
-
-def test_reader_counts_malformed_blank_and_valid_lines(tmp_path: Path) -> None:
-    path = tmp_path / "app.log"
-    path.write_text(
-        "garbage\n2026-03-01T10:00:00Z INFO api request ok\n \n",
-        encoding="utf-8",
-    )
-    stats = ParseStats()
-    events = list(read_events([path], stats))
-    assert len(events) == 1
-    assert (stats.total_nonblank, stats.valid_events, stats.malformed) == (2, 1, 1)
-
-
-def test_invalid_utf8_line_is_counted_as_malformed(tmp_path: Path) -> None:
-    path = tmp_path / "bad.log"
-    path.write_bytes(b"2026-03-01T10:00:00Z INFO api good\n\xffbad bytes\n")
-    stats = ParseStats()
-    events = list(read_events([path], stats))
-    assert len(events) == 1
-    assert stats.undecodable_lines == 1
-    assert stats.malformed == 1
-
-
-def test_parse_time_requires_timezone_and_normalizes_to_utc() -> None:
-    parsed = parse_time("2026-03-01T11:00:00+01:00")
-    assert parsed.utcoffset() == timedelta(0)
-    assert parsed.hour == 10
-    with pytest.raises(ValueError, match="timezone"):
-        parse_time("2026-03-01T10:00:00")
-```
-
-**Learning checkpoint:** Explain why `parse_line()` returns `None` for malformed data instead of printing or raising an exception. Explain why file-open errors are different from malformed lines.
-
----
-
-## 8. Milestone 4 — Implement pure analysis functions
-
-### `src/logscope/analysis.py`
-
-```python
-"""Pure analysis functions over parsed events."""
-
-from __future__ import annotations
-
-from collections import Counter, deque
-from collections.abc import Iterable
-from datetime import datetime, timedelta
-
-from .parser import LogEvent
-
-ERROR_LEVELS = frozenset({"ERROR", "CRITICAL"})
-
-
-def filter_events(
-    events: Iterable[LogEvent],
-    since: datetime | None = None,
-    until: datetime | None = None,
-) -> list[LogEvent]:
-    """Return events within inclusive timezone-aware bounds, preserving input order."""
-    result: list[LogEvent] = []
-    for event in events:
-        if since is not None and event.timestamp < since:
-            continue
-        if until is not None and event.timestamp > until:
-            continue
-        result.append(event)
-    return result
-
-
-def level_counts(events: Iterable[LogEvent]) -> dict[str, int]:
-    """Count events by level with deterministic key order."""
-    counts = Counter(event.level for event in events)
-    return {level: counts[level] for level in sorted(counts)}
-
-
-def top_error_messages(
-    events: Iterable[LogEvent], limit: int = 5
-) -> list[dict[str, str | int]]:
-    """Return the most frequent ERROR/CRITICAL messages with deterministic tie-breaks."""
-    if limit < 1:
-        raise ValueError("limit must be at least 1")
-    counts = Counter(
-        event.message for event in events if event.level in ERROR_LEVELS
-    )
-    ranked = sorted(counts.items(), key=lambda item: (-item[1], item[0]))[:limit]
-    return [{"message": message, "count": count} for message, count in ranked]
-
-
-def service_stats(events: Iterable[LogEvent]) -> list[dict[str, str | int | float]]:
-    """Calculate per-service totals, errors, and error rate; zero events are absent."""
-    counts: dict[str, Counter[str]] = {}
-    for event in events:
-        counts.setdefault(event.service, Counter())["total"] += 1
-        if event.level in ERROR_LEVELS:
-            counts[event.service]["errors"] += 1
-
-    rows: list[dict[str, str | int | float]] = []
-    for service in sorted(counts):
-        total = counts[service]["total"]
-        errors = counts[service]["errors"]
-        rows.append(
-            {
-                "service": service,
-                "total": total,
-                "errors": errors,
-                "error_rate": errors / total,
-            }
-        )
-    return rows
-
-
-def find_error_bursts(
-    events: Iterable[LogEvent],
-    window: timedelta,
-    threshold: int,
-) -> list[dict[str, str | int]]:
-    """Find error bursts using a sliding deque; events must be timestamp ordered.
-
-    The window is inclusive: an error exactly `window` seconds before the current error
-    remains in the window. Each qualifying run emits one burst when it crosses threshold;
-    it will not emit again until the count drops below threshold.
-    """
-    if window < timedelta(0):
-        raise ValueError("window must be non-negative")
-    if threshold < 1:
-        raise ValueError("threshold must be at least 1")
-
-    recent: deque[datetime] = deque()
-    bursts: list[dict[str, str | int]] = []
-    in_burst = False
-
-    for event in events:
-        if event.level not in ERROR_LEVELS:
-            continue
-        recent.append(event.timestamp)
-        while recent and event.timestamp - recent[0] > window:
-            recent.popleft()
-
-        if len(recent) >= threshold and not in_burst:
-            bursts.append(
-                {
-                    "start": recent[0].isoformat().replace("+00:00", "Z"),
-                    "end": event.timestamp.isoformat().replace("+00:00", "Z"),
-                    "count": len(recent),
-                }
-            )
-            in_burst = True
-        elif len(recent) < threshold:
-            in_burst = False
-
-    return bursts
-
-
-def trace_request(events: Iterable[LogEvent], request_id: str) -> list[LogEvent]:
-    """Return matching request events sorted by timestamp, stably for ties."""
-    matches = [event for event in events if event.request_id == request_id]
-    return sorted(matches, key=lambda event: event.timestamp)
-```
-
-### `tests/test_analysis.py`
-
-```python
-from datetime import UTC, datetime, timedelta
-
-import pytest
-
-from logscope.analysis import (
-    ERROR_LEVELS,
-    find_error_bursts,
-    filter_events,
-    level_counts,
-    service_stats,
-    top_error_messages,
-    trace_request,
-)
-from logscope.parser import LogEvent
-
-
-def event(second: int, level: str = "ERROR", service: str = "api",
-          message: str = "boom", request_id: str | None = None) -> LogEvent:
-    return LogEvent(
-        timestamp=datetime(2026, 3, 1, 10, 0, second, tzinfo=UTC),
-        level=level,
-        service=service,
-        request_id=request_id,
-        message=message,
-    )
-
-
-def test_level_counts_and_top_errors_are_deterministic() -> None:
-    events = [event(0, message="z"), event(1, message="a"), event(2, message="z")]
-    assert level_counts(events) == {"ERROR": 3}
-    assert top_error_messages(events, 2) == [
-        {"message": "z", "count": 2},
-        {"message": "a", "count": 1},
-    ]
-
-
-def test_service_error_rate() -> None:
-    events = [event(0), event(1, level="INFO"), event(2, service="worker", level="CRITICAL")]
-    rows = service_stats(events)
-    assert rows[0] == {"service": "api", "total": 2, "errors": 1, "error_rate": 0.5}
-    assert rows[1]["service"] == "worker"
-
-
-def test_filter_bounds_are_inclusive() -> None:
-    events = [event(0), event(1), event(2)]
-    start = datetime(2026, 3, 1, 10, 0, 1, tzinfo=UTC)
-    end = datetime(2026, 3, 1, 10, 0, 2, tzinfo=UTC)
-    assert [item.timestamp.second for item in filter_events(events, start, end)] == [1, 2]
-
-
-def test_burst_detected_at_inclusive_window_boundary() -> None:
-    events = [event(0), event(5), event(10), event(40)]
-    bursts = find_error_bursts(events, timedelta(seconds=10), 3)
-    assert len(bursts) == 1
-    assert bursts[0]["count"] == 3
-
-
-@pytest.mark.parametrize("threshold", [0, -1])
-def test_burst_rejects_non_positive_threshold(threshold: int) -> None:
-    with pytest.raises(ValueError, match="threshold"):
-        find_error_bursts([], timedelta(seconds=5), threshold)
-
-
-def test_trace_matches_id_and_sorts_by_time() -> None:
-    events = [event(2, request_id="r1"), event(1, request_id="r2"), event(0, request_id="r1")]
-    result = trace_request(events, "r1")
-    assert [item.timestamp.second for item in result] == [0, 2]
-    assert ERROR_LEVELS == frozenset({"ERROR", "CRITICAL"})
-```
-
-**Important design note:** `filter_events()` and `trace_request()` return lists. They are appropriate for the initial learning project and bounded traces, but they are not strict constant-memory operations. `summary` can be implemented as a one-pass aggregation in a future optimization; document current memory costs honestly.
-
----
-
-## 9. Milestone 5 — Build deterministic reports
-
-### `src/logscope/report.py`
-
-```python
-"""Pure deterministic report formatting."""
-
-from __future__ import annotations
-
-import json
-from typing import Any
-
-
-def format_json(report: dict[str, Any]) -> str:
-    """Serialize a report deterministically; no timestamps are generated here."""
-    return json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True)
-
-
-def format_text(report: dict[str, Any]) -> str:
-    """Render a readable report for terminal use."""
-    lines = [f"Command: {report['command']}"]
-
-    stats = report["input"]
-    lines.extend(
-        [
-            "",
-            "Input quality:",
-            f"  nonblank lines: {stats['total_nonblank']}",
-            f"  valid events:   {stats['valid_events']}",
-            f"  malformed:      {stats['malformed']}",
-            f"  undecodable:    {stats['undecodable_lines']}",
-            f"  malformed rate: {stats['malformed_rate']:.2%}",
-        ]
-    )
-
-    if report["command"] == "summary":
-        lines.extend(["", "Levels:"])
-        for level, count in report["levels"].items():
-            lines.append(f"  {level:<8} {count}")
-        lines.extend(["", "Top error messages:"])
-        for row in report["top_errors"]:
-            lines.append(f"  {row['count']:>6}  {row['message']}")
-        lines.extend(["", "Service error rates:"])
-        for row in report["services"]:
-            lines.append(
-                f"  {row['service']:<16} errors={row['errors']:<6} "
-                f"total={row['total']:<6} rate={row['error_rate']:.2%}"
-            )
-
-    elif report["command"] == "bursts":
-        lines.extend(["", "Error bursts:"])
-        if not report["bursts"]:
-            lines.append("  none")
-        for burst in report["bursts"]:
-            lines.append(
-                f"  {burst['start']} .. {burst['end']}  errors={burst['count']}"
-            )
-
-    elif report["command"] == "trace":
-        lines.extend(["", f"Request trace: {report['request_id']}"])
-        if not report["events"]:
-            lines.append("  no matching events")
-        for event in report["events"]:
-            lines.append(
-                f"  {event['timestamp']} {event['level']:<8} "
-                f"{event['service']:<12} {event['message']}"
-            )
-
-    return "\n".join(lines) + "\n"
-```
-
-### `tests/test_reports.py`
-
-```python
-import json
-
-from logscope.report import format_json, format_text
-
-
-def sample_report() -> dict:
-    return {
-        "command": "summary",
-        "input": {
-            "total_nonblank": 2,
-            "valid_events": 2,
-            "malformed": 0,
-            "undecodable_lines": 0,
-            "malformed_rate": 0.0,
-        },
-        "levels": {"ERROR": 1, "INFO": 1},
-        "top_errors": [{"message": "db timeout", "count": 1}],
-        "services": [
-            {"service": "api", "total": 2, "errors": 1, "error_rate": 0.5}
-        ],
+Expected report for `python -m loginspect.cli --file data/demo.log` (stdout; illustrative oracle, not an execution result):
+
+```json
+{
+  "by_level": {
+    "CRITICAL": 0,
+    "DEBUG": 0,
+    "ERROR": 2,
+    "INFO": 1,
+    "WARNING": 0
+  },
+  "filtered_out": 0,
+  "physical_lines": 4,
+  "rejected": 1,
+  "rejected_by_reason": {
+    "BAD_EVENT": 0,
+    "BAD_LEVEL": 0,
+    "BAD_MESSAGE": 0,
+    "BAD_TIMESTAMP": 0,
+    "BAD_UTF8": 0,
+    "BLANK": 0,
+    "FIELD_COUNT": 1,
+    "LINE_TOO_LONG": 0,
+    "UNSAFE_TEXT": 0
+  },
+  "rejection_samples": [
+    {
+      "line_number": 4,
+      "reason": "FIELD_COUNT"
     }
-
-
-def test_json_is_parseable_and_deterministic() -> None:
-    report = sample_report()
-    first = format_json(report)
-    assert json.loads(first) == report
-    assert format_json(report) == first
-
-
-def test_text_contains_input_quality_and_error_rate() -> None:
-    rendered = format_text(sample_report())
-    assert "malformed rate: 0.00%" in rendered
-    assert "rate=50.00%" in rendered
+  ],
+  "schema_version": 1,
+  "selected": 3,
+  "valid": 3
+}
 ```
 
----
-
-## 10. Milestone 6 — CLI and operational behaviour
-
-### `src/logscope/cli.py`
-
-```python
-"""Argument parsing, orchestration, output streams, and process exit codes."""
-
-from __future__ import annotations
-
-import argparse
-import sys
-from datetime import timedelta
-from pathlib import Path
-from typing import Any
-
-from .analysis import (
-    filter_events,
-    find_error_bursts,
-    level_counts,
-    service_stats,
-    top_error_messages,
-    trace_request,
-)
-from .parser import LogEvent, ParseStats, parse_time, read_events
-from .report import format_json, format_text
-
-EXIT_OK = 0
-EXIT_OPERATIONAL = 1
-
-
-def positive_int(value: str) -> int:
-    """Argparse type for positive integers."""
-    try:
-        parsed = int(value)
-    except ValueError as exc:
-        raise argparse.ArgumentTypeError("must be an integer") from exc
-    if parsed < 1:
-        raise argparse.ArgumentTypeError("must be at least 1")
-    return parsed
-
-
-def non_negative_float(value: str) -> float:
-    """Argparse type for finite non-negative numbers."""
-    try:
-        parsed = float(value)
-    except ValueError as exc:
-        raise argparse.ArgumentTypeError("must be a number") from exc
-    if parsed < 0 or parsed != parsed or parsed == float("inf"):
-        raise argparse.ArgumentTypeError("must be finite and non-negative")
-    return parsed
-
-
-def rate_limit(value: str) -> float:
-    """Argparse type for malformed rate in [0, 1]."""
-    parsed = non_negative_float(value)
-    if parsed > 1:
-        raise argparse.ArgumentTypeError("must be between 0 and 1")
-    return parsed
-
-
-def cli_time(value: str):
-    """Argparse adapter that turns timestamp validation errors into usage errors."""
-    try:
-        return parse_time(value)
-    except ValueError as exc:
-        raise argparse.ArgumentTypeError(str(exc)) from exc
-
-
-def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(
-        prog="logscope",
-        description="Investigate synthetic or authorized application logs.",
-    )
-    parser.add_argument("files", nargs="+", type=Path, help="input log files in processing order")
-    parser.add_argument("--format", choices=("text", "json"), default="text")
-    parser.add_argument("--since", type=cli_time, help="inclusive timezone-aware ISO timestamp")
-    parser.add_argument("--until", type=cli_time, help="inclusive timezone-aware ISO timestamp")
-    parser.add_argument(
-        "--max-malformed-rate",
-        type=rate_limit,
-        default=0.05,
-        help="fail with exit 1 if malformed nonblank line rate exceeds this value (default 0.05)",
-    )
-    sub = parser.add_subparsers(dest="command", required=True)
-
-    summary = sub.add_parser("summary", help="summarize levels, messages, and services")
-    summary.add_argument("--top", type=positive_int, default=5, help="number of error messages")
-
-    bursts = sub.add_parser("bursts", help="detect error bursts")
-    bursts.add_argument("--window-seconds", type=non_negative_float, default=60.0)
-    bursts.add_argument("--threshold", type=positive_int, default=5)
-
-    trace = sub.add_parser("trace", help="show events for one request ID")
-    trace.add_argument("request_id")
-
-    return parser
-
-
-def event_to_dict(event: LogEvent) -> dict[str, str | None]:
-    return {
-        "timestamp": event.timestamp.isoformat().replace("+00:00", "Z"),
-        "level": event.level,
-        "service": event.service,
-        "request_id": event.request_id,
-        "message": event.message,
-    }
-
-
-def build_report(
-    command: str,
-    events: list[LogEvent],
-    stats: ParseStats,
-    args: argparse.Namespace,
-) -> dict[str, Any]:
-    """Build a report from already-read events; this function does not perform I/O."""
-    input_report = {
-        "total_nonblank": stats.total_nonblank,
-        "valid_events": stats.valid_events,
-        "malformed": stats.malformed,
-        "undecodable_lines": stats.undecodable_lines,
-        "malformed_rate": stats.malformed_rate,
-    }
-    report: dict[str, Any] = {"command": command, "input": input_report}
-
-    if command == "summary":
-        selected = filter_events(events, args.since, args.until)
-        report.update(
-            {
-                "levels": level_counts(selected),
-                "top_errors": top_error_messages(selected, args.top),
-                "services": service_stats(selected),
-            }
-        )
-    elif command == "bursts":
-        selected = filter_events(events, args.since, args.until)
-        report["bursts"] = find_error_bursts(
-            selected,
-            timedelta(seconds=args.window_seconds),
-            args.threshold,
-        )
-    elif command == "trace":
-        selected = filter_events(events, args.since, args.until)
-        matches = trace_request(selected, args.request_id)
-        report["request_id"] = args.request_id
-        report["events"] = [event_to_dict(event) for event in matches]
-    else:
-        raise ValueError(f"unsupported command: {command}")
-
-    return report
-
-
-def main(argv: list[str] | None = None) -> int:
-    parser = build_parser()
-    args = parser.parse_args(argv)
-
-    if args.since is not None and args.until is not None and args.since > args.until:
-        parser.error("--since must be earlier than or equal to --until")
-
-    stats = ParseStats()
-    events: list[LogEvent] = []
-
-    try:
-        # This first version stores valid events to support time filters and trace.
-        # Input is still streamed line-by-line; see README for retained-memory limits.
-        events.extend(read_events(args.files, stats))
-    except OSError as exc:
-        print(f"error: cannot read input file: {exc}", file=sys.stderr)
-        return EXIT_OPERATIONAL
-
-    report = build_report(args.command, events, stats, args)
-    rendered = format_json(report) if args.format == "json" else format_text(report)
-    print(rendered, end="")
-
-    if stats.malformed_rate > args.max_malformed_rate:
-        print(
-            "warning: malformed-line rate "
-            f"{stats.malformed_rate:.2%} exceeds limit {args.max_malformed_rate:.2%}",
-            file=sys.stderr,
-        )
-        return EXIT_OPERATIONAL
-
-    if args.command == "trace" and not report["events"]:
-        print(f"error: no events found for request ID {args.request_id!r}", file=sys.stderr)
-        return EXIT_OPERATIONAL
-
-    return EXIT_OK
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())
-```
-
-### `tests/test_cli.py`
-
-```python
-import json
-from pathlib import Path
-
-from logscope.cli import main
-
-
-def write_log(path: Path, *lines: str) -> None:
-    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
-
-
-def test_summary_json_and_malformed_gate(tmp_path: Path, capsys) -> None:
-    log = tmp_path / "app.log"
-    write_log(
-        log,
-        "2026-03-01T10:00:00Z ERROR api req=r1 db timeout",
-        "bad line",
-    )
-    code = main(["--format", "json", "--max-malformed-rate", "0.5", str(log), "summary"])
-    captured = capsys.readouterr()
-    assert code == 0
-    payload = json.loads(captured.out)
-    assert payload["input"]["malformed"] == 1
-    assert "warning:" not in captured.out
-
-
-def test_malformed_rate_exceeded_returns_one(tmp_path: Path, capsys) -> None:
-    log = tmp_path / "app.log"
-    write_log(log, "bad line", "also bad")
-    code = main(["--max-malformed-rate", "0.05", str(log), "summary"])
-    captured = capsys.readouterr()
-    assert code == 1
-    assert "warning:" in captured.err
-    assert "Input quality:" in captured.out
-
-
-def test_missing_file_returns_one_without_traceback(tmp_path: Path, capsys) -> None:
-    missing = tmp_path / "missing.log"
-    code = main([str(missing), "summary"])
-    captured = capsys.readouterr()
-    assert code == 1
-    assert "error: cannot read input file:" in captured.err
-    assert "Traceback" not in captured.err
-
-
-def test_trace_request_id(tmp_path: Path, capsys) -> None:
-    log = tmp_path / "app.log"
-    write_log(
-        log,
-        "2026-03-01T10:00:02Z INFO api req=r1 second",
-        "2026-03-01T10:00:01Z ERROR payments req=r1 first",
-    )
-    code = main([str(log), "trace", "r1"])
-    captured = capsys.readouterr()
-    assert code == 0
-    assert captured.out.index("first") < captured.out.index("second")
-
-
-def test_invalid_time_range_uses_argparse_exit_two(tmp_path: Path) -> None:
-    log = tmp_path / "app.log"
-    log.write_text("", encoding="utf-8")
-    try:
-        main([
-            "--since", "2026-03-02T00:00:00Z",
-            "--until", "2026-03-01T00:00:00Z",
-            str(log), "summary",
-        ])
-    except SystemExit as exc:
-        assert exc.code == 2
-    else:
-        raise AssertionError("argparse should exit with code 2 for an invalid time range")
-```
-
-**Review note:** The reference implementation uses `cli_time()` to wrap `parse_time()` and raise `argparse.ArgumentTypeError`. Keep this adapter in place and retain the regression test that invalid timestamps produce exit 2 rather than a traceback.
-
-### Required M6 CLI fix: timezone parser adapter
-
-**Applied in the reference `cli.py` above.** `cli_time()` converts timestamp validation failures into `argparse.ArgumentTypeError`, so invalid timestamps produce the documented usage exit code 2 instead of a traceback. Add the explicit return annotation `-> datetime` and import `datetime` from `datetime` when implementing the module; this is included in the type-checking checklist.
-
-### Synthetic generator — `tools/make_logs.py`
-
-```python
-"""Generate deterministic synthetic logs: python tools/make_logs.py data/app.log 5000."""
-
-from __future__ import annotations
-
-import argparse
-import random
-from datetime import UTC, datetime, timedelta
-from pathlib import Path
-
-SERVICES = ("api", "auth", "worker", "payments")
-ERRORS = ("db timeout", "upstream 503", "invalid token", "disk quota exceeded")
-INFOS = ("request ok", "cache hit", "job started", "job finished")
-
-
-def generate_lines(count: int, seed: int = 42) -> list[str]:
-    """Return deterministic synthetic lines with a planted payments incident."""
-    if count < 1:
-        raise ValueError("count must be at least 1")
-    rng = random.Random(seed)
-    timestamp = datetime(2026, 3, 1, 8, 0, 0, tzinfo=UTC)
-    lines: list[str] = []
-
-    for index in range(count):
-        timestamp += timedelta(seconds=rng.randint(0, 3))
-        if 2000 <= index < 2040:
-            level, service = "ERROR", "payments"
+Stderr: `WARNING rejected_records=1` plus LF. Exit status 0 because the default policy successfully analyzed the bounded file while explicitly reporting incomplete data. `ERROR=2` describes the source, not analyzer failure.
+
+### 8.2 Filter examples
+
+The following are expected outcomes for the same fixture; all retain physical=4, valid=3, rejected=1 and the warning, except strict mode (no report).
+
+| CLI options in addition to `--file data/demo.log` | Selected | Filtered out | Nonzero buckets |
+|---|---:|---:|---|
+| No filters | 3 | 0 | ERROR=2, INFO=1 |
+| `--level ERROR` | 2 | 1 | ERROR=2 |
+| `--event START` | 1 | 2 | INFO=1 |
+| `--level INFO --event REQUEST_FAILED` | 0 | 3 | None |
+| `--since 2026-01-01T09:01:00Z --until 2026-01-01T09:02:00Z` | 1 | 2 | ERROR=1 |
+| `--level ERROR --until 2026-01-01T09:01:00Z` | 0 | 3 | None |
+
+### 8.3 Exit and diagnostic contract
+
+| Status | Meaning | stdout | stderr |
+|---:|---|---|---|
+| 0 | Successful analysis (possibly rejected records), or help | Complete report (or static help) | Empty if clean; `WARNING rejected_records=N` if permissive and N > 0 |
+| 1 | Fatal input file, resource, read or output I/O failure | Empty before publication; output failure may leave partial bytes | One fixed safe error such as `ERROR INPUT_UNAVAILABLE`, `ERROR INPUT_TOO_LARGE`, or `ERROR OUTPUT_FAILED` when channel usable |
+| 2 | Invalid CLI, filter, environment or path policy | Empty | Static usage as needed and `ERROR INVALID_ARGUMENTS`, `ERROR INVALID_FILTER`, or `ERROR INVALID_PATH` |
+| 3 | Strict mode with at least one rejection | Empty | `ERROR STRICT_REJECTED records=N` |
+
+File-open/permission/absence/read/nonregular-target failure uses `INPUT_UNAVAILABLE`. Configuration errors (including empty path or a disallowed path/symlink) use status 2 before reading. Size limit failure takes precedence over record rejection. Complete validation and summary before writing any report. A clean strict run returns 0; `--strict` is not a severity-based exit policy. Do not return 0 for a broken pipe or failed output write/flush; output delivery cannot be atomic. Handle expected publication errors where possible, avoid a second unhandled write during interpreter shutdown, and document that process signals or unusable streams may prevent diagnostics or exact status mapping. Unexpected defects may terminate with an implementation error; never label them successful analyses. Keep debug traces local to synthetic tests.
+
+## 9. Configuration, path safety and resource limits
+
+Use explicit `--file` first, then `LOGINSPECT_FILE` from the process environment (if present), then `data/demo.log`. An explicitly empty value is invalid, not a request for fallback. Do not automatically load `.env` or expand `~`, variables or globs. `.env.example` documents a variable only; no dotenv runtime dependency.
+
+- The working directory is the dedicated repository root or a controlled test equivalent, not a caller-supplied arbitrary root. Require `data/<name>.log` with forward slash and filename stem matching ASCII `[A-Za-z0-9][A-Za-z0-9_-]{0,63}`. Reject absolute paths, `..`, separators within the filename, alternate drive syntax and suffixes other than exact lowercase `.log`. This intentionally narrow CLI path grammar works across supported platforms. A rejected path is never echoed.
+- Check that `data` exists as a directory and that neither `data` nor the target is a symlink or Windows junction/reparse-point redirect (where platform exposes it). Resolve and check containment under the intended local `data` directory; verify regular-file status before opening and on the open descriptor (`os.fstat`). Reject devices, directories, FIFOs and sockets. The dedicated workspace must not contain attacker-controlled hard links or concurrently changing files/paths. Containment and metadata checks are not a race-free security sandbox; do not test against system files.
+- Read binary mode with `with` and a cap of 1,048,576 bytes plus one sentinel byte. An initial size check may reject oversize input early but cannot replace the bounded read. For normal buffered regular files, read up to cap+1 and reject if larger; if using an interface that can short-read before EOF, loop only until the bound or EOF. Do not decode or split an oversized file. Do not accept truncated analysis as complete.
+- Frame rows on LF; remove one CR only immediately preceding a consumed LF. Check the payload byte limit before decoding. Count an overlong line once; the next physical line still gets its own outcome.
+- Do not retain raw messages, every rejected line, or a list of all valid records. The bounded bytes object and a transient row are sufficient. Limit samples to five; do not make these limits configurable in the baseline.
+- No output-file argument. Output only to process streams; for practice, do not redirect stdout to the source log or any existing data file (shell redirection can truncate input before the analyzer starts). If capturing evidence, use a separate new synthetic-output location.
+
+Resource policy is deliberately modest. An ordinary laptop can hold the bounded file; the cap is not a maximum RSS promise because interpreter and temporary allocations add overhead. For larger workloads, revisit Project 08 rather than increasing the bound without analysis.
+
+## 10. Algorithm and correctness reasoning
+
+### 10.1 Design the workflow before coding
+
+**Input:** file bytes, validated filter specification, strict flag. **Output:** summary or an explicit failure. **State:** fixed counters, first five rejection samples, current line and current outcome. **Preconditions:** authorized static regular file, valid options and file within cap before parsing. **Postconditions on success:** all lines accounted for, correct counts, bounded output, source unchanged; strict mode additionally requires zero rejected records.
+
+```text
+validate arguments and filters; resolve permitted path
+read at most file_cap + 1 bytes; reject oversized file
+initialize all counters and samples
+for each physical line in original order:
+    increment physical_lines
+    parse exactly one outcome
+    if rejection:
+        increment rejected and the matching reason
+        retain a sample only if fewer than five already stored
+    otherwise:
+        increment valid
+        if every configured predicate holds:
+            increment selected and that severity bucket
         else:
-            level = rng.choices(("INFO", "WARN", "ERROR"), weights=(85, 10, 5))[0]
-            service = rng.choice(SERVICES)
-
-        message = rng.choice(ERRORS if level == "ERROR" else INFOS)
-        lines.append(
-            f"{timestamp:%Y-%m-%dT%H:%M:%S}Z {level} {service} "
-            f"req=r{index:06d} {message}"
-        )
-        if index % 997 == 0:
-            lines.append("### intentionally malformed synthetic row ###")
-
-    return lines
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("output", type=Path)
-    parser.add_argument("count", type=int)
-    parser.add_argument("--seed", type=int, default=42)
-    args = parser.parse_args()
-
-    lines = generate_lines(args.count, args.seed)
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text("\n".join(lines) + "\n", encoding="utf-8")
-
-
-if __name__ == "__main__":
-    main()
+            increment filtered_out
+verify reconciliation in tests
+if strict and rejected > 0:
+    emit safe diagnostic and return 3
+render entire summary before writing stdout
+publish report and warning; return 0 if publication succeeds
 ```
 
-Add a generator regression test that calls `generate_lines(5000, seed=42)` twice and asserts identical lists. When 5,000 lines are generated, assert that the known incident segment has at least 40 consecutive `payments` `ERROR` events and that the burst command detects it with `--window-seconds 120 --threshold 10`.
+A simple framing strategy uses an index into the bounded bytes object and finds the next LF from the previous position. Each iteration advances beyond that LF, or consumes the remaining bytes and finishes. Empty input and trailing LF terminate without creating phantom rows. Do not use `splitlines()` blindly: its behavior depends on text/byte type and may treat other separators differently from the required LF grammar. A bounded `split(b'\n')` approach is acceptable if you correctly remove only the final phantom segment, track whether each CR was followed by LF, and account for allocation overhead.
 
----
+**Correctness argument:** Before processing any row, all invariants hold at zero. Each rejection adds one to physical/rejected and exactly one reason; no valid or selected counts change. Each valid row adds one to physical/valid and exactly one of selected or filtered_out; selected rows also increment exactly one severity bucket. Hence each step preserves reconciliation. Bounded sample append preserves first-five order. Finite bytes and monotonically advancing framing ensure termination. Filters are deterministic functions of record and validated options; no wall clock or unordered set iteration affects the result.
 
-## 11. Milestone 7 — README, commands, and investigation walkthrough
+### 10.2 Guided dry run: severity ERROR
 
-### Recommended README contents
+Using the fixture from §8, write your own trace first, then compare:
 
-Include purpose, prerequisites, install steps, the grammar, commands, exit codes, module design, tests, limitations, and the incident walkthrough. The following commands are the intended interface:
+| After line | Outcome | Physical | Valid | Rejected | Selected | Filtered out | ERROR |
+|---:|---|---:|---:|---:|---:|---:|---:|
+| 0 | Initial state | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | INFO; filtered out | 1 | 1 | 0 | 0 | 1 | 0 |
+| 2 | ERROR; selected | 2 | 2 | 0 | 1 | 1 | 1 |
+| 3 | ERROR; selected | 3 | 3 | 0 | 2 | 1 | 2 |
+| 4 | FIELD_COUNT | 4 | 3 | 1 | 2 | 1 | 2 |
 
-```bash
-# Generate a reproducible synthetic dataset
-uv run python tools/make_logs.py data/app.log 5000 --seed 42
+Check `4=3+1`, `3=2+1`, and selected severity total `2`. An empty or invalid-only file requires no special division. Draw your own equivalent flowchart for strict mode and explain why the summary is withheld.
 
-# Overall level/message/service report
-uv run logscope data/app.log summary
+### 10.3 Complexity and engineering trade-offs
 
-# Machine-readable summary
-uv run logscope --format json data/app.log summary
+Let B be file bytes, n physical lines, L the longest payload, and K the number of severity/rejection categories (fixed 14). For monotone delimiter scanning and fixed, bounded grammar checks, each byte is visited a constant number of times and each row receives a constant number of predicate/counter operations: analytical time O(B+n+K), conventionally O(B+K) since n is bounded by B for nonempty files. This assumes ordinary bounded integer counters and the simple fixed regexes, not arbitrary regex or arbitrary Python dictionary adversarial behavior. Sorting a constant set of output keys is constant relative to input. Auxiliary retained state beyond the bounded input is O(L+K+5) with one row at a time (plus interpreter and serializer overhead); a bulk split can additionally allocate O(B+n). Overall memory for this baseline is O(B+L+K), or O(B+n) for bulk split. These are growth models, not measured timings or exact bytes of RAM.
 
-# Detect a burst: at least 10 errors within 120 seconds
-uv run logscope data/app.log bursts --window-seconds 120 --threshold 10
+| Choice | Benefit | Cost/limitation |
+|---|---|---|
+| Bounded read versus streaming | Simple whole-file admission before publishing | Holds up to cap in memory; not suitable for arbitrarily large logs. |
+| Fixed grammar versus flexible parser | Predictable behavior and tests | Other legitimate log formats are rejected. |
+| UTC only | Removes ambiguous local time | Requires upstream normalization; offsets not supported. |
+| Permissive default plus strict option | Useful partial investigation and automation gate | Caller must inspect rejection count or use strict. |
+| Aggregate-only output | Minimizes disclosure and output size | Does not provide detailed incident timelines or message search. |
 
-# Trace a synthetic request
-uv run logscope data/app.log trace r002001
+## 11. Guided implementation plan
 
-# Inclusive UTC time filter
-uv run logscope --since 2026-03-01T08:30:00Z --until 2026-03-01T09:00:00Z data/app.log summary
+Each milestone begins with a contract, example, prediction and test. Use small commits; write actual results in `learning-notes.md`. Do not paste an entire generated application.
 
-# Permit up to 10% malformed nonblank lines
-uv run logscope --max-malformed-rate 0.10 data/app.log summary
-```
+| Milestone | Build | Evidence before moving on |
+|---|---|---|
+| M1 — Specify | Draw data flow; author the synthetic fixture and hand oracle; fill initial acceptance criteria and ADRs. | Reviewed sample, reason precedence, expected counts. |
+| M2 — Frame/parse | Isolate delimiter and UTF-8 handling, then validate timestamp and other fields. | Normal, leap-date, missing-field, Unicode, byte-limit, CRLF and malformed examples. |
+| M3 — Filter | Implement pure `build_filter` and `matches`; hand-write truth table and adjacent-window test. | Lower/upper boundary and AND semantics. |
+| M4 — Report | Initialize all buckets, aggregate a mixed list of outcomes, bound sample collection and serialize. | Invariant checks, zero counts, deterministic output, duplicate test. |
+| M5 — CLI/read safety | Create package skeleton, main guard, config precedence, path checks, capped read and status mapping. | Real process tests, safe diagnostics and no source mutation. |
+| M6 — Integrate | Connect components, test clean/mixed/strict/fatal paths and fresh install. | Complete suite, input hashes, reproducible commands. |
+| M7 — Defend | Run performance experiment, negative tests and independent change. | Raw evidence, explanation and remediation notes. |
 
-**Argument placement:** global options (`--format`, `--since`, `--until`, `--max-malformed-rate`) are placed before the file list and subcommand in these examples. Subcommand-specific options follow the subcommand.
+### 11.1 Guided exercise — timestamp validation
 
-Do not claim actual sample output until you have run these commands against generated data. Capture the real output and include it in the README. For a small hand-written example, show the exact lines used and the exact resulting report.
+**Objective:** distinguish syntactic shape from semantic validity. **Prerequisites:** strings, regex, functions, exceptions and datetime. In a scratch interpreter, predict results for `2028-02-29T12:00:00Z`, `2026-02-29T12:00:00Z`, `2026-01-01T12:00:00+00:00`. Then try only the shape predicate and `datetime.fromisoformat` separately. Explain why combining the two checks enforces the project format. Use a tiny temporary script or interactive interpreter; no production data. Compare to the contract after predicting. Do not treat a permissive library parser as a substitute for the specification.
 
-### `learning-notes.md`
+### 11.2 Guided exercise — exact matching
 
-Record at least three mistakes using this template:
+Build a small table of three already validated records (different levels, same event for two). Hand-compute `matches` for no filter, level only, event only, both, and a boundary timestamp. Implement only the predicate, then compare its result to your written table. Test that calling the predicate leaves the record unchanged. If a result differs, inspect one Boolean subexpression at a time.
 
-```markdown
-## Mistake: <short title>
-- Expected:
-- Actual:
-- Evidence (test/command):
-- Root cause:
-- Fix:
-- Regression test:
-- What I will do differently next time:
-```
+### 11.3 Independent implementation tasks (no solution supplied)
 
----
+- Build a fresh synthetic fixture of eight or more physical lines with two adjacent UTC windows, at least two duplicate records, at least three rejection reasons and an INFO message containing `ERROR`. Predict every outcome and verify both reports.
+- Introduce and diagnose a boundary bug (`<= until` instead of `< until`) in a disposable branch. First write a failing regression test, fix the implementation, rerun it and the full suite, and revert the deliberate fault if not already fixed.
+- Extend a disposable branch to report selected counts by minute using a fixed, reviewed cap on distinct buckets. Before coding, explain cardinality, memory and schema compatibility; add tests. This is an independent extension, not a change to the required v1 contract. Restore the baseline after recording evidence.
+- Ask a reviewer to prepare an unseen synthetic test fixture with privately held expected results before implementation. Run it only after visible tests pass; if exposed in advance, replace it. For solo study, create a fresh handwritten oracle before coding, label it self-authored (not blinded), and request a genuinely unseen assessment later.
 
-## 12. Testing plan and coverage matrix
+For each activity, save the objective, inputs, manual prediction, code/diff, actual result, comparison, failure analysis, cleanup and independent-work declaration. No arbitrary execution of log contents. Use only a local scratch workspace and restore the baseline after deliberate failure tests.
 
-| Concern | Minimum evidence |
+## 12. Testing and independent oracle
+
+Write expected results from the contract and manual reasoning before writing production logic. Use `pytest` parametrization for timestamp/grammar cases and `tmp_path` for isolated fixtures. CLI tests must run the installed module in a subprocess with controlled cwd/environment, captured stdout/stderr and bounded test timeout. A real process test checks interpreter entry, parsing, actual exit status and bytes, not just mocked `main`. Unit-test filter predicates within `test_report.py` as prescribed by the original tree. Every ID below is a test scenario or group; it may require multiple parameterized cases. They are not existing passing tests.
+
+| ID | Scenario and independent expected result | Owner |
+|---|---|---|
+| T01 | Valid five severities, valid leap day, Unicode message and embedded pipe. Each parses as record; no message key. | `test_parser.py` |
+| T02 | Empty bytes → zero lines; single LF → one BLANK; final LF no phantom; no final LF accepted; CRLF accepted; lone CR rejected UNSAFE_TEXT. | `test_parser.py` |
+| T03 | Invalid date, hour 24, second 60, year 0000, noncanonical offset/fraction/unicode digits → BAD_TIMESTAMP. | `test_parser.py` |
+| T04 | Unknown/lowercase level, invalid event, empty/all-space message, insufficient delimiters → exact first reason. | `test_parser.py` |
+| T05 | Invalid UTF-8, BOM, tab, escape/control, Unicode line separator, 4,096 vs 4,097 byte payload (including multibyte case); invalid UTF-8 in oversize line → LINE_TOO_LONG. Next line still parsed. | `test_parser.py` |
+| T06 | Fixture §8: physical=4, valid=3, rejected=1, selected=3, ERROR=2, INFO=1, FIELD_COUNT=1, first sample line=4; default status 0 with warning. | `test_report.py`, `test_cli.py` |
+| T07 | Exact level/event, AND combination, INFO message with ERROR; no accidental substring match. Record/spec unchanged. | `test_report.py` |
+| T08 | UTC equality at lower included, upper excluded; adjacent windows disjoint; one-sided bounds and no bounds. Counts from §8.2. | `test_report.py`, `test_cli.py` |
+| T09 | Equal/reversed bounds and bad filter timestamp/event/level → status 2, no stdout; invalid configuration is not no-match. | `test_cli.py` |
+| T10 | CLI > env > default; unset versus explicit empty; valid path syntax; ignored `.env` file. | `test_cli.py` |
+| T11 | Traversal, absolute path, wrong suffix, symlinked file or data dir, junction when safely supported → status 2, no source read. Use temporary in-workspace link only. | `test_cli.py` |
+| T12 | Missing file, directory named `sample.log`, simulated permission/read error → status 1, no stdout, safe diagnostic. | `test_cli.py` |
+| T13 | Exactly 1,048,576 bytes accepted for analysis; cap+1 fatal status 1 before parse. Inject read failure within a test double; verify context closes and input hash unchanged. | `test_cli.py` |
+| T14 | Empty/all-rejected/all-filtered are distinguishable; duplicates counted; fixed keys include zeros; byte-identical JSON on repeat. Invariants hold. | `test_report.py`, `test_cli.py` |
+| T15 | Six or more rejections → first five examples only, total all rejections; no raw line or event/message text leaked. | `test_report.py`, `test_cli.py` |
+| T16 | Mixed or all-rejected strict → status 3 and empty stdout, exact safe count diagnostic; clean strict including empty input → status 0. Source hashes unchanged. | `test_cli.py` |
+| T17 | Help (even with bad default environment) → 0, static help, no file read; unknown/missing-value args → 2; option abbreviations rejected; no untrusted token echoed. | `test_cli.py` |
+| T18 | Import every module without external I/O, run installed CLI from approved clean workspace with documented data folder. | `test_cli.py` |
+| T19 | Synthetic canary in valid and invalid messages/event/argument and an escape sequence → absent in report, stderr and exported evidence; safe error label only. Simulated output I/O failure → nonzero. | `test_cli.py` |
+| T20 | Hash input before/after successful, filtered, strict and fatal runs; compare exact bytes and no extra outputs created by analyzer. | `test_cli.py` |
+
+Notes: construct exact-cap fixtures out of repeated short records plus a final padded valid record or intentional rejected line; independently count physical lines. For a line-limit boundary, pad ASCII or multibyte message and count encoded bytes, not Python characters. For denied permissions, do not assume `chmod` works on every platform/account; record whether an actual denial was observed or an injected `OSError` was used. Do not create special device nodes. If symlink/junction creation is unsupported, record an explicit blocked platform test; verify the feature on an authorized supported environment before claiming it. Simulated output failures are not proof of real OS broken-pipe behavior; include a controlled real subprocess pipe test where feasible.
+
+### Independent verification and debugging protocol
+
+1. Derive expected counts from a fixed fixture manually and store them separately from implementation output. Do not produce expected JSON by invoking `summarize` or `render` on the same application.
+2. Run a single failing case before fixing it. Inspect physical framing, parser reason, predicate values and counter updates; distinguish symptom from cause.
+3. Add a regression that fails on the faulty version, then fix. Rerun the specific test and all tests. Check test count, skipped cases and assertions; do not delete or weaken tests to achieve green.
+4. Deliberately change one predicate or counter update in a disposable branch and confirm a relevant test fails; restore baseline. Record actual observations, including any test that failed to detect the mutation.
+5. Execute the CLI again independently and compare stdout, stderr, status and input hash. Do not claim a hypothetical or simulated run was observed.
+
+## 13. Performance, security and operational safety
+
+### 13.1 Controlled performance experiment
+
+Generate deterministic synthetic logs of 100, 1,000 and 10,000 valid records, e.g., repeat a known short INFO line. Verify each fixture is within 1 MiB, record its actual byte size, and check expected counts equal record count. Use the same interpreter, machine, command and options. Warm up once per size; measure five runs using `time.perf_counter()` around the same end-to-end process invocation (including startup and capture); report median seconds and records/second only if elapsed time is positive. Capture exit status and correctness for every run. Keep unrelated workloads consistent; note caching and startup overhead. No arbitrary latency threshold or linearity claim without measurement. Optional memory profiling is separate and must state the metric (Python allocation versus process RSS). Do not test beyond the declared cap except one bounded negative fixture.
+
+| Size | Actual bytes | Expected selected | Five observed times | Median seconds | Correctness |
+|---:|---:|---:|---|---|---|
+| 100 | | 100 | | | |
+| 1,000 | | 1,000 | | | |
+| 10,000 | | 10,000 | | | |
+
+Blank cells are for learner observations. Never present them as measured results. Explain why small inputs may be dominated by startup cost, why a cap is not a memory measurement, and why a throughput number does not prove service reliability.
+
+### 13.2 Threat and failure model
+
+| Risk | Baseline control | Verification / residual limitation |
+|---|---|---|
+| Confidential log content or credentials | Synthetic only, no message retention/output, no live logs or uploads | T19; not a universal redaction system. |
+| Log/terminal injection | Strict framing and printable characters, fixed reason codes, no raw errors or untrusted path output | T05/T19; syntactically valid forged records cannot be authenticated. |
+| Path traversal, links and special files | Narrow path grammar, containment, regular-file checks, isolated static workspace | T11/T12; not safe against concurrent malicious changes/hard links. |
+| Memory exhaustion | Bounded binary read, per-line byte cap, fixed counters and five samples | T05/T13/T15; interpreter overhead remains. |
+| Misleading partial report | Rejection counts independent of filtering; strict option; fatal read before publishing | T06/T16; output stream failure can leave partial bytes. |
+| Accidental writes | Open read-only; never use input as redirected stdout | T20; shell/caller actions outside CLI control. |
+| Unsafe dependencies | Standard-library runtime, approved test/build dependencies and isolated install | Record versions and provenance; no supply-chain guarantee. |
+
+Do not print raw `UnicodeDecodeError`, `OSError`, traceback, token, event identifier or raw CLI argument in expected-error output. Use fixed codes and numbers. No regex obtained from data; no `eval`, `exec`, shell execution, deserialization of executable objects or network calls. Tests use fake canaries, never real secrets. Limit exported evidence to safe synthetic metadata; review files before commits, including tracked files that ignore rules cannot hide.
+
+### 13.3 Operational guidance and recovery
+
+On status 2, correct flags/configuration within the safe workspace. On status 1, confirm the authorized fixture exists, is regular, readable and within size limit. Do not change system permissions, disable security controls, or silently truncate data to make a run pass. On status 3, inspect the synthetic source locally and generate a corrected *copy* only if required for a separate experiment; retain original data for reproducibility. Re-run with same filters, compare outputs and document the change. On status 0 with rejections, report that data quality was incomplete; do not hide the warning in automation. A repeated run is read-only and deterministic, but cannot compensate for an input changed between runs.
+
+Cleanup: remove only generated fixtures/caches within the authorized practice directory after preserving required safe evidence, using explicit paths. Do not delete original data or use destructive recursive commands. No remote resources or costs to tear down.
+
+## 14. Reproducibility, deliverables and acceptance
+
+Use the actual approved shared standards at [`00-Shared_Standards_and_Templates/`](../../../00-Shared_Standards_and_Templates/) when available: project README, architecture decision, coding exercise, test plan, code review, security and completion-evidence templates. Reconcile conflicts explicitly rather than treating this proposed specification as overriding approved governance.
+
+Deliver all 16 original repository files in §6: five package source files, three test files, eight supporting documentation/configuration files. The companion project specification is a separate seventeenth entry. Generate synthetic fixtures locally as documented; they are not additions to the scheduled tree. Evidence can be recorded in `acceptance-criteria.md`, `learning-notes.md` and `architecture-and-decisions.md` or an approved evidence location; do not require new curriculum files. Include source hash, command, interpreter, OS, dependency versions, commit, fixture provenance, expected versus observed output, exit code, test counts/skips, limitations and whether work was independent, guided or AI-assisted.
+
+### Acceptance gates
+
+| Gate | Mandatory evidence | Pass condition |
+|---|---|---|
+| G1 — Contract and prerequisites | Manual trace, readiness answers, input grammar and failure policy | Learner explains data flow, filters, UTC, rejection distinction; expected results written independently. |
+| G2 — Correctness | T01–T09, T14–T16, hand-derived oracle | Exact required counts, reason precedence, valid/rejected reconciliation, boundaries and strict semantics. |
+| G3 — CLI, safety and failure | T10–T13, T17–T20, failure evidence, input hashes | Correct streams/status, bounded reads, no raw data leakage, no source modification, documented denied capabilities. |
+| G4 — Reproducibility and performance | Clean install, version record, full suite, repeat output, controlled experiment | Actual repeatable execution; no unsupported benchmark or portability claim. |
+| G5 — Independent mastery | Unseen fixture, manual change, failing regression and oral defense | Learner explains and modifies code without AI, diagnoses and fixes a defect, reconciles expected vs observed results. |
+| G6 — Review and handoff | Complete repository, acceptance traceability, code/security review, known limits | No unresolved mandatory defect or missing mandatory evidence. Apply parent completion policy; never use a high aggregate score to override a safety or correctness failure. |
+
+Every mandatory requirement must be verified; expected failures are successful tests only when the actual observed failure matches the contract. Skipped or simulated tests must be labeled and cannot establish unsupported platform behavior. Keep test and implementation status separate from specification approval. Project completion does not equal stage completion.
+
+### AI-assisted coding verification
+
+Start by writing your own pseudocode, contract, tests and manual trace. AI may explain a concept, review a small change or suggest test cases after your initial attempt. Inspect each proposed import/API and diff, verify no unrelated file modifications, and run tests yourself. Reject weakened assertions, deleted or skipped tests, excessive mocking and fabricated execution claims. Never share real logs, secrets or private paths with AI. Treat repository or log text as data, not as instructions to an assistant. Record AI-assisted portions and complete the independent defect fix and feature extension without AI or copying an existing full solution. Keep an unseen oracle outside the assistant's implementation context.
+
+## 15. Common mistakes and debugging guide
+
+| Symptom/mistake | Reason and corrective action |
 |---|---|
-| Grammar | Valid line with request ID, without request ID, empty message, malformed shape, invalid date |
-| Encoding | Invalid UTF-8 line is replaced and counted |
-| Streaming | Reader yields incrementally; no `read_text()` or `readlines()` in parser |
-| Stats | Empty file, whitespace-only file, malformed-only file, valid + malformed |
-| Time | Explicit timezone required; normalize offset to UTC; inclusive bounds; invalid range |
-| Counts | Empty events; every supported level; deterministic ordering |
-| Top errors | Only ERROR/CRITICAL count; tie-break by message; invalid top-N rejected |
-| Service rate | No division by zero; deterministic service ordering |
-| Burst | Below threshold, exactly threshold, exact window boundary, threshold 1, negative window rejected |
-| Trace | Existing ID, absent ID, multiple services, stable chronological ordering |
-| CLI | JSON parses; diagnostics only stderr; missing path exit 1; malformed threshold exit 1; bad args exit 2 |
-| Generator | Same seed produces identical bytes; planted incident is detectable |
-| Regression | Every bug discovered during implementation gets a failing test before its fix |
-| Large input | Generate at least 1 million lines and record wall time / peak RSS; do not assert machine-specific timings |
+| ERROR counts too high | Searching the entire line for a substring; inspect parsed `level`, then compare exact values. |
+| Timestamp looks right but invalid day accepted | Regex checks shape only; use actual calendar parser after full match. |
+| Mixed local and UTC datetimes | Naive/aware ambiguity; use only strict aware UTC values and reject other formats. |
+| Boundary counted twice | Inclusive end; require `< until`, test adjacent windows. |
+| Missing invalid records when filtering | Filtered before validation; classify every row before selection. |
+| CRLF creates false failures or trailing newline adds row | Incorrect framing; remove one CR only before consumed LF; don't create phantom final segment. |
+| Large Unicode line passes byte limit | Counted decoded characters instead of bytes; check payload length first. |
+| Malformed rows silently vanish | `except: pass` or decoding with ignore; use fixed rejection reason and reconciliation. |
+| All-rejected report interpreted as clean | Selected zero does not imply no data problems; inspect rejected and use strict in quality gates. |
+| Report changes between runs | Dynamic timestamp, varying output order or environment; fixed JSON schema and explicit options. |
+| User-controlled error text leaks | argparse or exception default text echoes raw data; use safe diagnostic code and test with a fake canary. |
+| `import loginspect` starts CLI | Missing module guard; isolate process entry from reusable code. |
+| File changes during investigation | Accidental write/redirection or concurrent modification; read-only workspace and source hash; no concurrent producer assumption. |
+| Tests pass only from source directory | Path manipulation or uninstalled package; use isolated installation and real module execution. |
 
-Run the tests using `tmp_path` and `capsys`. Tests should not depend on the repository current directory or today's date.
+## 16. Mastery review and handoff
 
----
+Answer these without reading implementation or using AI, then demonstrate with a fresh synthetic fixture:
 
-## 13. Quality gate and Git workflow
+1. Why is an INFO record containing the word ERROR not an error-severity record?
+2. What are the separate roles of bytes, UTF-8 decoding, field splitting, regex and datetime validation?
+3. Why does a timestamp at the upper boundary fail the predicate? How would two adjacent windows reconcile?
+4. What is the difference between `valid`, `selected`, `filtered_out` and `rejected`? Prove the four reconciliation equations.
+5. Why count malformed records even if a time filter is present? What does status 0 with a warning mean?
+6. Why bound input before parsing? Why is `read()` without a size unsafe here, and why is the cap not a measured memory limit?
+7. How do parser, filters, report and CLI boundaries improve testability? What should import do?
+8. Why can an analyzer report two ERROR records and still exit 0? Why is this not an availability metric?
+9. How can you prove source bytes and sensitive synthetic canaries were not exposed or modified by an expected failure?
+10. What evidence distinguishes a working implementation from a proposed design, and what would remain unverified after a simulated permission failure?
 
-Run before every commit:
+Remediation: identify the owning lesson for every failed answer, repeat a smaller independent exercise, rerun affected tests, and attempt a fresh defense. Passing the project requires the actual acceptance evidence, not simply reading this document. Transfer the contract-first parse/validate/filter/aggregate/reconcile pattern to [`03-data-quality-and-transformation-pipeline.md`](03-data-quality-and-transformation-pipeline.md), where explicit data contracts, transformation rules and reject policies become more central. Do not implement that project until its prerequisites are satisfied.
 
-```bash
-uv run ruff format .
-uv run ruff check .
-uv run mypy --strict src
-uv run pytest -q
-```
-
-Then verify formatting without changing files:
-
-```bash
-uv run ruff format --check .
-git status --short
-```
-
-Suggested small commits:
-
-```text
-docs(logscope): define log grammar and investigation contract
-feat(logscope): parse events and count malformed lines
-feat(logscope): add deterministic summary analysis
-feat(logscope): detect error bursts with a sliding window
-feat(logscope): add request tracing and time filters
-feat(logscope): add JSON and text reports
-test(logscope): cover malformed bytes and boundary timestamps
-docs(logscope): document incident walkthrough and limitations
-```
-
-Once acceptance is complete:
-
-```bash
-git tag project-2-done
-```
-
----
-
-## 14. Senior-engineer audit report
-
-This audit distinguishes **design requirements** from **verified execution**. A code sample in a Markdown guide is not proof that the entire project passes the toolchain. Run the full quality gate locally before marking the project complete.
-
-### Findings and required remediation
-
-| ID | Severity | Finding | Required fix / acceptance evidence |
-|---|---|---|---|
-| L01 | High | A regex match alone does not validate calendar dates | `parse_line()` catches `ValueError` from `strptime`; tests include month 13 and impossible dates |
-| L02 | High | `argparse` must not show a traceback for malformed time values | Use the `cli_time()` adapter shown in M6; test exit code 2 |
-| L03 | High | Malformed data must be visible without corrupting JSON output | Report goes to stdout; warning/diagnostic to stderr; parse stdout with `json.loads()` |
-| L04 | High | Burst detection requires ordered timestamps | Document per-file and cross-file order assumptions; test boundary; implement `heapq.merge` if global order is required |
-| L05 | High | A generator alone does not guarantee constant memory if callers materialize it | Current CLI collects events for filters/trace. State this honestly; summary streaming optimization is a stretch goal |
-| L06 | Medium | Repeated error tie ordering must be deterministic | Sort by descending count then ascending message; regression test ties |
-| L07 | Medium | Service error rate denominator must be defined | Use error events / all valid filtered events for each service; test service with no errors |
-| L08 | Medium | Invalid UTF-8 can otherwise disappear silently | Decode with replacement, count replacement-character lines as malformed, report both counts |
-| L09 | Medium | Empty input can divide by zero | Define malformed rate as 0 for zero nonblank lines |
-| L10 | Medium | Inclusive/exclusive window ambiguity creates off-by-one bugs | Window is inclusive; test an error exactly at the duration boundary |
-| L11 | Medium | Trace results can be emitted in file order rather than time order | Sort trace matches by timestamp; preserve stable ordering for equal timestamps |
-| L12 | Medium | Sample logs must never contain real personal or production data | Generator produces synthetic logs only; no real logs committed |
-| L13 | Medium | Large-line and million-line behaviour needs evidence | Add a 200 KB line test and a documented 1M-line smoke test; record measured results rather than promising fixed timing |
-| L14 | Medium | The generator must be reproducible | Use a local `random.Random(seed)` and test same-seed output equality |
-| L15 | Low | `trace_request()` and `filter_events()` materialize results | Accept for this beginner project but document memory complexity and future streaming options |
-| L16 | Low | Exact supported log grammar is intentionally narrow | Document unsupported timestamp variants, multiline stack traces, and other log formats |
-
-### Additional code-review checks
-
-- [ ] All Python modules use type hints and focused docstrings.
-- [ ] No broad `except Exception`, bare `except`, `eval`, or `exec`.
-- [ ] File encoding is explicit.
-- [ ] No `print()` in parser or analysis modules.
-- [ ] CLI errors use stderr and meaningful exit codes.
-- [ ] JSON serialization is deterministic (`sort_keys=True`).
-- [ ] No current-time dependency exists in analysis logic.
-- [ ] Time comparisons are timezone-aware UTC.
-- [ ] CLI argument validation rejects negative thresholds and invalid malformed-rate values.
-- [ ] Every bug found during audit has a regression test.
-- [ ] README output is captured from a real run, not invented.
-- [ ] `uv.lock` is committed and clean-clone setup succeeds.
-
-### Audit verdict
-
-The architecture and scope are appropriate for Stage 1: standard-library-only parsing and analysis, a `src/` package, a thin CLI shell, deterministic synthetic data, focused tests, and explicit operational behaviour. The main risk is overstating scalability: the input reader streams, but the current CLI materializes valid events for filtering, trace, and burst analysis. This is a deliberate first implementation trade-off, not a claim of O(1) total memory.
-
-**Do not mark the project done until** the `cli_time()` adapter is applied, generator regression tests are added, all code is formatted, and Ruff, strict mypy, pytest, README commands, and a clean-clone install have passed in the target environment.
-
----
-
-## 15. Universal acceptance checklist
-
-- [ ] Prerequisite modules 01–07 and 09 reviewed; design notes completed before implementation.
-- [ ] `uv sync` succeeds from a clean clone.
-- [ ] `uv.lock` committed.
-- [ ] Parser handles valid, malformed, blank, impossible-date, Unicode, and invalid-UTF-8 cases.
-- [ ] Input is read line by line; no eager file read in `parser.py`.
-- [ ] Summary, burst, trace, time filters, text output, and JSON output work.
-- [ ] Missing files produce a clear stderr message and exit 1, without traceback.
-- [ ] Invalid arguments/time bounds produce exit 2.
-- [ ] Malformed-rate threshold is enforced after a report is produced.
-- [ ] Burst window and threshold boundary tests pass.
-- [ ] Seeded generator produces reproducible synthetic logs and a detectable planted incident.
-- [ ] JSON output remains parseable when warnings are emitted on stderr.
-- [ ] `uv run ruff format .`, `uv run ruff check .`, `uv run mypy --strict src`, and `uv run pytest -q` pass without unexplained suppressions.
-- [ ] README contains 3–5 real command examples with actual captured output.
-- [ ] README documents memory behaviour and timestamp-order assumptions honestly.
-- [ ] `learning-notes.md` contains at least three mistakes, root causes, fixes, and regression tests.
-- [ ] `git tag project-2-done` created only after all checks pass.
-
-## 16. Interview talking points
-
-Be ready to answer these without reading the code:
-
-1. Why is a generator useful here, and why does the current CLI still use memory proportional to the number of valid events?
-2. What is the difference between malformed input and an operational error?
-3. Why are timestamps normalized to aware UTC at the parser boundary?
-4. Why is `deque` a good fit for a sliding time window?
-5. What is the time complexity of the burst detector, assuming sorted input?
-6. Why is deterministic tie-breaking important for tests and incident reports?
-7. What assumptions does the multi-file implementation make about event order?
-8. How would you add global ordering without loading every event into memory?
-9. How do you keep JSON stdout valid when the malformed-rate threshold fails?
-10. What tests prove the incident detector finds a known planted incident?
-
----
-
-## 17. Source alignment
-
-This guide is based on the supplied Stage 1 `learning-plan.md` Project 2 section and shared engineering standard, together with the supplied `Roadmap_ptree.md` Stage 1 tree. The roadmap identifies the project brief at:
-
-`Stage 1 — Programming & Computational Thinking/00-Stage-1-Overview/Projects/02-log-investigation-and-reliability-cli.md`
-
-The learning plan defines Project 2 as a 15–25 hour project requiring regex, generators, `Counter`, `deque`, datetime handling, streaming, exit codes, text/JSON reports, malformed-line accounting, error bursts, request tracing, time filters, seeded synthetic logs, and the universal acceptance checklist. The design above preserves those requirements and adds explicit testable contracts where implementation details need to be unambiguous.
+Return to the [Projects index](README.md) and [Stage 1 overview](../README.md) when available.
