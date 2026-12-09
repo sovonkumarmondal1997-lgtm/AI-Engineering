@@ -1,2422 +1,766 @@
-# Practice Questions: Python Core Language and Data Types
+# Module 02 — Practice Questions: Python Core Language and Data Types
 
-These 20 practice questions let you rehearse everything taught in Topics
-01–10 of this module: the interpreter and indentation, variables and basic
-types, operators and precedence, strings, lists, tuples, dictionaries,
-sets, type conversion and truthiness, and mutability. Every question uses
-**only** ideas already taught here or in Module 1.1 — nothing from later
-modules (no files, databases, APIs, classes, decorators, or external
-libraries).
+**Discipline:** `02-Python Programming & DSA/`  
+**Stage:** `01-Programming & Computational Thinking/`  
+**Category:** `C01-Programming and Computational Thinking Foundations/`  
+**Module:** `02-Python-Core-Language-and-Data-Types/`  
+**Prerequisites:** Module 01 input–process–output and expressions; study the corresponding Module 02 lessons before attempting each block.
 
-Each question follows the same shape: read the problem, think about the
-requirements and edge cases yourself, plan an approach in plain English,
-*then* look at the solution. Try to solve each one yourself before reading
-its solution — that is where the actual learning happens.
+## 1. Purpose and practice protocol
 
-## Table of Contents
+This bank trains you to use objects, types and collections without aliasing or numeric confusion. It is not the formal exit assessment or a replacement for the [completion gate](completion-gate.md). See the [module README](README.md), [project index](Projects/README.md), [calculator brief](Projects/01-interactive-expense-and-temperature-calculator.md) and [module roadmap](roadmap-Python-Core-Language-and-Data-Types.md) (scheduled separately). If a resource is unavailable, record that dependency rather than inventing its content.
 
-- [Basic Questions (1–5)](#basic-questions)
-- [Moderate Questions (6–10)](#moderate-questions)
-- [Hard Questions (11–15)](#hard-questions)
-- [Advanced Questions (16–20)](#advanced-questions)
+**How to use:** complete Level 1 (explain), then Level 2 (predict and trace), Level 3 (independent coding), Level 4 (debug/review) and Level 5 (integrated practice). Within each level, follow L01–L23 in order. Difficulty increases within the foundational module scope; “advanced” means integration and independent reasoning, not later Python frameworks. Each numbered question counts as one task even when it has subparts. Do not read later practice examples as solutions to the current attempt. Complete the initial reasoning and implementation independently, without AI-generated answers; ask for feedback after submitting your attempt. No answer key or complete solution is included. A separate reviewer may derive a key and keep it private until the attempt is submitted.
 
----
+**Environment and safety:** use Python 3.12 as the teaching baseline, standard library, an authorized scratch workspace, local terminal and synthetic data. Record actual Python version/OS and commands. Do not use real credentials, personal records, `eval`, `exec` or unsafe commands to parse input. Code fragments are isolated: start a fresh interpreter or script for each; the only input-driven trace Q04-T uses the supplied single line `08`. Some fragments deliberately fail. Run each separately, never concatenate them into one script. Record first failure class/phase; exact error messages and raw set order, object addresses or hash numbers are not required. Use a reversible copy for fault injection. No third-party packages, network or completed project solution is required.
 
-## Basic Questions
+**Scope:** fixed small inputs and sequential scripts suffice. Use minimal previously previewed conditions or bounded loops only where needed; a branch/loop paper trace plus core executable operations is acceptable where the mechanism belongs to later modules. Robust arbitrary-input validation, exception recovery, general algorithms, function architecture and classes are deferred to their owning lessons. For unsupported cases, distinguish an actual conversion error from input a constructor happens to accept; never claim guarded rejection if it was not implemented. All independent coding tasks require actual core executable behavior, not pseudocode alone.
 
-### Question 1 — Basic
+**For each applicable task:** record the input/output contract, prediction or expected error before execution, relevant types/reference state, observations, explanation of mismatches, normal and boundary/negative tests, and one new input or changed assumption (not a mere variable rename). For numeric results separate raw and displayed values; use exact arithmetic for money and predeclared tolerances for approximate values. For sets compare members, not print order. For unsupported input, document the precondition or test actual claimed validation. Use the evidence template at the end. If a concept question is not runnable by itself, explain it and construct a counterexample or short local probe. For trace tasks write the state after every significant statement, including aliases and types when relevant, and predict the first failure and which later statements do not execute. Never change expected values merely to agree with an implementation.
 
-#### Problem statement
+### Navigation and competency mapping
 
-Create variables describing a person: their full name, their age, their
-height in meters, whether they are currently a student, and their middle
-name (which they have not told you, so it should represent "no value has
-been provided or assigned for this field"). Print each value together
-with its type.
+The IDs `Qnn-C`, `Qnn-T`, `Qnn-I`, `Qnn-D` map to completion-gate records `Lnn`. Level 5 tasks use `X01–X08`. The practice bank prepares W02, W03, W05, W06 and W07; it does not replace W01 evidence review, W04 project acceptance A01–A10 or the evaluator-selected fresh W05 challenge. Practice completion does not grant marks or a pass automatically.
 
-#### Concepts practised
+| Record | Owning lesson | Question IDs |
+|---|---|---|
+| L01 | [Python files, interpreter, REPL and indentation](SC01-Interpreter-Syntax-Variables-and-Console-IO/01-python-files-interpreter-repl-and-indentation.md) | Q01-C / T / I / D |
+| L02 | [Comments, naming, keywords and syntax diagnostics](SC01-Interpreter-Syntax-Variables-and-Console-IO/02-comments-naming-keywords-and-reading-syntax-errors.md) | Q02-C / T / I / D |
+| L03 | [Variables, basic types and None](SC01-Interpreter-Syntax-Variables-and-Console-IO/03-variables-basic-types-and-none.md) | Q03-C / T / I / D |
+| L04 | [Input, print and console formatting](SC01-Interpreter-Syntax-Variables-and-Console-IO/04-input-print-and-console-formatting.md) | Q04-C / T / I / D |
+| L05 | [Integer, float, complex, bool and numeric representations](SC02-Numeric-Types-Operators-and-Precision/05-integer-float-complex-bool-and-numeric-representations.md) | Q05-C / T / I / D |
+| L06 | [Operators and precedence](SC02-Numeric-Types-Operators-and-Precision/06-operators-and-precedence.md) | Q06-C / T / I / D |
+| L07 | [Floating-point precision, rounding and isclose](SC02-Numeric-Types-Operators-and-Precision/07-floating-point-precision-rounding-and-isclose.md) | Q07-C / T / I / D |
+| L08 | [Decimal, fractions and choosing numeric types](SC02-Numeric-Types-Operators-and-Precision/08-decimal-fractions-and-choosing-numeric-types.md) | Q08-C / T / I / D |
+| L09 | [Strings, indexing, slicing and formatting](SC03-Strings-and-Text-Operations/09-strings-indexing-slicing-and-formatting.md) | Q09-C / T / I / D |
+| L10 | [String methods, split, join, strip and search](SC03-Strings-and-Text-Operations/10-string-methods-split-join-strip-and-search.md) | Q10-C / T / I / D |
+| L11 | [Lists, mutation, copying and aliasing](SC04-Lists-Tuples-and-Sequence-Operations/11-lists-mutation-copying-and-aliasing.md) | Q11-C / T / I / D |
+| L12 | [List methods, nested lists and shallow/deep copy](SC04-Lists-Tuples-and-Sequence-Operations/12-list-methods-nested-lists-and-shallow-vs-deep-copy-basics.md) | Q12-C / T / I / D |
+| L13 | [Tuples and unpacking](SC04-Lists-Tuples-and-Sequence-Operations/13-tuples-and-unpacking.md) | Q13-C / T / I / D |
+| L14 | [Tuple methods, starred unpacking and swap](SC04-Lists-Tuples-and-Sequence-Operations/14-tuple-methods-starred-unpacking-and-swap.md) | Q14-C / T / I / D |
+| L15 | [Dictionaries and lookups](SC05-Dictionaries-Sets-and-Membership/15-dictionaries-and-lookups.md) | Q15-C / T / I / D |
+| L16 | [Dictionary methods, iteration, get, update and missing keys](SC05-Dictionaries-Sets-and-Membership/16-dictionary-methods-iteration-get-update-and-missing-keys.md) | Q16-C / T / I / D |
+| L17 | [Sets and unique values](SC05-Dictionaries-Sets-and-Membership/17-sets-and-unique-values.md) | Q17-C / T / I / D |
+| L18 | [Set operations, frozenset and membership](SC05-Dictionaries-Sets-and-Membership/18-set-operations-frozenset-and-membership.md) | Q18-C / T / I / D |
+| L19 | [Type conversion and truthiness](SC06-Type-Conversion-Object-Semantics-and-Builtins/19-type-conversion-and-truthiness.md) | Q19-C / T / I / D |
+| L20 | [Mutability and immutability](SC06-Type-Conversion-Object-Semantics-and-Builtins/20-mutability-and-immutability.md) | Q20-C / T / I / D |
+| L21 | [Object identity, is, equality and hashability](SC06-Type-Conversion-Object-Semantics-and-Builtins/21-object-identity-is-equality-and-hashability.md) | Q21-C / T / I / D |
+| L22 | [Built-ins len, sum, min, max, abs, round and type](SC06-Type-Conversion-Object-Semantics-and-Builtins/22-builtins-len-sum-min-max-abs-round-and-type.md) | Q22-C / T / I / D |
+| L23 | [None, sentinels and missing versus empty values](SC06-Type-Conversion-Object-Semantics-and-Builtins/23-none-sentinels-and-missing-vs-empty-values.md) | Q23-C / T / I / D |
 
-Comments, indentation, variables with meaningful names, the `int`,
-`float`, `bool`, `str`, and `None` types, and `type()` (Topics 1 and 2).
+## 2. Level 1 — Conceptual and technical foundations
 
-#### Requirements and expected output
+### Q01-C — Python files, interpreter, REPL and indentation
 
-- Create five variables, one of each type listed above, with clear,
-  descriptive names (not `x`, `y`, `a`).
-- The middle name is not known yet — use the value that means "no value
-  has been provided," not an empty string.
-- Print each value alongside `type(...)` applied to it, one line per
-  variable.
+Define interpreter, script, REPL, statement and indentation block. Explain why typing an expression in a REPL can show a value while running the same expression in a script may not. Describe how you would reproduce a script run from its directory.
 
-#### Edge cases to consider
+### Q02-C — Comments, naming, keywords and syntax diagnostics
 
-- `None` is not the same as `0`, `False`, or `""` — using any of those
-  instead of `None` would claim something false (for example, that the
-  middle name is known to be blank).
-- A `float` still counts as a `float` even if it looks like a whole
-  number (for example, `1.68` clearly has a decimal part, but a value
-  like `2.0` would still be a `float`, not an `int`).
+Distinguish keywords, identifiers, comments and string literals. Classify `batch_size`, `_count`, `2items`, `class` and `ModelName` as legal or illegal identifiers; discuss naming quality separately from legality. What should an intent-focused comment communicate?
 
-#### Solution approach
+### Q03-C — Variables, basic types and None
 
-1. Assign the full name to a `str` variable, the age to an `int`
-   variable, the height to a `float` variable, and the student flag to a
-   `bool` variable.
-2. Assign the middle name to `None`, since it genuinely has not been
-   provided.
-3. Print each variable together with `type()` of that same variable, one
-   `print()` call per variable, using an f-string.
+Explain binding, rebinding, object, type and value. Is a name permanently typed? Contrast `None`, `0`, `False` and `""` using a monitoring field whose unavailable state is explicit.
 
-#### Complete runnable Python solution
+### Q04-C — Input, print and console formatting
 
-```python
-# This program stores a few basic facts about a person and shows
-# each value together with its type.
+What type does `input()` return, even if the person types digits? Explain `sep`, `end`, f-string format specifications and the difference between stored numerical value and rendered text. Why is a prompt not necessarily part of a result protocol?
 
-full_name = "Maria Alvarez"      # str: the person's full name
-age = 21                          # int: whole number of years
-height_m = 1.68                   # float: height in meters, has a decimal point
-is_student = True                 # bool: True/False fact
-middle_name = None                # None: we do not know this yet
+### Q05-C — Integer, float, complex, bool and numeric representations
 
-print(f"{full_name} ({type(full_name)})")
-print(f"{age} ({type(age)})")
-print(f"{height_m} ({type(height_m)})")
-print(f"{is_student} ({type(is_student)})")
-print(f"{middle_name} ({type(middle_name)})")
-```
+Compare int, float, complex and bool. Explain arbitrary-precision integers subject to memory, binary float approximation, real/imaginary components and why a Boolean may behave numerically but is not a valid count under a strict count contract. Give a suitable engineering example for each type.
 
-#### Explanation
+### Q06-C — Operators and precedence
 
-- Five variables are created, one per basic type this module covers, each
-  with a name that describes what it holds — this is the "meaningful
-  names" habit from Topic 2.
-- `middle_name = None` deliberately represents "not known yet," not an
-  empty string — a completely different claim.
-- Each `print(f"{value} ({type(value)})")` shows the value and its type
-  side by side, using an f-string exactly as taught in Topic 4 (formally)
-  and previewed in Topic 2.
-- The comments (starting with `#`) explain what each variable is for, but
-  are completely ignored by the interpreter, exactly as Topic 1 explained.
+Explain precedence, associativity, floor division, remainder, exponentiation, comparisons and short-circuiting awareness. Explain why negative operands can expose a mistake in a truncation assumption. State the intended grouping before evaluating an expression.
 
-#### Example output
+### Q07-C — Floating-point precision, rounding and isclose
 
-```text
-Maria Alvarez (<class 'str'>)
-21 (<class 'int'>)
-1.68 (<class 'float'>)
-True (<class 'bool'>)
-None (<class 'NoneType'>)
-```
+Explain binary floating-point approximation, display rounding versus raw computation, relative and absolute tolerance, and the near-zero limitation of relative tolerance alone. Why should tolerances be selected from the contract rather than enlarged after a failure?
 
-#### Why this solution works
+### Q08-C — Decimal, fractions and choosing numeric types
 
-Each variable is assigned a value whose type matches what is being
-described, and `type()` is a safe, side-effect-free way to confirm this —
-it never changes the value, it only reports on it. Because `None` is a
-distinct, real value (not a "missing" `str` or a zero `int`), printing it
-shows `None` and `<class 'NoneType'>`, exactly as Topic 2 described.
+Compare integer minor units, Decimal constructed from text, Fraction and float. Explain finite decimal precision contexts and why exact representation does not mean all arithmetic is unconditionally exact. When would a rational fraction be preferable to a formatted decimal?
 
-#### Common beginner mistakes
+### Q09-C — Strings, indexing, slicing and formatting
 
-- Using `""` (empty string) instead of `None` for the middle name, which
-  incorrectly claims "the middle name is known to be blank."
-- Writing `height_m = 168` (an `int`) when a `float` was intended — always
-  include the decimal point for measurements that could have a fractional
-  part.
-- Using vague names like `a`, `b`, `c` instead of names that describe what
-  each variable represents.
+Explain sequence indexing (including negatives), slicing with an exclusive stop and optional step, immutability and f-string formatting. Contrast length in Unicode code points with display width or encoded byte length; use plain ASCII for the core exercise.
 
-#### Optional improvement challenge
+### Q10-C — String methods, split, join, strip and search
 
-Add a sixth variable for the person's favorite number, deliberately set to
-`0`, and print it with its type too — then, in a comment, explain in one
-sentence why `0` is a real, meaningful value and not the same thing as
-`None`.
+Explain which string operations return new text, how explicit-separator splitting differs from whitespace splitting, how strip arguments are interpreted, and when `find` versus membership is suitable. Explain why lowercasing an identifier may change business identity.
 
----
+### Q11-C — Lists, mutation, copying and aliasing
 
-### Question 2 — Basic
+Define ordered mutable sequence, duplicate, alias, index and slice. Compare assignment, slicing and `copy()` for a flat list; distinguish mutation from rebinding. Why might preserving repeated measurements matter?
 
-#### Problem statement
+### Q12-C — List methods, nested lists and shallow/deep copy
 
-A customer buys 3 items priced at $12.50 each. Shipping costs a flat $5,
-and there is a 10% discount that applies only to the cost of the items
-(not to shipping). Compute and print the items' total, the discount
-amount, and the final price the customer pays.
+Compare append, extend, insert, remove, pop, count, index, sort and reverse by mutation and return value. Explain shallow copying and nested references, plus why independent matrix rows cannot be assumed from repetition.
 
-#### Concepts practised
+### Q13-C — Tuples and unpacking
 
-Arithmetic operators and operator precedence (Topic 3), f-string number
-formatting (Topic 4).
+Explain fixed-position records, tuple construction with commas, singleton tuples, ordinary unpacking and why tuple immutability does not make referenced objects immutable. When is a named mapping clearer than a positional tuple?
 
-#### Requirements and expected output
+### Q14-C — Tuple methods, starred unpacking and swap
 
-- Store the unit price, quantity, shipping fee, and discount rate in
-  clearly named variables.
-- Compute the items' total, the discount amount (10% of the items' total
-  only), and the final price (items' total minus the discount, plus
-  shipping).
-- Print all three amounts formatted as currency with exactly two decimal
-  places.
+Explain count, index, starred unpacking and simultaneous assignment. What type is the starred collection? Compare absent index search and too-few elements with a successful empty middle.
 
-#### Edge cases to consider
+### Q15-C — Dictionaries and lookups
 
-- The discount must be applied to the items' total *before* shipping is
-  added — applying it after adding shipping would (incorrectly) discount
-  the shipping fee too.
-- `unit_price * quantity` must be computed before subtracting the
-  discount; use parentheses or separate variables to make the order
-  unambiguous, rather than relying purely on memorized precedence rules.
+Define mapping, key, value, key uniqueness and hashability. Contrast indexing, membership and mutation. Explain why insertion order is not sorted key order, and why a present key whose value is None is not absent.
 
-#### Solution approach
+### Q16-C — Dictionary methods, iteration, get, update and missing keys
 
-1. Store the four given facts (unit price, quantity, shipping fee,
-   discount rate) as separate variables.
-2. Compute the items' total by multiplying price by quantity.
-3. Compute the discount amount from the items' total alone.
-4. Compute the final price as items' total minus discount, plus shipping.
-5. Print all three amounts using the `.2f` format specifier.
+Compare indexing, get, setdefault and update; describe key/value/item views, overwrite policies and why changing the key set during traversal is unsafe. Explain the difference between counting occurrences and counting unique labels.
 
-#### Complete runnable Python solution
+### Q17-C — Sets and unique values
+
+Explain set creation, uniqueness, hashable members, membership and mutable set operations. Why does `{}` not construct an empty set? Why is set display order not a valid oracle? Distinguish unique identifiers from repeated observations.
+
+### Q18-C — Set operations, frozenset and membership
+
+Define union, intersection, directional difference, symmetric difference, proper subset, superset and disjointness. Contrast mutable set and frozenset; compare operator and named-method operand contracts. What is the difference between overlap and full coverage?
+
+### Q19-C — Type conversion and truthiness
+
+Explain explicit vs implicit conversions, successful conversion vs domain validation, falsy values and why truth testing differs from parsing Boolean text. Compare int truncation with floor division, and explain how collection conversions can lose order or multiplicity.
+
+### Q20-C — Mutability and immutability
+
+Define mutable object, immutable object, alias, rebinding, shallow immutability and ownership. Explain augmented assignment with a list versus an integer; give an example of a tuple with a mutable referent.
+
+### Q21-C — Object identity, is, equality and hashability
+
+Compare `is`, `==`, `id()` and `hash()`. State the equality/hash implication and why its converse fails. Explain why object identity is not persistent business identity, and distinguish language guarantees from CPython interning or cached-object observations.
+
+### Q22-C — Built-ins len, sum, min, max, abs, round and type
+
+Explain purpose, argument shape, result and limitations of all seven built-ins. Compare empty sum with empty extrema, abs with signed error, round with formatting and type with a domain predicate. Explain why mixed incomparable inputs and NaN need policy.
+
+### Q23-C — None, sentinels and missing versus empty values
+
+Contrast an absent dictionary key, None, empty string, empty collection, zero and False. Explain identity-based sentinel checks, default lookup and why private in-process sentinels should not be serialized as business values. When is None an appropriate explicit value?
+
+
+## 3. Level 2 — Syntax, code reading, output prediction and state tracing
+
+### Q01-T — Python files, interpreter, REPL and indentation
+
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-# Work out the final price of an order: 3 items at $12.50 each,
-# with a flat $5 shipping fee, then a 10% discount on the item total only.
-
-unit_price = 12.50
-quantity = 3
-shipping_fee = 5
-discount_rate = 0.10
-
-items_total = unit_price * quantity
-discount_amount = items_total * discount_rate
-final_price = items_total - discount_amount + shipping_fee
-
-print(f"Items total: ${items_total:.2f}")
-print(f"Discount: ${discount_amount:.2f}")
-print(f"Final price: ${final_price:.2f}")
+total = 6
+if total > 2:
+    print("inside", total)
+print("outside")
+3 + 4
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `items_total = unit_price * quantity` multiplies first, computing
-  `12.50 * 3 = 37.5`, before anything else happens — storing this in its
-  own variable avoids relying on precedence to get the order right later.
-- `discount_amount = items_total * discount_rate` computes 10% of the
-  items' total alone: `37.5 * 0.10 = 3.75`.
-- `final_price = items_total - discount_amount + shipping_fee` subtracts
-  the discount from the items' total, then adds shipping:
-  `37.5 - 3.75 + 5 = 38.75`. Addition and subtraction run left to right
-  when their precedence is equal, so this reads exactly as intended.
-- Each `print(...)` uses an f-string with the `.2f` format specifier from
-  Topic 4 to always show exactly two decimal places, like real currency.
+### Q02-T — Comments, naming, keywords and syntax diagnostics
 
-#### Example output
-
-```text
-Items total: $37.50
-Discount: $3.75
-Final price: $38.75
-```
-
-#### Why this solution works
-
-Breaking the calculation into three named, sequential steps — items'
-total, then discount, then final price — makes the order of operations
-explicit through the *structure* of the code, rather than depending on a
-single, harder-to-read expression and precedence rules. This mirrors
-Topic 3's own advice: when there is any doubt about order, make it
-unambiguous rather than relying on memorized precedence.
-
-#### Common beginner mistakes
-
-- Adding shipping before applying the discount, which would incorrectly
-  discount part of the shipping fee too.
-- Using `/` instead of `*` when computing 10% of a total (`* 0.10`, not
-  `/ 0.10`).
-- Forgetting the `.2f` format specifier and getting a number of decimal
-  places that is not fixed at two in the output.
-
-#### Optional improvement challenge
-
-Add a second discount: an extra flat $2 off if `items_total` is greater
-than $30. Compute this using a comparison operator and an `if` statement,
-and adjust `final_price` accordingly.
-
----
-
-### Question 3 — Basic
-
-#### Problem statement
-
-Given the word `"backpropagation"`, extract and print: its first letter,
-its last letter, its first four letters, the five letters right after
-those, and the entire word reversed.
-
-#### Concepts practised
-
-String indexing (positive and negative) and slicing (Topic 4).
-
-#### Requirements and expected output
-
-- Use indexing (not slicing) to get the first and last letters.
-- Use slicing for the first four letters, the middle five letters, and the
-  reversed word.
-- Print all five results, one per line.
-
-#### Edge cases to consider
-
-- Negative indexing (`word[-1]`) is often clearer than computing
-  `word[len(word) - 1]` by hand — prefer it for "the last character."
-- Slicing's `stop` value is always excluded, so the "next five letters"
-  after the first four must start at index `4` and stop at index `9`
-  (`word[4:9]`), not `word[4:8]`.
-- `word[::-1]` reverses the whole string in one step; no loop is needed.
-
-#### Solution approach
-
-1. Store the word in a variable.
-2. Use `word[0]` and `word[-1]` for the first and last letters.
-3. Use `word[:4]` for the first four letters.
-4. Use `word[4:9]` for the next five letters.
-5. Use `word[::-1]` to reverse the entire word.
-6. Print each result.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-word = "backpropagation"
-
-first_letter = word[0]
-last_letter = word[-1]
-first_four = word[:4]
-middle_slice = word[4:9]
-reversed_word = word[::-1]
-
-print(first_letter)
-print(last_letter)
-print(first_four)
-print(middle_slice)
-print(reversed_word)
+# synthetic measurement
+batch_size = 4
+class = 2
+print(batch_size)
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `word[0]` reads the character at index `0`, the very first letter,
-  `"b"`. `word[-1]` counts backward from the end, giving the last letter,
-  `"n"`.
-- `word[:4]` omits `start` (meaning "from the beginning") and stops before
-  index `4`, giving the four letters `"back"`.
-- `word[4:9]` starts at index `4` and stops before index `9`, giving the
-  five letters `"propa"` — indexes `4, 5, 6, 7, 8`.
-- `word[::-1]` omits both `start` and `stop` (meaning "the whole string")
-  and uses a step of `-1` to walk backward, producing the fully reversed
-  word.
+### Q03-T — Variables, basic types and None
 
-#### Example output
-
-```text
-b
-n
-back
-propa
-noitagaporpkcab
-```
-
-#### Why this solution works
-
-Each extraction uses exactly the indexing or slicing rule that fits the
-task: a single position for one character, a range for several
-consecutive characters, and a full negative-step slice for reversal.
-String slicing returns a string result without modifying the original
-string, so none of these operations affect `word` itself or each other.
-
-#### Common beginner mistakes
-
-- Writing `word[4:8]` instead of `word[4:9]`, forgetting that the stop
-  index is excluded, and getting only four letters instead of five.
-- Trying to reverse a string with `word[-1:0]` or similar, instead of the
-  idiomatic `word[::-1]`.
-- Forgetting that `word[-1]` is a position (a single character), not a
-  slice — `word[-1:]` would instead return a one-character *slice*, which
-  looks identical when printed but is a different operation.
-
-#### Optional improvement challenge
-
-Using only what you have learned so far, write one more slice that
-extracts every second letter of `"backpropagation"` (hint: think about the
-step value), and print it.
-
----
-
-### Question 4 — Basic
-
-#### Problem statement
-
-Start with a list of three favorite movies. Add a fourth movie to the end
-of the list, then replace the second movie with a different title. Print
-the final list, the first movie (by indexing), the last movie (using a
-negative index), and how many movies are in the list.
-
-#### Concepts practised
-
-List creation, `.append()`, replacing an item by index, negative
-indexing, and `len()` (Topic 5).
-
-#### Requirements and expected output
-
-- Start with a list of exactly three movie titles.
-- Use `.append()` to add a fourth title to the end.
-- Replace the item at index `1` with a new title, using direct index
-  assignment (not `.append()` or `.remove()`).
-- Print the whole list, the first item, the last item, and the length.
-
-#### Edge cases to consider
-
-- `.append()` always adds to the *end*, regardless of how many items are
-  already there — do not confuse it with `.insert()`.
-- Replacing by index (`movies[1] = ...`) is a mutation, not a
-  reassignment of the whole list — the list keeps the same identity, only
-  one slot changes.
-- The last item should be read with `movies[-1]`, not a hardcoded index
-  like `movies[3]`, so the code still works if the list's length changes
-  later.
-
-#### Solution approach
-
-1. Create the list with three titles.
-2. Call `.append(...)` to add a fourth title.
-3. Assign a new value to index `1` to replace the second title.
-4. Print the list, then `movies[0]`, then `movies[-1]`, then `len(movies)`.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-favorite_movies = ["Arrival", "Coco", "Spirited Away"]
-
-favorite_movies.append("The Matrix")
-favorite_movies[1] = "Inside Out"
-
-print(favorite_movies)
-print(favorite_movies[0])
-print(favorite_movies[-1])
-print(len(favorite_movies))
+reading = 12
+snapshot = reading
+reading = "12"
+print(snapshot, type(snapshot).__name__)
+print(reading, type(reading).__name__)
+reading = None
+print(reading is None, snapshot)
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `favorite_movies.append("The Matrix")` mutates the list in place,
-  adding one new element to the end, without ever reassigning the
-  variable — exactly the pattern Topic 5 introduced.
-- `favorite_movies[1] = "Inside Out"` replaces whatever was previously at
-  index `1` (`"Coco"`) with a new title, using direct index assignment —
-  this is possible only because lists are mutable.
-- `favorite_movies[0]` reads the first item without removing it;
-  `favorite_movies[-1]` reads the last item, whatever the list's current
-  length happens to be.
-- `len(favorite_movies)` reports the current number of elements, `4`,
-  after both changes.
+### Q04-T — Input, print and console formatting
 
-#### Example output
+Supply the text line `08` followed by Enter (without quotation marks).
 
-```text
-['Arrival', 'Inside Out', 'Spirited Away', 'The Matrix']
-Arrival
-The Matrix
-4
-```
-
-#### Why this solution works
-
-`.append()` and index assignment are both legal only because lists are
-mutable (Topic 5); each operation changes the *same* list object in
-place, so there is exactly one `favorite_movies` list throughout, and
-every later `print()` sees all previous changes.
-
-#### Common beginner mistakes
-
-- Using `.insert(1, ...)` when the goal was to *replace* an item, which
-  would add a fifth item instead of replacing the second one.
-- Hardcoding `favorite_movies[3]` to mean "the last movie," which breaks
-  the moment the list's length changes.
-- Forgetting that `.append()` returns `None` — writing
-  `favorite_movies = favorite_movies.append(...)` would destroy the list.
-
-#### Optional improvement challenge
-
-Add a line that removes `"Spirited Away"` from the list using `.remove()`,
-and print the list again to confirm it is gone.
-
----
-
-### Question 5 — Basic
-
-#### Problem statement
-
-A geographic coordinate is stored as a tuple of `(latitude, longitude)`.
-Unpack it into two clearly named variables and print each one. Separately,
-swap the values of two variables holding city names, using the one-line
-swap technique, and print the result.
-
-#### Concepts practised
-
-Tuple creation and unpacking, the one-line variable swap (Topic 6).
-
-#### Requirements and expected output
-
-- Store a coordinate as a two-item tuple.
-- Unpack it into `latitude` and `longitude` in a single statement.
-- Print both values with clear labels.
-- Swap two city-name variables using tuple unpacking, with no temporary
-  variable, and print both afterward.
-
-#### Edge cases to consider
-
-- The number of variables on the left of an unpacking statement must
-  exactly match the number of values in the tuple, or Python raises
-  `ValueError`.
-- The swap must use exactly the `a, b = b, a` pattern — using a manual
-  three-line swap would still work, but does not demonstrate packing and
-  unpacking, which is the point of this exercise.
-
-#### Solution approach
-
-1. Create a tuple holding the latitude and longitude.
-2. Unpack it into two variables in one line.
-3. Print both, clearly labeled.
-4. Create two variables for city names, then swap them using
-   `a, b = b, a`.
-5. Print both city variables afterward to show the swap worked.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-location = (28.6139, 77.2090)
-
-latitude, longitude = location
-print(f"Latitude: {latitude}")
-print(f"Longitude: {longitude}")
-
-city_a = "Delhi"
-city_b = "Tokyo"
-city_a, city_b = city_b, city_a
-print(city_a, city_b)
+raw = input()
+number = int(raw)
+print(raw, number + 2, sep="|")
+print(f"{number / 4:.2f}", end="!")
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `location = (28.6139, 77.2090)` packs two related values into one
-  tuple, a natural fit for a coordinate that should not be edited
-  piece-by-piece by accident.
-- `latitude, longitude = location` unpacks the tuple's two values into two
-  clearly named variables in a single statement.
-- `city_a, city_b = city_b, city_a` first packs the *current* values of
-  `city_b` and `city_a` into a temporary tuple, `("Tokyo", "Delhi")`,
-  before assigning anything — which is exactly why no temporary variable
-  is needed to swap them safely.
-- The final `print(city_a, city_b)` confirms the swap: `city_a` now holds
-  `"Tokyo"` and `city_b` now holds `"Delhi"`.
+### Q05-T — Integer, float, complex, bool and numeric representations
 
-#### Example output
+For the float comparison, assume the usual binary64 float (53-bit significand); record the actual platform if different.
 
-```text
-Latitude: 28.6139
-Longitude: 77.209
-Tokyo Delhi
-```
-
-#### Why this solution works
-
-Unpacking assigns each tuple value to a variable by position, and because
-Python fully evaluates the right-hand side of an assignment before
-changing any names on the left, the swap never risks reading an
-already-overwritten value — exactly as Topic 6 explained.
-
-#### Common beginner mistakes
-
-- Writing `latitude, longitude, elevation = location` when `location`
-  only has two values, causing `ValueError: not enough values to unpack`.
-- Attempting to swap with `city_a = city_b` followed by `city_b = city_a`,
-  which loses the original value of `city_a` before it can be assigned to
-  `city_b`.
-- Forgetting that `77.2090` prints as `77.209` — Python does not keep a
-  trailing zero that adds no value to a `float`.
-
-#### Optional improvement challenge
-
-Add a third value, elevation in meters, to the tuple, and update the
-unpacking statement to capture all three values in one line.
-
----
-
-## Moderate Questions
-
-### Question 6 — Moderate
-
-#### Problem statement
-
-A user typed their name and email into a form carelessly: extra spaces
-around both, and inconsistent capitalization. Clean both values (title
-case for the name, lowercase for the email), then print them neatly
-formatted, including the cleaned name inside a fixed-width, left-aligned
-field.
-
-#### Concepts practised
-
-String cleanup with `.strip()`, `.title()`, and `.lower()`, combined with
-f-string formatting and alignment (Topic 4).
-
-#### Requirements and expected output
-
-- Start from messy raw text with leading/trailing spaces and inconsistent
-  case.
-- Produce a cleaned name in title case and a cleaned email in lowercase.
-- Print both cleaned values, then print the cleaned name inside a
-  left-aligned field at least 20 characters wide, alongside its length.
-
-#### Edge cases to consider
-
-- `.strip()` only removes leading and trailing whitespace — it does not
-  touch spaces in the middle of a name, which should stay.
-- Cleaning must happen in the right order: stripping first, *then*
-  changing case, produces the same result here, but get in the habit of
-  stripping raw input before doing anything else with it.
-- `len(...)` should be measured on the *cleaned* name, not the original
-  messy text, since that is the value that matters going forward.
-
-#### Solution approach
-
-1. Store the raw, messy name and email in variables.
-2. Build the cleaned name with `.strip().title()`.
-3. Build the cleaned email with `.strip().lower()`.
-4. Print both cleaned values.
-5. Print the cleaned name inside a 20-character left-aligned field next to
-   its length, using an f-string format specifier.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-raw_name = "  ada LOVELACE  "
-raw_email = "  ADA@Example.COM "
-
-clean_name = raw_name.strip().title()
-clean_email = raw_email.strip().lower()
-
-print(f"Name:  {clean_name}")
-print(f"Email: {clean_email}")
-print(f"[{clean_name:<20}] length={len(clean_name)}")
+x = 2**60 + 1
+z = 3 + 4j
+print(x - 2**60, float(x) == float(2**60))
+print(z.real, z.imag, abs(z))
+print(True + 2, type(True).__name__)
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `raw_name.strip().title()` first removes the leading and trailing
-  spaces, then capitalizes the first letter of each remaining word,
-  turning `"  ada LOVELACE  "` into `"Ada Lovelace"`. Method calls chain
-  left to right: `.strip()` runs first, and `.title()` runs on *its*
-  result.
-- `raw_email.strip().lower()` similarly trims whitespace, then lowercases
-  everything, turning the messy email into `"ada@example.com"`.
-- The two `print(f"Name:  {clean_name}")` and `print(f"Email:
-  {clean_email}")` lines show the cleaned results directly.
-- `f"[{clean_name:<20}] length={len(clean_name)}"` uses the `<20` format
-  specifier from Topic 4 to left-align `clean_name` inside a 20-character
-  field, padding with spaces, and reports its true length, `12`.
+### Q06-T — Operators and precedence
 
-#### Example output
-
-```text
-Name:  Ada Lovelace
-Email: ada@example.com
-[Ada Lovelace        ] length=12
-```
-
-#### Why this solution works
-
-The string-cleaning methods used here return strings rather than
-modifying the original string in place (Topic 4), so chaining
-`.strip().title()` and `.strip().lower()` safely builds a fully cleaned value in one expression,
-without ever needing an intermediate variable — and the original
-`raw_name`/`raw_email` values are left completely untouched, in case they
-are needed again.
-
-#### Common beginner mistakes
-
-- Cleaning raw input inconsistently — for example, applying `.title()`
-  and `.strip()` in a different order in different places. Choosing one
-  clear order, as this solution does, and cleaning input the same way
-  every time before further processing keeps results predictable.
-- Forgetting that `text.strip()` alone does nothing to `text` — the
-  result must be captured or chained, as this solution does.
-- Measuring `len(raw_name)` instead of `len(clean_name)`, which would
-  include the extra spaces that were supposed to be removed.
-
-#### Optional improvement challenge
-
-Add a check using `.isalpha()` (ignoring the space between first and last
-name) to confirm the cleaned name contains only letters and spaces, and
-print a warning if it does not.
-
----
-
-### Question 7 — Moderate
-
-#### Problem statement
-
-A list holds three ages typed as text, such as `["25", "31", "19"]`.
-Convert them to numbers and compute the average age. Separately, given a
-list of form field values, some of which are empty or zero, determine
-whether *all* fields were filled in and whether *at least one* field was
-filled in, without writing a manual `==` comparison for each value. This
-part demonstrates truthiness-based classification (how `bool(value)`
-sorts values by Python's truthiness rules), not robust form-completion
-validation: empty strings and numeric zero are falsy, but a falsy value is
-not automatically proof that a field is missing or incomplete, since real
-validation depends on each field's meaning and rules.
-
-#### Concepts practised
-
-Explicit type conversion with `int()`, truthiness, `bool()`, `any()`, and
-`all()` (Topic 9).
-
-#### Requirements and expected output
-
-- Convert each text age to an `int` and compute the average as a `float`
-  with one decimal place.
-- Build a list of `True`/`False` flags from the form values using
-  `bool(...)`, then summarize it with `any()` and `all()`.
-
-#### Edge cases to consider
-
-- `raw_ages` values are text; adding them directly without converting
-  first would raise a `TypeError`.
-- The form-values list intentionally includes `""` (falsy) and `0`
-  (falsy, even though it is a "real" number) to show that truthiness
-  treats every falsy value the same way, for better or worse.
-
-#### Solution approach
-
-1. Loop over the text ages, convert each with `int()`, and accumulate a
-   running total.
-2. Divide the total by the count to get the average, and format it to one
-   decimal place.
-3. Loop over the form values, convert each to `bool(...)`, and collect the
-   results in a list.
-4. Use `all(...)` and `any(...)` on that list to summarize it.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-raw_ages = ["25", "31", "19"]
-
-total_age = 0
-for raw_age in raw_ages:
-    total_age += int(raw_age)
-
-average_age = total_age / len(raw_ages)
-print(f"Average age: {average_age:.1f}")
-
-form_values = ["Ada", "", "555-0142", 0]
-filled_flags = []
-for value in form_values:
-    filled_flags.append(bool(value))
-
-print(filled_flags)
-print(f"All filled: {all(filled_flags)}")
-print(f"At least one filled: {any(filled_flags)}")
+print(2 + 3 * 4, (2 + 3) * 4)
+print(-3**2, (-3)**2, 2**3**2)
+print(-7 // 3, -7 % 3)
+print(0 < 3 < 5, not False and False)
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `total_age += int(raw_age)` explicitly converts each text age to an
-  `int` before adding it — without `int(...)`, this would try to add a
-  `str` to an `int` and fail.
-- `average_age = total_age / len(raw_ages)` uses ordinary division; the
-  `.1f` format specifier then displays it with exactly one decimal place.
-- `bool(value)` applies truthiness to each form value: `"Ada"` and
-  `"555-0142"` are non-empty strings (truthy); `""` is an empty string
-  (falsy); `0` is numeric zero (falsy) — giving
-  `[True, False, True, False]`.
-- `all(filled_flags)` is `False` because not every value was truthy;
-  `any(filled_flags)` is `True` because at least one was.
+### Q07-T — Floating-point precision, rounding and isclose
 
-#### Example output
-
-```text
-Average age: 25.0
-[True, False, True, False]
-All filled: False
-At least one filled: True
-```
-
-#### Why this solution works
-
-Converting explicitly with `int()` guarantees the arithmetic works on
-real numbers, not text, avoiding the `TypeError` that direct arithmetic on
-strings would raise. Applying `bool(...)` to each form value reuses
-Python's built-in truthiness rules instead of writing four separate `==`
-comparisons, and `any()`/`all()` summarize the resulting list in one
-readable step each.
-
-#### Common beginner mistakes
-
-- Trying `total_age += raw_age` without converting to `int` first, which
-  raises `TypeError: unsupported operand type(s) for +=: 'int' and
-  'str'`.
-- Assuming `0` in the form values means "not filled in" is the same
-  concept as `""` — they are both falsy, but they are different values
-  with different meanings, a distinction covered directly in Topic 9.
-- Confusing `any()` (at least one truthy) with `all()` (every one
-  truthy) — reading each function's name carefully avoids this.
-
-#### Optional improvement challenge
-
-Add a fifth form value, the text `"0"`, to `form_values`, predict whether
-`bool("0")` is `True` or `False` before running it, and explain the result
-in one sentence (hint: it is a non-empty string).
-
----
-
-### Question 8 — Moderate
-
-#### Problem statement
-
-A dictionary maps grocery product names to their prices. Look up the
-price of a product that exists, then safely look up a product that does
-not exist — once with no default (getting `None`), and once with a
-sensible default of `0.0`. Then compute the total cost of a shopping list
-that might include a product not found in the price dictionary.
-
-#### Concepts practised
-
-Dictionary creation and safe lookups with `.get()`, including a custom
-default (Topic 7).
-
-#### Requirements and expected output
-
-- Look up an existing product directly with `.get()`.
-- Look up a missing product with `.get()` and no default, and again with a
-  default of `0.0`.
-- Loop over a shopping list, safely adding up prices even for a product
-  that is not in the dictionary.
-
-#### Edge cases to consider
-
-- Using direct lookup (`prices["cheese"]`) on a missing key would raise
-  `KeyError` and crash the program — `.get()` avoids this entirely.
-- `.get("cheese")` with no default returns `None`, not `0` — printing it
-  should show `None`, not an error or a zero.
-- The shopping list total must not fail just because one item is not
-  stocked; it should simply contribute `0.0` for that item.
-
-#### Solution approach
-
-1. Create a dictionary of products and prices.
-2. Use `.get()` to look up an existing product.
-3. Use `.get()` on a missing product with no default, then with a default
-   of `0.0`.
-4. Loop over a shopping list, using `.get(item, 0.0)` for each item, and
-   accumulate a running total.
-5. Print the total formatted as currency.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-prices = {"apple": 0.50, "bread": 2.75, "milk": 1.90}
-
-print(prices.get("bread"))
-print(prices.get("cheese"))
-print(prices.get("cheese", 0.0))
-
-shopping_list = ["apple", "cheese", "milk"]
-total_cost = 0.0
-for item in shopping_list:
-    total_cost += prices.get(item, 0.0)
-
-print(f"Total cost: ${total_cost:.2f}")
+from math import isclose
+v = 0.1 + 0.2
+print(v == 0.3, isclose(v, 0.3))
+print(f"{v:.2f}")
+print(isclose(1e-10, 0.0), isclose(1e-10, 0.0, abs_tol=1e-9))
+print(round(2.5), round(3.5), round(2.675, 2))
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `prices.get("bread")` finds `"bread"` in the dictionary and returns its
-  price, `2.75`, exactly like direct lookup would, but without any risk of
-  `KeyError`.
-- `prices.get("cheese")` looks for a key that does not exist and, with no
-  default given, returns `None` — a real, printable value meaning "not
-  found."
-- `prices.get("cheese", 0.0)` performs the same lookup but returns `0.0`
-  instead of `None`, since a fallback was explicitly supplied.
-- The loop adds up each shopping-list item's price using
-  `prices.get(item, 0.0)`, so `"cheese"` (not stocked) safely contributes
-  `0.0` to the running total instead of crashing the program: `0.50 + 0.0
-  + 1.90 = 2.40`.
+### Q08-T — Decimal, fractions and choosing numeric types
 
-#### Example output
-
-```text
-2.75
-None
-0.0
-Total cost: $2.40
-```
-
-#### Why this solution works
-
-`.get()` treats a missing key as a normal, expected possibility rather
-than an error, matching Topic 7's guidance to prefer `.get()` whenever a
-missing key is something the program should handle gracefully, not treat
-as a bug. Supplying `0.0` as the default specifically for the total-cost
-loop is a deliberate fallback chosen for this exercise, to demonstrate
-safe dictionary lookup. In a real checkout or pricing system, an unknown
-price should generally be flagged or handled explicitly rather than
-silently treated as free.
-
-#### Common beginner mistakes
-
-- Using `prices["cheese"]` directly, which raises `KeyError: 'cheese'`
-  and stops the whole program.
-- Assuming `.get("cheese")` with no default returns `0` — it returns
-  `None`, which is a different value with a different meaning.
-- Forgetting to supply a default inside the loop, causing the total-cost
-  calculation to crash on the very first unstocked item.
-
-#### Optional improvement challenge
-
-Add an `if "eggs" in prices:` check before looking eggs up directly, as an
-alternative style to `.get()`, and explain in a comment which of the two
-approaches you find clearer here.
-
----
-
-### Question 9 — Moderate
-
-#### Problem statement
-
-A list of tag submissions contains many repeats, such as
-`["python", "ai", "python", "beginner", "ai", "python"]`. Find how many
-*distinct* tags were submitted, list them in alphabetical order, and check
-whether `"ml"` and `"python"` were among them.
-
-#### Concepts practised
-
-Converting a list to a set to remove duplicates, membership checks with
-`in`, and `sorted()` for predictable display order (Topic 8).
-
-#### Requirements and expected output
-
-- Convert the list of tags into a set to find the unique ones.
-- Print the unique tags in a predictable (sorted) order.
-- Print how many total submissions there were and how many unique tags
-  there were.
-- Check membership for a tag that was not submitted and one that was.
-
-#### Edge cases to consider
-
-- The set's own printed order is not guaranteed and should not be relied
-  upon — use `sorted(...)` whenever a predictable display order matters.
-- `len(submitted_tags)` (with duplicates) and `len(unique_tags)` (without)
-  answer two different questions and should not be confused.
-
-#### Solution approach
-
-1. Store the raw list of tag submissions, including repeats.
-2. Convert it to a set to collapse duplicates automatically.
-3. Print the sorted unique tags.
-4. Print the total submission count and the unique tag count.
-5. Check membership of `"ml"` and `"python"` using `in`.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-submitted_tags = ["python", "ai", "python", "beginner", "ai", "python"]
-
-unique_tags = set(submitted_tags)
-
-print(sorted(unique_tags))
-print(f"Total submissions: {len(submitted_tags)}")
-print(f"Unique tags: {len(unique_tags)}")
-print("ml" in unique_tags)
-print("python" in unique_tags)
+from decimal import Decimal
+from fractions import Fraction
+print(Decimal("0.15") + Decimal("0.35"))
+print(Decimal(0.1) == Decimal("0.1"))
+print(Fraction(1, 3) + Fraction(1, 6))
+print(Fraction("0.125"))
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `set(submitted_tags)` builds a set from the list, automatically keeping
-  only one copy of each distinct value — `"python"` and `"ai"`, each
-  submitted multiple times, appear only once in `unique_tags`.
-- `sorted(unique_tags)` returns a new, alphabetically ordered **list**,
-  giving a predictable, printable order: `['ai', 'beginner', 'python']`.
-- `len(submitted_tags)` counts every submission, including repeats: `6`.
-  `len(unique_tags)` counts only the distinct tags: `3` — this contrast is
-  exactly why sets are useful here.
-- `"ml" in unique_tags` is `False` (never submitted); `"python" in
-  unique_tags` is `True`.
+### Q09-T — Strings, indexing, slicing and formatting
 
-#### Example output
-
-```text
-['ai', 'beginner', 'python']
-Total submissions: 6
-Unique tags: 3
-False
-True
-```
-
-#### Why this solution works
-
-A set is exactly the right tool for "how many distinct things are there,"
-because it enforces uniqueness automatically, with no extra code needed
-(Topic 8), and its membership checks (`in`) are the same clean syntax
-already used for lists and dictionaries.
-
-#### Common beginner mistakes
-
-- Printing `unique_tags` directly and expecting a consistent order across
-  runs, instead of wrapping it in `sorted(...)`.
-- Confusing `len(submitted_tags)` with `len(unique_tags)` and reporting
-  the wrong count for "how many distinct tags."
-- Trying to index into a set, such as `unique_tags[0]`, which raises
-  `TypeError`, since sets do not support indexing.
-
-#### Optional improvement challenge
-
-Given a second list of tags submitted the next day, convert it to a set
-too, and print which tags were submitted on *both* days using
-intersection.
-
----
-
-### Question 10 — Moderate
-
-#### Problem statement
-
-Start with a playlist of three songs. Assign it to a second variable name
-and add a song through that second name — notice the first name shows the
-new song too. Then make a genuine, independent copy of the (now four-song)
-playlist, add a different song through the copy, and confirm the original
-is unaffected this time.
-
-#### Concepts practised
-
-List aliasing versus `.copy()` (Topic 5), reinforced by the "labels on
-boxes" model (Topic 10).
-
-#### Requirements and expected output
-
-- Create a playlist, assign it to a second name (an alias, not a copy),
-  and mutate through the second name.
-- Print both names to show the change appears through both.
-- Make a real copy with `.copy()`, mutate the copy, and print both again
-  to show the original is now unaffected.
-
-#### Edge cases to consider
-
-- `playlist_alias = playlist_original` does not create a second list —
-  both names point at the exact same object, so mutating either one
-  affects what both names show.
-- `.copy()` must be called *after* the alias mutation in this exercise,
-  so the copy correctly starts from the four-song version, not the
-  original three-song version.
-
-#### Solution approach
-
-1. Create the original three-song playlist.
-2. Assign it to `playlist_alias` (no `.copy()` here — this is the alias).
-3. Append a song through `playlist_alias` and print both names.
-4. Create `playlist_copy` using `.copy()`.
-5. Append a different song through `playlist_copy` and print both names
-   again.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-playlist_original = ["Song A", "Song B", "Song C"]
-
-playlist_alias = playlist_original
-playlist_alias.append("Song D")
-print("original after alias mutation:", playlist_original)
-print("alias:", playlist_alias)
-
-playlist_copy = playlist_original.copy()
-playlist_copy.append("Song E")
-print("original after copy mutation:", playlist_original)
-print("copy:", playlist_copy)
+label = "MODEL-07"
+print(label[0], label[-1])
+print(label[0:5], label[6:], label[::-1])
+print(label[100:], len(label))
+print(f"{7:03d}")
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `playlist_alias = playlist_original` does not copy anything — it gives
-  the *same* list a second name.
-- `playlist_alias.append("Song D")` mutates that one shared list. Because
-  `playlist_original` and `playlist_alias` are two labels on the same
-  object, printing `playlist_original` afterward shows `"Song D"` too,
-  even though the code never wrote `playlist_original.append(...)`
-  directly.
-- `playlist_copy = playlist_original.copy()` finally builds a genuinely
-  independent list, starting from the current four-song version.
-- `playlist_copy.append("Song E")` only grows `playlist_copy`; printing
-  `playlist_original` afterward confirms it still has exactly four songs,
-  unaffected this time.
+### Q10-T — String methods, split, join, strip and search
 
-#### Example output
-
-```text
-original after alias mutation: ['Song A', 'Song B', 'Song C', 'Song D']
-alias: ['Song A', 'Song B', 'Song C', 'Song D']
-original after copy mutation: ['Song A', 'Song B', 'Song C', 'Song D']
-copy: ['Song A', 'Song B', 'Song C', 'Song D', 'Song E']
-```
-
-#### Why this solution works
-
-The two halves of this program directly contrast aliasing and copying, so
-the difference is visible rather than assumed: the first mutation shows up
-through *both* names because there was only ever one list, while the
-second mutation shows up through only *one* name because `.copy()`
-genuinely built a second, separate list object.
-
-#### Common beginner mistakes
-
-- Assuming `playlist_alias = playlist_original` created a second,
-  independent playlist — it did not.
-- Calling `.copy()` at the very start (before "Song D" was added) and then
-  being confused when the copy is missing that song — the copy only
-  reflects the list's contents at the moment `.copy()` was called.
-- Assigning the result of `.append(...)` to a variable, which would
-  destroy the list, since `.append()` always returns `None`.
-
-#### Optional improvement challenge
-
-Add a line using `is` to confirm, directly, that `playlist_original is
-playlist_alias` is `True` while `playlist_original is playlist_copy` is
-`False`.
-
----
-
-## Hard Questions
-
-### Question 11 — Hard
-
-#### Problem statement
-
-A classroom roster is represented as a list of small group lists, such as
-`[["Ada", "Grace"], ["Alan"]]`. Make a shallow copy of it and show that
-mutating a name *inside* one of the inner groups affects both the
-original and the copy, while adding a whole new group to just the copy
-does not affect the original. Then use `copy.deepcopy()` to make a copy whose
-nested lists are independent and show that mutating an inner group through the deep
-copy leaves the original completely untouched.
-
-#### Concepts practised
-
-Shallow copying of a nested list structure, and `copy.deepcopy()` as the
-fix (Topic 5, reinforced in Topic 10).
-
-#### Requirements and expected output
-
-- Create a nested list (a list of lists).
-- Make a shallow copy with `.copy()`.
-- Mutate an inner list through the shallow copy and show it also changes
-  the original.
-- Append a whole new inner list to the shallow copy and show the original
-  is unaffected by *that* particular change.
-- Make a deep copy with `copy.deepcopy()`, mutate an inner list through
-  it, and show the original is now unaffected.
-
-#### Edge cases to consider
-
-- A shallow copy protects the *outer* list (adding or removing whole
-  groups on one copy does not affect the other) but does **not** protect
-  the *inner* lists nested inside it — those are still the same shared
-  objects.
-- `copy.deepcopy()` must be imported from the standard library `copy`
-  module before it can be used.
-
-#### Solution approach
-
-1. Create the nested classroom list.
-2. Make a shallow copy with `.copy()`.
-3. Mutate `shallow[0]` (an inner list) and print both the original and the
-   shallow copy to show the shared mutation.
-4. Append a brand-new inner list directly to the shallow copy, and print
-   both again to show the outer lists are independent.
-5. Import `copy`, make a deep copy of the (mutated) original, mutate an
-   inner list through the deep copy, and print both to show they are now
-   fully independent.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-classroom = [["Ada", "Grace"], ["Alan"]]
-
-shallow = classroom.copy()
-shallow[0].append("Marie")
-print("original after inner mutation:", classroom)
-print("shallow copy:", shallow)
-
-shallow.append(["Linus"])
-print("original after outer append:", classroom)
-print("shallow copy:", shallow)
-
-import copy
-
-deep = copy.deepcopy(classroom)
-deep[0].append("Katherine")
-print("original after deep-copy mutation:", classroom)
-print("deep copy:", deep)
+text = "  red,,blue  "
+parts = text.strip().split(",")
+print(parts)
+print("|".join(parts))
+print("blue" in text, text.find("green"))
+print("  a   b  ".split())
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `shallow = classroom.copy()` copies only the *outer* list; `shallow[0]`
-  is the exact same inner list object as `classroom[0]`.
-- `shallow[0].append("Marie")` mutates that shared inner list, so both
-  `classroom` and `shallow` show `"Marie"` added to the first group —
-  this is the shallow-copy limitation from Topic 5.
-- `shallow.append(["Linus"])` adds a brand-new inner list directly to the
-  *outer* shallow-copied list, which really is independent — so
-  `classroom` is unaffected by this particular change.
-- `copy.deepcopy(classroom)` creates independent copies of the nested list
-  objects in this example.
-  `deep[0].append("Katherine")` now mutates a completely separate inner
-  list, leaving `classroom` untouched.
+### Q11-T — Lists, mutation, copying and aliasing
 
-#### Example output
-
-```text
-original after inner mutation: [['Ada', 'Grace', 'Marie'], ['Alan']]
-shallow copy: [['Ada', 'Grace', 'Marie'], ['Alan']]
-original after outer append: [['Ada', 'Grace', 'Marie'], ['Alan']]
-shallow copy: [['Ada', 'Grace', 'Marie'], ['Alan'], ['Linus']]
-original after deep-copy mutation: [['Ada', 'Grace', 'Marie'], ['Alan']]
-deep copy: [['Ada', 'Grace', 'Marie', 'Katherine'], ['Alan']]
-```
-
-#### Why this solution works
-
-The example deliberately separates two different kinds of change —
-mutating something *inside* an existing inner list, versus adding a whole
-new inner list to the outer list — because a shallow copy behaves
-differently for each: shared for the first, independent for the second.
-`deepcopy()` closes that gap in this example by creating independent
-copies of the nested list objects, which is exactly why it exists.
-
-#### Common beginner mistakes
-
-- Believing `.copy()` fully protects a list of lists, and being surprised
-  when mutating a nested group changes both the original and the copy.
-- Forgetting `import copy` before calling `copy.deepcopy(...)`.
-- Using `copy.deepcopy()` everywhere out of caution, even for flat lists
-  with no nested mutable values, where a plain `.copy()` is already
-  completely sufficient and clearer.
-
-#### Optional improvement challenge
-
-Add a `print(classroom[0] is shallow[0])` and a `print(classroom[0] is
-deep[0])` line, predict both results before running them, and explain in
-one sentence why they differ.
-
----
-
-### Question 12 — Hard
-
-#### Problem statement
-
-A dictionary of raw application settings stores every value as text, such
-as `{"max_retries": "5", "timeout": "30"}`, and may be missing some
-settings entirely. Safely read three settings — `max_retries`, `timeout`,
-and `max_connections` — using sensible text defaults for any that are
-missing, then convert every one of them to a real `int` before using them.
-
-#### Concepts practised
-
-Safe dictionary lookup with `.get()` and a default, combined with explicit
-type conversion using `int()` (Topics 7 and 9).
-
-#### Requirements and expected output
-
-- Two of the three settings exist in the dictionary as text; one
-  (`max_connections`) does not.
-- Every setting must end up as a real `int`, whether it came from the
-  dictionary or from a default.
-- Print each setting's value and its type to confirm the conversion
-  worked.
-
-#### Edge cases to consider
-
-- `.get(key, default)`'s default must itself be text (a `str`) here, to
-  match the "shape" of the values that are actually present in
-  `raw_settings` — mixing a text default with text values, then
-  converting everything together afterward, keeps the logic consistent.
-- Converting *after* the `.get()` call (not before) means the same
-  `int(...)` conversion step works correctly whether the value came from
-  the dictionary or from the fallback default.
-
-#### Solution approach
-
-1. Create the dictionary of raw, text-based settings, missing one key on
-   purpose.
-2. For each of the three settings, call `.get()` with a sensible text
-   default, then wrap the whole call in `int(...)`.
-3. Print each resulting value together with its type.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-raw_settings = {"max_retries": "5", "timeout": "30"}
-
-max_retries = int(raw_settings.get("max_retries", "3"))
-timeout = int(raw_settings.get("timeout", "10"))
-max_connections = int(raw_settings.get("max_connections", "100"))
-
-print(f"max_retries = {max_retries} ({type(max_retries)})")
-print(f"timeout = {timeout} ({type(timeout)})")
-print(f"max_connections = {max_connections} ({type(max_connections)})")
+a = [3, 3, 8]
+b = a
+c = a[:]
+b[0] = 5
+b.append(9)
+c[1] = 0
+print(a, b, c)
+print(a is b, a is c)
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `raw_settings.get("max_retries", "3")` finds `"max_retries"` already
-  present and returns its text value, `"5"`; `int(...)` then converts it
-  to the real number `5`.
-- `raw_settings.get("timeout", "10")` behaves the same way for the second
-  present key, converting `"30"` to `30`.
-- `raw_settings.get("max_connections", "100")` does **not** find
-  `"max_connections"` in the dictionary at all, so it returns the text
-  default `"100"` instead; `int(...)` converts that fallback exactly the
-  same way, producing `100`.
-- All three variables end up as real `int` values, regardless of whether
-  they came from the dictionary or from a default — confirmed by
-  `type(...)` in each printed line.
+### Q12-T — List methods, nested lists and shallow/deep copy
 
-#### Example output
-
-```text
-max_retries = 5 (<class 'int'>)
-timeout = 30 (<class 'int'>)
-max_connections = 100 (<class 'int'>)
-```
-
-#### Why this solution works
-
-Combining `.get()` with a matching-type default, and converting the
-*result* of that lookup once, means the exact same line of code correctly
-handles both "the setting was provided" and "the setting was missing,"
-without needing a separate `if`/`else` branch for each case.
-
-#### Common beginner mistakes
-
-- Mixing a numeric default with text values, such as
-  `raw_settings.get("max_connections", 100)`, which technically still
-  works after `int(100)` but is inconsistent with how every other value
-  in `raw_settings` is stored, and could cause confusion if the
-  conversion step were ever removed.
-- Converting before calling `.get()`, such as
-  `int(raw_settings["max_connections"])`, which raises `KeyError`
-  immediately, since direct lookup does not know about defaults at all.
-- Forgetting to convert the *default* value along with the "found" value,
-  and ending up with a `str` in one branch and an `int` in the other.
-
-#### Optional improvement challenge
-
-Add a setting whose stored text is invalid for conversion, such as
-`{"timeout": "soon"}`, and wrap the `int(...)` call in a `try`/`except
-ValueError` block (as introduced in Topic 9) that falls back to a safe
-default instead of crashing.
-
----
-
-### Question 13 — Hard
-
-#### Problem statement
-
-Two days of visitor logs are recorded as lists (with repeats), such as
-Monday's `["ana", "bo", "ana", "chen", "bo"]` and Tuesday's `["bo", "dee",
-"chen", "chen"]`. Find which visitors came on both days, which came only
-on Monday, everyone who visited on either day, and everyone who visited on
-exactly one of the two days. Also confirm that an empty "Wednesday" set
-shares nothing with Monday's visitors.
-
-#### Concepts practised
-
-Converting lists with duplicates into sets, and set intersection,
-difference, union, symmetric difference, and `isdisjoint()` (Topic 8).
-
-#### Requirements and expected output
-
-- Convert both visitor logs into sets, automatically removing repeats.
-- Compute and print, each in sorted order: the intersection, the
-  Monday-only difference, the union, and the symmetric difference.
-- Check that an empty set is disjoint from Monday's visitors.
-
-#### Edge cases to consider
-
-- `monday_set.difference(tuesday_set)` and
-  `tuesday_set.difference(monday_set)` give *different* results — this
-  operation is not symmetric, unlike union or intersection.
-- An empty set (`set()`) is disjoint from *any* set, including one with
-  visitors in it — this should always be `True`, since there is nothing
-  in the empty set to overlap with.
-- Set literals with duplicate values, or lists converted to sets,
-  automatically collapse repeats — `"ana"` and `"bo"` each appear twice in
-  the raw Monday list but only once in `monday_set`.
-
-#### Solution approach
-
-1. Store both days' visitor logs as lists, including repeats.
-2. Convert each list to a set.
-3. Compute intersection, Monday-only difference, union, and symmetric
-   difference, printing each as a sorted list.
-4. Create an empty set and confirm it is disjoint from Monday's set.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-monday_visitors = ["ana", "bo", "ana", "chen", "bo"]
-tuesday_visitors = ["bo", "dee", "chen", "chen"]
-
-monday_set = set(monday_visitors)
-tuesday_set = set(tuesday_visitors)
-
-both_days = monday_set.intersection(tuesday_set)
-only_monday = monday_set.difference(tuesday_set)
-either_day = monday_set.union(tuesday_set)
-one_day_only = monday_set.symmetric_difference(tuesday_set)
-
-print("Both days:", sorted(both_days))
-print("Only Monday:", sorted(only_monday))
-print("Either day:", sorted(either_day))
-print("Exactly one day:", sorted(one_day_only))
-
-no_visitors_wed = set()
-print("Wednesday empty?", no_visitors_wed.isdisjoint(monday_set))
+from copy import deepcopy
+rows = [[1], [2]]
+a = rows.copy()
+b = deepcopy(rows)
+a[0].append(3)
+result = b[1].append(4)
+print(rows, a, b)
+print(result, rows[0] is a[0])
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `set(monday_visitors)` collapses `["ana", "bo", "ana", "chen", "bo"]`
-  down to the three distinct visitors `{"ana", "bo", "chen"}`; likewise
-  for Tuesday.
-- `monday_set.intersection(tuesday_set)` keeps only visitors present in
-  *both* sets: `"bo"` and `"chen"`.
-- `monday_set.difference(tuesday_set)` keeps visitors unique to Monday:
-  just `"ana"`, since `"bo"` and `"chen"` also appear on Tuesday.
-- `monday_set.union(tuesday_set)` combines every distinct visitor from
-  either day, with no duplicates: `"ana"`, `"bo"`, `"chen"`, `"dee"`.
-- `monday_set.symmetric_difference(tuesday_set)` keeps only visitors who
-  came on exactly one day, excluding anyone who came on both: `"ana"` and
-  `"dee"`.
-- `no_visitors_wed.isdisjoint(monday_set)` is `True`, since an empty set
-  has no values at all to share with anything.
+### Q13-T — Tuples and unpacking
 
-#### Example output
-
-```text
-Both days: ['bo', 'chen']
-Only Monday: ['ana']
-Either day: ['ana', 'bo', 'chen', 'dee']
-Exactly one day: ['ana', 'dee']
-Wednesday empty? True
-```
-
-#### Why this solution works
-
-Converting each day's log to a set first means every subsequent
-comparison automatically ignores repeat visits and focuses purely on
-*who* showed up — exactly the "which distinct things exist, and how do
-two groups compare" question sets are built for (Topic 8), instead of
-writing manual loops and `if` checks to answer the same question.
-
-#### Common beginner mistakes
-
-- Assuming `monday_set.difference(tuesday_set)` and
-  `tuesday_set.difference(monday_set)` give the same result — they do
-  not, since difference keeps what is unique to the *first* set only.
-- Confusing `symmetric_difference` (exactly one day) with the plain union
-  (either day) — union includes `"bo"` and `"chen"`, symmetric difference
-  excludes them.
-- Forgetting that raw visitor *lists* still contain duplicates and
-  reporting `len(monday_visitors)` as if it were the number of distinct
-  visitors.
-
-#### Optional improvement challenge
-
-Add a Wednesday visitor list that shares at least one name with Monday's,
-and print whether Wednesday and Monday are disjoint this time, comparing
-it with the empty-set result above.
-
----
-
-### Question 14 — Hard
-
-#### Problem statement
-
-Several pairs of words might represent "the same word," once case and a
-few tricky characters (like the German `ß`) are normalized. Given a list
-of `(original, candidate)` tuples, unpack each pair and compare the strings after Unicode-aware case
-folding, a normalization technique more reliable than plain `.lower()`.
-
-#### Concepts practised
-
-Tuple unpacking inside a loop, and Unicode-aware string normalization with
-`.casefold()` for reliable comparison (Topics 4 and 6).
-
-#### Requirements and expected output
-
-- Loop over a list of `(original, candidate)` tuples, unpacking each pair
-  directly in the loop header.
-- Normalize both words with `.casefold()` before comparing them with
-  `==`.
-- Print each pair along with whether they count as the same word.
-
-#### Edge cases to consider
-
-- `"Straße".lower()` does **not** become `"strasse"` — only `.casefold()`
-  performs that specific, more aggressive normalization, which matters
-  for this exact comparison.
-- Two words that are simply different (such as `"Hello"` and `"world"`)
-  must still correctly report as *not* the same word, even after
-  normalization — normalizing does not make unrelated words match.
-
-#### Solution approach
-
-1. Store a list of `(original, candidate)` tuples to compare.
-2. Loop over the list, unpacking each tuple into `original` and
-   `candidate`.
-3. Normalize both with `.casefold()`.
-4. Compare the normalized versions with `==` and store the result.
-5. Print the original pair and whether they matched.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-raw_entries = [("Straße", "STRASSE"), ("Cafe", "café"), ("Hello", "world")]
-
-for original, candidate in raw_entries:
-    normalized_original = original.casefold()
-    normalized_candidate = candidate.casefold()
-    same_word = normalized_original == normalized_candidate
-    print(f'"{original}" vs "{candidate}" -> same word? {same_word}')
+a = (5)
+b = (5,)
+name, count = ("node", 2)
+record = (name, [count])
+record[1].append(3)
+print(type(a).__name__, type(b).__name__)
+print(name, count, record)
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `for original, candidate in raw_entries:` unpacks each two-item tuple
-  directly in the loop header, exactly the pattern from Topic 6 —
-  `original` and `candidate` are freshly assigned on every pass.
-- `.casefold()` aggressively normalizes each word for comparison: it
-  expands `"ß"` in `"Straße"` to `"ss"`, producing `"strasse"`, which
-  matches the casefolded form of `"STRASSE"`.
-- `"Cafe".casefold()` gives `"cafe"`, while `"café".casefold()` gives
-  `"café"` — these differ because of the accented `é`, so they correctly
-  report as *not* the same word, showing that casefolding normalizes case
-  but does not strip accents.
-- `"Hello"` and `"world"` remain unrelated words after normalization, so
-  `same_word` is `False`, as expected.
+### Q14-T — Tuple methods, starred unpacking and swap
 
-#### Example output
-
-```text
-"Straße" vs "STRASSE" -> same word? True
-"Cafe" vs "café" -> same word? False
-"Hello" vs "world" -> same word? False
-```
-
-#### Why this solution works
-
-`.casefold()` is specifically designed for reliable text *comparison*
-across languages, unlike `.lower()`, which is meant for everyday display
-(Topic 4). Comparing two casefolded strings with `==` correctly treats
-`"Straße"` and `"STRASSE"` as the same word, while still correctly telling
-apart words that only coincidentally share some letters, like `"Cafe"`
-and `"café"`.
-
-#### Common beginner mistakes
-
-- Using `.lower()` instead of `.casefold()` for this comparison, and
-  missing the `"Straße"`/`"STRASSE"` match entirely, since `"straße"`
-  (lowercased but not casefolded) does not equal `"strasse"`.
-- Assuming casefolding also strips accents — it does not; `"café"` and
-  `"cafe"` remain different strings even after casefolding.
-- Comparing `original == candidate` directly, without normalizing either
-  side first, which would report every differently-cased pair as
-  unequal.
-
-#### Optional improvement challenge
-
-Add a pair that differs only by leading/trailing spaces, such as
-`(" Hello", "hello ")`, and update the normalization step to `.strip()`
-each word before casefolding it, so that pair also reports correctly as
-the same word.
-
----
-
-### Question 15 — Hard
-
-#### Problem statement
-
-A survey stores three responses: a `rating` that is legitimately `0`, a
-`comment`, and a `bonus_score` that was genuinely never answered. Write
-code that correctly reports the rating as `0` (a real answer), and
-correctly reports the bonus score as "never answered" rather than "zero."
-Separately, demonstrate that two variables can hold *equal* values without
-being the *same* object, using two integers built in different ways.
-
-#### Concepts practised
-
-Explicit `None` checks for values that could legitimately be a falsy
-number, versus plain truthiness, and the difference between `==`
-(equality) and `is` (identity) (Topics 2, 9, and 10).
-
-#### Requirements and expected output
-
-- Safely read `rating` and `bonus_score` from the dictionary using
-  `.get()`.
-- Use `is None` — not plain truthiness — to decide whether each one was
-  actually answered, since `0` must be treated as a real answer.
-- Compare two integers built differently with both `==` and `is`, and
-  print both results.
-
-#### Edge cases to consider
-
-- `if rating:` would incorrectly treat a real rating of `0` as "not
-  answered," exactly the trap Topic 9 warns about — this exercise
-  requires `is None` specifically to avoid it.
-- The two integers compared at the end must be *equal in value* but not
-  guaranteed to be the *same object* — this only reliably shows up for
-  numbers built at runtime (such as through `int("1000")`), not for small
-  literal numbers, which CPython may coincidentally reuse.
-
-#### Solution approach
-
-1. Store the survey dictionary, including the real `0` rating and the
-   genuinely missing `bonus_score`.
-2. Read `rating` with `.get()` and check `is None` to decide which message
-   to print.
-3. Do the same for `bonus_score`.
-4. Build two separate `int` values that are equal, compare them with `==`
-   and `is`, and print both results.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-survey_responses = {"rating": 0, "comment": "none yet", "bonus_score": None}
-
-rating = survey_responses.get("rating")
-if rating is None:
-    print("Rating was never answered.")
-else:
-    print(f"Rating: {rating}")
-
-bonus = survey_responses.get("bonus_score")
-if bonus is None:
-    print("Bonus score was never answered.")
-else:
-    print(f"Bonus score: {bonus}")
-
-x = 1000
-y = int("1000")
-print(x == y)
-print(x is y)
+data = (2, 7, 2, 9)
+first, *middle, last = data
+print(first, middle, last, data.count(2), data.index(2))
+first, last = last, first
+print(first, last)
+a, *rest, b = (4, 5)
+print(a, rest, b)
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `survey_responses.get("rating")` returns `0`, the real, legitimate
-  rating. `if rating is None:` is `False` here (because `0` is not
-  `None`), so the `else` branch runs, correctly printing `Rating: 0`.
-- `survey_responses.get("bonus_score")` returns `None`, since that field
-  really was never answered. `if bonus is None:` is `True`, correctly
-  printing that it was never answered.
-- `x = 1000` and `y = int("1000")` are built in two different ways but
-  end up with the same value, `1000`.
-- `x == y` is `True`, since both represent the same value. `x is y`
-  compares object identity, not value; whether two equal integers are the
-  same object is an implementation detail, so the `False` shown here is
-  what CPython typically prints but is not guaranteed.
+### Q15-T — Dictionaries and lookups
 
-#### Example output
-
-```text
-Rating: 0
-Bonus score was never answered.
-True
-False
-```
-
-#### Why this solution works
-
-Checking `is None` specifically distinguishes "a real, valid falsy
-value" (`rating = 0`) from "no value was ever provided"
-(`bonus_score = None`) — a distinction plain `if value:` truthiness
-cannot make, since it treats every falsy value identically (Topic 9).
-Separately, `==` and `is` answer genuinely different questions (Topic
-10): equal value versus the exact same object — and using a
-runtime-built integer (`int("1000")`) rather than a small literal usually avoids
-the coincidental object-reuse behavior that can make `is` look like it
-"works" for ordinary values; either way, `is` should not be relied on for
-that.
-
-#### Common beginner mistakes
-
-- Writing `if rating:` instead of `if rating is None:`, incorrectly
-  treating a genuine `0` rating the same as "never answered."
-- Using `is` to compare `x` and `y` and expecting it to behave like `==`
-  for ordinary values — as this example shows, it can give a different
-  answer, because it tests identity rather than value.
-- Assuming the `is` result for small literal integers (which can
-  coincidentally be `True` in CPython) generalizes to all integers — it
-  does not, and should never be relied upon either way.
-
-#### Optional improvement challenge
-
-Add a fourth survey field, `"agreed_to_terms": False`, and write the
-correct `is None`-based check that reports it as "answered: False,"
-rather than mistaking it for "never answered."
-
----
-
-## Advanced Questions
-
-### Question 16 — Advanced
-
-#### Problem statement
-
-Write a small inventory summary program. Given a dictionary mapping
-product names to quantities in stock, print a neatly formatted report of
-every product and its quantity, the total number of units in stock, and a
-list of any products below a low-stock threshold. Also safely report the
-quantity of a product that might not be stocked at all.
-
-#### Concepts practised
-
-Dictionaries and `.items()` iteration, `.get()` for a possibly-missing
-product, list building, `sum()`, and f-string alignment — combining ideas
-from Topics 4, 5, and 7.
-
-#### Requirements and expected output
-
-- Store an inventory as a dictionary of product names to quantities.
-- Print each product and its quantity in two neatly aligned columns.
-- Compute and print the total number of units across all products.
-- Build and print a list of products below a chosen low-stock threshold
-  (sorted alphabetically), or a clear message if none are low.
-- Safely look up a product that is not in the inventory at all, without
-  crashing.
-
-#### Edge cases to consider
-
-- A product legitimately in stock with `0` units (such as `"milk"`) must
-  still be reported and must still count as low stock — it should not be
-  confused with a product that was never stocked at all.
-- Looking up an unstocked product must not raise `KeyError` — use `.get()`
-  with a default of `0`.
-- The low-stock list should print clearly even if it happens to be empty,
-  rather than printing an empty list with no explanation.
-
-#### Solution approach
-
-1. Create the inventory dictionary and a low-stock threshold.
-2. Loop over `.items()` to build a list of low-stock product names.
-3. Use `sum()` on `.values()` to get the total units in stock.
-4. Print a formatted report: each product/quantity pair, then the total,
-   then the low-stock list (or a "none are low" message).
-5. Safely look up one unstocked product using `.get(..., 0)`.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-# Inventory summary program.
-# Reports total stock, flags low-stock products, and safely looks up
-# products that might not exist in the inventory at all.
-
-inventory = {
-    "apples": 42,
-    "bread": 5,
-    "milk": 0,
-    "rice": 120,
-}
-
-low_stock_threshold = 10
-low_stock_items = []
-
-for product, quantity in inventory.items():
-    if quantity < low_stock_threshold:
-        low_stock_items.append(product)
-
-total_units = sum(inventory.values())
-
-print("Inventory report")
-print("-" * 20)
-for product, quantity in inventory.items():
-    print(f"{product:<10}{quantity:>5} units")
-
-print(f"\nTotal units in stock: {total_units}")
-
-if low_stock_items:
-    print("Low stock (below", low_stock_threshold, "units):", sorted(low_stock_items))
-else:
-    print("No products are low on stock.")
-
-requested_product = "eggs"
-quantity_on_hand = inventory.get(requested_product, 0)
-print(f"\n{requested_product}: {quantity_on_hand} units on hand")
+record = {"name": "alpha", "quota": 0}
+record["region"] = "east"
+record["quota"] = 4
+print("region" in record, 4 in record)
+print(list(record))
+del record["name"]
+print(record)
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `inventory` maps each product name to its current quantity, including
-  `"milk": 0`, a product that is genuinely in stock at zero units — a
-  deliberate edge case.
-- The first loop uses `.items()` to visit each product/quantity pair,
-  checking each quantity against `low_stock_threshold` and collecting the
-  names of any products below it.
-- `sum(inventory.values())` adds up every quantity directly, using the
-  `.values()` view from Topic 7, without needing a manual loop.
-- The report loop reuses `.items()` again, this time printing each
-  product left-aligned in a 10-character field and its quantity
-  right-aligned in a 5-character field, for a neatly lined-up report,
-  exactly the alignment technique from Topic 4.
-- `if low_stock_items:` relies on truthiness (Topic 9): a non-empty list
-  is truthy, so the low-stock message only prints when the list actually
-  has entries.
-- `inventory.get("eggs", 0)` safely reports `0` units for a product that
-  was never stocked at all, without raising `KeyError`.
+### Q16-T — Dictionary methods, iteration, get, update and missing keys
 
-#### Example output
-
-```text
-Inventory report
---------------------
-apples       42 units
-bread         5 units
-milk          0 units
-rice        120 units
-
-Total units in stock: 167
-Low stock (below 10 units): ['bread', 'milk']
-
-eggs: 0 units on hand
-```
-
-#### Why this solution works
-
-Every piece of this program reuses a single, safe pattern from earlier
-lessons: `.items()` for pairing keys with values, `.get()` with a default
-for anything that might be missing, and truthiness for "is this list
-empty?" — combined, they produce a program that handles a genuinely
-unstocked product, a stocked-but-empty product, and a normal product all
-correctly, without any special-case code for each situation.
-
-#### Common beginner mistakes
-
-- Using direct lookup, `inventory["eggs"]`, for the unstocked product,
-  which raises `KeyError` and crashes the whole report.
-- Treating `"milk": 0` as if it were the same as "not stocked," and
-  leaving it out of the report entirely — it is a real, valid entry that
-  should still be printed and still count as low stock.
-- Building the low-stock list but forgetting to sort it before printing,
-  producing an order that depends on the dictionary's insertion order
-  rather than being predictable to a reader.
-
-#### Optional improvement challenge
-
-Add a second dictionary, `restock_amounts`, mapping some product names to
-quantities to add, and write a small loop that updates `inventory` using
-`+=` for each product mentioned in `restock_amounts`, leaving any product
-not mentioned unchanged.
-
----
-
-### Question 17 — Advanced
-
-#### Problem statement
-
-Write a small student-score analyzer. Given a list of `(name, score)`
-tuples, print a per-student pass/fail report, the class average, the
-highest and lowest scores, whether everyone passed, whether at least one
-student passed, and the name of the top-scoring student.
-
-#### Concepts practised
-
-Lists of tuples, tuple unpacking in a loop, `sum()`/`len()` for an
-average, `max()`/`min()`, `any()`/`all()` on a list of pass/fail flags —
-drawing on Topics 5, 6, and 9.
-
-#### Requirements and expected output
-
-- Store student data as a list of `(name, score)` tuples.
-- Print each student's name, score, and a `PASS`/`FAIL` status, neatly
-  aligned.
-- Compute and print the class average (one decimal place), the highest
-  score, and the lowest score.
-- Report whether every student passed and whether at least one passed.
-- Determine and print the name and score of the top-scoring student.
-
-#### Edge cases to consider
-
-- The pass/fail threshold must be applied consistently in both the
-  per-student report and the `any()`/`all()` summary — computing it twice
-  in two different ways could give inconsistent results.
-- Finding the "top student" needs both the name and the score together;
-  `max(scores)` alone would give the highest score but lose track of
-  *whose* score it was.
-
-#### Solution approach
-
-1. Store the student data as a list of tuples.
-2. Build a separate `scores` list by unpacking each tuple in a loop
-   (useful for the statistics that follow).
-3. Compute the class average, highest, and lowest score from `scores`.
-4. Build a list of pass/fail `bool` flags using a fixed passing threshold.
-5. Print the per-student report, the statistics, and the `any()`/`all()`
-   summary.
-6. Find the top student by looping over the original list of tuples and
-   tracking the best `(name, score)` seen so far.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-# Student-score analyzer.
-# Takes a list of (name, score) tuples and reports simple statistics.
-
-student_scores = [
-    ("Ada", 92),
-    ("Grace", 78),
-    ("Alan", 85),
-    ("Marie", 60),
-]
-
-scores = []
-for name, score in student_scores:
-    scores.append(score)
-
-class_average = sum(scores) / len(scores)
-highest_score = max(scores)
-lowest_score = min(scores)
-
-passing_threshold = 70
-passed_flags = []
-for score in scores:
-    passed_flags.append(score >= passing_threshold)
-
-print("Student report")
-print("-" * 20)
-for name, score in student_scores:
-    if score >= passing_threshold:
-        status = "PASS"
-    else:
-        status = "FAIL"
-    print(f"{name:<10}{score:>4}  {status}")
-
-print(f"\nClass average: {class_average:.1f}")
-print(f"Highest score: {highest_score}")
-print(f"Lowest score:  {lowest_score}")
-print(f"Everyone passed: {all(passed_flags)}")
-print(f"At least one passed: {any(passed_flags)}")
-
-top_name, top_score = student_scores[0]
-for name, score in student_scores:
-    if score > top_score:
-        top_name = name
-        top_score = score
-print(f"Top student: {top_name} ({top_score})")
+d = {"a": 1, "b": 0}
+keys = d.keys()
+print(d.get("c", 9), "c" in d)
+print(d.setdefault("c", 4))
+d.update({"a": 7, "d": 2})
+print(list(keys))
+print(list(d.items()))
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `for name, score in student_scores:` unpacks each tuple directly in the
-  loop header, building a `scores` list (the names are not needed
-  separately, because the later loops use `student_scores` directly).
-- `sum(scores) / len(scores)` computes the average using the running-total
-  pattern from earlier lessons; `max(scores)` and `min(scores)` find the
-  extremes directly.
-- The pass/fail loop applies `passing_threshold` once, consistently, and
-  reuses that same constant again inside the per-student report loop, so
-  both parts of the program always agree on what counts as passing.
-- `top_name, top_score = student_scores[0]` starts by assuming the first
-  student is the best so far; the loop then updates both `top_name` and
-  `top_score` together whenever a higher score is found, so the name and
-  score never get out of sync.
+### Q17-T — Sets and unique values
 
-#### Example output
-
-```text
-Student report
---------------------
-Ada         92  PASS
-Grace       78  PASS
-Alan        85  PASS
-Marie       60  FAIL
-
-Class average: 78.8
-Highest score: 92
-Lowest score:  60
-Everyone passed: False
-At least one passed: True
-Top student: Ada (92)
-```
-
-#### Why this solution works
-
-Storing the raw data as a list of tuples keeps each student's name and
-score permanently paired together (Topic 6), so every later computation —
-average, extremes, pass/fail, and "who is on top" — can be derived
-directly from that one list, without ever risking a name and a score
-drifting out of sync with each other.
-
-#### Common beginner mistakes
-
-- Computing `max(scores)` to find the top score, but then separately
-  trying to guess which student it belonged to, rather than tracking the
-  name and score together in one loop.
-- Using two different, hardcoded threshold numbers in the per-student
-  report and the `any()`/`all()` summary, risking silent disagreement if
-  one is ever changed without the other.
-- Forgetting that `passed_flags` must be built from the same `scores`
-  list the report itself is printing, to keep both parts consistent.
-
-#### Optional improvement challenge
-
-Add a line that builds a new list of only the names of students who
-passed (without their scores), by looping over `student_scores` and
-appending just the name whenever the score meets the threshold.
-
----
-
-### Question 18 — Advanced
-
-#### Problem statement
-
-Write a small tag-comparison tool for two articles. Each article's tags
-arrive as a messy list, with inconsistent capitalization and stray spaces,
-and possibly duplicates. Clean both tag lists, then report which tags they
-share, which are unique to each article, and every distinct tag across
-both, all case-insensitively.
-
-#### Concepts practised
-
-A small reusable function, string cleanup (`.strip()`, `.casefold()`),
-building a set from a list, and set union/intersection/difference — drawing
-on Topics 4, 5, 6 (functions were introduced in Module 1.1), and 8.
-
-#### Requirements and expected output
-
-- Write a small function that takes a raw list of tags and returns a
-  cleaned set: stripped of extra spaces and casefolded, with duplicates
-  automatically removed.
-- Apply it to both articles' raw tag lists.
-- Print each article's cleaned tags, the shared tags, the tags unique to
-  each article, and the full combined tag set — all sorted.
-- Report whether the two articles share any tag at all.
-
-#### Edge cases to consider
-
-- `"Python"`, `" python"`, and `"python "` must all be treated as the
-  *same* tag once cleaned — stripping and casefolding must both happen
-  before adding a tag to the set.
-- Two articles might share zero tags; the "do they share any tag" check
-  must work correctly in that case too, not just when they do overlap.
-
-#### Solution approach
-
-1. Define a function `clean_tags(raw_tags)` that builds and returns a set
-   of stripped, casefolded tags from a raw list.
-2. Call it once for each article's raw tag list.
-3. Compute intersection, both one-sided differences, and the union.
-4. Print each result, sorted for predictable output.
-5. Use `isdisjoint()` to check whether the two sets share anything at
-   all.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-# Text and tag comparison tool.
-# Compares the tags on two articles, ignoring case and extra spaces.
-
-article_a_raw = ["Python", " python", "AI", "Beginner", "ai "]
-article_b_raw = ["python", "Advanced", "TIPS", " AI"]
-
-def clean_tags(raw_tags):
-    cleaned = set()
-    for tag in raw_tags:
-        cleaned.add(tag.strip().casefold())
-    return cleaned
-
-tags_a = clean_tags(article_a_raw)
-tags_b = clean_tags(article_b_raw)
-
-shared_tags = tags_a & tags_b
-only_in_a = tags_a - tags_b
-only_in_b = tags_b - tags_a
-all_tags = tags_a | tags_b
-
-print("Article A tags:", sorted(tags_a))
-print("Article B tags:", sorted(tags_b))
-print("Shared tags:", sorted(shared_tags))
-print("Only in A:", sorted(only_in_a))
-print("Only in B:", sorted(only_in_b))
-print("All tags combined:", sorted(all_tags))
-print("Do the articles share any tag at all?", not tags_a.isdisjoint(tags_b))
+seen = set([8, 2, 8, 5])
+seen.add(2)
+seen.discard(99)
+seen.remove(5)
+print(len(seen), sorted(seen), 8 in seen)
+print(type({}).__name__, type(set()).__name__)
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- `clean_tags(raw_tags)` loops over every raw tag, applies
-  `.strip().casefold()` to normalize it, and adds the result to a set —
-  automatically collapsing near-duplicates like `"Python"` and `" python"`
-  down to one entry, `"python"`.
-- Calling `clean_tags(...)` once per article keeps the cleaning logic in
-  one place, reused for both inputs, rather than repeating the same three
-  lines twice.
-- `tags_a & tags_b`, `tags_a - tags_b`, `tags_b - tags_a`, and `tags_a |
-  tags_b` compute the intersection, each one-sided difference, and the
-  union, exactly as taught in Topic 8.
-- `not tags_a.isdisjoint(tags_b)` reads as "the two sets are *not*
-  completely separate," which is `True` here, since they share `"ai"` and
-  `"python"`.
+### Q18-T — Set operations, frozenset and membership
 
-#### Example output
-
-```text
-Article A tags: ['ai', 'beginner', 'python']
-Article B tags: ['advanced', 'ai', 'python', 'tips']
-Shared tags: ['ai', 'python']
-Only in A: ['beginner']
-Only in B: ['advanced', 'tips']
-All tags combined: ['advanced', 'ai', 'beginner', 'python', 'tips']
-Do the articles share any tag at all? True
-```
-
-#### Why this solution works
-
-Cleaning every tag the same way, in one small function, guarantees that
-`"AI"` and `"ai "` are never accidentally treated as two different tags —
-the set operations that follow only ever see already-normalized values,
-so the comparison logic itself can stay simple and completely focused on
-set relationships, not text cleanup.
-
-#### Common beginner mistakes
-
-- Comparing raw tags directly, without cleaning them first, so
-  `"Python"` and `"python "` are (incorrectly) treated as two different
-  tags.
-- Casefolding before stripping, on a tag like `"  AI  "`, and assuming the
-  order does not matter — for whitespace and case together it happens to
-  work either order here, but stripping first is the safer, more
-  general habit to build.
-- Forgetting that `tags_a - tags_b` and `tags_b - tags_a` are different
-  operations, and printing the same difference twice by mistake.
-
-#### Optional improvement challenge
-
-Add a third article's raw tag list, clean it the same way using the
-existing function, and print which tags are common to *all three*
-articles using two chained `.intersection()` calls (or nested `&`
-operators).
-
----
-
-### Question 19 — Advanced
-
-#### Problem statement
-
-Write a small, safe profile updater. Given an existing user profile
-dictionary — including a field that is a real, meaningful empty string, a
-real `False`, and a field that is genuinely `None` (never set) — apply a
-batch of updates to it. For each updated field, report whether it was
-brand new, previously empty, or being overwritten. Afterward, convert one
-newly added field to the correct type, and clearly report whether the
-"referral code" field still has no value at all.
-
-#### Concepts practised
-
-Dictionaries, `.get()`, distinguishing `None` from other falsy values,
-looping over `.items()`, mutating a dictionary safely, and explicit type
-conversion — Topics 2, 7, 9, and 10 together.
-
-#### Requirements and expected output
-
-- Store a profile with at least one empty-but-real string, one real
-  `False`, and one genuinely unset (`None`) field.
-- Apply a dictionary of updates, one field at a time, printing a message
-  for each: "adding a new field," "filling in a previously empty field,"
-  or "overwriting an existing value" — chosen correctly for each case.
-- After all updates, convert the newly added `"age"` field from text to
-  `int`.
-- Print the final profile.
-- Report whether `"referral_code"` is still unset.
-
-#### Edge cases to consider
-
-- `profile.get(field)` returns `None` both when a field is missing
-  entirely *and* when a field exists but was deliberately set to `None` —
-  telling these two situations apart requires also checking
-  `field not in profile`.
-- `"newsletter_opt_in": False` must never be reported as "empty" or
-  "missing" — it is a real, valid `False` value, not an absence of data.
-
-#### Solution approach
-
-1. Create the starting profile dictionary with a mix of real values,
-   falsy-but-real values, and one genuinely unset field.
-2. Create a dictionary of updates to apply.
-3. Loop over the updates with `.items()`; for each field, check whether it
-   is missing entirely, present but `None`, or present with a real value,
-   and print the matching message.
-4. Apply each update by assigning into `profile`.
-5. Convert `profile["age"]` to `int` after all updates are applied.
-6. Print the final profile and check `"referral_code"` with `is None`.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-# Safe profile updater.
-# Updates a user profile dictionary without losing track of fields
-# that are genuinely "not set yet" versus fields that are a real,
-# meaningful falsy value such as 0 or "".
-
-profile = {
-    "username": "grace92",
-    "bio": "",
-    "newsletter_opt_in": False,
-    "referral_code": None,
-}
-
-updates = {
-    "bio": "Engineer and lifelong learner.",
-    "age": "34",
-    "referral_code": "REF-2026",
-}
-
-for field, new_value in updates.items():
-    current_value = profile.get(field)
-    if current_value is None and field not in profile:
-        print(f"Adding new field '{field}'.")
-    elif current_value is None:
-        print(f"Filling in previously empty field '{field}'.")
-    else:
-        print(f"Overwriting existing value for '{field}'.")
-    profile[field] = new_value
-
-if "age" in profile:
-    profile["age"] = int(profile["age"])
-
-print("\nFinal profile:")
-for field, value in profile.items():
-    print(f"  {field}: {value}")
-
-if profile.get("referral_code") is None:
-    print("\nNo referral code on file yet.")
-else:
-    print(f"\nReferral code on file: {profile['referral_code']}")
+required = {"id", "size"}
+present = {"id", "zone"}
+print(sorted(required | present), sorted(required & present))
+print(sorted(required - present), sorted(required ^ present))
+print(required <= present, required.isdisjoint(present))
+registry = {frozenset(["x", "y"]): "ready"}
+print(registry[frozenset(["y", "x", "x"])])
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- The starting `profile` deliberately includes `"bio": ""` (a real, empty
-  answer), `"newsletter_opt_in": False` (a real, valid `False`), and
-  `"referral_code": None` (genuinely never set) — three different kinds
-  of falsy-looking data.
-- For `"bio"`, `current_value` is `""`, which is *not* `None`, so the
-  `else` branch runs, correctly reporting an overwrite, even though `""`
-  is falsy.
-- For `"age"`, `current_value` is `None` *and* `"age" not in profile` is
-  `True` (the key does not exist at all yet), so the first branch
-  correctly reports it as a brand-new field.
-- `profile["age"] = int(profile["age"])` converts the just-added text
-  value `"34"` into the real number `34`, after all updates have been
-  applied.
-- For `"referral_code"`, `current_value` is `None` but the key *is* in
-  `profile`, so the second branch runs, correctly reporting a previously
-  empty field being filled in. That also shows all three cases: `"age"` is
-  brand new, `"referral_code"` was previously empty, and `"bio"` is
-  overwritten.
-- `profile.get("referral_code") is None` is now `False` at the end, so the
-  final message reports the referral code that is on file. (If you remove
-  `"referral_code"` from `updates`, it stays `None` and the program
-  reports "No referral code on file yet.")
+### Q19-T — Type conversion and truthiness
 
-#### Example output
-
-```text
-Overwriting existing value for 'bio'.
-Adding new field 'age'.
-Filling in previously empty field 'referral_code'.
-
-Final profile:
-  username: grace92
-  bio: Engineer and lifelong learner.
-  newsletter_opt_in: False
-  referral_code: REF-2026
-  age: 34
-
-Referral code on file: REF-2026
-```
-
-#### Why this solution works
-
-Checking both `current_value is None` and `field not in profile`
-separately is exactly what correctly tells apart three genuinely
-different situations — brand new, previously empty-on-purpose, and being
-overwritten — none of which plain truthiness (`if current_value:`) could
-distinguish, since `""`, `False`, and `None` are all equally falsy but
-mean very different things here (Topic 9).
-
-#### Common beginner mistakes
-
-- Checking only `if current_value:` to decide whether a field is "new,"
-  which would incorrectly treat the real, existing `""` value for
-  `"bio"` as if the field did not exist yet.
-- Converting `profile["age"]` to `int` *before* the update loop runs,
-  which would raise `KeyError`, since `"age"` does not exist in `profile`
-  until the loop adds it.
-- Forgetting that `.get(field)` alone cannot distinguish "missing key"
-  from "key present with value `None`" — both require the extra
-  `field not in profile` check to tell apart.
-
-#### Optional improvement challenge
-
-Add `"newsletter_opt_in": True` to `updates`, run the program again, and
-predict — before checking — which of the three messages should print for
-that field, given that its *current* value is the real, valid `False`.
-
----
-
-### Question 20 — Advanced
-
-#### Problem statement
-
-Write a small contact-data cleaner. Given a list of raw contact records
-(each a small dictionary with a messy `"name"` and `"email"`), clean every
-name and email, and remove duplicate people — where "duplicate" means the
-*same* email address once cleaned, even if it was typed differently each
-time (extra spaces, different capitalization).
-
-Note: treating the whole email address as case-insensitive is a
-simplifying assumption for this exercise. A production system should use
-normalization rules consistent with its account model and email-handling
-requirements.
-
-#### Concepts practised
-
-Lists of dictionaries, string cleanup (`.strip()`, `.title()`,
-`.casefold()`), and using a set to track "already seen" values while
-building a deduplicated list — drawing on Topics 4, 5, 7, and 8 together.
-
-#### Requirements and expected output
-
-- Start from a list of raw contact dictionaries, including one person
-  entered twice with differently formatted name and email text.
-- Clean each name to title case and each email to a trimmed, casefolded
-  form.
-- Keep only the *first* cleaned version of each unique email, skipping any
-  later record with the same cleaned email.
-- Print the raw contact count, the unique contact count, and the cleaned,
-  deduplicated list.
-
-#### Edge cases to consider
-
-- Two records can represent the same person even though their raw text
-  differs completely in spacing and case — cleaning must happen *before*
-  checking for duplicates, not after.
-- A `set` used to track "already seen" emails must be checked and updated
-  together for every record, so a duplicate discovered partway through
-  the list is still correctly skipped.
-
-#### Solution approach
-
-1. Store the raw list of contact dictionaries, including one intentional
-   duplicate.
-2. Create an empty set to track cleaned emails already seen, and an empty
-   list to collect the cleaned, deduplicated contacts.
-3. Loop over the raw contacts: clean the name and email, and only keep the
-   record (and remember its email) if that cleaned email has not been
-   seen before.
-4. Print the raw count, the unique count, and every kept contact.
-
-#### Complete runnable Python solution
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
 ```python
-# Contact-data cleaner.
-# Cleans messy contact records and removes duplicate people, using
-# the email address (normalized) as the unique identifier.
-
-raw_contacts = [
-    {"name": "  ada lovelace ", "email": "  ADA@Example.com"},
-    {"name": "Grace Hopper", "email": "grace@example.com"},
-    {"name": "ada LOVELACE", "email": "ada@example.com  "},
-    {"name": "Alan Turing", "email": "ALAN@Example.com"},
-]
-
-seen_emails = set()
-cleaned_contacts = []
-
-for contact in raw_contacts:
-    clean_name = contact["name"].strip().title()
-    clean_email = contact["email"].strip().casefold()
-
-    if clean_email not in seen_emails:
-        seen_emails.add(clean_email)
-        cleaned_contacts.append({"name": clean_name, "email": clean_email})
-
-print(f"Raw contact count: {len(raw_contacts)}")
-print(f"Unique contact count: {len(cleaned_contacts)}")
-print()
-for contact in cleaned_contacts:
-    print(f"{contact['name']:<15} {contact['email']}")
+print(int("007"), int(-3.8), float("2.5"))
+print(bool("False"), bool(""), bool([]), bool([0]))
+print(list("aa"), len(set("aa")))
+print(int("x"))
 ```
 
-#### Explanation
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-- Each raw contact is a small dictionary with a `"name"` and an `"email"`
-  key; the third record is a differently formatted duplicate of the
-  first.
-- `contact["name"].strip().title()` and `contact["email"].strip().casefold()`
-  clean both fields the same way every time, so `"  ada lovelace "` and
-  `"ada LOVELACE"` both become the identical cleaned name, `"Ada
-  Lovelace"`, and their emails both become `"ada@example.com"`.
-- `if clean_email not in seen_emails:` checks the *cleaned* email against
-  everything already kept; the first Ada record passes this check and is
-  added, but the third record's cleaned email is already in
-  `seen_emails`, so it is skipped entirely.
-- `seen_emails.add(clean_email)` and `cleaned_contacts.append(...)` only
-  run together, for records that were actually kept, so the two stay in
-  sync throughout the loop.
+### Q20-T — Mutability and immutability
 
-#### Example output
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
-```text
-Raw contact count: 4
-Unique contact count: 3
-
-Ada Lovelace    ada@example.com
-Grace Hopper    grace@example.com
-Alan Turing     alan@example.com
+```python
+a = [1]
+b = a
+b += [2]
+x = 1
+y = x
+y += 2
+t = (a,)
+t[0].append(3)
+print(a, b, x, y, t)
+b = b + [4]
+print(a, b, t)
 ```
 
-#### Why this solution works
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-Cleaning each field *before* the duplicate check, and using a set purely
-to remember "which cleaned emails have already been kept," means the
-deduplication logic never has to compare messy raw text directly — it
-only ever compares already-normalized values, which is exactly what makes
-`"  ADA@Example.com"` and `"ada@example.com  "` correctly collapse into
-one contact.
+### Q21-T — Object identity, is, equality and hashability
 
-#### Common beginner mistakes
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
 
-- Checking `contact["email"] not in seen_emails` using the *raw* email
-  instead of the cleaned one, which would fail to catch the duplicate at
-  all, since the raw text differs.
-- Adding to `cleaned_contacts` before confirming the email is actually
-  new, which would let a duplicate slip through.
-- Forgetting that `seen_emails` must be updated inside the loop, on every
-  kept record — updating it only once outside the loop would never track
-  anything.
+```python
+a = [4]
+b = [4]
+c = a
+print(a is b, a == b, a is c)
+print(hash(1) == hash(True), len({1: "int", True: "bool"}))
+print(None is None)
+print(hash(("k", [1])))
+```
 
-#### Optional improvement challenge
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
 
-Add a line that also builds a list of just the *duplicate* emails that
-were skipped, so a real system could report them separately (for example,
-to flag "these records looked like duplicates and were merged").
+### Q22-T — Built-ins len, sum, min, max, abs, round and type
+
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
+
+```python
+values = [-2, 0, 4, 4]
+print(len(values), sum(values), min(values), max(values))
+print(abs(values[0]), round(4.5), type(values).__name__)
+print(sum([]), min([], default=None))
+print(max([1, "2"]))
+```
+
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
+
+### Q23-T — None, sentinels and missing versus empty values
+
+Predict the output or first failure before running. Explain the relevant mechanism and state changes.
+
+```python
+MISSING = object()
+record = {"retry": 0, "note": None, "tags": []}
+print(record.get("retry") or 3)
+print(record.get("note") is None, record.get("zone") is None)
+print(record.get("zone", MISSING) is MISSING)
+print(record.get("note", MISSING) is MISSING)
+print(bool(record["tags"]), "tags" in record)
+```
+
+Record a fresh variant: change one literal, operand, collection member or binding and predict how it affects the contract. For a failing fragment, also make a minimal correction in your scratch copy and verify that the intended behavior is achieved.
+
+
+## 4. Level 3 — Independent coding and boundary reasoning
+
+### Q01-I — Python files, interpreter, REPL and indentation
+
+In a learner scratch directory, write `run_probe.py` that prints a version-independent label and the result of adding two named integers. Run it from a terminal, then enter the equivalent expression in a REPL. Save the actual command, output and Python version. Change one integer and predict the result before rerunning.
+
+### Q02-I — Comments, naming, keywords and syntax diagnostics
+
+Create a short script with meaningful names for quantity, unit cost in paise and total cost. Include one comment explaining the unit convention, not merely restating a line. Test zero quantity and a positive quantity. Rename a variable consistently and verify identical behavior.
+
+### Q03-I — Variables, basic types and None
+
+Represent a synthetic run identifier as text, retry count as an integer, an enabled flag as a Boolean and unavailable latency as None. Print each value and type. Update only the latency and show the other values remain unchanged. Include a zero-latency observation and explain why it is not the unavailable state.
+
+### Q04-I — Input, print and console formatting
+
+Read two supported unsigned integer text tokens from a user (0–100 inclusive); print their sum with a clear unit label and their arithmetic mean with two decimal places. Write expected raw and displayed values before tests. Test equal numbers, zero and an upper boundary. Unsupported blank/letters need only be documented at this stage.
+
+### Q05-I — Integer, float, complex, bool and numeric representations
+
+Create a fixed record for count 7, estimated latency 1.25, complex measurement 2-3j and flag False. Report values, types and complex magnitude. Test count 0 and a purely imaginary value. Explain what would be lost if everything were converted to float; do not implement arbitrary complex parsing.
+
+### Q06-I — Operators and precedence
+
+Given 29 items and container capacity 6, compute full containers and remainder using integer operations. Restrict capacity to a supplied positive integer; test 0 items, exact divisibility and a changed capacity. State the reconstruction invariant and verify it. On paper explain why a capacity of zero is outside the domain.
+
+### Q07-I — Floating-point precision, rounding and isclose
+
+Convert a bounded synthetic measurement from metres to centimetres and back using finite floats. Pick independently derived expected values, use rel_tol=1e-12 and abs_tol=1e-9 for this exercise, and display two decimals separately. Test 0, a fractional value and a small nonzero value; retain raw results.
+
+### Q08-I — Decimal, fractions and choosing numeric types
+
+Read or use three bounded nonnegative INR text tokens with at most two fractional digits; compute their exact sum using Decimal from strings OR integer paise. Render two decimal places, preserve duplicates and verify with an independently chosen exact representation. Test `0.05`, `0.15`, `0.05`, all-zero and a large valid amount. Keep decimal context unchanged.
+
+### Q09-I — Strings, indexing, slicing and formatting
+
+Given a fixed ASCII identifier with four-letter prefix, one hyphen and two digits, extract the prefix and suffix using slicing, render the suffix as a three-digit numeric display, and preserve the original identifier. Test `DATA-09`, `PIPE-00` and document the behavior of a short unsupported token. No arbitrary identifier validator required.
+
+### Q10-I — String methods, split, join, strip and search
+
+Normalize a fixed three-field synthetic CSV-like label string containing no quoted delimiters. Strip outside whitespace, split on commas and preserve blank fields; produce a pipe-delimited display. Use `east,,west`, ` a,b,c ` and `,,`. State why this is not a general CSV parser and why whitespace inside a field is not automatically removed.
+
+### Q11-I — Lists, mutation, copying and aliasing
+
+Start with a fixed list of three quantities including duplicates. Produce a separate candidate list with its first item replaced and one extra quantity appended; the original must remain unchanged. Verify value, order, duplicates and independence by changing the candidate again. Repeat with a single-item input and explain the empty-input contract.
+
+### Q12-I — List methods, nested lists and shallow/deep copy
+
+Create a fixed two-row synthetic matrix, make a candidate with independently owned rows and mutate one candidate row. Verify the other row and both original rows are unchanged. Include an empty row and a source whose rows are aliases. The candidate contract requires its own independent rows even when the source shares them; choose explicit reconstruction if needed.
+
+### Q13-I — Tuples and unpacking
+
+Use a three-field fixed tuple `(identifier, quantity, unit)` for two synthetic records and unpack each into clearly named variables. Preserve field order and types. Test quantity 0 and an independently changed unit. Observe a wrong-length unpack in isolation and explain which record shape the contract requires.
+
+### Q14-I — Tuple methods, starred unpacking and swap
+
+Represent a fixed sequence of checkpoints, extract endpoints and a list of middle values using starred unpacking; swap endpoint names for a reverse-view report without changing the original tuple. Test two endpoints with no middle and repeated middle values. State the minimum tuple length.
+
+### Q15-I — Dictionaries and lookups
+
+Create a small model metadata mapping using synthetic string keys; read an existing field, insert a new one, update a quantity to zero and remove one optional field. Record membership, value and key order after each operation. Test absent key access separately and state whether it is intentionally supported.
+
+### Q16-I — Dictionary methods, iteration, get, update and missing keys
+
+Process a fixed three-label sequence (unroll the steps or use the bounded loop preview from L16). Count occurrences in a mapping and preserve repeated labels. Test `red, blue, red`, three identical labels and a conceptual empty sequence. Separately merge two small configuration dictionaries under an explicit override-wins policy without changing the originals.
+
+### Q17-I — Sets and unique values
+
+Given exactly four synthetic event IDs including repeated IDs, report distinct IDs as a set, total event count and number of extra occurrences beyond the first. Verify all-identical and all-distinct cases; preserve the original sequence. Use sorted display only if the output contract explicitly requires it.
+
+### Q18-I — Set operations, frozenset and membership
+
+Given fixed required, optional and present field sets, report missing required keys, unexpected keys and overlap. Include a present key whose value is None in a companion mapping; distinguish key presence from value validity. Test exact coverage, empty present and extra-only fields. Build a capability-key example using frozenset and verify permutation invariance.
+
+### Q19-I — Type conversion and truthiness
+
+Design an exact text-to-Boolean policy: strip outside whitespace; accept only ASCII `true`/`false` case-insensitively; all other values unsupported. Demonstrate both supported outcomes in a minimal conditional preview or with a two-entry mapping after checking membership. Test blank and `0` as unsupported, and contrast with bool() in a separate probe.
+
+### Q20-I — Mutability and immutability
+
+Given a source list of two fixed measurement values, create a new adjusted list without changing the source or a second name bound to it. Use simple arithmetic on both positions; test negative and zero adjustments. Then design a nested record with a list-valued branch and show how to make its branch independent.
+
+### Q21-I — Object identity, is, equality and hashability
+
+Construct a fixed index of two synthetic requests whose business identity is `(tenant, request_id)`. Use immutable strings; demonstrate that separate equal records refer to the same logical key but are separate objects. Test same request ID in different tenants and a repeated key. Explain an explicit collision policy before adding a changed payload.
+
+### Q22-I — Built-ins len, sum, min, max, abs, round and type
+
+Summarize a fixed three-item list of bounded integer errors: count, total signed error, minimum, maximum, and mean absolute error. Preserve the original signs and repeated values; test all zeros and mixed signs. For an empty conceptual input, specify a count/total policy and an unavailable extrema/mean policy. Use exact arithmetic for integers and document any float mean tolerance.
+
+### Q23-I — None, sentinels and missing versus empty values
+
+Using small synthetic configuration dictionaries, distinguish omitted, explicit None, zero and empty text for one optional field. Policy: omitted retains prior value; None clears it; other supported supplied values replace it. Use a private sentinel or explicit membership; a minimal conditional preview or separate branch trace plus executable operations is sufficient. Verify all four states and input preservation.
+
+
+## 5. Level 4 — Debugging, verification, code review and refactoring
+
+### Q01-D — Python files, interpreter, REPL and indentation
+
+A teammate pasted the REPL prompt `>>>` into a script and added four leading spaces to a top-level assignment. On paper, identify the two independent syntax problems, repair them in a scratch copy and verify the file runs. Compare the location of the reported error with its actual cause.
+
+### Q02-D — Comments, naming, keywords and syntax diagnostics
+
+Review `total-cost = 12` and `print("ready"` as two separate snippets. Predict the failure phase, inspect one diagnostic at a time, repair each and explain why the caret need not point to the original omission. Do not depend on exact exception message wording.
+
+### Q03-D — Variables, basic types and None
+
+A developer overwrites a numeric count with text from a UI and later adds 1. Diagnose the failure with `type()` and an isolated conversion probe; decide which conversion belongs at the input boundary. Do not silently convert arbitrary malformed text to zero.
+
+### Q04-D — Input, print and console formatting
+
+A script adds the results of two `input()` calls directly, so entering 12 and 3 displays 123. Reproduce with synthetic input, fix the representation at the boundary, and test a pair containing leading zeros. Explain why formatting the wrong total cannot fix the arithmetic.
+
+### Q05-D — Integer, float, complex, bool and numeric representations
+
+Review a count policy that treats True and False as valid quantities simply because they behave numerically. Propose an explicit type rule and provide a counterexample. Separately observe what happens when ordering two complex values; record the failure class, not a replacement order.
+
+### Q06-D — Operators and precedence
+
+A developer computes a discount as `price - price * percent / 100 + fee` but business policy says fee is added before discount. Use fixed integer or Decimal inputs, construct a counterexample and rewrite with explicit grouping. Preserve both policy interpretations in the trace.
+
+### Q07-D — Floating-point precision, rounding and isclose
+
+A report claims a computation is accurate because actual 1.2349 and expected 1.2301 both display as 1.23. Construct a raw-value tolerance check and explain what the display hides. Repeat with a pair near zero. Do not change tolerance to make an incorrect computation pass.
+
+### Q08-D — Decimal, fractions and choosing numeric types
+
+An amount parser creates Decimal from `float(raw)` and a second version parses `12.5` as 1205 paise. Investigate both separately. Explain the defect and design a counterexample, corrected expected result and regression cases without changing the monetary domain.
+
+### Q09-D — Strings, indexing, slicing and formatting
+
+A script tries `code[0] = "X"` and later indexes `""[0]`. Explain each distinct failure, design a non-mutating transformation for the first, and specify a valid-input precondition or a separate paper guard for the second.
+
+### Q10-D — String methods, split, join, strip and search
+
+A developer uses `if label.find("err")` as a paper branch rule. Compare a match at index zero, a later match and no match. Replace with an appropriate membership or index comparison and derive expected states before running. Explain why changing the test oracle to agree with the original condition is invalid.
+
+### Q11-D — Lists, mutation, copying and aliasing
+
+Review a correction step that binds `candidate = baseline` and then changes `candidate[0]`. Draw the object-reference diagram, show the unexpected source mutation and repair it for a flat list. Test by mutating both directions after construction.
+
+### Q12-D — List methods, nested lists and shallow/deep copy
+
+Diagnose `items = items.sort()` and `matrix = [[0, 0]] * 2` as separate defects. Record original state, method result and reference relationships. Correct each using simple operations and test duplicated data and mutation of only one row.
+
+### Q13-D — Tuples and unpacking
+
+A teammate attempts `name, count = ("a", 1, "items")` and later assigns to a tuple slot. Predict each failure independently, then repair the record contract or construct a replacement tuple without mutating the original.
+
+### Q14-D — Tuple methods, starred unpacking and swap
+
+A record may have only one item but a consumer uses `head, *middle, tail`. Construct a boundary case and explain its failure. Separately review a sequential `a = b; b = a` swap and use a fresh input to verify a corrected version.
+
+### Q15-D — Dictionaries and lookups
+
+Review a mapping keyed by a mutable list and a mistaken membership test for a value. Explain which operation fails and which may merely produce a misleading result; design an immutable key representation and a value-membership check appropriate to the contract.
+
+### Q16-D — Dictionary methods, iteration, get, update and missing keys
+
+A cleanup routine removes keys while iterating over a live keys view. Explain why the traversal is unsafe; design a snapshot-based plan (paper trace or small scratch execution). Also show why `get("new", 0)` alone does not create a counter entry. Keep a collision test for the merge.
+
+### Q17-D — Sets and unique values
+
+A billing routine converts expense amounts to a set before summing. Construct a duplicate counterexample and explain the data loss; keep set conversion only for distinct category names. In a separate scratch probe compare removing an absent member with discarding it.
+
+### Q18-D — Set operations, frozenset and membership
+
+Review a schema checker using `present - required` as the missing field set. Supply a counterexample with both missing and extra fields. Correct the direction and test empty and equal sets. Explain why a mathematical permission comparison alone does not implement production authorization.
+
+### Q19-D — Type conversion and truthiness
+
+Review a configuration loader using `bool(raw)` for an enable flag and `int(float(raw))` for a required integer token. Construct counterexamples showing both erroneous policies. Propose type-appropriate contracts, distinguishing rejection from silently returning defaults.
+
+### Q20-D — Mutability and immutability
+
+A reviewer assumes a tuple of lists is a deeply immutable snapshot and `deepcopy` always removes all internal aliasing. Construct separate counterexamples using a tuple containing a list and a repeated shared list. Explain which ownership requirement requires targeted reconstruction instead.
+
+### Q21-D — Object identity, is, equality and hashability
+
+Review a deduplication routine using `is` on user-entered strings and a stored hash as a permanent ID. Explain both incorrect contracts and propose value/composite-key alternatives. Test an equal dynamically produced string without depending on its identity or printing exact hash values.
+
+### Q22-D — Built-ins len, sum, min, max, abs, round and type
+
+A summary reports an empty window minimum of 0 and treats rounding a raw error as evidence of accuracy. Explain how both can mislead. Create separate fixtures for true zero versus empty, ties at integer midpoints, and incompatible types; propose explicit comparison and display policies.
+
+### Q23-D — None, sentinels and missing versus empty values
+
+A measurement summary uses `value or default` and counts missing observations as numeric zero. Construct a counterexample containing legitimate zero and missing data. State the numerator/denominator policy and compare an absent key with an explicit None. Do not infer that missing observations are zero.
+
+## 6. Level 5 — Integrated engineering practice (advanced within Module 02)
+
+These eight problems use new synthetic data and combine skills from several lessons. They are practice, not the final unseen challenge. Work independently: derive your own oracle and tests before writing code; no solution is supplied. Unless otherwise stated, only the given fixed-shape supported inputs are required. Document unsupported cases separately. You may use a sequential script or isolated expressions and state traces; no arbitrary-length loops or reusable function architecture is required. Each problem must include a changed assumption, a code-review check, and a short defense of the chosen representation.
+
+### X01 — Exact monetary receipt with duplicate preservation
+
+**Mapping:** L03, L04, L05, L06, L08, L09, L11, L15, L17, L19, L22, L23.
+
+A synthetic service receipt contains three expense tokens `"12.50"`, `"12.50"`, `"0.05"`, categories `("compute", "compute", "storage")`, and optional note `None`. Each amount follows the calculator brief's bounded nonnegative INR grammar. Produce a record containing original tokens in order, exact total, number of expense entries, distinct categories and an explicit note state. Display the monetary total with two decimals and INR label. A missing note key must remain distinguishable from a present null or blank note. Do not deduplicate amounts. Derive expectations for the supplied data, all-zero expenses, three distinct categories and a repeated value. Changed assumption: allow a blank note as meaningful text rather than as absent. Review any conversion through float and any unintended input mutation. Explain how a wrong prediction about duplicates would alter the total.
+
+### X02 — Independent temperature calculation investigation
+
+**Mapping:** L04, L05, L06, L07, L08, L09, L19, L22.
+
+Use the established calculator formulas, units, supported ranges and raw tolerances from the project brief. This is a separate scratch practice, not the project's required variation. Use two independent temperature observations `-12.5` Celsius and `77.5` Fahrenheit. Compute both conversions without rounding intermediates; format displays to two decimal places. Independently derive expected raw values by rational or high-precision decimal reasoning. Add tests at Celsius zero, the equal-temperature crossing, a fractional case near zero and a lower supported boundary. Construct a counterexample to floor division or missing parentheses. Change the Celsius observation by 5 degrees and predict the output delta. Explain the difference between a temperature interval and an absolute temperature; do not treat the two independent inputs as a round trip unless you deliberately feed one result into the inverse formula.
+
+### X03 — Text record and fixed-shape unpacking
+
+**Mapping:** L02, L03, L09, L10, L11, L13, L14, L19.
+
+Given `"  EDGE-02,,ready  "`, parse exactly three comma-separated fields using the same simple unquoted delimiter contract as Q10-I. Remove only outer whitespace; preserve the empty middle field and original raw text. Represent the parsed record as a tuple, unpack it into meaningful names, create a separate list for a changed status and produce a pipe-delimited display. Do not invent default content for the empty field. Test `"CORE-00,west,down"`, `",,"` and unsupported wrong-field-count input. Change the delimiter to semicolon in a new valid sample, documenting the revised contract. Explain why blindly normalizing the identifier or dropping empty fields is a defect.
+
+### X04 — Configuration snapshot ownership audit
+
+**Mapping:** L11, L12, L13, L15, L16, L20, L21, L23.
+
+Use a synthetic baseline mapping with `"model": "tiny"`, `"retry": 0`, `"labels": ["blue"]`, `"note": None`; bind a second name to the baseline. Build a candidate with retry set to 2 and an extra label `"green"`. The original and its alias must retain their old values; candidate labels must be independent. A note omitted from a separately supplied patch leaves the old note unchanged; a present None clears it. Repeat the note omission/clear test with a non-null prior note so the two outcomes are observable. Test empty labels, zero retry and two branches that originally reference one shared list; for the last case explicitly require independent output branches. Draw object graphs before and after construction. Change one ownership requirement and justify a different copy strategy. Review any use of `is` as value comparison and any shallow-copy assumption.
+
+### X05 — Dataset field and capability membership
+
+**Mapping:** L15, L16, L17, L18, L21, L23.
+
+Required keys are `{"id", "score"}`, optional keys `{"note"}`, and the input record is `{"id": "r3", "note": None, "extra": 1}`. Report missing required keys, unexpected keys, overlap with required keys and whether all required keys are present. Report note presence separately from value state. Use an unordered capability registry keyed by frozenset for a fixed example with capabilities `"read"` and `"summarize"`; test reversed order and repeated capabilities. Test empty and exact-match field sets. Change the policy so `"extra"` becomes an optional field and derive the changed results. Explain why the presence report is not full schema validation or authorization.
+
+### X06 — Type-sensitive request identifiers
+
+**Mapping:** L03, L05, L13, L15, L17, L19, L21, L22.
+
+A toy indexing contract supports exactly int, bool and str IDs, and requires these domains to remain distinct. The supplied IDs are `1`, `True`, `"1"`, `1` with payloads `"first"`, `"enabled"`, `"text"`, `"repeat"`. Define an immutable representation that incorporates the ID domain. Keep the first payload when a key repeats and separately report conflicting payloads. A fixed four-step trace and executable dictionary operations are sufficient; general streaming processing is not required. Compare distinct counts under raw-key and type-sensitive policies; test zero, False and `"0"`. Change the collision policy to last-wins on a scratch copy and predict the different result. Explain why `id()` or a hash alone is not a business identifier.
+
+### X07 — Missing-aware measurement summary
+
+**Mapping:** L05, L07, L11, L15, L16, L19, L20, L22, L23.
+
+Three synthetic records are `{"reading": 0.0}`, `{}`, `{"reading": None}`. Count total records, absent keys, explicit nulls and valid observations separately. The valid domain is finite floats in [-100, 100]; integers and bool are outside this particular exercise's domain. A valid zero contributes to the mean; if there are no valid readings, mean is unavailable (None). For an optional negative probe, use `{"reading": "0"}` and document its invalid classification; add an invalid count when using that probe so the categories still reconcile. No robust parser required. Report valid count and raw mean, and display the mean only when available. Test a window with no valid readings and one with mixed negative and positive valid values; use abs_tol=1e-9 and rel_tol=1e-12 for float comparisons. Reconcile counts; changed assumption: explicit null means a separate unavailable category with its own reporting label. Explain why missingness masks for ML must follow a domain contract rather than truthiness.
+
+### X08 — Code review and fault investigation portfolio
+
+**Mapping:** L01–L23 (cross-module synthesis; select relevant lessons per defect).
+
+Review your own solutions to X01 and X04 plus one other integrated exercise. Pick three independent defects: one numeric representation or precedence issue, one aliasing/ownership issue, and one missing-value or duplicate issue. Work only on copies. Write a failing counterexample, expected outcome and first-divergence trace for each before injecting or investigating a defect; document which evidence detects it. Restore correct code and run the unchanged original tests plus one new regression case per defect. Choose a fourth defect from a concept/trace question (e.g. a wrong prediction, missing key, incompatible type or syntax error) and explain the failure phase. If the original prediction was wrong, preserve it and justify the corrected oracle independently. Provide a short review explaining naming, data representation, unit conventions, scope, reproducibility, resource bounds and how you verified any permitted AI suggestion after your independent attempt. Do not execute unsafe examples, alter test expectations to match bugs, or claim review results you did not obtain.
+
+## 7. Practice evidence and self-review
+
+Copy this minimal ledger into your learner workspace; use the applicable approved shared templates when available. Do not add these temporary files to the original curriculum tree. A completed ledger is preparation, not formal signoff.
+
+| Field | Your record |
+|---|---|
+| Question ID / owning L record(s) / attempt date | |
+| Input, valid domain, intended behavior, units and output type | |
+| Prediction, expected error or independent oracle (before execution) | |
+| State/type/reference trace or reason a trace is not applicable | |
+| Actual script path, command, interpreter version, OS | |
+| Observed output / exception / unsupported behavior | |
+| Normal case, boundary/negative case and changed assumption | |
+| Discrepancy, earliest incorrect state, correction and regression results | |
+| Trade-off, limitation and independent explanation | |
+| Help/AI use after independent attempt and how checked | |
+| Status: NOT ATTEMPTED / NEEDS REVIEW / REMEDIATE / EVIDENCED | |
+
+For every test, record the case ID, input, expected result before running, actual result, status and evidence location. If a case is not executable under your contract or environment, explicitly mark it unsupported or blocked with the reason. Do not imply that unsupported input was rejected merely because it is out of scope. In code-review tasks, capture both the defect and the corrected behavior; in output predictions, capture the original wrong prediction if any.
+
+### Review and targeted revision
+
+Use the owning L record to identify a gap. If a concept answer lacks a mechanism or counterexample, return to the lesson; if a trace is wrong, locate the first divergent state; if an implementation fails, preserve the test oracle and fix the responsible operation. Rerun unchanged affected tests and a fresh variant. A genuine correct answer without independent explanation, ownership proof or critical boundary evidence may remain incomplete. Do not score the practice bank as a separate 100-point assessment; the [completion gate](completion-gate.md) owns the proposed rubric, mandatory conditions and formal progression rules. The fresh exit challenge remains separate; the evaluator supplies new inputs/requirements. Ask for review only after attempting the questions, and do not request the next module merely because every question was read.
