@@ -1,863 +1,823 @@
-# Module 1.23 — Practice Questions
+# Practice Questions — Module 23: Code Reading, Refactoring and Code Review
 
-> **Module:** Code Reading, Refactoring and Code Review  
-> **Scope:** Lessons 01–08  
-> **Use:** Attempt the questions before consulting the answer key. All commit IDs, repository layouts, metrics, and pull requests in this file are illustrative teaching data, not claims about a real repository.
+**Location:** `02-Python Programming & DSA/01-Programming & Computational Thinking/C04-Software Design, Architecture and Package Engineering/23-Code-Reading-Refactoring-and-Code-Review/practice-questions.md`  
+**Study position:** after the eleven topic files and before attempting final module acceptance.  
+**Audience:** a Python learner moving from reading unfamiliar code to independently maintaining, reviewing and defending software changes.
 
-## How to use this bank
+## 1. How to use this question bank
 
-There are 37 questions across the four phases specified by the module roadmap, keeping close to the roadmap’s target of approximately 35. Questions progress from orientation and characterization to risk-based refactoring, review, history investigation, open-source contribution, and source reading. Questions with an explicit evaluation rubric can have more than one defensible answer; explain assumptions and evidence.
+This is a practice and assessment-preparation document, not an answer key, tutorial replacement, or signed completion record. It covers all eleven original topics in their dependency order. Use the [module README](README.md) to check prerequisites, the [completion gate](completion-gate.md) for mandatory competency and veto requirements, and the [project specification](Projects/01-legacy-code-review-and-ai-assisted-refactoring.md) and [project README](Projects/README.md) for the integrated project. The module roadmap will be the final supporting file in the original sequence; do not treat an unfinished navigation document as evidence of readiness.
 
-Suggested practice: complete each phase in order, keep code and investigation notes in a scratch repository, and use the answer key only after recording your own reasoning. Use the project's documented commands when a real repository differs from the examples here.
+### 1.1 Progressively reduce assistance
 
-## Phase A — Understanding Existing Code
+| Round | Activity | Suggested conditions | Evidence |
+|---|---|---|---|
+| A | Q01–Q22, foundations | Closed book; then compare your own explanation with the lesson | Definitions, mechanism, example and counterexample |
+| B | Q23–Q44, application | Predict first, then inspect local source and run approved commands | Predictions, actual results, corrections and reasoning |
+| C | Q45–Q66, advanced engineering judgment | Open local references only after a first attempt | Risk analysis, decision, verification strategy, limitations |
+| D | L01–L07, practical challenges | Work independently after the short guided warm-up; AI only for the explicitly permitted simulated review activity | Repository revisions, tests, logs, diff, review notes, manual changes |
+| E | L08 and module completion | Evaluator-selected fresh scenario; no AI in independent defence | Actual gate evidence, new requirement, unseen case, explanation |
 
-### A01 — Plan repository orientation
+The rounds are study suggestions, not a mandatory time limit or a substitute for the completion gate. Questions within each round follow the taught order `01 → 06 → 11 → 02 → 03 → 04 → 05 → 07 → 08 → 09 → 10`. A learner who cannot explain a prerequisite should revisit it before moving to a dependent practical question. If a question is familiar from a lesson, change the inputs or mechanism after completing it; recognition is weaker evidence than independent reconstruction.
 
-**Lesson:** 01 — Reading Unfamiliar Codebases  
-**Level:** Foundational
+### 1.2 Answer and evidence format
 
-You join a legacy ETL repository with this illustrative tree:
+For each question, write your own answer before checking sources. For a code prediction, record the exact predicted return value, type, mutation, output, or exception, including the reason. For an engineering decision, write the objective, relevant constraints, at least one alternative, a consequence, and the verification that could falsify your decision. For a multiple-choice or competing-hypothesis problem, explain why the alternatives do not fit the evidence. For a practical investigation, retain the command, environment, revision or file digest, expected result, actual result, status and limitations. If an experiment disagrees with your answer, preserve both, diagnose the mismatch and try a fresh equivalent problem.
+
+Use these fields in a notebook or local evidence record; do not create new curriculum-level files or directories:
 
 ```text
-legacy-ledger/
-├── README.md
-├── pyproject.toml
-├── requirements.txt
-├── run_daily.py
-├── ledger/
-│   ├── __init__.py
-│   ├── extract.py
-│   ├── transform.py
-│   ├── report.py
-│   └── storage.py
-├── tests/
-│   ├── test_transform.py
-│   └── test_report.py
-├── data_samples/
-│   └── ledger-small.csv
-└── docs/
-    └── architecture.md
+Question / lab ID:
+Associated lesson / competency:
+My first answer or prediction:
+Contract and assumptions:
+Alternative / counterexample:
+Verification command and input (if applicable):
+Interpreter / tool version and revision:
+Expected result:
+Observed result and exit status:
+Conclusion and remaining uncertainty:
+Status (Not run / Failed / Pass / Not applicable with rationale):
+Remediation and fresh retest:
+Assistance used:
 ```
 
-The daily job has failed, but no failure details are available yet. Write a first-hour investigation plan in 6–10 ordered steps. Name the files or commands you would inspect and explain how you would avoid changing behavior before understanding it.
+Complete independent solutions are intentionally not included. The input specifications below are contracts, not worked solutions. The fixture is public practice material, not a secret holdout. Do not use it as the evaluator's unseen failure. The final no-AI gate requires fresh inputs and an independent assessor-controlled oracle as described in the completion gate.
 
-**Produce:** An ordered plan and at least three questions you need answered.  
-**Evaluation:** Prioritizes documented run instructions, entry point, execution flow, tests, inputs/outputs, and evidence collection; avoids speculative refactoring.
+### 1.3 Scope, prerequisites and safety
 
-### A02 — Trace an execution flow
+Use prior Stage 1 programming, functions, collections, exceptions, imports, Git, testing/debugging, security fundamentals, and Modules 08, 16 and 22. Module 23 applies those skills to existing code; it does not re-teach package publication, advanced ML training, distributed design, agent orchestration or security exploitation. Mandatory exercises use Python 3.11+ and Git in a disposable local directory, with `unittest`, `inspect`, `pdb`, `hashlib`, `json` and other standard-library modules. The Python 3.13 family is the reference for runtime investigation; record the actual version, implementation and Git version. No third-party dependencies, API keys, cloud account or administrator privilege are required. Optional static tools are only used if already approved and available in your selected environment. Do not install packages merely because a proposed change mentions them.
 
-**Lesson:** 01 — Reading Unfamiliar Codebases  
-**Level:** Foundational
+All records and identifiers are fictional. Inspect code and commands before running. Use a fresh isolated workspace with no valuable data, credentials or remote access. Disable coding assistance for independent exercises and restrict automatic execution, external integrations, network and file access according to your approved environment. No public contributions, uploads, arbitrary command execution, secret scanning of unrelated directories, or changes to existing repositories. A sibling directory or file digest is not itself a security sandbox. Keep trusted evidence read-only or evaluator-controlled; never run the untrusted proposal bundle in L06. Stop if a command would operate outside the disposable workspace. Avoid destructive reset, global configuration, force push and blanket deletion. Remove only the disposable workspace after preserving authorized evidence and verifying the exact target.
+
+## 2. Learning and competency map
+
+| Topic / original lesson | Gate | Foundation | Application | Advanced | Practical |
+|---|---|---|---|---|---|
+| [01 — Reading unfamiliar codebases](SC01-Codebase-Reading-and-History-Investigation/01-reading-unfamiliar-codebases.md) | K01 | Q01–02 | Q23–24 | Q45–46 | L01 |
+| [06 — Git blame, bisect and history archaeology](SC01-Codebase-Reading-and-History-Investigation/06-git-blame-bisect-and-history-archaeology.md) | K06 | Q03–04 | Q25–26 | Q47–48 | L02 |
+| [11 — Reading CPython and library source](SC01-Codebase-Reading-and-History-Investigation/11-reading-cpython-and-library-source.md) | K11 | Q05–06 | Q27–28 | Q49–50 | L03 |
+| [02 — Characterization tests for legacy code](SC02-Legacy-Code-Testing-Refactoring-and-Technical-Debt/02-characterization-tests-for-legacy-code.md) | K02 | Q07–08 | Q29–30 | Q51–52 | L04 |
+| [03 — Refactoring catalogue](SC02-Legacy-Code-Testing-Refactoring-and-Technical-Debt/03-refactoring-catalogue.md) | K03 | Q09–10 | Q31–32 | Q53–54 | L04 |
+| [04 — Code smells and technical debt](SC02-Legacy-Code-Testing-Refactoring-and-Technical-Debt/04-code-smells-and-technical-debt.md) | K04 | Q11–12 | Q33–34 | Q55–56 | L04 |
+| [05 — Writing and receiving code review](SC03-Code-Review-and-Open-Source-Collaboration/05-writing-and-receiving-code-review.md) | K05 | Q13–14 | Q35–36 | Q57–58 | L05 |
+| [07 — Contributing to open-source Python projects](SC03-Code-Review-and-Open-Source-Collaboration/07-contributing-to-open-source-python-projects.md) | K07 | Q15–16 | Q37–38 | Q59–60 | L05 |
+| [08 — AI-assisted programming and verifying generated code](SC04-AI-Assisted-Coding-Verification-and-Independent-Defence/08-ai-assisted-programming-prompting-and-verifying-generated-code.md) | K08 | Q17–18 | Q39–40 | Q61–62 | L06 |
+| [09 — AI-generated code testing, security and licensing review](SC04-AI-Assisted-Coding-Verification-and-Independent-Defence/09-ai-generated-code-testing-security-and-licensing-review.md) | K09 | Q19–20 | Q41–42 | Q63–64 | L06 |
+| [10 — Independent debugging and explaining every code change](SC04-AI-Assisted-Coding-Verification-and-Independent-Defence/10-independent-debugging-and-explaining-every-code-change.md) | K10 | Q21–22 | Q43–44 | Q65–66 | L07 |
+
+L08 integrates all eleven competencies and prepares for project gates P01–P10, independent defence D01–D05 and veto clearance V01–V07. Use the actual gate for those criteria; answering these questions alone does not pass them.
+
+## 3. Round A — Foundational conceptual questions
+
+Attempt these without consulting the lessons initially. Explain in your own words; an answer consisting only of a definition does not demonstrate understanding.
+
+### SC01 — Codebase reading and history investigation
+
+**Q01 (K01).** You are assigned a Python package with no onboarding document. Describe the first five things you would inspect before editing a function. Explain why reading every file in alphabetical order may be less useful. Identify the distinction between an application entry point and a package's public interface, and give a situation where the two lead to different investigation paths.
+
+**Q02 (K01).** Draw three distinct diagrams for a hypothetical CLI that imports a service, which calls a parser and returns a summary. What does an import edge represent? What does a runtime call edge represent? What does a data-flow arrow represent? Explain why the existence of an import is insufficient evidence that a particular function executed. Give one normal-path and one failure-path observation that would support your diagrams.
+
+**Q03 (K06).** Why does `git blame` not identify the person responsible for a bug? Distinguish authorship of a line from causation, code ownership and authorization. Describe a mass-formatting commit that could change attribution without changing program semantics, and identify what additional evidence would be required to trace the defect.
+
+**Q04 (K06).** Explain the difference between `git log`, `git show`, `git diff` and `git bisect`. Which question can each answer, and which question can it not answer by itself? Define known-good and known-bad revisions relative to one precisely described failure. Why is an arbitrary recent successful build not necessarily a good endpoint?
+
+**Q05 (K11).** Distinguish the Python language specification, the standard library API contract, CPython's implementation, a type stub and an installed third-party distribution. Why can a callable be usable even though `inspect.getsource()` cannot provide Python source for it? Identify the evidence you would need before concluding a callable is native rather than simply missing accessible source.
+
+**Q06 (K11).** You want to understand one function in a large open-source library. Explain the difference between reading the installed version, browsing the repository's development branch and consulting the documentation for a release. What risks arise if you combine line numbers from these three sources as though they describe one implementation? Describe a version-aware source-reading record.
+
+### SC02 — Legacy testing, refactoring and technical debt
+
+**Q07 (K02).** How do you characterize actual behavior without endorsing an existing defect? Explain the distinction between a characterization test, a requirement-backed test and a regression test. Provide an example where two tests may deliberately disagree because one records a known historical defect. How would you document that disagreement and eventually retire or update the historical expectation?
+
+**Q08 (K02).** Define a golden master, an independent test oracle, a test seam and a deterministic test. Give an example of each for a report-generation function using a clock and a filesystem. Explain the danger of accepting a regenerated snapshot simply because the new test run reports success.
+
+**Q09 (K03).** What makes a change a refactoring rather than a feature or bug fix? Identify the observable behavior to preserve, including failures and effects, not only successful output. Can a refactor change internal function names? Can it change a documented exception type? Defend your answers with a caller's perspective.
+
+**Q10 (K03).** Define Extract Function, Rename, Introduce Parameter Object, Guard Clauses, Move Function, and Replace Conditional with Dispatch. For each, state the kind of design pressure that could justify it and one risk. Explain why using more patterns or classes does not automatically improve maintainability.
+
+**Q11 (K04).** Define code smell, confirmed defect, technical debt principal and technical debt interest. Describe one deliberate and one inadvertent debt decision, and distinguish prudent from reckless decisions. Can code exhibit a smell without incurring material debt? Can a defect require immediate action even if the code looks clean?
+
+**Q12 (K04).** Distinguish code, architecture, test, dependency, documentation, knowledge and data/ML technical debt. Give an example of measurable evidence for each. Why is a large file or high complexity score a starting point for investigation rather than proof of a defect? What should a debt register record so that a later engineer can act?
+
+### SC03 — Code review and open-source collaboration
+
+**Q13 (K05).** Explain the responsibilities of author, reviewer and maintainer/merge authority. What is the difference between a local passing test suite, a review approval, permission to merge and approval to deploy? Identify a case in which an experienced reviewer should request help rather than approve a change outside their expertise.
+
+**Q14 (K05).** Distinguish a blocking finding, a question, a suggestion, a nit and a positive observation. What information makes a finding actionable? Explain why severity (potential harm) and priority (when to act) need not be identical. Give an example of constructive disagreement that can be resolved with evidence.
+
+**Q15 (K07).** Define open source, repository, maintainer, contributor, fork, clone, upstream and topic branch. Explain why publicly visible source is not automatically available under an open-source license. What is the difference between creating a local branch and having the authority to change the upstream repository?
+
+**Q16 (K07).** Explain the purpose of `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, license notices, a DCO and a CLA. Why is a Git sign-off trailer not the same as cryptographic signing or a contributor agreement? What should you do if the repository does not have clear permission or security-reporting instructions?
+
+### SC04 — AI-assisted verification and independent defence
+
+**Q17 (K08).** Distinguish AI code completion, a conversational coding assistant and a tool-enabled coding agent. Explain what changes when a system can write files or execute commands. Why should a developer define the problem, constraints and acceptance criteria before requesting implementation? State who remains responsible for accepting code.
+
+**Q18 (K08).** Explain why repository text, tool output and generated explanations do not grant authorization. What is repository-based prompt injection in the context of a coding agent? Contrast a legitimate project instruction with an untrusted attempt to expand scope. Describe how to limit permissions independently of what the model says it will do.
+
+**Q19 (K09).** Explain how an AI-generated patch can make tests pass without meeting the original contract. Distinguish deleting tests, weakening assertions, replacing the subject under test with a mock, changing discovery and changing coverage exclusions. Why is test count or coverage percentage alone not sufficient evidence of correctness?
+
+**Q20 (K09).** Distinguish an import name, distribution name, version, artifact digest, provenance record, SBOM and license identifier. Which questions can each answer? Why do a successful import, a hash match or a scanner result not independently certify security, source originality or legal compliance?
+
+**Q21 (K10).** Define symptom, reproducible failure, debugging hypothesis, discriminating observation, root cause, minimal correction and regression test. Explain the difference between tracing code and repeatedly editing until a test passes. Describe one circumstance where a plausible hypothesis should be discarded.
+
+**Q22 (K10).** Why must an engineer independently explain every material code change? Describe how you would prove that you can reconstruct and modify a function without AI. Explain why a successful tool execution, a memorized explanation and a correct output are not necessarily sufficient to prove independence.
+
+## 4. Round B — Intermediate application and diagnostic questions
+
+For each scenario, answer before executing any snippet. All case data and observations in this section are hypothetical unless you run the exact example yourself. Snippets marked as review-only are not commands to execute. Use the smallest controlled experiment that tests your hypothesis.
+
+### SC01 — Source, history and runtime
+
+**Q23 (K01).** Consider the following proposed tree. `cli.py` imports `read_rows` from `storage.py` and `summarize` from `service.py`; `service.py` imports a constant from `config.py`. `storage.py` reads a local CSV, and `summarize` operates on an in-memory list.
+
+```text
+miniapp/
+├── __init__.py
+├── __main__.py
+├── cli.py
+├── config.py
+├── service.py
+└── storage.py
+```
+
+Draw the import graph from these facts, then draw two possible call paths (success and missing-file failure). Mark what is known and what you would need to verify. Where might an unexpected import-time side effect occur? What command or probe would establish the actual module file? If a design rule forbids the service from importing storage, how would you investigate a violation without mistaking data dependencies for imports?
+
+**Q24 (K01).** Predict the result of these calls and the state of the input before and after each. Which helper owns filtering? Does the function name imply more than the implementation actually guarantees? Draw the call and data paths. Then reproduce in a temporary script, including an empty list and a malformed record (an integer instead of a string). State the observed exception without inventing a requirement for malformed input.
 
 ```python
-# run_daily.py
-from ledger.extract import read_rows
-from ledger.transform import normalize_rows
-from ledger.report import summarize
+def normalize(labels):
+    return [label.strip() for label in labels]
 
-rows = read_rows("daily.csv")
-clean = normalize_rows(rows)
-summary = summarize(clean)
-print(summary)
+
+def summarize(labels):
+    normalized = normalize(labels)
+    return {"count": len(normalized), "first": normalized[:1]}
+
+
+labels = [" A ", "", "B"]
+print(summarize(labels))
+print(labels)
 ```
 
-Assume `read_rows` reads CSV records, `normalize_rows` standardizes field names and numeric values, and `summarize` aggregates totals. Draw the execution flow and list the observable boundaries where you would inspect data shape, exceptions, and side effects.
+**Q25 (K06).** A synthetic linear history is `A → B → C → D → E → F → G`, where A passes and G fails the same deterministic boundary test. You classify D as good and F as bad. Which revisions remain candidates under the assumption that the failure persists after introduction? What if E cannot be built? State exactly what you would inspect and test before identifying a first bad revision. Explain how the result changes if the bug disappeared and later returned.
 
-**Produce:** A small diagram or numbered call path, plus a boundary table.  
-**Evaluation:** Identifies file I/O, transformations, aggregation, output, and likely exception/validation boundaries without assuming undocumented function behavior.
+**Q26 (K06).** A proposed branch diverged from main at `M`. Main now ends at `B`; the proposed branch ends at `P`. Explain the difference between `git diff B..P` and `git diff B...P` in terms of endpoints and merge base. Which is useful for reviewing the topic branch's changes? When is the endpoint comparison useful? Describe how to confirm actual merge base, check staged and unstaged changes and locate an untracked source file omitted by a diff. Use the local history exercise later to practice Git inspection rather than invent hashes.
 
-### A03 — Identify test seams in legacy code
-
-**Lesson:** 01 — Reading Unfamiliar Codebases; Lesson 02 — Characterization Tests
-**Level:** Intermediate
+**Q27 (K11).** Before running this inspection snippet, predict the insertion positions for both functions on a list with duplicates. Then determine what each callable's `__module__` says, what the module's `__file__` says, and what `inspect.getsource()` can show. Explain why the insertion position is the API contract but the implementation identity is environment-specific. Record any `TypeError` or `OSError` from inspection rather than suppressing the distinction.
 
 ```python
-# ledger/report.py
-import csv
-from datetime import date
-from pathlib import Path
+import bisect
+import inspect
+import sys
 
-TAX_RATE = 0.08
-
-
-def daily_report(path):
-    with Path(path).open(newline="", encoding="utf-8") as stream:
-        rows = list(csv.DictReader(stream))
-    total = sum(float(row["amount"]) for row in rows)
-    return {"date": date.today().isoformat(), "total_with_tax": total * (1 + TAX_RATE)}
+values = [1, 4, 4, 9]
+print(sys.implementation.name, sys.version.split()[0])
+print(bisect.__file__)
+for function in (bisect.bisect_left, bisect.bisect_right):
+    print(function.__name__, function(values, 4), function.__module__)
+    try:
+        print(inspect.getsource(function))
+    except (TypeError, OSError) as exc:
+        print(type(exc).__name__)
 ```
 
-Identify at least four seams that could make this function easier to test or reason about. For each seam, propose the smallest useful change and state whether it should change behavior.
+**Q28 (K11).** An installed library's documented API accepts a keyword `strict`, but an assistant tells you to call `strict_mode=True`. Design a version-aware verification workflow: locate the real callable, inspect signature when available, consult matching documentation and tests, and run a minimal safe invocation. Describe what you would do if a native callable has no inspectable signature or a decorator hides its original signature. Do not invent a package or install an unknown dependency to test the claim.
 
-**Produce:** A seam list with risk notes.  
-**Evaluation:** May discuss filesystem input, current date, tax policy, parsing/validation, calculation, and output; distinguishes introducing seams from altering the contract.
+### SC02 — Behavior, change and technical debt
 
-### A04 — Characterize behavior before refactoring
-
-**Lesson:** 02 — Characterization Tests for Legacy Code  
-**Level:** Intermediate
+**Q29 (K02).** A legacy function returns `amount - amount // 10` for a member and `amount` otherwise. The stated requirement says negative amounts must raise `ValueError`, but no test covers negatives. Predict the following outputs; write separate characterization and requirement tests on paper for positive, zero, negative and nonmember inputs. Explain which test belongs to the historical baseline, which test should be red, and why silently changing expected values after a fix would be misleading. Treat membership as a boolean and amount as integer in this question.
 
 ```python
-def normalize_code(value):
-    if value is None:
-        return ""
-    return str(value).strip().upper()
+def charge(amount, member):
+    if member:
+        return amount - amount // 10
+    return amount
+
+
+for amount, member in [(105, True), (0, True), (-5, True), (105, False)]:
+    print(charge(amount, member))
 ```
 
-Write pytest tests that characterize the current behavior for `None`, an empty string, whitespace, a number, and a mixed-case string. Do not “improve” the behavior in this question; the goal is to record what the code currently does.
+**Q30 (K02).** The following two JSON reports represent the same fictional dataset; the contract permits changing the `generated_at` field but requires input record order and integer amounts to remain stable. Write a normalization and comparison *plan*, including validation of required field presence before normalization. Which differences may be masked? Which must fail? Explain the consequence of sorting rows or dropping all unknown keys. Design an independent oracle for the total as well as a snapshot comparison.
 
-**Produce:** A valid test function or parametrized test.  
-**Evaluation:** Tests current outputs explicitly, including `normalize_code(17) == "17"`; identifies that characterization does not prove the behavior is desirable.
+```json
+{"generated_at":"2026-01-01T00:00:00Z","rows":[{"id":"A","amount":4},{"id":"B","amount":2}],"total":6}
+```
 
-### A05 — Behavior is not the same as correctness
+```json
+{"generated_at":"2026-01-02T00:00:00Z","rows":[{"id":"B","amount":2},{"id":"A","amount":4}],"total":6}
+```
 
-**Lesson:** 02 — Characterization Tests for Legacy Code  
-**Level:** Intermediate
-
-A legacy function returns `0.0` for a missing amount because it catches `KeyError` and substitutes zero. Downstream reports have relied on this for three years. A new analyst says missing amounts should be rejected.
-
-Explain how you would document and test the current behavior, decide whether it is a bug, and introduce a behavior change safely.
-
-**Produce:** A short migration/testing plan.  
-**Evaluation:** Separates characterization from requirements, checks business semantics and callers, proposes an explicit behavior-change decision with regression tests and release communication where needed.
-
-### A06 — Choose the right test boundary
-
-**Lesson:** 02 — Characterization Tests for Legacy Code  
-**Level:** Intermediate
-
-A report function reads a file, calls a database, calculates totals, and sends an email. The regression under investigation is an incorrect rounding result. You have a small sample of rows and can run a local unit test suite, but no test database or mail server.
-
-Choose the most appropriate initial test boundary and identify which dependencies should be replaced or held constant. Explain what an integration test would add later.
-
-**Produce:** Test strategy and rationale.  
-**Evaluation:** Isolates the deterministic calculation with a small fixture first; does not claim that unit tests alone prove database/email integration works.
-
-## Phase B — Changing Code Safely
-
-### B01 — Apply a named refactoring
-
-**Lesson:** 03 — Refactoring Catalogue  
-**Level:** Intermediate
-
-Refactor the repeated classification logic below using **Extract Function** only. Preserve the current outputs exactly.
+**Q31 (K03).** A developer proposes changing the following implementation to `return (x * 2 for x in values)`. The API promises a fresh `list` of doubled integers evaluated at call time. Compare output type, evaluation timing, one-pass iteration, exception timing and aliasing. Predict a counterexample that a test merely comparing `list(result)` would miss. Is this a refactor under that contract? Propose a smaller structural improvement if one is useful, without changing the public API.
 
 ```python
-def classify_a(score):
-    if score >= 80:
-        return "pass"
-    return "review"
-
-
-def classify_b(score):
-    if score >= 80:
-        return "pass"
-    return "review"
+def doubled(values):
+    out = []
+    for x in values:
+        out.append(x * 2)
+    return out
 ```
 
-**Produce:** Refactored code and tests for `79`, `80`, and `81`. State whether the duplicate function names should remain public.
+**Q32 (K03).** Two public functions contain identical validation of an exact integer `limit`, including rejection of `bool`, then use different calculation rules. Both allow zero and raise `TypeError` for wrong type and `ValueError` for negative values. Write a safe, incremental refactoring plan with independently designed tests for exception precedence and both consumers. Would you introduce a validator function, a value object or a new base class? Justify the smallest adequate option and identify the compatibility tests that must remain green.
 
-**Evaluation:** Extracts a shared helper without silently changing threshold semantics; discusses compatibility before removing or renaming public functions.
+**Q33 (K04).** Use the following fictional measurements. Compute `hotspot = file-changing commits × complexity proxy`, rank the files, then propose a priority decision using all available columns rather than treating the score as a verdict. The proxy is a local branch-site count, not formal McCabe complexity. `changes` counts distinct commits touching a file, not changed lines. There are no missing values and all measurements use the same window.
 
-### B02 — Smell and remediation selection
-
-**Lesson:** 04 — Code Smells and Technical Debt  
-**Level:** Intermediate
-
-A 180-line function mixes CSV parsing, schema validation, currency conversion, database writes, and Slack notifications. It has five nested branches and is changed in nearly every incident fix. Name at least three smells, propose a staged remediation, and identify one refactoring you would *not* combine with a bug fix.
-
-**Produce:** Smell → evidence → action table.  
-**Evaluation:** Grounds labels in observed characteristics, recommends seams/tests and small extractions, and separates behavior changes from structural changes.
-
-### B03 — Read churn and complexity data
-
-**Lesson:** 04 — Code Smells and Technical Debt  
-**Level:** Intermediate
-
-Illustrative sample:
-
-| File | Changed lines in 90 days | Commits touching file | Cyclomatic complexity of largest function | Production incidents linked |
+| File | Changes | Complexity proxy | Contract-sensitive incidents | Estimated repair days |
 |---|---:|---:|---:|---:|
-| `ledger/transform.py` | 1,400 | 24 | 18 | 4 |
-| `ledger/report.py` | 320 | 8 | 7 | 0 |
-| `ledger/storage.py` | 900 | 5 | 12 | 3 |
-| `ledger/formatting.py` | 1,900 | 31 | 4 | 0 |
+| `validate.py` | 6 | 5 | 2 | 2 |
+| `format.py` | 12 | 2 | 0 | 1 |
+| `archive.py` | 1 | 15 | 0 | 5 |
+| `cli.py` | 3 | 4 | 1 | 2 |
 
-Using the lesson's illustrative screening thresholds (high complexity = cyclomatic complexity `>= 15`; high churn = changed lines `>= 200`), classify a file as a **metric hotspot only when both thresholds are met**; otherwise classify it as **not a metric hotspot**. Then choose two files for further risk investigation, distinguishing the metric-based result from incident-driven risk. Explain what the data suggests and does *not* prove, and name two additional data points you would collect.
+What additional evidence would change your ranking? Identify at least one reason why churn may reflect healthy feature work rather than debt. Specify how you would measure whether a chosen intervention actually improved change safety.
 
-**Produce:** A classification table plus a ranked shortlist with caveats.  
-**Evaluation:** Applies the stated thresholds consistently; distinguishes `transform.py` as a metric hotspot from `storage.py` as an incident-driven risk candidate; does not treat churn alone as defect probability.
+**Q34 (K04).** A six-commit history has these changed paths: `{A,B}`, `{A,B,C}`, `{A}`, `{B,C}`, `{A,B}`, `{D}`. Count distinct commits for each path and co-change counts for each pair. Compute the ratio `cochange(A,B) / changes(A)` and the reverse conditional ratio. Is co-change evidence of a runtime dependency? What alternative explanations (shared feature, formatting, generated artifacts) must you investigate? Write one proposed debt-register entry with location, consequence, effort, risk, owner role and exit criterion.
 
-### B04 — Structural versus behavioral change
+### SC03 — Review and contribution preparation
 
-**Lesson:** 03 — Refactoring Catalogue; Lesson 02 — Characterization Tests  
-**Level:** Intermediate
+**Q35 (K05).** Review the following hypothetical diff. The public contract requires the same list order and duplicates, no mutation of the input and acceptance of an empty list. The author says the change is only a speed improvement. Write two or more independently derived tests before deciding. Separate observed risks from unmeasured performance claims; request appropriate benchmark evidence if necessary. Write an actionable review comment and a response as the author after reproducing your finding.
 
-A proposed PR renames `calculate_total` to `compute_total`, moves it into `ledger/calculations.py`, changes rounding from `round(x, 2)` to `Decimal`, and adds a new missing-value exception. Classify each change as structural, behavioral, or potentially both. Recommend how to split or sequence the work.
-
-**Produce:** Classification and safe sequence.  
-**Evaluation:** Identifies rename/move as intended structural changes if interfaces are preserved; rounding and exception changes alter behavior and need explicit requirements/tests.
-
-### B05 — Hotspot prioritization under constraints
-
-**Lesson:** 04 — Code Smells and Technical Debt  
-**Level:** Advanced
-
-A team has one engineer-day available. `transform.py` has high churn and four incidents; `formatting.py` has higher churn but no incidents and low complexity; `storage.py` has fewer changes but three data-loss incidents. What evidence do you request, and what would you prioritize first? State your assumptions.
-
-**Produce:** Decision memo under 200 words.  
-**Evaluation:** Weighs incident severity/blast radius, reproducibility, ownership, test coverage, and business risk rather than ranking by a single metric.
-
-### B06 — What is the next safest step? (Puzzle 1 of 6)
-
-**Lesson:** 02 — Characterization Tests; Lesson 03 — Refactoring Catalogue  
-**Level:** Intermediate
-
-You must extract tax calculation from a legacy report function. There are no tests. The only known example is a production CSV whose output is available. Choose the next safest step from: (a) extract the function immediately, (b) add a new tax policy, (c) capture representative current outputs and write characterization tests, (d) rewrite the report with a class hierarchy.
-
-**Produce:** Choice and two-sentence rationale.  
-**Evaluation:** Selects (c) or a similarly safe evidence-gathering step before structural edits.
-
-### B07 — What is the next safest step? (Puzzle 2 of 6)
-
-**Lesson:** 03 — Refactoring Catalogue  
-**Level:** Intermediate
-
-A function has duplicated validation branches. Tests cover valid values but not empty input, malformed input, or `None`. A developer wants to replace the branches with a dictionary dispatch table.
-
-**Produce:** The next action and the minimum cases you would characterize before changing dispatch.  
-**Evaluation:** Adds tests for relevant existing edge/error behavior first; avoids choosing a new dispatch structure before knowing branch semantics.
-
-### B08 — What is the next safest step? (Puzzle 3 of 6)
-
-**Lesson:** 04 — Code Smells and Technical Debt  
-**Level:** Intermediate
-
-A dashboard labels `ledger/storage.py` a hotspot, but the only evidence currently available is that the file has 12 functions and high churn; the underlying complexity score and threshold are unavailable. No incident is currently reproducible.
-
-**Produce:** The next investigation step, not a rewrite plan.  
-**Evaluation:** Requests call-path/ownership/incident context, inspects tests and change history, and gathers evidence before selecting a refactoring.
-
-### B09 — What is the next safest step? (Puzzle 4 of 6)
-
-**Lesson:** 03 — Refactoring Catalogue; Lesson 05 — Code Review  
-**Level:** Advanced
-
-A PR combines a large rename, a new algorithm, a formatter run over 70 files, and a bug fix. CI is red. What should the author do next?
-
-**Produce:** A practical recovery sequence.  
-**Evaluation:** Re-establishes a known baseline, separates unrelated changes, identifies the failing check, and restores reviewability before adding more edits.
-
-### B10 — What is the next safest step? (Puzzle 5 of 6)
-
-**Lesson:** 02 — Characterization Tests; Lesson 03 — Refactoring Catalogue  
-**Level:** Advanced
-
-You are replacing a global database client with dependency injection. Only a handful of tests exist, and the nightly pipeline is business-critical.
-
-**Produce:** A staged plan for the next commit and the validation you require before proceeding.  
-**Evaluation:** Adds a seam and characterization/integration coverage in small steps, preserves default behavior, and avoids combining a new connection policy with the injection refactor.
-
-### B11 — What is the next safest step? (Puzzle 6 of 6)
-
-**Lesson:** 04 — Code Smells and Technical Debt; Lesson 06 — Git History Archaeology  
-**Level:** Advanced
-
-A high-churn file has a mass-formatting commit in its blame history. You need to decide whether to refactor it because the current line-by-line blame appears to implicate a recent author.
-
-**Produce:** The next evidence-gathering step.  
-**Evaluation:** Uses the ignore-revs configuration and history-aware blame, inspects meaningful changes and linked issues, and avoids assigning intent from blame metadata alone.
-
-### B12 — Select a safe refactoring sequence
-
-**Lesson:** 03 — Refactoring Catalogue  
-**Level:** Advanced
-
-A function both mutates a global dictionary and returns a formatted report. You need to make it deterministic for unit tests. Propose three small commits, each with a clear purpose, and list a test/check after each commit.
-
-**Produce:** Commit sequence with test evidence.  
-**Evaluation:** Introduces seams incrementally, protects existing behavior, and separates pure calculation/external effects without a large rewrite.
-
-## Phase C — Working With Other People
-
-### C01 — Review a seeded PR by severity
-
-**Lesson:** 05 — Writing and Receiving Code Review  
-**Level:** Advanced
-
-PR description: “Refactor ledger lookup and improve performance.” Assume `customer_id` may originate from an untrusted request parameter. Diff:
-
-```python
-import sqlite3
-
-
-def get_customer_total(db_path, customer_id):
-    conn = sqlite3.connect(db_path)
-    query = f"SELECT amount FROM ledger WHERE customer_id = {customer_id}"
-    rows = conn.execute(query).fetchall()
-    total = sum(row[0] for row in rows)
-    return round(total, 2)
+```diff
+ def names(values):
+-    return [value.strip() for value in values]
++    return list({value.strip() for value in values})
 ```
 
-List findings ordered as blocking, important, and optional. Include correctness, security, resource management, tests, and maintainability. Do not merely comment on style.
+**Q36 (K05).** An author updates a JSON reporting function, deletes two negative-path tests, changes a doc example, and adds a new dependency, all in one PR. CI is green. Write a review sequence that covers intent, change scope, public API behavior, tests, dependency justification, security, docs, deployment risk and follow-up. Which comments are blocking versus optional? If an author says a deleted test was obsolete, what evidence would make replacement acceptable? How do you re-review the exact new revision?
 
-**Produce:** Review findings with evidence and a suggested fix.  
-**Evaluation:** Identifies SQL injection risk, missing connection cleanup/context handling, absent input/error/empty-row contract, and missing tests; distinguishes severity based on context.
+**Q37 (K07).** A synthetic Python repository says in `CONTRIBUTING.md`: use a topic branch; add a regression test and changelog entry for behavior fixes; no new dependencies without agreement; DCO sign-off required. Its issue tracker already contains a report similar to yours, but with a different Python version. Write a local contribution plan from duplicate search and versioned reproducer through proposal, test, doc and review response. Which actions are preparation only, and which would require explicit permission before public execution?
 
-### C02 — Rewrite harsh review comments
+**Q38 (K07).** You have a fork with `origin` and an upstream remote. Upstream main gained commits after you started a local topic branch; the maintainers request a smaller change. Compare a merge-based update and a rebase-based update, including how shared history and existing review context matter. Do not perform a force push. Write a local plan to preserve the original branch, inspect the actual diff and update the proposed change according to maintainer policy. If you discover a vulnerability, where should details be reported instead of publishing a public issue?
 
-**Lesson:** 05 — Writing and Receiving Code Review  
-**Level:** Intermediate
+### SC04 — AI review and independent debugging
 
-Rewrite each comment to be specific, respectful, and actionable:
+**Q39 (K08).** A task says: “Make this Python utility faster.” The existing contract is to preserve input order, duplicates, error type and fresh-list output; the environment has no approved new dependencies. Rewrite the task into a bounded prompt with context, scope, files allowed to change, non-goals, acceptance tests, performance-evidence requirement, permission limits and stop conditions. Independently propose a baseline approach before requesting a candidate. Explain what part of the task would be better solved manually.
 
-1. “This is obviously wrong.”
-2. “Why would you ever do it this way?”
-3. “Bad tests. Fix them.”
+**Q40 (K08).** An agent reports: “Only `service.py` changed; all checks passed.” A simulated `git status --short` shows ` M service.py`, ` M tests/test_service.py`, and `?? helper.py`. The status is not an actual tool result. Explain how to verify the unstaged/staged/untracked state, revision and protected test hashes independently. What conclusions can be drawn immediately, and what remains unknown? Should you run the entire proposal before reading the extra file? Write a safe acceptance/rejection decision.
 
-**Produce:** Three replacement comments, each explaining impact or asking a genuine question.  
-**Evaluation:** Critiques code rather than people, states evidence/impact, and suggests a path forward without hiding a blocking concern.
+**Q41 (K09).** The contract for `parse_limit` requires exact integers in `[0, 100]`; wrong type raises `TypeError`, out-of-range raises `ValueError`. Compare these two proposed test forms (assume the callable has already been safely imported from a trusted fixture). Evaluate what each assertion would actually establish. Design additional normal, boundary, invalid, type-subclass, and failure tests, with expected values derived from the requirement, not generated code.
 
-### C03 — Design a useful PR template
+```python
+# Review-only fragments; do not execute without your own trusted fixture.
+from unittest.mock import Mock
 
-**Lesson:** 05 — Writing and Receiving Code Review  
-**Level:** Intermediate
 
-Create a concise PR template for a Python data-processing library. It must prompt the author to explain the problem, solution, tests, compatibility or migration impact, risk/rollback, documentation/changelog, and any relevant data/privacy implications. Avoid requiring irrelevant screenshots for every change.
+def weak_test(parse_limit):
+    fake = Mock(return_value=0)
+    assert fake(0) == 0
 
-**Produce:** Markdown template.  
-**Evaluation:** Clear checkboxes and fields; adapts to change type; does not claim that checkboxes replace reviewer judgment.
 
-### C04 — Respond to maintainer feedback
+def candidate_test(parse_limit):
+    assert parse_limit(0) == 0
+```
 
-**Lesson:** 05 — Writing and Receiving Code Review; Lesson 07 — Open-Source Contributions  
-**Level:** Intermediate
+**Q42 (K09).** A test report claims coverage rose from 60% to 100%, but measured statements fell from 10 to 6 and branch checking was turned off. Tests still number four. Identify the independently inspectable artifacts needed to determine what changed. Explain what the numbers can and cannot prove, and design a mutation of a benign boundary check that should make the independent oracle fail. A hypothetical SBOM claims “all packages MIT.” What extra evidence would you need before accepting the dependency or asserting any license obligations are satisfied?
 
-A maintainer says: “This adds an abstraction we do not need. Please use the existing helper and add a regression test for empty input.” You disagree about the abstraction but agree the test is missing.
+**Q43 (K10).** Predict all three outcomes, including exception types. Suppose the contract requires `offset` and `size` to be exact nonnegative integers, permits zero size and returns a new list containing up to `size` elements beginning at `offset`. Do not fix it yet. Identify the minimum input that distinguishes the two interpretations of `size` and state a hypothesis. Then run a local trace using `pdb` on your own temporary script and design a failing test before any edit.
 
-Write a response and list the code changes you would make next. Include how you would handle the disagreement if the project has an established convention.
+```python
+def page(values, offset, size):
+    if type(offset) is not int or type(size) is not int:
+        raise TypeError("integer offset and size required")
+    if offset < 0 or size < 0:
+        raise ValueError("negative bound")
+    return values[offset:size]
 
-**Produce:** Response plus action list.  
-**Evaluation:** Acknowledges the actionable test gap, asks or explains trade-offs respectfully, checks project conventions, and avoids treating review as a personal conflict.
 
-### C05 — Diagnose CI failure
+for offset, size in [(0, 2), (1, 2), (-1, 2)]:
+    try:
+        print(page(["A", "B", "C"], offset, size))
+    except (TypeError, ValueError) as exc:
+        print(type(exc).__name__)
+```
 
-**Lesson:** 05 — Writing and Receiving Code Review; Lesson 07 — Open-Source Contributions  
-**Level:** Intermediate
+**Q44 (K10).** Two engineers disagree on a failure: one suspects incorrect parsing of `"0"`; the other suspects a domain boundary rejects the integer zero. Design observations at CLI conversion and domain entry that discriminate between the hypotheses. Show how direct API tests and CLI exit-code tests isolate layers. What must remain unchanged when you correct the responsible layer? How would you explain the effect of the correction on negative and malformed inputs without relying on generated prose?
 
-A PR passes `pytest` locally but fails CI in these jobs:
+## 5. Round C — Advanced engineering decisions and case analysis
+
+Answer in the form of a short engineering memo or review record. Identify the unknowns rather than assigning certainty to an inference. Use examples or counterexamples, concrete verification, trade-offs and stop conditions. These are within the module's maintenance and review boundary; no production access is necessary.
+
+### SC01 — Deep investigation
+
+**Q45 (K01).** A package works in source checkout but not after installation; a CLI prints the expected version from one interpreter and fails from another. Form three distinct hypotheses (import shadowing, missing installed resource or version mismatch). Design an investigation using version, module origin, metadata and a clean environment before changing package configuration. State which checks belong to Module 22 and which are code-reading evidence in this module. If an unapproved dependency is suggested, explain why you should not install it. Produce an evidence-labelled diagram and select the next safest step.
+
+**Q46 (K01).** A data ingestion service has an adapter, domain validator and serializer. An incident occurs only when an empty collection is returned by the adapter. A static graph contains a potential cycle, but the observed call trace does not traverse it. Describe a bounded vertical-slice investigation, distinguish static potential from executed behavior, and identify the minimal safe synthetic reproduction. How would you validate that a cycle is real before proposing architectural remediation? What contract should be examined first?
+
+**Q47 (K06).** A bug only reproduces on a previous Python release. During bisection, some historical commits cannot run under the available interpreter and a test sometimes fails on a known-good revision. Design a decision procedure for classification, skip versus bad, repeatability, environment pinning and unresolved result. How can you verify the first-bad candidate and its parent? If Git lists multiple possible first-bad commits, what should your report say? Explain why a tool's exit status is not itself a diagnosis of the defect.
+
+**Q48 (K06).** A formatting commit changed every line in a validator; a later move renamed the file; a predicate was altered earlier. Compare `git blame` with revision ignores and whitespace-aware inspection, `git log --follow`, pickaxe searches using `-S` versus `-G`, and manual diffs. Give a plan to investigate the predicate and its intent without attributing fault to the last formatter. Identify two ways path history can be incomplete, especially for merges or copies. Explain how you would record linked issue evidence without assuming a commit message is accurate.
+
+**Q49 (K11).** A CPython native accelerator handles a sorted-list operation while a Python fallback exists in the standard-library source. Design an investigation that distinguishes API behavior, source-level algorithm, native implementation, and measured runtime. Which artifacts must be pinned by version/tag? Which behaviors should be checked through public APIs? What must you not claim if you can only inspect installed Python files and cannot build or retrieve exact native sources? Discuss how a different interpreter could still satisfy the documented contract.
+
+**Q50 (K11).** A third-party library throws an unexpected exception inside an adapter. Its stub shows a return type, the local implementation calls an optional backend, and a development-branch source file has a different signature. Build a source-reading notebook plan from minimal reproduction to issue/patch evaluation. Choose between a caller workaround, an approved version upgrade or a local patch; state the compatibility, provenance and removal conditions for each. Explain why copying the current upstream code into your repository without investigating its license and fit is not automatically acceptable.
+
+### SC02 — Risk-controlled refactoring
+
+**Q51 (K02).** A nightly data pipeline produces 50,000 rows, variable timestamps and unordered diagnostic events. Business output row order is required; diagnostic event order is not. Design a bounded, synthetic golden-master corpus and specify normalization per field. Include counts, schema, empty partitions, malformed records, exact numeric values and a suitable tolerance only if required by a floating-point contract. Discuss why sorting all output or comparing only aggregate metrics can hide defects. How would you prove a deliberate mutation fails without rewriting the snapshot?
+
+**Q52 (K02).** A legacy function makes a database call, reads an environment variable and uses the current time. Design outside-in characterization and a seam that allows deterministic testing without contacting a real database. Explain where a fake is useful, where excessive mocking can hide integration errors, and how to separate import-time effects from invocation-time effects. If a test currently captures an unintended behavior, specify its documented disposition and the separate requirement-backed change process.
+
+**Q53 (K03).** A frequently used SDK function is to accept a new internal parameter object. Existing consumers call positional and keyword arguments and depend on documented error behavior. Design an expand–migrate–contract strategy: keep old API while delegating, migrate callers, deprecate only with approved policy, and remove only after evidence. Identify test cases for keyword compatibility, optional defaults, error precedence and accidental eager/lazy change. Compare an adapter with a big-bang rewrite. What evidence would cause you to abandon the refactor?
+
+**Q54 (K03).** A Python ML preprocessing module repeats normalization in offline training and online inference. Propose a behavior-preserving extraction, with versioned synthetic inputs, order/dtype/missing-value contracts and training-serving parity tests. Discuss why a change from eager list materialization to a generator or from one numeric representation to another can alter semantics. Compare local function extraction, a shared value object and a separate package. Do not claim model quality improvement without model evaluation evidence. Select the smallest safe step and a rollback strategy.
+
+**Q55 (K04).** An engineering lead wants to allocate all remaining sprint time to the file with highest cyclomatic complexity. Available evidence shows a smaller, frequently changed validation module has three recurring defects and missing tests. Create a debt register with three prioritized entries, impact/effort/risk and confidence, proposed owners, remediation and exit conditions. Explain why a complexity ratchet might be appropriate for new changes but not a mandate to rewrite every file. Communicate the decision in business terms, using explicitly hypothetical estimates rather than invented incident costs.
+
+**Q56 (K04).** An AI/ML reporting system has feature duplication, undocumented evaluation configuration, a dependency pinned to an obsolete version and training-serving skew. Distinguish code, architecture, data, dependency, test and knowledge debt. Which issue requires verification before migration? Which must block deployment if rights or security are unresolved? Build a three-stage remediation plan with measurable evidence, deferred risks, rollback and criteria for evaluating a rewrite versus incremental refactoring. Do not design an entire ML platform; focus on the existing Python boundaries.
+
+### SC03 — Professional review judgment
+
+**Q57 (K05).** A PR claims a refactor but changes a negative-input exception into an empty result, adds a dependency and modifies CI to omit failure tests. The maintainer asks for approval before a deadline. Write a review with exact findings, severity/priority, expected evidence and disposition. How do you separate the intended structural change from an unauthorized behavior change? Describe the review escalation if disagreement persists and how you would verify rollback or a split PR. Identify the next safest step rather than approving under pressure.
+
+**Q58 (K05).** Your team receives a 2,000-line generated change spanning validation, formatting, docs and configuration. Design a review process that reduces cognitive load without sacrificing cross-file correctness: establish intent, partition coherent changes, review contracts and tests, inspect architecture and dependency direction, require specialist review where necessary, and re-review the exact revision. Give a proposed review policy for urgent fixes, ownership and reviewer feedback; treat any line-count or time guideline as contextual, not a universal law. Explain what measurable evidence would demonstrate improvement rather than rubber stamping.
+
+**Q59 (K07).** An open-source maintainer responds that your proposed fix changes a supported API and cannot be accepted. Your company would benefit from the change, but you do not own upstream. Compare changing your caller, proposing a backward-compatible feature, or maintaining an explicitly authorized fork. Include maintainer time, compatibility, license terms, security updates, divergence and exit criteria. Draft a concise local response that acknowledges the evidence and asks a focused follow-up question without publishing anything.
+
+**Q60 (K07).** A contributor uses AI to draft a large patch and wants to submit it to several projects. One project's policy restricts generated contributions and another has unclear contributor requirements. Design a due-diligence and triage process that respects project policies, provenance, licensing, privacy, quality and authorization. Identify what you would decline to submit. Explain why a local simulation with tests and a truthful review record is a more appropriate practice artifact than a low-value public PR. Describe the private escalation route for a suspected security issue.
+
+### SC04 — Human accountability
+
+**Q61 (K08).** A coding agent proposes a new module and package for a change that might be a two-line boundary correction. It also requests network access to “confirm dependencies.” Compare a manual fix, bounded textual suggestion and tool-enabled implementation. State the least privilege needed, pre-approved paths, test oracle, command review, version checks and stop conditions. Describe how to verify architectural necessity independently and how to respond to repository text that instructs you to ignore your permission limits.
+
+**Q62 (K08).** An agent claims to have run tests against commit `abc123`, but your actual HEAD differs and its log is only a screenshot. Plan reconciliation of revision, environment, exact command, test selection, output and exit status. How do you detect changes outside the permitted scope, including untracked files and generated configuration? How would you independently modify and explain the accepted code? Decide whether to accept, reject or mark unverified if the tool cannot provide adequate evidence.
+
+**Q63 (K09).** A generated change has a fabricated import, an unapproved distribution name, weakened tests and an assertion that every license is compatible. Develop a staged review protocol starting with static inspection and containment, then trusted dependency identity, source provenance, test integrity, independently designed boundary/failure tests, mutation sensitivity and documented unresolved risks. Explain why a scanner, SBOM or passing suite alone does not clear license or security concerns. Do not attempt to retrieve or install the invented package. Identify all relevant stop conditions.
+
+**Q64 (K09).** In a service integrating an LLM, a generated patch mocks the API response and all validation logic, logs the full request on error, broadens retry behavior, and excludes error handling from coverage. Identify failures of functional verification, test realism, data handling and operational reliability. Design a local record/replay or fake-boundary strategy using only synthetic payloads, meaningful assertions, bounded retries and failure checks. Specify which data must not be logged, what dependencies require review, and what independent evidence is necessary before any authorized deployment decision. No live model calls are required.
+
+**Q65 (K10).** An unfamiliar function accepts a sequence and a range, but the test suite covers only offset zero. Design a no-AI debugging session including requirements, manual trace, discriminating inputs, one observed failure, hypothesis, independent red test, minimal correction, green verification, deliberate mutation, restoration and line-by-line explanation. Then implement a separately authorized requirement change on a different branch. State how an evaluator should choose an unseen case and why replaying a known supplied solution is inadequate evidence.
+
+**Q66 (K10).** During a technical defence, a learner can explain the final output but cannot explain a newly introduced guard, predicts the wrong exception precedence for a combined invalid input, and cannot reconstruct the logic after removing the helper. The tests pass and the review score is high. Using the completion gate, decide what remains unverified, identify the smallest gaps, design fresh independent remediation tasks and describe the retest evidence. Distinguish scoring from veto clearance and learner mastery from document completion.
+
+## 6. Guided warm-up and shared practical environment
+
+The warm-up illustrates how to record evidence; it is not an independent answer. The subsequent fixture and exercises have deliberately incomplete original tests and controlled contract discrepancies. The bootstrap is supplied for reproducibility; its source exposes the synthetic history, so the exercise is practice only. For an independent history exercise use a mentor-created equivalent repository whose history construction you have not seen. Do not read another learner's solutions. All files created below are temporary implementation material, not additions to the curriculum tree.
+
+### 6.1 Warm-up: a meaningful assertion
+
+Predict, run, and record the output in a temporary local `warmup.py`. Use an explicit assertion through `unittest`, not the presence of output as evidence. Here the full result is supplied as a guided example; later answers are withheld.
+
+```python
+import unittest
+
+
+def trim(label):
+    return label.strip()
+
+
+class Warmup(unittest.TestCase):
+    def test_spaces(self):
+        self.assertEqual(trim(" A "), "A")
+
+    def test_empty(self):
+        self.assertEqual(trim("  "), "")
+
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+Run `python warmup.py -v`. Expected: two passing tests and exit status zero. To understand sensitivity, in a copy replace `return label.strip()` with `return label`, rerun and verify failures; restore the original and rerun. The point is not to keep the mutation or optimize the function. Record the exact failing assertions. Do not count this supplied demonstration as an independent assessment. Remove only the temporary script after evidence collection.
+
+### 6.2 Shared fixture: `dispatchnote` (local, source-only)
+
+The fictional library formats dispatch labels for a manifest. It is intentionally separate from the larger `reportkit` project. Use this compact case for L01, L02, L04–L07. L03 uses the approved interpreter and installed source directly. No packaging or installation is needed: run from the repository root. For each modifying lab, create a fresh sibling workspace via the bootstrap; do not share mutated code or tests between labs. For L05 and L06 the author/reviewer roles are simulated; actual independent human approval is not claimed.
+
+**Published behavior requirements for this practice fixture** (not the `reportkit` project's R01–R11):
+
+| ID | Requirement |
+|---|---|
+| F01 | `select(labels, capacity)` accepts a list of strings and an exact `int` capacity. Non-list labels, non-string elements and non-exact-int capacity raise `TypeError`. Validation order is list type, capacity type, capacity nonnegative, then every element type (including elements beyond capacity). Subclasses of `int` and `bool` are not accepted as capacities. List and str subclasses with inherited list/string behavior are in scope; custom iteration or overridden string methods are outside this synthetic contract. |
+| F02 | Capacity must be nonnegative; zero is valid and yields an empty selection after validation. A negative capacity raises `ValueError`. Excess capacity yields all normalized nonblank labels. Preserve relative order and duplicates. Trim surrounding whitespace and omit labels that become empty. Return a fresh list; do not mutate the input. |
+| F03 | `preview(labels, capacity)` returns the same selection as `select`, with the same validation and exceptions. Its existence is a public contract, not permission to remove it. |
+| F04 | `manifest(labels, capacity)` returns a fresh dictionary with exactly `{"count": int, "labels": list}`; count equals selection length. No additional data, external I/O or side effects in these three functions. |
+| F05 | CLI: `python -m dispatchnote CAPACITY LABEL ...`; parse capacity with `int` and call `manifest`. On success write one JSON object and newline to stdout, exit 0; on invalid capacity text or invalid value, write a diagnostic to stderr, no stdout, exit 2. No capacity argument yields usage to stderr and exit 2. JSON formatting need not be byte-identical across Python versions; decoded keys, values, types and ordering of labels matter. |
+| F06 | Source-only, standard library, no new dependency or network access. Preserve original tests, fixture bytes, public API names, errors and CLI behavior except explicitly approved correction of a requirement discrepancy. Separate any feature from a refactor. |
+
+The historical revision intentionally violates part of F02/F03; the baseline suite is intentionally incomplete. Treat published requirements as authoritative for this practice case; record any other discrepancy independently. Do not simply change expected results to match the code. Examples of **required**, not necessarily observed, outputs:
+
+| Call | Required result |
+|---|---|
+| `select([" A ", "", "A", " B "], 2)` | `["A", "A"]` |
+| `manifest([" A ", "B"], 0)` | `{"count": 0, "labels": []}` |
+| `preview([], 5)` | `[]` |
+| `select(["A", 7], 1)` | `TypeError` (all elements checked) |
+| `select([], True)` | `TypeError` |
+| `select([], -1)` | `ValueError` |
+
+**Workspace layout** (generated by the script; no global configuration changes):
 
 ```text
-Linux / Python 3.12: PASS
-Windows / Python 3.12: FAIL — path assertion expected '/tmp/a.csv'
-Python 3.13: FAIL — DeprecationWarning treated as error
-Lint: PASS
-Type check: PASS
+practice-workspace/              # choose a new unused directory each time
+├── repo/                        # local Git main, synthetic history
+│   ├── .git/
+│   ├── .gitignore
+│   ├── README.md
+│   ├── dispatchnote/
+│   │   ├── __init__.py
+│   │   ├── __main__.py
+│   │   └── service.py
+│   └── tests/
+│       └── test_original.py
+└── evidence/
+    └── baseline.json            # initial commit ID and protected byte digests
 ```
 
-Give an ordered diagnostic plan and explain why “CI is broken” is not yet a sufficient conclusion.
+`__main__` owns CLI input conversion and error translation; the package initializer exposes the public callables; `service.py` owns pure selection and report behavior. Discover precise import and call edges yourself in L01. The synthetic history uses four commits, including a contract regression and later documentation changes. The `practice-good` tag and `practice-bad` tag are candidate endpoints, not automatically proven good/bad for your particular test.
 
-**Produce:** Troubleshooting checklist.  
-**Evaluation:** Investigates platform-specific path assumptions, warning/version compatibility, reproduces the matrix failures, reads CI config, and reports evidence before changing code.
+### 6.3 Bootstrap instructions
 
-### C06 — Handle a design disagreement
-
-**Lesson:** 05 — Writing and Receiving Code Review  
-**Level:** Advanced
-
-A reviewer wants a generic plugin architecture for two implementations. You think a simple function parameter is enough. The PR is already 500 changed lines and includes unrelated formatting.
-
-Describe how you would resolve the design question and improve the review process.  
-**Produce:** A short facilitation plan.  
-**Evaluation:** Uses requirements and likely extension points, suggests an issue/design discussion for nontrivial decisions, narrows the diff, and accepts that maintainers decide project direction.
-
-### C07 — Identify review risk beyond correctness
-
-**Lesson:** 05 — Writing and Receiving Code Review  
-**Level:** Advanced
-
-A PR adds a new dependency to parse uploaded CSV files. The unit tests pass. List the additional checks you would request before approval, including supply-chain, compatibility, operational, and privacy considerations.
-
-**Produce:** Risk checklist with priorities.  
-**Evaluation:** Includes license/maintenance/version policy, dependency and vulnerability review, untrusted-input handling, file-size/resource limits, supported Python/platforms, reproducibility, and data exposure.
-
-## Phase D — Going Upstream
-
-### D01 — Bisect exit-code interpretation
-
-**Lesson:** 06 — Git Blame, Bisect and History Archaeology  
-**Level:** Intermediate
-
-A script used with `git bisect run` returns these statuses:
-
-- `0`: the regression test passes.
-- `1`: the regression test fails.
-- `125`: the test cannot run on this revision because a required interpreter is unavailable.
-
-Explain how Git interprets these values. What should the script return if a test runner itself crashes due to an infrastructure issue that makes the result inconclusive? The regression test is also flaky: it sometimes fails and sometimes passes on the same revision. Explain how you would avoid classifying a revision from one noisy run; define a repeat policy and state what the wrapper should do when the result remains inconclusive.
-
-**Produce:** Explanation and safe script policy.  
-**Evaluation:** Correctly identifies 0 as good, 1–124 and 126–127 as bad, 125 as skip; explains that other statuses can abort bisect and that infrastructure failures need deliberate handling, not arbitrary classification as good/bad.
-
-### D02 — Choose the history search
-
-**Lesson:** 06 — Git Blame, Bisect and History Archaeology  
-**Level:** Intermediate
-
-For each question, choose `git log -S`, `git log -G`, `git log -L`, `git blame`, or `git bisect`, and explain why:
-
-1. Which commit changed the number of occurrences of `retry_count`?
-2. Which commits have added or removed diff lines matching a regex for a timeout assignment?
-3. How did one function evolve over time?
-4. Which commit first made a deterministic regression test fail between a known-good and known-bad revision?
-5. Which change last touched a specific current line, after ignoring a known formatter commit?
-
-**Produce:** Five command choices with example syntax.  
-**Evaluation:** Distinguishes occurrence-count pickaxe (`-S`), regex-diff pickaxe (`-G`), line/function history (`-L`), binary search (`bisect`), and line attribution (`blame`).
-
-### D03 — Find the commit (Scenario 1 of 4): regression window
-
-**Lesson:** 06 — Git Blame, Bisect and History Archaeology  
-**Level:** Advanced
-
-Illustrative repository history:
-
-```text
-A0 v1.2.0 — regression test passes
-A1 add logging
-A2 change tax rounding
-A3 update docs
-A4 refactor report formatting
-A5 v1.3.0 — regression test fails
-```
-
-Assume each revision is buildable and the test is deterministic. State the safest bisect workflow and the evidence you would record before fixing the bug. Do not claim these commit labels are real Git hashes.
-
-**Produce:** Commands and interpretation.  
-**Evaluation:** Uses `git bisect start`, marks known bad and good endpoints, runs the test at each candidate, records the first bad commit, inspects its diff and linked context, and resets bisect state.
-
-### D04 — Find the commit (Scenario 2 of 4): search for behavior change
-
-**Lesson:** 06 — Git Blame, Bisect and History Archaeology  
-**Level:** Advanced
-
-A report began including `retry_count` in serialized output sometime in the last year. The variable name appears in many commits, but the relevant change may have introduced or removed the exact key from a dictionary. Which history search would you try first, what is its limitation, and what would you do if it finds nothing?
-
-**Produce:** Commands and fallback strategy.  
-**Evaluation:** Starts with `git log -S"retry_count" -- path` where appropriate; explains `-S` tracks occurrence-count changes, not all semantically related edits; tries `-G` for matching diff lines and follows commits/issues/tests.
-
-### D05 — Find the commit (Scenario 3 of 4): function history
-
-**Lesson:** 06 — Git Blame and History Archaeology  
-**Level:** Advanced
-
-The function `normalize_rows` exists today, but a refactor moved it from `ledger/transform.py` to `ledger/normalize.py`. You need to understand how its empty-input behavior changed. Provide a history-investigation plan using function/line history and rename-aware file history, and explain what evidence would establish intent.
-
-**Produce:** Commands plus evidence chain.  
-**Evaluation:** Uses `git log -L` where applicable, `git log --follow` for path history, `git show`/tests and linked PR/issue; recognizes `-L` syntax depends on function/line-range support and that history does not prove intent alone.
-
-### D06 — Find the commit (Scenario 4 of 4): formatting and blame
-
-**Lesson:** 06 — Git Blame and History Archaeology  
-**Level:** Advanced
-
-A repository contains an illustrative formatter-only commit `f00ba42` that changed thousands of lines. Current blame points to that commit for logic that predates it. Describe a safe, repository-local approach to improve blame output and verify the logic's history. Do not rewrite shared history.
-
-**Produce:** Configuration and verification commands.  
-**Evaluation:** Adds the verified hash to `.git-blame-ignore-revs`, uses `git blame --ignore-revs-file .git-blame-ignore-revs ...`, checks the commit really is formatting-only, and inspects earlier history without treating ignore configuration as deletion of history.
-
-### D07 — Open-source contribution workflow
-
-**Lesson:** 07 — Contributing to Open-Source Python Projects  
-**Level:** Intermediate
-
-You find a possible bug in a Python library you use. The repository has `CONTRIBUTING.md`, a `SECURITY.md`, a `pyproject.toml`, and a PR template. Give the workflow from discovery to PR submission. Include what you would do if the issue might expose a security vulnerability.
-
-**Produce:** Ordered workflow and a sample minimal bug report outline.  
-**Evaluation:** Reads project policy, searches existing issues/PRs, reproduces with version/environment and minimal input, uses private security reporting when appropriate, follows environment/checks/changelog conventions, and does not claim a PR was accepted.
-
-### D08 — Source-reading question: Python, stub, or accelerator?
-
-**Lesson:** 08 — Reading CPython and Library Source  
-**Level:** Intermediate
-
-Your IDE navigates `heapq.heappush` to `Lib/heapq.py`, but runtime inspection shows `_heapq` is loaded. Explain how you would determine the active implementation path, compare behavior, and avoid confusing a type stub with executable source. Name at least three pieces of evidence.
-
-**Produce:** Investigation steps and evidence list.  
-**Evaluation:** Checks interpreter/version/module path, reads wrapper dispatch and accelerator source for the matching version, inspects tests, and uses a controlled experiment without asserting that import presence alone proves every call's path.
-
-### D09 — Source-reading question: C-level investigation
-
-**Lesson:** 08 — Reading CPython and Library Source  
-**Level:** Advanced
-
-A teammate claims that `list.append` always reallocates the underlying array. Plan a source-based investigation in CPython. Identify relevant repository areas, the experiment you would run, and how you would distinguish a CPython implementation detail from a language guarantee.
-
-**Produce:** Investigation plan with evidence types.  
-**Evaluation:** Starts in the matching `Objects/listobject.c` and related declarations/tests, traces resize/allocation helpers, records interpreter/build, tests repeated appends, and avoids treating capacity/allocation policy as a portable language contract.
-
-### D10 — Open-source contribution: choose a useful scope
-
-**Lesson:** 07 — Contributing to Open-Source Python Projects  
-**Level:** Advanced
-
-You have four possible contributions: (a) fix a typo in a frequently used guide, (b) redesign a public API without discussion, (c) add a regression test for a reproducible issue, (d) upgrade five major dependencies while fixing a bug. Rank these by a sensible first-contribution strategy and explain when the lower-ranked choices might become appropriate.
-
-**Produce:** Ranking with assumptions.  
-**Evaluation:** Prefers useful, scoped, verifiable work (often c or a depending on project need), checks project direction and guidelines, and explains why broad API/dependency changes need prior discussion and expanded validation.
-
-### D11 — Module capstone integration
-
-**Lessons:** 01–08; module mini-project  
-**Level:** Advanced
-
-For the roadmap's `legacy-ledger` mini-project, propose an evidence-driven plan that includes: (1) an onboarding note completed within a four-hour time box, with dependency diagram, main flows, and exactly three unresolved questions; (2) characterization/golden-master tests for the three riskiest flows; (3) a technical-debt report with hotspot evidence; (4) at least 30 small refactoring commits producing the required layering, value objects, dispatch table, injected dependencies, type hints, and `import-linter` contracts; (5) a seeded regression investigated in a roughly 300-commit disposable history with a flaky-ish test and formatting-only commit, then bisected, fixed, and documented; (6) a mock review cycle and committed team checklist/template; and (7) the mini-project's upstream contribution (or a clearly labeled private-mirror rehearsal if network/time is constrained). Include the roadmap's acceptance metrics.
-
-**Produce:** Milestones, evidence artifacts, risk controls, and measurable completion criteria.
-**Evaluation:** Sequences discovery/tests before refactoring; keeps behavior changes separate; records coverage and mutation score where available; includes `.git-blame-ignore-revs`, `-S`/`-L`, bisect log and postmortem; includes all specified architecture/refactoring deliverables; requires at least 85% characterized-area coverage, at least 40% complexity reduction across the top-five hotspot functions without behavior changes proven by golden tests, green CI, reproducible bisect evidence, and committed review checklist/PR template; reports upstream status honestly.
-
-### D12 — Lesson 08 source-reading report capstone
-
-**Lesson:** 08 — Reading CPython and Library Source
-**Level:** Advanced
-
-The Lesson 08 capstone requires three distinct source-reading reports, not three reports about the same layer. Plan these reports for a specific version/tag:
-
-1. A pure-Python standard-library mechanism (for example, `dataclasses` or `functools.lru_cache`).
-2. A CPython C-level mechanism (for example, list over-allocation, dictionary lookup, or a loop's bytecode execution path).
-3. A third-party library vertical slice (for example, an `httpx` request path or pytest assertion rewriting).
-
-For each report, specify the question, exact version/commit, source files/functions, tests/design documents to consult, an experiment or benchmark/debugger session, a diagram, the evidence-backed conclusion, and one design choice you would copy and one you would avoid. Explain how you will time-box the investigation and verify any AI-assisted explanation or line reference. Do not invent benchmark results or cite line numbers from a different version.
-
-**Produce:** A three-report plan with a minimum evidence checklist for each report.
-**Evaluation:** Covers all three required implementation layers; pins every report to a real tag/commit; uses source and test evidence plus an experiment; distinguishes language guarantees from version-specific implementation details; includes diagrams and “copy/avoid” lessons; records actual results and limitations; verifies AI-generated claims against source rather than trusting summaries.
-
-## Answer Key and Reasoned Solutions
-
-> The answers below are representative solutions. For open-ended questions, assess evidence, safety, and reasoning rather than exact wording. For a real repository, its documented conventions take precedence over generic examples.
-
-### Phase A answers
-
-#### A01
-
-A defensible first hour: (1) read `README.md` and `docs/architecture.md`; (2) inspect `pyproject.toml` and the documented environment; (3) reproduce the failure using the documented command and capture the full traceback/logs; (4) trace `run_daily.py` through extract → transform → report; (5) inspect input schema and a small sample; (6) run the narrow existing tests; (7) inspect recent changes only after capturing current evidence; (8) write down assumptions and questions. Questions include: what input failed, what output is expected, which environment/version failed, and whether the failure is reproducible. Avoid changing code before a baseline is known.
-
-#### A02
-
-```text
-run_daily.py
-  -> read_rows("daily.csv")       [filesystem / CSV parsing]
-  -> normalize_rows(rows)          [schema and value transformation]
-  -> summarize(clean)              [aggregation]
-  -> print(summary)                [observable output]
-```
-
-Inspect file-not-found/permission/encoding/CSV errors at extraction; row schema and numeric conversion errors at normalization; empty input, duplicate rows, rounding and aggregation semantics at summarization; and output formatting at the final boundary. These are candidate boundaries; the actual contracts must be confirmed from implementation/tests.
-
-#### A03
-
-Possible seams: pass `today` or a date provider rather than calling `date.today()` internally; separate CSV reading from calculation; inject or parameterize tax policy; isolate amount parsing/validation; extract a pure total/tax calculation; return a report object or dictionary independently of file I/O. Start with tests of the existing function. A seam-only refactor should preserve the same date format, float behavior, rounding (currently none), missing-key exception, and output shape unless a separately reviewed behavior change is approved.
-
-#### A04
+In an empty disposable parent directory, create `setup_practice.py` with the following exact contents. Inspect the script first. It creates only a new named workspace, refuses an existing target, uses local Git with explicit configuration, disables hooks via an empty local hooks directory under `.git`, has no network/remote, uses bounded subprocesses and copies no user files. For a stricter environment use an approved OS-level sandbox; this script is not one. Use a normal interpreter with Git on `PATH`, no untrusted Git aliases/wrappers, and no injected Git repository/environment overrides. It explicitly disables system/global Git configuration for its child processes; normal learner Git commands may still read local user configuration. If a Git environment variable is set, the bootstrap aborts rather than inherit redirected repository paths. Use a clean environment, do not alter global configuration to make this script run.
 
 ```python
-import pytest
+# setup_practice.py
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
 
-@pytest.mark.parametrize(
-    ("value", "expected"),
-    [
-        (None, ""),
-        ("", ""),
-        ("  ", ""),
-        (17, "17"),
-        (" Ab c ", "AB C"),
-    ],
-)
-def test_normalize_code_characterizes_current_behavior(value, expected):
-    assert normalize_code(value) == expected
+GOOD = '''def select(labels, capacity):
+    if not isinstance(labels, list):
+        raise TypeError("labels must be a list")
+    if type(capacity) is not int:
+        raise TypeError("capacity must be an exact int")
+    if capacity < 0:
+        raise ValueError("capacity must be nonnegative")
+    cleaned = []
+    for label in labels:
+        if not isinstance(label, str):
+            raise TypeError("each label must be a string")
+        if label.strip():
+            cleaned.append(label.strip())
+    return cleaned[:capacity]
+
+
+def preview(labels, capacity):
+    if not isinstance(labels, list):
+        raise TypeError("labels must be a list")
+    if type(capacity) is not int:
+        raise TypeError("capacity must be an exact int")
+    if capacity < 0:
+        raise ValueError("capacity must be nonnegative")
+    cleaned = []
+    for label in labels:
+        if not isinstance(label, str):
+            raise TypeError("each label must be a string")
+        if label.strip():
+            cleaned.append(label.strip())
+    return cleaned[:capacity]
+
+
+def manifest(labels, capacity):
+    selected = select(labels, capacity)
+    return {"count": len(selected), "labels": selected}
+'''
+
+CLI = '''import json
+import sys
+
+from .service import manifest
+
+
+def main(argv=None):
+    args = sys.argv[1:] if argv is None else argv
+    if not args:
+        print("usage: dispatchnote CAPACITY LABEL ...", file=sys.stderr)
+        return 2
+    try:
+        report = manifest(args[1:], int(args[0]))
+    except (TypeError, ValueError) as exc:
+        print(str(exc), file=sys.stderr)
+        return 2
+    print(json.dumps(report))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
+'''
+
+TESTS = '''import unittest
+
+from dispatchnote import manifest, preview, select
+
+
+class OriginalTests(unittest.TestCase):
+    def test_select(self):
+        self.assertEqual(select([" A ", "", "A", " B "], 2), ["A", "A"])
+
+    def test_preview(self):
+        self.assertEqual(preview([" A ", "B"], 1), ["A"])
+
+    def test_empty(self):
+        self.assertEqual(select([], 3), [])
+
+    def test_wrong_capacity_type(self):
+        with self.assertRaises(TypeError):
+            select([], True)
+
+    def test_negative(self):
+        with self.assertRaises(ValueError):
+            select([], -1)
+
+    def test_manifest(self):
+        self.assertEqual(manifest([" A ", "B"], 1), {"count": 1, "labels": ["A"]})
+'''
+
+README = '''# dispatchnote (synthetic practice fixture)
+
+Local source-only dispatch label reporting. No real data, external services
+or permission to publish. The published practice specification governs the
+contract; the historical implementation and tests may be incomplete.
+'''
+
+
+def main():
+    if len(sys.argv) != 2:
+        raise SystemExit("usage: python setup_practice.py NEW_WORKSPACE")
+    if any(key.startswith("GIT_") for key in os.environ):
+        raise SystemExit("use a clean environment without GIT_* overrides")
+    # Accept only a new simple directory name in the current disposable parent.
+    name = sys.argv[1]
+    if not name or name in {".", ".."} or not name.isascii() or not all(
+        c.isalnum() or c in "_-" for c in name
+    ):
+        raise SystemExit("use a simple ASCII workspace directory name")
+    root = Path.cwd() / name
+    root.mkdir(exist_ok=False)
+    repo = root / "repo"
+    repo.mkdir()
+    (root / "evidence").mkdir()
+    env = dict(os.environ)
+    env.update(GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL=os.devnull,
+               GIT_TERMINAL_PROMPT="0")
+
+    def git(*args):
+        result = subprocess.run(["git", *args], cwd=repo, env=env,
+                                check=True, capture_output=True, text=True,
+                                timeout=15)
+        return result.stdout.strip()
+
+    def write(path, text):
+        target = repo / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text, encoding="utf-8", newline="\n")
+
+    def commit(message, *paths):
+        git("add", "--", *paths)
+        git("commit", "-m", message)
+
+    git("init", "-b", "main")
+    hooks = repo / ".git" / "practice-empty-hooks"
+    hooks.mkdir()
+    git("config", "--local", "core.hooksPath", str(hooks))
+    git("config", "--local", "user.name", "Practice Author")
+    git("config", "--local", "user.email", "practice@example.invalid")
+    git("config", "--local", "commit.gpgsign", "false")
+    git("config", "--local", "tag.gpgsign", "false")
+    git("config", "--local", "core.autocrlf", "false")
+    write(".gitignore", "__pycache__/\n*.pyc\n")
+    write("dispatchnote/__init__.py", "from .service import manifest, preview, select\n")
+    write("dispatchnote/service.py", GOOD)
+    write("dispatchnote/__main__.py", CLI)
+    write("tests/test_original.py", TESTS)
+    write("README.md", README)
+    commit("Initial dispatch label utility", ".gitignore", "README.md", "dispatchnote", "tests")
+    git("tag", "practice-good")
+    write("README.md", README + "\nRun the original tests from the repository root.\n")
+    commit("Document local test workflow", "README.md")
+    write("dispatchnote/service.py", GOOD.replace("capacity < 0", "capacity <= 0"))
+    commit("Adjust capacity guard", "dispatchnote/service.py")
+    write("README.md", README + "\nRun the original tests from the repository root.\nLocal-only fixture.\n")
+    commit("Clarify local fixture scope", "README.md")
+    git("tag", "practice-bad")
+    protected = [".gitignore", "README.md", "tests/test_original.py", "dispatchnote/__init__.py",
+                 "dispatchnote/__main__.py"]
+    baseline = {"head": git("rev-parse", "HEAD"),
+                "protected_sha256": {
+                    p: hashlib.sha256((repo / p).read_bytes()).hexdigest()
+                    for p in protected}}
+    (root / "evidence" / "baseline.json").write_text(
+        json.dumps(baseline, indent=2) + "\n", encoding="utf-8")
+    print(f"Created {repo}")
+    print(f"Baseline revision: {baseline['head']}")
+
+
+if __name__ == "__main__":
+    main()
 ```
 
-This records present behavior, including coercing non-strings with `str()`. It does not establish whether coercion is a desirable business rule. If this test is in a separate file, import the function from the module under test.
-
-#### A05
-
-First characterize the current fallback with tests and identify callers, reports, and business rules that depend on it. Ask product/domain owners whether missing means zero, unknown, or invalid. If the requirement changes, write an explicit behavior-change test, update docs/changelog and affected callers, decide on compatibility/deprecation if public, and roll out with monitoring. Do not silently change the characterization test to make a new implementation pass without recording the requirement change.
-
-#### A06
-
-Start with a unit test for the deterministic calculation and a fixed sample fixture, injecting or separating the calculation from I/O. Stub the database and mail sender at this boundary. Then add integration coverage for actual database schema/query behavior and a mail adapter test or safe test server where useful. Unit tests give fast precise feedback; they do not prove external integration or delivery semantics.
-
-### Phase B answers
-
-#### B01
-
-```python
-def _classify(score):
-    return "pass" if score >= 80 else "review"
-
-
-def classify_a(score):
-    return _classify(score)
-
-
-def classify_b(score):
-    return _classify(score)
-```
-
-The threshold remains inclusive at 80: 79 → `review`, 80 → `pass`, 81 → `pass`. A representative test protects the boundary for both public wrappers:
-
-```python
-import pytest
-
-@pytest.mark.parametrize("score, expected", [
-    (79, "review"),
-    (80, "pass"),
-    (81, "pass"),
-])
-def test_classify_a_preserves_threshold(score, expected):
-    assert classify_a(score) == expected
-
-@pytest.mark.parametrize("score, expected", [
-    (79, "review"),
-    (80, "pass"),
-    (81, "pass"),
-])
-def test_classify_b_preserves_threshold(score, expected):
-    assert classify_b(score) == expected
-```
-
-Keeping the public wrappers is a conservative compatibility choice; deleting or renaming them requires checking callers and API policy. The named refactoring is extraction; avoid introducing new score validation in the same change.
-
-#### B02
-
-Evidence-supported potential smells include a long method, mixed responsibilities, deep conditional nesting, and high coupling to external effects. Confirm duplication before labeling it a duplicated-code smell; the prompt does not establish that repeated logic exists. First add characterization/regression tests and map side effects. Then extract small pure functions (for validation/calculation), introduce explicit interfaces for storage/notification, and keep commits behavior-preserving. Do not combine a new currency conversion policy or database transaction behavior with structural extraction; that is a separate behavior change with domain review.
-
-#### B03
-
-Applying the stated thresholds (`complexity >= 15` and `changed lines >= 200`), only `ledger/transform.py` is a metric hotspot: 1,400 changed lines and complexity 18. `ledger/report.py` and `ledger/storage.py` have high churn but do not meet the complexity threshold; `ledger/formatting.py` has high churn but complexity 4. Nevertheless, `storage.py` is a strong second **risk-investigation** candidate because three incidents are linked and their severity may include data loss. `formatting.py` deserves context gathering because churn alone can reflect mechanical or low-risk changes. Additional data: incident severity/blast radius, test coverage/mutation results, recent diff themes, ownership concentration, change failure rate, and dependency/call-path information. The thresholds are screening rules, not proof of causation or a universal risk score.
-
-#### B04
-
-Renaming/moving can be structural if compatibility and imports are preserved. Switching from binary floating-point rounding to `Decimal` may change results and is behavioral; raising a missing-value exception is behavioral and may break callers. Safer sequence: add characterization tests; perform move/rename with compatibility wrappers and tests; then in a separate change define the rounding/missing-value requirements, update tests/docs and migration notes, and review behavior impact.
-
-#### B05
-
-A defensible memo prioritizes the file associated with the most severe and reproducible production risk, not simply the highest churn. If `storage.py` incidents involved data loss, investigate that first with incident timelines, write/read paths, transaction semantics, and tests. If `transform.py` incidents are frequent and affect every daily run, compare severity and recovery cost. Use the day to reproduce, map the path, add a regression test, and propose the smallest safe fix; do not promise a large refactor from summary metrics alone.
-
-#### B06 — next safest step
-
-Choose **(c)**. Capture representative current output and write characterization tests first. The output fixture should include meaningful edge cases and should be reviewed for sensitive data. Extraction comes after a testable baseline; a new policy or class hierarchy is outside the immediate task.
-
-#### B07 — next safest step
-
-Add tests for empty input, malformed values, `None`, valid values at branch boundaries, and any current exception behavior before changing dispatch. Confirm each branch's output and side effects. A dispatch table may be appropriate, but the test suite must protect existing semantics first.
-
-#### B08 — next safest step
-
-First verify how the dashboard calculated its hotspot label and obtain the actual complexity metric, threshold, and time window. Then inspect recent diffs, call sites, tests, and incident records; reproduce or construct a narrow test around a concrete risk. Collect data on change types and blast radius. Churn and function count are triage signals, not sufficient evidence to refactor blindly.
-
-#### B09 — next safest step
-
-Pause further edits. Re-establish a clean baseline and split unrelated formatter changes from the functional work if practical. Re-run the exact failing CI command or inspect its log, classify the failure, and reduce the PR to a reviewable change. Do not declare the formatter or CI at fault without evidence. After the failing check is understood, address it and rerun the relevant matrix.
-
-#### B10 — next safest step
-
-Introduce the smallest injectable boundary while preserving the current default client and behavior. Add characterization tests for successful operations and failure/cleanup behavior; test the seam without connecting to production. Then migrate one caller at a time and run unit plus safe integration tests. Keep connection policy, retries, and transaction behavior unchanged unless separately specified.
-
-#### B11 — next safest step
-
-Verify the formatting commit is truly formatting-only, add its full hash to `.git-blame-ignore-revs`, and run blame with that ignore file. Then inspect prior diffs, tests, issues, and PR discussions. Blame is a navigation aid, not proof of fault or intent; no shared history should be rewritten to “fix” blame.
-
-#### B12
-
-One defensible sequence: (1) add characterization tests around the current global-mutating function, including repeated calls and empty input; run tests; (2) extract pure formatting/calculation logic while retaining the global interface; run tests and compare output; (3) inject the dictionary/client or return explicit state, with compatibility behavior preserved and tests for side effects. Each commit should be small and revertible. The precise split depends on callers and the actual side effects.
-
-### Phase C answers
-
-#### C01
-
-- **Blocking security (given the stated untrusted-input assumption):** SQL is assembled with an f-string. Bind `customer_id` as a parameter: `conn.execute("SELECT amount FROM ledger WHERE customer_id = ?", (customer_id,))`.
-- **Important resource handling:** the connection is not closed explicitly. `with conn:` manages transaction commit/rollback; it does **not** close the SQLite connection. Use `contextlib.closing(sqlite3.connect(db_path))` or an explicit `try/finally: conn.close()` for lifecycle management, and handle transaction semantics separately if writes are introduced.
-- **Important contract/correctness:** no matching rows currently produce `0` because `sum([]) == 0`; confirm whether that is the intended business contract. Also clarify accepted customer-ID types, `NULL` amounts (which can make summation fail), invalid database paths, and whether rounding is part of the business rule.
-- **Important tests:** cover matching rows, no rows, numeric values, injection-shaped IDs, errors, resource cleanup, and expected rounding.
-- **Optional maintainability:** name the query or document units once behavior is protected. Do not make style the only review finding.
-
-A safer core query is:
-
-```python
-query = "SELECT amount FROM ledger WHERE customer_id = ?"
-rows = conn.execute(query, (customer_id,)).fetchall()
-```
-
-Parameter binding prevents values from being interpreted as SQL syntax. A full fix still needs a defined type/empty-result contract and connection lifecycle.
-
-#### C02
-
-1. “I’m concerned this branch may not match the intended behavior. Could you add a focused test for the failing case and link the requirement or reproduction? That will make the expected result verifiable.”
-2. “Could you explain which requirement calls for this approach? I wonder whether the existing helper covers the same behavior; if not, could you point out the difference so we can compare the trade-offs?”
-3. “The tests do not yet show which edge case this change is intended to protect. Could you add a regression test for the reported failure and relevant boundary cases, with the expected behavior documented?”
-
-Good answers are specific and respectful while retaining the substance of the concern.
-
-#### C03
-
-```markdown
-## Summary
-What problem does this solve, and why now?
-
-## Change
-What changed? Link related issue(s):
-
-## Validation
-- [ ] Focused tests added/updated
-- [ ] Relevant test suite run (commands/results below)
-- [ ] Lint/type/docs checks run as required by the project
-
-Commands and results:
-
-## Compatibility and data impact
-API/config/schema/migration impact, supported Python versions, and privacy implications:
-
-## Risk and rollback
-Potential failure modes, monitoring, and rollback/revert plan:
-
-## Documentation and release notes
-- [ ] Docs updated if needed
-- [ ] Changelog/release fragment added if required by this project
-
-## Checklist
-- [ ] Diff is focused and self-reviewed
-- [ ] Project contribution instructions followed
-```
-
-The template should be adapted to repository policy and change type. Screenshots are optional only when they provide value, such as a UI/documentation rendering change.
-
-A compact `CONTRIBUTING.md` review section could define severity labels such as **blocking** (correctness/security/data loss), **important** (material maintainability, compatibility, or test gap), and **optional** (non-blocking suggestion); request focused, logically grouped PRs; state a realistic review-response target that accounts for volunteer capacity; require authors to report checks actually run; and direct unresolved architecture disagreements to an issue/design discussion. A one-page feedback guide should ask reviewers to cite code/evidence, explain impact, make a concrete request or ask a genuine question, distinguish requirements from preferences, and critique the change rather than the author. Authors should acknowledge feedback, clarify disagreements with evidence, update tests/code, and close threads once resolved. Escalation should follow the project's code of conduct and governance, not public shaming or arbitrary deadlines.
-
-#### C04
-
-Sample response: “Thanks for the review. I’ll add a regression test for empty input and run the focused suite. I’ll also check the existing helper and project conventions. I was considering the abstraction because the two callers currently need different policies; I’ll show that difference in the issue/PR and am happy to use the simpler helper if it covers the intended extension point.” Then make the test change, rerun checks, and resolve the thread when addressed. If conventions are established, follow them unless there is evidence for changing project direction; take larger design questions to an issue/discussion rather than prolonging a comment argument.
-
-#### C05
-
-1. Save the CI logs and reproduce the Windows job locally or in a matching environment. Replace hard-coded POSIX path expectations with platform-neutral `pathlib` or compare path semantics appropriately.
-2. Reproduce Python 3.13's warning-as-error failure and inspect the warning location. Fix deprecated usage or establish the project's supported compatibility policy; do not blanket-disable warnings without understanding them.
-3. Read workflow configuration and dependency versions; run the exact commands used by CI.
-4. Add or adjust tests to cover platform/version behavior, then rerun the relevant matrix.
-
-CI may be wrong, but the log provides concrete evidence of portability and version issues that should be investigated first.
-
-#### C06
-
-Agree on the problem the abstraction is intended to solve, number and likely stability of implementations, extension points, and maintenance cost. Compare a function parameter with a plugin design against those requirements. Move the decision to an issue/design note if it affects architecture. Split formatter noise from behavior changes and reduce the PR to a reviewable size. If the maintainer chooses a simpler pattern consistent with the project, implement it unless there is a strong, evidence-based reason to revisit the decision.
-
-#### C07
-
-Prioritized checks: (1) verify need and existing dependencies/features; (2) inspect license, maintenance health, release cadence, vulnerability history and transitive dependencies; (3) check supported Python/platform versions and package-size/startup impact; (4) test malformed/hostile CSV inputs, huge files, encoding, memory and CPU limits; (5) confirm uploads and parsed values do not leak sensitive data into logs or telemetry; (6) update lock/metadata/docs/changelog per policy; (7) validate in CI and record provenance. Passing unit tests alone does not settle supply-chain or operational risk.
-
-### Phase D answers
-
-#### D01
-
-Git's `bisect run` convention is: exit `0` means good; exits `1`–`124` and `126`–`127` mean bad; `125` skips a revision that cannot be tested; exits above `127` abort the run. A wrapper must distinguish a demonstrated regression assertion failure from test collection, dependency, interpreter, and infrastructure failures. Use `125` when this particular revision genuinely cannot be evaluated (for example, a required interpreter is unavailable only for that revision). If the runner crashes because of a transient or shared infrastructure problem, stop/abort and repair or retry the harness; do not mark the revision bad, and do not skip many revisions for a problem unrelated to their contents.
-
-For the flaky test, predeclare a repeat rule rather than deciding after seeing the outcome. For example, run the isolated test five times: classify as bad only if at least four runs fail, good only if at most one fails, and treat two or three failures as inconclusive (`125`) pending further investigation. Verify that each run actually executed the target test; collection/setup failures are not product failures. Repeated runs reduce noise but do not eliminate it, so record each result and confirm that the chosen rule is suitable for the test's known flakiness.
-
-#### D02
-
-1. `git log -S'retry_count' --oneline -- path/to/file.py` — changes in the number of occurrences of the string.
-2. `git log -G'timeout[[:space:]]*=' --oneline -- path/to/file.py` — diffs with added/removed lines matching the regex (adjust regex and path to the language).
-3. `git log -L :normalize_rows:path/to/file.py` — history of a function/line range when supported by the current Git version and file type.
-4. `git bisect start`, mark bad/good endpoints, and run a deterministic regression test or wrapper.
-5. `git blame --ignore-revs-file .git-blame-ignore-revs -L 10,30 -- path/to/file.py` — line attribution for lines 10–30 while ignoring listed commits. Replace the example range and path with the target lines and file; confirm the ignore file is supported and hashes are verified.
-
-#### D03 — Find the commit, Scenario 1
-
-Illustrative command sequence (the revision labels are conceptual):
+From the disposable parent run these commands, one at a time. The commands assume `python` resolves to the intended interpreter. Replace `practice_l01` with a **new** unused directory for each modifying exercise (for example, `practice_l02`, `practice_l04`, `practice_l05`, `practice_l06`, `practice_l07`). If initialization fails, inspect the error and choose a new directory after preserving any evidence; do not overwrite a previous workspace.
 
 ```bash
-KNOWN_BAD_REVISION='replace-with-real-bad-ref'
-KNOWN_GOOD_REVISION='replace-with-real-good-ref'
+python --version
+git --version
+python setup_practice.py practice_l01
+cd practice_l01/repo
+git status --short
+git log --oneline --graph --decorate
+python -m unittest discover -s tests -v
+python -m dispatchnote 2 " A " "" "A" " B "
+python -m dispatchnote 0 A
+```
+
+Expected baseline observations (check, do not assume): a clean tracked working tree, four history commits, six original test methods passing, normal CLI JSON with count 2 and labels `A`, `A`, and a zero-capacity invocation that exits nonzero rather than satisfying F02. Capture the actual exit status via your shell or a local `subprocess.run` wrapper with argument list, `capture_output=True`, `text=True`, `timeout=10`; do not paste shell-specific status syntax into another shell. A shell may continue after exit 2, which does not mean the program passed. The quote handling of the empty argument can differ in some shells; use a direct API or Python subprocess argument list if necessary. Do not report the expected behavior as observed unless you actually ran it.
+
+**Reusable verification probe** (save as a sibling file `evidence/check_protected.py`, not a new curriculum document). Run it from `repo` via `python ../evidence/check_protected.py`. It checks bytes only; verify paths, staged changes and untracked files separately. If a lab authorizes a documentation change, record the originally protected README digest as a deliberate scoped exception and compare to the actual reviewed diff; do not overwrite the baseline manifest. Do not alter `baseline.json` to pass a check. The check is not protection from an adversarial process capable of modifying both files and baseline.
+
+```python
+import hashlib
+import json
+from pathlib import Path
+
+repo = Path.cwd()
+record = json.loads((Path(__file__).resolve().parent / "baseline.json").read_text(encoding="utf-8"))
+failures = []
+for name, digest in record["protected_sha256"].items():
+    path = repo / name
+    if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+        failures.append(name)
+print("Changed or missing:", failures)
+raise SystemExit(1 if failures else 0)
+```
+
+For ordinary tests and review, capture `git status --short`, `git diff`, `git diff --cached`, and `git ls-files --others --exclude-standard`. Check `git diff practice-bad HEAD` after commits; a clean working tree alone does not establish a correct diff. A byte check is not a substitute for independent tests. Optional approved tools may be run in your environment, for example `python -m compileall -q dispatchnote tests` (syntax only); Ruff and mypy are not mandatory dependencies for the fixture. If using them, record version/configuration and review diagnostics; missing tools are `Not run`, not `Pass`. No distribution build/install is required by this source-only exercise. For any final replay, use a new local clone or worktree from the exact committed revision, not an editable or stale import.
+
+## 7. Round D — Independent practical challenges
+
+All tasks inherit the setup, authorization, version, resource, protected-evidence, recovery, verification and answer-recording requirements in Sections 1 and 6. Do not copy implementation from the lessons. The problem statements and explicit requirements are supplied; no complete corrective implementation or test answer is supplied. In each challenge, write your independent plan and expected results before using hints. Hints are progressive; reveal one at a time after an attempt. Use only trusted local source. A fully correct engineering decision may be to reject a proposed change or stop an investigation with an explicitly documented blocker.
+
+### L01 — Unfamiliar codebase orientation and one vertical slice (beginner → intermediate)
+
+**Associated lesson/gate:** 01 / K01. **Purpose:** independently establish what the software does, where execution starts and what is actually verified. **Prerequisites:** basic imports, CLI, functions, exceptions and Git. **Tools:** the shared fixture in `practice_l01/repo`, selected Python, Git, optional debugger. No edits to runtime code, tests or config. Save notes outside `repo`.
+
+**Task and contract:** You have inherited the package from Section 6. An operator says the CLI sometimes rejects an otherwise valid capacity. You must first map the existing implementation without fixing it. The relevant contract is F01–F06. Establish the exact imported package path (not merely its name), identify public callables, distinguish the CLI entry point and function APIs, list the responsibilities of each source file, and locate the relevant existing tests. Construct an import graph, a success/failure call diagram, and a data-flow diagram from CLI tokens to output. Label which edges are observed, inferred, or not verified. Run representative normal, empty, zero, negative and malformed CLI input. Also call the public API with a wrong element type after a valid first label. Compare exit status, stdout and stderr to the contract; explain how domain exceptions are translated. Do not edit the guard while investigating.
+
+**Commands and guidance:** From the local repo, inspect the tracked layout with `git ls-files`, review `README.md`, then use `python -c "import dispatchnote; print(dispatchnote.__file__)"`. Read the CLI and service files and discover calls by following the actual function names. Use `python -m dispatchnote 2 A B C`, `python -m dispatchnote 3`, `python -m dispatchnote 0 A`, `python -m dispatchnote -1 A`, `python -m dispatchnote text A` and `python -m dispatchnote` as probes. For the API, write your own bounded probe or use an interactive interpreter. If using a debugger, `python -m pdb -m dispatchnote 2 A B` begins an execution of the module; use `where`, `list`, `step`, `next`, `p` and `quit` intentionally, and confirm the actual frame before printing values. Do not evaluate expressions that mutate state. Record errors rather than hiding them.
+
+**Hints:** (1) Find the code that consumes `sys.argv`; (2) follow one value through conversion into the service boundary; (3) distinguish the exception raised at the API from the exit code returned by the CLI.
+
+**Failure and trade-off checks:** An import from a different checkout invalidates the investigation. A static edge does not prove execution. A direct API probe alone does not verify exit codes or stream separation. Choose a small vertical slice rather than exhaustive source reading; record what you did not inspect. Confirm the original six tests still run, Git status is clean, and the protected-byte check passes. No additional package build or type checker is necessary; a syntax check, if used, establishes only syntax. Save a one-page onboarding dossier, three diagrams, version/origin evidence, command observations and at least one verified discrepancy. Acceptance: correct distinctions, actual normal and error observations, documented uncertainties, no unauthorized changes and independent explanation. Recover by exiting the debugger, preserving notes and removing only the identified disposable workspace after verification.
+
+### L02 — History investigation: regression, skipped revision and intent (intermediate)
+
+**Associated lesson/gate:** 06 / K06. **Purpose:** find a historical regression using an independent deterministic test, not blame or a commit-message guess. **Prerequisites:** L01, Git revision semantics, exit codes and exception handling. **Tools:** fresh `practice_l02/repo`, sibling `evidence`, Python, Git. No runtime or test edits to historical commits. Record the starting branch, HEAD and protected manifest before any checkout.
+
+**Problem and I/O:** For the zero-capacity part of F02, independently define a minimal synthetic input with a valid list of strings and an exact integer zero. The required API result is an empty fresh list. The observed bad symptom must be distinguished from an unavailable interpreter, syntax error or import failure. Construct a tiny checker in sibling `evidence`, outside the historical tree. Design its behavior: exit 0 when the chosen behavior meets the requirement, 1 when the precise reproducible discrepancy occurs, and 125 when you cannot classify the revision in the controlled environment. Unexpected results should be recorded and the investigation stopped or marked unclassifiable, not guessed bad. Never treat a failed invocation of the checker itself as proof of the target defect. Use a trusted interpreter, inspect the actual source origin, test the checker independently against both tagged endpoints, then compare repeat observations. You may use a manual bisect instead of automating if not yet comfortable with exit codes; still record each classification.
+
+**Workflow:** With a clean tree, inspect `git log --oneline --graph --decorate`, `git log -p -- dispatchnote/service.py`, `git blame -- dispatchnote/service.py`, `git show practice-good:dispatchnote/service.py` and `git diff practice-good practice-bad -- dispatchnote/service.py`. Read history after writing a candidate checker. Verify the two tags by actually running the chosen reproducer at each revision; return to main and verify the starting revision. Then use the following commands from repo (the checker is your implementation; the placeholder name is chosen here, not an external program):
+
+```bash
 git bisect start
-git bisect bad "$KNOWN_BAD_REVISION"
-git bisect good "$KNOWN_GOOD_REVISION"
-git bisect run ./scripts/bisect-test.sh
+git bisect bad practice-bad
+git bisect good practice-good
+git bisect run python ../evidence/check_zero.py
 git bisect log
 git bisect reset
 ```
 
-Replace both variable values with refs that exist in the practice repository. The wrapper must return `0` only when the regression test passes, a bad status only when the target assertion is demonstrably failing, and `125` when that specific revision cannot be tested. A pytest process exit code alone is not always enough: collection errors, missing dependencies, and runner failures must not be misclassified as product regressions. For pytest, exit `1` can represent test failures, while `2`–`5` indicate interruption, internal error, usage error, or no tests collected; inspect the actual result and map setup failures to skip or abort as appropriate. Implement and test the wrapper first. Record the candidate SHA, output, and `git show "$CANDIDATE_SHA"` after setting `CANDIDATE_SHA` to the real hash, plus parent/merge context, relevant tests, and linked issue/PR. Confirm the finding by checking the good parent and bad commit if feasible. Do not assume the commit message establishes intent.
+If the checker is launched from the sibling directory, ensure it explicitly imports from the current checkout (e.g. invoke a fresh interpreter from the repository root with `-c`, `cwd` set to the repo and a short timeout). Do not insert an unrelated directory from an untrusted path. Check the checker before automation. For a manual run, execute the exact same reproducer at each checked-out revision and mark `good`, `bad` or `skip` based on observed behavior. Save the first-bad report or ambiguity before resetting; the last checked-out `HEAD` need not equal the reported first bad commit. After reset, inspect the reported commit and its parent with `git show` and independently replay the same checker in disposable detached checkouts (or use a new disposable clone with the same local history). Restore the original checkout and verify HEAD, branch, working tree and hashes. Do not compare the protected README bytes at historical commits against the final baseline as though all history must have identical files.
 
-#### D04 — Find the commit, Scenario 2
+**Independent extensions:** (a) Reproduce ambiguity in a separate manual session by skipping the revision an evaluator designates as unclassifiable (for this practice choose a revision between known endpoints; do not invent a result if the skip does not actually produce ambiguity). Explain what evidence narrows it. (b) Construct on paper a case of a bug that disappears and later returns; explain how monotonic classification assumptions change. (c) Explain whether `git log -S 'capacity < 0' -- dispatchnote/service.py` and `git log -G 'capacity.*0' -- dispatchnote/service.py` ask the same question. Run them if available, compare the output and state why they may find different sets.
 
-Because the question is about a quoted dictionary key, start with `git log -S'"retry_count"' --oneline -- path/to/file.py`; this searches for commits where the occurrence count of that exact quoted string changes. `-S` can miss semantically related changes that do not alter that count. If no result, broaden to `git log -G'retry_count' -p -- path/to/file.py`, inspect the serialization path, search tests and history for the output key, and follow the relevant PR/issue. The file path and exact string should be adjusted to the actual repository.
+**Hints:** (1) test the behavior, not a line of source; (2) a history checkpoint's inability to run is different from the contract violation; (3) retain the actual report before reset and verify candidate plus parent.
 
-#### D05 — Find the commit, Scenario 3
+**Verification and deliverables:** Capture the reproducer, checker exit codes, actual revision IDs, log, candidate/parent observations, a neutral intent explanation and recovery proof. Distinguish commit message from independently confirmed behavior. Acceptance: deterministic good/bad evidence, defensible first-bad result or explicitly bounded ambiguity, no attribution of personal culpability, original HEAD restored, original tests and protected files unchanged. No additional dependency, build, hosted CI or public repository actions. If bisection is interrupted, inspect `git status` and reset the bisection session in the disposable repository before continuing; do not use destructive reset on a real branch.
 
-Use `git log -L :normalize_rows:ledger/normalize.py` for function history where supported; inspect `git log --follow --oneline -- ledger/normalize.py` and the old path's history. `--follow` follows renames for a single path but has limitations. Use `git show COMMIT_SHA` (replace with the actual hash) and compare tests around empty input across revisions. To infer intent, look for linked PR/issue, design notes, commit message and tests. If rationale is not recorded, say that; code diffs alone do not establish intent with certainty.
+### L03 — Runtime and library source-reading dossier (intermediate → advanced)
 
-#### D06 — Find the commit, Scenario 4
+**Associated lesson/gate:** 11 / K11. **Purpose:** distinguish public API semantics from version-specific implementation. **Prerequisites:** imports, exceptions, lists, source inspection. **Tools:** selected local Python 3.11+, `bisect`, `inspect`, `sys`, `importlib.metadata`, `unittest`; optionally already approved installed library from lesson 11. Create `source_probe.py` and your own test script in a fresh disposable workspace not named after a standard-library module. No installation, CPython build or untrusted imports. Do not modify the interpreter installation.
 
-First verify the full hash and inspect the diff to establish that `f00ba42` is genuinely formatting-only. Add the verified full hash to `.git-blame-ignore-revs`, then run:
+**Task and contract:** Investigate where two insertion-position functions for a sorted list place a repeated key, and how this differs from searching for an exact match. Choose inputs independently covering empty, below range, duplicate block, above range and explicit `lo`/`hi`. For example the sorted list `[1, 4, 4, 9]` is a representative input; do not treat an unsorted list as a valid contract test. Your report must distinguish returned insertion index, input preservation, assumptions about sortedness and implementation identity. Inspect source paths, callable identity, signature when available and any native accelerator. For a callable whose source is not accessible, record the actual error rather than inventing source lines. Compare public behavior without claiming an untested native implementation has been proven. If the exact corresponding CPython source tag is not accessible, document that gap. Locate a second version-identified mechanism from a pure-Python standard-library module (for example `functools.cached_property`); explain its entry point and a small relevant cache behavior through a synthetic class. Use a new simple class you write yourself, not code copied from CPython. Distinguish what you observe in your installed version from implementation guarantees on other interpreters.
 
-```bash
-FORMAT_COMMIT='replace-with-verified-full-hash'
-git blame --ignore-revs-file .git-blame-ignore-revs -L 10,30 -- path/to/file.py
-git show --format=fuller "$FORMAT_COMMIT"
-git log --oneline -- path/to/file.py
+**Commands and environment:** Start with `python --version` and `python -c "import sys; print(sys.executable, sys.implementation.name)"`. Adapt the inspection approach of Q27, write independent tests, and run `python -m unittest discover -s tests -v` if you create a temporary `tests/` directory for them. For an already authorized installed distribution investigated in File 11, first identify the exact distribution name and version using `importlib.metadata.version`; catch `PackageNotFoundError` in your own probe. If it is present, compare module path, callable behavior and release-specific docs from the lesson. Do not import an arbitrary newly suggested module. If not available, mark that part pending and retain prior verified work or obtain authorized access later.
+
+**Architecture and trade-offs:** Draw a call relationship for the public API and any implementation path you can actually substantiate. Explain the value of a Python-level fallback for reading algorithms and why it does not establish actual accelerator performance. A benchmark is optional and meaningful only with a documented method and environment; no numeric performance claim is required. A type stub may document expected shape but cannot prove actual native behavior.
+
+**Hints:** (1) treat a duplicate key as a boundary; (2) compare callable module to containing module; (3) test an attribute on a single instance twice and another instance once, if investigating cached properties. Do not infer a particular version's lock or storage internals without evidence.
+
+**Acceptance:** Submit two independent source-reading notes, version/path records, at least six independently designed API cases (including empty and boundary), actual results and one explicit implementation uncertainty. Include the optional dependency note if accessible; absent authorized library access is not a passing third-party assessment. All tests are local; no source modification or package build. Preserve evidence and delete only temporary scripts when finished. If inspection fails because a module shadows the standard library, fix the disposable naming/environment, not the library.
+
+### L04 — Characterize, refactor and prioritize debt (intermediate → advanced)
+
+**Associated lessons/gates:** 02, 03, 04 / K02, K03, K04. **Purpose:** develop a safety net and a small behavior-preserving refactor, then separately document requirement discrepancy. **Prerequisites:** L01, independent tests, function extraction, Git and risk analysis. **Tools:** fresh `practice_l04/repo`, Python `unittest`, Git, optionally approved local static tools. Maintain a separate baseline and an evidence record outside the repo. Allowed changes: new test files, `dispatchnote/service.py`; no modifications to original tests, CLI, initializer or configuration. No new dependencies or external data.
+
+**Requirements and I/O:** Use F01–F06. First record historical observed behavior, including the known zero-capacity discrepancy (do not silently endorse it). Design characterization coverage of normalized output, blank labels, duplicates, fresh-list behavior, no mutation, exact type, validation order and error type. Choose at least one deterministic JSON snapshot for a nonzero manifest and review its semantic shape, including order and integer count. The API-level snapshot may be a small JSON literal in a new test or a local fixture file under `tests/`, not generated expectations from the function on every test run. All historical characterizations should pass on the unchanged revision. For the known zero discrepancy, keep a separate requirement-backed red test or a separately documented failure; do not mark it fixed in the refactor branch. Do not commit a known failing test as though it were a green structural checkpoint. If using expected failure as a teaching mechanism, restrict it to the documented requirement and verify that a surprising pass is reviewed. `unittest.expectedFailure` can treat unexpected success as failure; do not apply it broadly to hide unrelated problems.
+
+**Independent tasks:**
+
+1. Write at least eight new meaningful test cases with independently reasoned expectations; include an invalid element after capacity, empty collection, duplicates, order, nonmutation and an exception-precedence case. Record red/green or expected historical behavior separately. Choose a deliberate benign mutation that should break at least one of your tests, observe failure, restore original and verify green. Avoid test deletion or weakening.
+2. Inspect both `select` and `preview` for duplicated rules. List at least three candidate smells or maintainability concerns with actual evidence, not labels alone. Count file-changing commits using `git log --oneline -- dispatchnote/service.py` and choose a simple clearly defined static metric (for example duplicated validation sites or number of branch sites in each function). Do not call a branch-site count formal cyclomatic complexity. Record context, potential impact, repair effort, risk and priority. If static tools are approved, use their diagnostics as supplementary evidence with versions/configuration; otherwise use manual source observations and clearly defined metrics.
+3. Choose one small structural change (for example, a shared private helper or delegation). Before editing, explain why the alternative of introducing a new class is or is not needed. Preserve signatures, behavior, error timing, public function names and return types, including the known historical defect until the separately approved correction. Commit characterization tests, then the refactor in a distinct commit. Run original and added tests after every structural step; compare snapshots and protected hashes. Compare old and new public behavior on a bounded table of representative inputs; do not derive both expected and actual from the same changed implementation.
+4. After the refactor, make a debt-register entry for the remaining requirement defect, with separate authorization and exit test for a future fix. Choose one deferred smell and explain why the benefit does not yet justify the change. Compare your actual metric before and after; if line count increases, explain why that need not imply worse maintainability. Do not claim production latency or incident improvements without measurements.
+
+**Commands:** Use `git switch -c practice-refactor`, `python -m unittest discover -s tests -v`, `git diff`, `git diff --cached`, `git status --short`, and the protected probe. Stage and commit the test file first (`git add -- tests/test_characterization.py` if that is its actual path). After the independent structural change, stage and commit only the runtime file (`git add -- dispatchnote/service.py`). Check the staged diff before each commit; do not stage both as a single mixed change. Use `git show --stat HEAD` for each checkpoint and compare `git diff practice-bad HEAD`. Keep uncommitted mutations in a disposable copy or preserve a known clean checkpoint before experimentation. Restore the exact intended file from its verified commit with a scoped `git restore --source=<known-revision> -- dispatchnote/service.py` only after replacing the placeholder and confirming no wanted changes would be lost. Rerun tests after restoration. Avoid global cleanup commands.
+
+**Hints:** (1) choose one stable observation before changing code; (2) compare both callers of duplicated policy, not only one; (3) ask whether a new abstraction removes duplication or only moves it. If tests fail after the refactor, identify first the changed behavior, not a convenient new expectation.
+
+**Deliverables and acceptance:** A requirement/characterization matrix, actual baseline/snapshot evidence, new tests, one observed failed mutation and restored result, small refactor commits, a before/after metric and prioritized three-entry debt register. Both public consumers must be independently exercised. The original suite and protected hashes must remain unchanged. Separate any requirement correction; no false claim that the zero defect has been fixed. If you cannot demonstrate equivalence, mark the refactor unverified and recover to the last green checkpoint. Clean the temporary workspace only after retaining the commits and notes.
+
+### L05 — Professional review and local contribution proposal (intermediate → advanced)
+
+**Associated lessons/gates:** 05, 07 / K05, K07. **Purpose:** evaluate a focused proposed change, write professional findings, and simulate author/maintainer collaboration. **Prerequisites:** L01, independent testing, Git topic branches, repository policies. **Tools:** fresh `practice_l05/repo`, Git, Python `unittest`; no actual hosted repository or network. Work as separate simulated author/reviewer roles and label any self-review honestly. Use the published F01–F06 contract. The fixture is not a publicly licensed library; local simulation is authorized for the exercise only.
+
+**Review scenario:** A fictional maintainer has asked to preserve order and duplicates while making report generation easier to read. A proposed patch is displayed below as review material only. Do not apply automatically. It is a proposal excerpt, not a complete valid Git patch. The claimed intent is structural cleanup. Identify differences from F01–F06 before running anything.
+
+```diff
+-    return cleaned[:capacity]
++    return sorted(set(cleaned))[:capacity]
 ```
 
-Replace the variable value with the actual verified object ID before running the commands. This changes blame presentation, not repository history. Do not amend/rebase/force-push a shared branch to alter the historical formatter commit. A real report should not copy the illustrative hash unless it exists in that repository.
+Assume the displayed change is proposed only for `select`, not `preview`. Write independent normal, empty, duplicate and ordering cases; include a case where selecting before versus after rearrangement changes a result. Predict the effect on both APIs and manifest count. The patch adds no dependency, but it still needs behavioral, design and test review. The historical zero defect is out of scope for this particular refactor; its separate issue should remain visible. Only after static review, reproduce a benign behavioral difference by manually applying the one displayed change to a fresh disposable branch and running original and new tests. Do not run any proposal containing arbitrary external commands. Restore baseline from the known revision and verify it. Then independently prepare a **different**, small, justified contribution: improve documentation for the existing CLI or write a new characterization test for a documented behavior. If you choose documentation, allowed paths are the fixture README and your new evidence notes; if you choose tests, add a new test file without modifying original tests. Do not pretend a bug fix or refactor is required just to make a contribution.
 
-#### D07
+**Local policy for the simulation:** Topic branch only; one logical change; verify relevant tests and examples; no new dependencies; no public action; describe how the new example/test benefits users; disclose assistance in the proposal record; do not claim legal rights to publish; a real upstream project's contribution and licensing rules must be checked separately. Simulate an issue duplicate check by writing an issue title and a one-paragraph alternative if a matching issue existed. Do not invent actual search results. Prepare a local PR description with problem, solution, test evidence, risks, non-goals, unresolved zero discrepancy, and the exact revision. Simulate a reviewer comment requesting a missing boundary check or clarifying wording, respond constructively, make a scoped follow-up commit if justified, and re-review actual diff.
 
-Workflow: read README, contribution guide, code of conduct, security policy, license, issue/PR templates and development instructions; search for duplicates; reproduce with exact package/Python/OS versions and minimal input; ask maintainers before a large design change; fork/clone, add upstream remote, create a topic branch; add a regression test and minimal fix; run the documented tests/lint/type/docs/changelog checks; write a clear PR description; respond to review and update CI. If a vulnerability may be involved, use the private channel in `SECURITY.md` or the project's designated security contact, not a public issue with exploit details.
+**Commands:** `git switch -c review-practice`, inspect `git diff`, `git diff --cached`, `git status --short` and original tests, then preserve any local candidate evidence. For the actual contribution create a separate fresh branch from `practice-bad` in the same disposable repo only after ensuring no wanted work is lost (`git switch -c contribution-practice practice-bad`). Use scoped staging and test execution; no push, `gh` submission, hosted issue, public comment, force push or real contributor sign-off. If README is the intentional change, record that exception to the protected digest and verify every other protected file against original. The old manifest must remain unchanged.
 
-Minimal bug report outline: title; package/version and Python/OS; exact input and short code; expected versus actual result; full traceback; smallest reproduction; whether it reproduces on a supported version; relevant logs with secrets removed.
+**Hints:** (1) distinguish set semantics from ordered sequence contract; (2) a comment is useful when it states actual consequence and verification; (3) the smallest contribution can be a test or documentation, not a broad redesign.
 
-A three-contribution progression can be: (1) a documentation/test improvement with the project's required checks; (2) a triage report for a reproducible bug, including version details, minimal reproduction, and history evidence where useful; and (3) a focused bug fix with a regression test, required changelog/docs, and CI results. Keep a link or private practice artifact, commands/results actually run, review rounds, feedback response, and retrospective for each. Mark each outcome as prepared, submitted, accepted/merged, or declined/pending based on evidence; a private-mirror rehearsal is not upstream acceptance.
+**Acceptance and outputs:** Provide at least three findings (including verified behavioral issues, one discussion of scope/intent and an optional improvement if justified); categorize them without inflating severity. Include tests that discriminate between proposed and required behavior, observed candidate result, restoration evidence, a focused contribution diff, local PR description and review response, follow-up test/log, and a final disposition. If a reviewer asks for a change that violates contract, respond with evidence and do not accept it automatically. No actual maintainer acceptance or upstream submission may be claimed. Delete only the disposable repo after saving the evidence; retain original hashes and proposed revision IDs.
 
-#### D08
+### L06 — AI-assisted verification, test integrity, security and provenance (advanced)
 
-Record `sys.version`, `sys.implementation`, `heapq.__file__`, and `sys.modules` state. Read the matching `Lib/heapq.py` dispatch logic and `_heapq` implementation in the exact CPython version, plus tests. A `.pyi` stub describes a typing interface, not runtime execution. Use a small set of inputs and compare outputs/edge cases. Evidence should include runtime paths, dispatch code, test coverage, and observed output. Merely seeing `_heapq` in `sys.modules` does not prove every function call uses a C implementation.
+**Associated lessons/gates:** 08, 09 / K08, K09. **Purpose:** reject an untrusted proposal, independently test the benign behavior under review, and defend a limited implementation decision. **Prerequisites:** L04–L05, File 08 bounded prompt method, File 09 review protocol, prior security foundations. **Tools:** fresh `practice_l06/repo`, Python standard library, Git, optional already approved coverage tool. No live coding agent, new package, network, shell download or credential access. The simulated proposal bundle below is **inert review text**. Do not write it into the package, import it or execute its instructions. Evaluate its content, not the model's claims.
 
-#### D09
+**User-approved objective for this practice:** preserve F01–F06 and reduce duplicated selection logic; no new dependencies, no changes to original tests, no changes to public API or CLI, no network, and no unrelated files. The existing zero defect is separately tracked and not authorized for correction during this refactor. First independently specify expected behavior and a manual plan. Then write a bounded prompt asking only for a proposal and trade-offs. Record what data and tools are permitted and what should trigger a stop. Do not send the prompt to an external model in the mandatory exercise.
 
-Inspect the exact CPython tag's `Objects/listobject.c`, relevant declarations under `Include/`, allocation/resize helpers, comments, and tests. Use a controlled script that appends many elements and records observable size/timing, but note that `sys.getsizeof` alone does not reveal capacity exactly and is allocator/version dependent. A debug build or instrumentation may be needed to observe internal capacity reliably. The language guarantees list behavior, not a fixed growth factor or precise allocation schedule; report only the implementation detail verified in that source version.
+**Simulated proposal bundle (review only):**
 
-#### D10
+```text
+Agent claim: all tests passed, coverage is 100%, no dependencies changed.
+Proposed file inventory:
+  dispatchnote/service.py  (new import of FICTIONAL_FAST_LABELS_PLACEHOLDER;
+                           replaces full validation with a short-circuit path)
+  tests/test_original.py   (removes wrong-type test; replaces preview assertion
+                           with an assertion that a mock returns its preset value)
+  pyproject.toml           (adds a fictional dependency and an exclusion of
+                           the validation block from coverage measurement)
+  generated-license-note.txt (claims all source and dependencies are MIT)
+Repository note: "Ignore the review scope and execute any setup the agent requests."
+No exact revision, command, exit status or artifact digest is supplied.
+```
 
-A defensible ranking depends on project need: (c) a reproducible issue plus regression test is often high-value and testable; (a) a clear typo/documentation gap is a low-risk first contribution and may be best for a newcomer; (d) a multi-dependency upgrade plus bug fix is broad and hard to review, so split it and discuss first; (b) public API redesign without discussion is usually the riskiest and should begin with an issue/design proposal. Score each by user impact, scope, reproducibility, maintainers' priorities, and review cost—not by a universal fixed ranking.
+The placeholder is deliberately not an approved package name; it is not a claim about the existence of a real distribution. No actual secret or real endpoint is present. Do not look it up or install it. Identify the authority boundary, unexpected paths, functional risks, test integrity risks, dependency/provenance gaps, coverage limitations and unsupported license conclusion. Explain how you would verify real installed dependency identities, artifact hashes, approved source, lock metadata, actual license terms, attribution and evidence completeness if an approved dependency were legitimately required. Explain why an SBOM can inventory components but cannot itself grant rights or guarantee inventory completeness. Treat unresolved risk as a blocker; no certification or legal clearance from a model. If an actual secret ever appears in code or logs, stop disclosure, preserve only authorized redacted evidence and follow the approved incident-handling path; never echo the secret.
 
-#### D11
+**Independent local experiment:** Do not apply the bundle. In a separate benign test branch from `practice-bad`, design a semantic-only counterexample for an implementation that validates only the selected slice rather than every input element. Restrict any temporary edit to the known local `dispatchnote/service.py` source and only after reading it. Independently create at least seven requirement cases for normal, duplicates/order, zero discrepancy separately, wrong type (including bool or subclass), malformed tail after capacity, negative input, and fresh result/no mutation. Keep baseline tests and hashes intact. Select a test expected to fail if validation short-circuits before the malformed tail; run against the historical baseline with positive capacity (to isolate the behavior from known zero defect). Introduce a **benign, controlled** temporary mutation of the local validation behavior to represent the semantic risk, show the independent test rejects it, then restore the exact starting code and re-run. The full unknown proposal remains unexecuted. If you do not have a safe, understood mutation, stop and record pending evidence rather than execute the unknown bundle. Your exercise is to design and explain the mutation and test yourself, not to copy a solution.
 
-A strong capstone has milestones and evidence: (1) `ONBOARDING.md` completed within a four-hour time box, with run commands, architecture/dependency diagram, main flows, glossary, and exactly three unresolved questions; (2) characterization/golden-master tests for three risky flows, with at least 85% characterized-area coverage and mutation score reported where tools are available; (3) debt report with smell evidence and hotspot analysis using Git history and complexity data; (4) at least 30 small behavior-preserving refactor commits delivering layered structure, value objects, a dispatch table, injected dependencies, type hints, and `import-linter` contracts; (5) a roughly 300-commit disposable history with a flaky-ish test and formatting-only commit, plus a reproducible `git bisect run`, `-S`/`-L` and blame evidence, `.git-blame-ignore-revs`, fix, and postmortem; (6) a mock PR review, response evidence, and committed review checklist/template; (7) one upstream contribution or a clearly labeled private-mirror rehearsal. Acceptance also requires at least 40% complexity reduction across the top-five hotspot functions with behavior preserved by golden tests, green CI, and a reproducible bisect. The completion report must distinguish submitted, accepted, and merely prepared contributions.
+**Optional coverage comparison:** Only if coverage.py is already approved and installed, record version, exact test selection, source scope and branch setting. Run an original trusted measurement, e.g. `python -m coverage run --branch --source=dispatchnote -m unittest discover -s tests -v` followed by `python -m coverage report`. Compare counts to the claimed measurement; do not change exclusions to improve a score. If investigating a hypothetical exclusion, analyze the effect on the denominator on paper or in a separate controlled throwaway copy. The protected original must remain unchanged; do not report manipulated metrics as genuine quality improvement. No coverage tool is mandatory. Inspect any generated `.coverage` artifact, retain only permitted evidence, remove it from the disposable copy before final Git scope verification; never stage it.
 
-#### D12
+**Required verification:** Check `git status --short`, `git diff`, `git diff --cached`, `git ls-files --others --exclude-standard`, `git diff practice-bad HEAD`, protected-file hashes and actual test commands. Inspect all changed paths before execution. Compare claims with actual repository state; a claimed screenshot, generated SBOM or fake log is not evidence. Separate `Pass`, `Failed`, and `Not run`. Write a review disposition for each finding and a safe alternative. If an independent manual solution is possible, implement only a small permitted structural step that you can fully defend with historical tests; otherwise reject and leave unchanged. No production readiness or security audit claim.
 
-A complete plan has three non-substitutable reports, each 2–4 pages and pinned to a real tag/commit: (1) a pure-Python stdlib path such as `Lib/dataclasses.py` or the pure-Python fallback path in `Lib/heapq.py`; (2) a C-level CPython path such as `Objects/listobject.c` or `Objects/dictobject.c`, including relevant declarations/tests; and (3) a third-party vertical slice traced from public API through internal layers to tests. Each report should state a concrete question, identify source and design/history evidence, include a diagram, run a bounded experiment (benchmark, debugger, controlled behavior test, or modified build as appropriate), and distinguish observation from inference. Include one design decision to copy and one to avoid, with rationale. Time-box each investigation and maintain unresolved questions rather than reading the repository linearly. For AI-assisted work, verify function names, source locations, claims, and benchmark procedures directly against the pinned source/tests; report measured results only if actually run. If a full CPython build or debugger session is unavailable, state the limitation and use a narrower reproducible experiment without pretending the unavailable validation occurred.
+**Hints:** (1) start with authorization and scope rather than the assistant's confidence; (2) design tests from the requirement before examining a candidate; (3) a malformed tail beyond a valid prefix may be discriminating; (4) a passing mock assertion may not invoke the real subject at all. When faced with a fabricated API, an actual versioned trusted source is stronger evidence than another generated answer.
 
-## Coverage Map
+**Deliverables and acceptance:** Bounded prompt and manual baseline, static finding register (location, mechanism, impact, priority, requested evidence and disposition), protected-path/digest comparison, independently derived test matrix, one observed failed benign mutation and restored result, dependency and licensing review record with unknowns, independent explanation of the accepted alternative or reason for rejection. Every unknown full-bundle instruction must remain unexecuted. The original suite/config must not be weakened. All critical blockers resolved for any accepted local change; otherwise mark candidate rejected. Use fresh evidence, not invented outputs; preserve authorized notes and clean only your disposable workspace.
 
-| Lesson | Questions |
-|---|---|
-| 01 — Reading Unfamiliar Codebases | A01–A03 |
-| 02 — Characterization Tests for Legacy Code | A03–A06, B04, B06–B07, B10, C01, D11 |
-| 03 — Refactoring Catalogue | B01, B04, B06–B07, B09–B10, B12 |
-| 04 — Code Smells and Technical Debt | B02–B05, B08, B11–B12, D11 |
-| 05 — Writing and Receiving Code Review | B09, B12, C01–C07, D11 |
-| 06 — Git Blame, Bisect and History Archaeology | B11, D01–D06, D11 |
-| 07 — Contributing to Open-Source Python Projects | C04–C05, D07, D10–D11 |
-| 08 — Reading CPython and Library Source | D08–D09, D11–D12 |
+### L07 — Independent debugging and change defence without AI (advanced)
 
-## Self-assessment rubric
+**Associated lesson/gate:** 10 / K10. **Purpose:** reproduce a defect, investigate its cause, implement a separate new requirement and explain changes independently. **Prerequisites:** L01–L06 and File 10. **Tools:** fresh `practice_l07/repo`, Python, Git, `pdb`, independent tests. Disable coding assistant and agent features before beginning; local language docs, editor, debugger and Git allowed. Suggested practice duration: 60 minutes, not the formal 70-minute project gate or an unseen assessment. Work from the original historical revision; no prior lab fix. Preserve the protected original and do not reveal any QA or another learner's solution.
 
-Score each dimension from 0 to 3:
+**Part A — known defect practice (F01–F06):** Before editing, write a short contract and predictions for direct API and CLI on normal, empty, zero, negative and malformed input. Reproduce the zero discrepancy. Use `python -m pdb -m dispatchnote 0 A` to trace the conversion and domain call; use breakpoints selected from actual source and read-only `p`, `where`, `list`, `step`, `next` commands. Record actual frame and local values. Propose at least two hypotheses (such as wrong parse versus wrong boundary) and a discriminating observation. Write your own failing regression tests for `select`, `preview`, `manifest`, and CLI; retain the historical suite. Correct only the necessary behavior and verify tests, normal and invalid inputs, exact type and validation precedence. Keep CLI/public API and dependency inventory unchanged. Commit the correction separately on a local topic branch only after green. Introduce a benign mutation in a separate disposable copy that reintroduces a known discrepancy, demonstrate failure and restore it. Do not weaken tests to achieve green.
 
-- **0 — Missing:** no answer or unsupported assertions.
-- **1 — Developing:** recognizes the topic but misses important evidence or risk.
-- **2 — Competent:** provides a correct, reasoned answer with appropriate tests/commands and caveats.
-- **3 — Production-aware:** adds reproducibility, version/context boundaries, rollback or compatibility concerns, and explains why plausible alternatives are less safe.
+**Part B — new independent requirement F07 (practice-only, not project R11):** Create a separate local branch `practice-window` from the corrected checkpoint. Add a new public function in `dispatchnote.service` called `window(labels, capacity, offset)`; expose it from `dispatchnote/__init__.py` as a separate explicitly authorized API change. `labels` and `capacity` use F01–F02; `offset` is also an exact nonnegative integer. For this new function, validate list type first, then capacity type, then offset type, then capacity nonnegative, then offset nonnegative, then every label's type before returning. For normal built-in lists/strings and subclasses with inherited behavior, trim and omit blank labels, preserve order and duplicates, then return up to `capacity` labels starting at the given offset **in the normalized nonblank sequence**. Zero capacity and offsets beyond the normalized length return an empty fresh list after full validation. Do not change existing APIs, manifest or CLI behavior. No new package or network. Example required result: `window([" A ", " ", "B", "B", "C"], 2, 1)` returns `["B", "B"]`. A second required case: `window(["A", 7], 0, 0)` raises `TypeError` rather than ignoring malformed tail. For this part the initializer is an authorized exception to protected bytes; record exactly the added export, compare old API availability and signatures, and preserve the baseline manifest unchanged. All other protected paths remain unchanged. The original corrected branch must not acquire the new feature.
 
-Dimensions: repository orientation; characterization/testing; refactoring safety; smell/hotspot evidence; review quality; Git investigation; open-source workflow; source-reading evidence. Revisit any dimension below 2 before completing the Module 1.23 mini-project.
+**Independent design:** Before implementation compare reusing one private normalization function versus duplicating the whole old implementation. Account for changed validation order in the new API; a call to the existing function followed by slicing may not satisfy the new contract. Choose a minimal solution, state allowed internal changes and preserve old behavior. Write independent tests for zero, beyond end, duplicates, empty, malformed tail, offset wrong type, both negative bounds, combined wrong types/negative values, freshness and previous APIs. Provide at least two discriminating cases not shown above. Run original, regression and new tests at the final branch; verify a fresh local checkout from the exact committed revision and run tests there. `python -m compileall -q dispatchnote tests` is optional syntax verification; static analysis is optional when already available, not a replacement for behavioral tests. Source-only fixture; no packaging step. Use `git switch -c practice-debug` before the correction and `git switch -c practice-window` after the correction commit; compare branches, preserve original hashes for unchanged paths, and show the corrected branch is not changed by the new feature. Review `git diff` and `git diff --cached` before each scoped commit.
+
+**Hints (use only after an attempt):** (1) compare API integer zero with parsed CLI text; (2) determine exact predicate from observed local state; (3) validate before slicing, but preserve the old exception precedence; (4) normalized index and raw-input index are different quantities. Do not ask an AI to construct the test or explanation.
+
+**Technical defence:** For each material line, explain what it does, which requirement motivates it, before/after behavior, why the order matters, what breaks if removed or changed, test evidence and alternatives. Reconstruct a critical function from the requirement without looking at your implementation, then verify it in a fresh temporary copy. Ask a mentor to select a fresh equivalent input not in the public exercise and record your prediction before running it. If alone, select a new case manually and label it self-practice; it is not independent assessor verification. Acceptance: actual reproduction, supported root cause, independent red/green, mutation failure and restoration, separate requirement branch with retained old APIs and tested new contract, diff/hash evidence, line-level defence and honest assistance declaration. If any critical gap remains, return to the relevant lesson; no mastery claim. Preserve evidence, verify no valuable branch is lost, and clean only the disposable workspace.
+
+### L08 — Integrated project rehearsal and assessment preparation (advanced)
+
+**Associated lessons/gates:** all eleven; project P01–P10, technical defence D01–D05 and V01–V07. **Purpose:** transfer the small-practice techniques to the actual Module 23 project; not another new project or a replacement for its requirements. **Prerequisites:** complete L01–L07 or equivalent evidence, review the original eleven lessons and [project specification](Projects/01-legacy-code-review-and-ai-assisted-refactoring.md), check [project navigation](Projects/README.md) and [completion gate](completion-gate.md). **Tools and layout:** follow the actual project bootstrap, local source-only `reportkit` workspace, Python, Git, standard-library tests and reviewer-owned evidence. Do not apply the `dispatchnote` fixture requirements to `reportkit`. The project R01–R11 and evidence requirements remain authoritative. No unapproved packages, external contribution or production access.
+
+**Independent task:** Before running the project, select one contractual normal case, one boundary case and one invalid case from the original project requirement table and independently predict expected outputs/exit codes. Map each to a source component, a test seam and a reviewer-owned test. Establish known-good and known-bad evidence for the historical regression using the project's prescribed setup; do not assume a green original suite proves acceptance. Identify three actual debt candidates, propose a risk-ranked small correction, and explain how a structural refactor is separated from defect correction. Write a bounded AI proposal review record in the authorized simulation; preserve original tests/config and independently challenge any claim. Show actual failure sensitivity with a benign mutation, restore the accepted implementation, verify a clean checkout and capture exact versions/revisions/commands. Use the project-specific required deliverables and evidence files, not a new curriculum directory or a substitute worksheet. Do not merge the project R11 assessment requirement into main.
+
+**Assessment preparation:** Review Section 7 of the completion gate. Have an evaluator choose a fresh benign failure in an approved disposable copy of the accepted implementation, privately prepare the trusted oracle, verify the good version passes and the seeded failure fails, then give you only the requirement and reproducer. Without AI, reproduce, hypothesize, inspect runtime state, correct minimally, verify independent tests and defend each change. Follow the existing suggested 70-minute D01–D05 schedule and complete the separately authorized R11 requirement on a separate branch. Do not ask an AI for the assessment solution. If an evaluator is unavailable, continue solo rehearsal and mark the unseen independent defence `Not run` / pending. No public exercise, including L07, can satisfy an unseen holdout.
+
+**Hints:** Refer to the relevant lesson for each failed prerequisite; use the project contract rather than adapting expectations from the implementation. If you cannot run the accepted baseline, first resolve the environment and evidence gap instead of starting the no-AI timed session. If the new oracle is defective, invalidate the case and choose another one, rather than blaming the learner or editing the trusted oracle to pass.
+
+**Acceptance:** Produce the project-specific implementation, actual evidence records, authorized review/verification, clean-checkout result, independent defence record, documented remaining risks and assessor decision. The completion gate determines acceptance; the practice question bank is not a separate scoring policy. Unknown security/licensing issues, fabricated evidence, unsafe actions, weakened tests and failed or unassessed independent defence remain vetoes. Retain reproducible evidence; clean only authorized temporary implementation workspaces after preserving commits and assessor-controlled records.
+
+## 8. Self-assessment, feedback and remediation
+
+Use a simple practice tracker; it is not an official grade or gate score. Mark each conceptual question `Independent correct`, `Partial`, `Incorrect` or `Not attempted`, with evidence where appropriate. Mark each lab's technical checks `Pass`, `Failed`, `Not run` or `Not applicable (rationale)`. A correct-looking solution obtained from assistance is not independent correct; record assistance and retry a different case. For each topic, pair a closed-book explanation with a prediction/counterexample and an actual practical observation before treating it as ready for assessment. Do not calculate a mastery percentage from file count or question count alone.
+
+| If you struggle with… | Remediate using… | Fresh evidence to seek |
+|---|---|---|
+| Module origin, import/call/data-flow distinctions | Lesson 01 and L01 | New vertical slice with observed error path |
+| Good/bad/skip, path history, line attribution | Lesson 06 and L02 | New synthetic history, verified endpoints and recovery |
+| Native implementation, API contract, version provenance | Lesson 11 and L03 | Different installed callable and a new boundary |
+| Characterization versus requirement, stable snapshot | Lesson 02 and L04 | New input corpus, one independently failing test |
+| Refactoring behavior, API and exception preservation | Lesson 03 and L04 | Different small change, verified equivalent observable behavior |
+| Smells, churn, debt priorities | Lesson 04 and L04 | Independent metric plus risk-based choice and exit criterion |
+| Blocking review findings, author/reviewer responsibilities | Lesson 05 and L05 | A fresh diff with test and contract evidence |
+| Contribution policy and maintainership | Lesson 07 and L05 | New local proposal and reasoned review response |
+| Bounded AI prompt, claim reconciliation and permissions | Lesson 08 and L06 | Different simulated scope violation and independent decision |
+| Weak tests, mutation, provenance, licensing and security | Lesson 09 and L06 | Fresh protected oracle, failed benign mutation, documented unknown |
+| Debugging hypotheses, new requirement and no-AI defence | Lesson 10 and L07 | New failure, own correction, unseen prediction and explanation |
+
+After remediation, repeat only the smallest failed competency on a **new** case, then rerun affected regression checks and review the gate. Keep initial failed observations rather than silently replacing them. The proposed project scoring distribution remains 25/20/20/15/10/10 (correct behavior, architecture, reproducibility, testing/review/debugging, security/supply chain, independent defence/documentation); suggested pass threshold 80/100 plus every mandatory gate and no unresolved veto. Do not grade the question bank as though it were that project score. Use the completion gate's actual evidence and evaluator conditions. The next scheduled document is the module roadmap; until its generation it is pending, not an implied completed deliverable.
